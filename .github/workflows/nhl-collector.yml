@@ -54,14 +54,19 @@ jobs:
           key: moneypuck-v1-${{ env.MP_DATE }}
 
       - name: Download MoneyPuck data
+        id: download
         if: steps.moneypuck-cache.outputs.cache-hit != 'true'
+        continue-on-error: true
         run: |
           mkdir -p cache
           curl --fail --location --retry 3 --max-time 300 \
             https://moneypuck.com/moneypuck/playerData/careers/gameByGame/all_teams.csv \
-            -o cache/all_teams.csv
+            -o cache/all_teams.tmp
+          mv cache/all_teams.tmp cache/all_teams.csv
 
       - name: Validate MoneyPuck data
+        id: validate
+        continue-on-error: true
         run: |
           python <<'PY'
           import pandas as pd
@@ -70,6 +75,7 @@ jobs:
           from zoneinfo import ZoneInfo
 
           path = Path("cache/all_teams.csv")
+
           cols = [
               "gameId", "gameDate", "team",
               "opposingTeam", "situation",
@@ -107,9 +113,9 @@ jobs:
 
           print("MONEYPUCK_VALIDATION_OK")
           PY
-        continue-on-error: true
 
       - name: Collect NHL data
+        id: collect
         env:
           ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
         run: |
@@ -155,15 +161,27 @@ jobs:
 
               if response.status_code == 200:
                   data = response.json()
+                  received = datetime.now(ZoneInfo("Europe/Helsinki"))
+
                   path = folder / f"NHL_raw_{stamp}.json"
                   path.write_text(
                       json.dumps(data, ensure_ascii=False),
                       encoding="utf-8"
                   )
+
                   json.loads(path.read_text(encoding="utf-8"))
+
                   report["raw_file"] = str(path)
                   report["bytes"] = path.stat().st_size
+                  report["received_at"] = received.isoformat()
                   report["success"] = True
+
+                  with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                      f.write(f"raw_file={path}\n")
+                      f.write(f"snapshot={received.isoformat()}\n")
+                      f.write(f"stamp={stamp}\n")
+                      f.write("success=true\n")
+
               else:
                   report["error"] = f"HTTP_{response.status_code}"
 
@@ -179,7 +197,23 @@ jobs:
               print(json.dumps(report, indent=2))
           PY
 
+      - name: Join MoneyPuck and OddsPapi
+        id: join
+        if: steps.validate.outcome == 'success' && steps.collect.outputs.success == 'true'
+        continue-on-error: true
+        env:
+          RAW_FILE: ${{ steps.collect.outputs.raw_file }}
+          SNAPSHOT: ${{ steps.collect.outputs.snapshot }}
+          STAMP: ${{ steps.collect.outputs.stamp }}
+        run: |
+          python nhl_join.py \
+            cache/all_teams.csv \
+            "$RAW_FILE" \
+            "$SNAPSHOT" \
+            "data/NHL_join_${STAMP}.csv"
+
       - name: Save research data safely
+        if: always() && !cancelled()
         run: |
           git config user.name "NHL Collector"
           git config user.email "collector@users.noreply.github.com"
