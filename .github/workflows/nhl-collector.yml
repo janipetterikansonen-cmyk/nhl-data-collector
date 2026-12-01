@@ -212,6 +212,105 @@ jobs:
             "$SNAPSHOT" \
             "data/NHL_join_${STAMP}.csv"
 
+      - name: Calculate six research models
+        id: models
+        if: steps.join.outcome == 'success'
+        continue-on-error: true
+        env:
+          STAMP: ${{ steps.collect.outputs.stamp }}
+        run: |
+          python <<'PY'
+          import os
+          import subprocess
+          import pandas as pd
+          from pathlib import Path
+
+          stamp = os.environ["STAMP"]
+          source = Path(f"data/NHL_join_{stamp}.csv")
+          target = Path(f"data/NHL_models_{stamp}.csv")
+
+          try:
+              d = pd.read_csv(source)
+          except pd.errors.EmptyDataError:
+              print("NO_VALID_FIXTURES")
+              raise SystemExit(0)
+
+          if d.empty:
+              print("NO_VALID_FIXTURES")
+              raise SystemExit(0)
+
+          subprocess.run(
+              [
+                  "python",
+                  "nhl_models762.py",
+                  str(source),
+                  str(target)
+              ],
+              check=True
+          )
+          PY
+
+      - name: Validate model predictions
+        if: steps.models.outcome == 'success'
+        continue-on-error: true
+        env:
+          STAMP: ${{ steps.collect.outputs.stamp }}
+        run: |
+          python <<'PY'
+          import os
+          import numpy as np
+          import pandas as pd
+          from pathlib import Path
+
+          stamp = os.environ["STAMP"]
+          source = Path(f"data/NHL_models_{stamp}.csv")
+
+          if not source.exists():
+              print("NO_MODEL_PREDICTIONS")
+              raise SystemExit(0)
+
+          joined = pd.read_csv(f"data/NHL_join_{stamp}.csv")
+          d = pd.read_csv(source)
+
+          expected = {
+              "Maaliero", "M90", "OU50",
+              "OU75", "OU100", "OU50_draw5"
+          }
+
+          assert len(d) == len(joined) * 6
+          assert not d.duplicated(["fixture_id", "model"]).any()
+          assert set(d.fixture_id) == set(joined.fixture_id)
+          assert d.groupby("fixture_id").model.apply(set).eq(expected).all()
+
+          p = d[["p1", "px", "p2"]].to_numpy()
+          assert np.isfinite(p).all()
+          assert (p >= 0).all()
+          assert np.allclose(p.sum(axis=1), 1, atol=1e-10)
+
+          assert (d.over55 >= d.over65).all()
+          assert d.over55.between(0, 1).all()
+          assert d.over65.between(0, 1).all()
+          assert d.error_1x2.max() < 1e-6
+          assert d.error_ou.max() < 1e-6
+
+          with np.load(str(source) + ".npz") as z:
+              grids = z["grids"]
+              assert grids.shape == (len(d), 25, 25)
+              assert np.isfinite(grids).all()
+              assert (grids >= 0).all()
+              assert np.allclose(
+                  grids.sum(axis=(1, 2)), 1, atol=1e-10
+              )
+
+          print("Fixtures:", len(joined))
+          print("Models per fixture: 6")
+          print("Predictions:", len(d))
+          print("Maximum 1X2 error:", d.error_1x2.max())
+          print("Maximum OU error:", d.error_ou.max())
+          print("MODELS_VALIDATION_OK")
+          print("TECHNICAL_TEST_NOT_LOCKED")
+          PY
+
       - name: Save research data safely
         if: always() && !cancelled()
         run: |
