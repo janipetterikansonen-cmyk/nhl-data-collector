@@ -15,6 +15,7 @@ permissions:
 
 jobs:
   collect:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
 
     steps:
@@ -75,42 +76,28 @@ jobs:
           from zoneinfo import ZoneInfo
 
           path = Path("cache/all_teams.csv")
-
           cols = [
               "gameId", "gameDate", "team",
               "opposingTeam", "situation",
               "playoffGame", "xGoalsFor",
               "xGoalsAgainst"
           ]
-
           d = pd.read_csv(path, usecols=cols)
-          d = d[(d.situation == "all") &
-                (d.playoffGame == 0)]
-
+          d = d[(d.situation == "all") & (d.playoffGame == 0)]
           assert len(d) > 0
           assert not d.duplicated(["gameId", "team"]).any()
           assert d.groupby("gameId").size().eq(2).all()
           assert d[["xGoalsFor", "xGoalsAgainst"]].notna().all().all()
           assert (d[["xGoalsFor", "xGoalsAgainst"]] >= 0).all().all()
-
-          latest = datetime.strptime(
-              str(int(d.gameDate.max())), "%Y%m%d"
-          ).date()
-
-          today = datetime.now(
-              ZoneInfo("Europe/Helsinki")
-          ).date()
-
+          latest = datetime.strptime(str(int(d.gameDate.max())), "%Y%m%d").date()
+          today = datetime.now(ZoneInfo("Europe/Helsinki")).date()
           age = (today - latest).days
-
           print("MoneyPuck bytes:", path.stat().st_size)
           print("Regular season games:", d.gameId.nunique())
           print("Latest game date:", latest)
           print("Data age in days:", age)
-
           if age < 0 or age > 3:
               raise RuntimeError("MONEYPUCK_DATE_CHECK_FAILED")
-
           print("MONEYPUCK_VALIDATION_OK")
           PY
 
@@ -131,7 +118,6 @@ jobs:
           stamp = now.strftime("%Y%m%d_%H%M%S")
           folder = Path("data")
           folder.mkdir(exist_ok=True)
-
           report = {
               "timestamp": now.isoformat(),
               "tournamentId": 234,
@@ -139,12 +125,10 @@ jobs:
               "required_markets": [153, 1526, 1530],
               "success": False
           }
-
           try:
               key = os.environ.get("ODDSPAPI_API_KEY")
               if not key:
                   raise RuntimeError("CREDENTIAL_MISSING")
-
               response = requests.get(
                   "https://api.oddspapi.io/v4/odds-by-tournaments",
                   params={
@@ -156,44 +140,29 @@ jobs:
                   },
                   timeout=90
               )
-
               report["http_status"] = response.status_code
-
               if response.status_code == 200:
                   data = response.json()
                   received = datetime.now(ZoneInfo("Europe/Helsinki"))
-
                   path = folder / f"NHL_raw_{stamp}.json"
-                  path.write_text(
-                      json.dumps(data, ensure_ascii=False),
-                      encoding="utf-8"
-                  )
-
+                  path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
                   json.loads(path.read_text(encoding="utf-8"))
-
                   report["raw_file"] = str(path)
                   report["bytes"] = path.stat().st_size
                   report["received_at"] = received.isoformat()
                   report["success"] = True
-
                   with open(os.environ["GITHUB_OUTPUT"], "a") as f:
                       f.write(f"raw_file={path}\n")
                       f.write(f"snapshot={received.isoformat()}\n")
                       f.write(f"stamp={stamp}\n")
                       f.write("success=true\n")
-
               else:
                   report["error"] = f"HTTP_{response.status_code}"
-
           except Exception as exc:
               report["error"] = type(exc).__name__
-
           finally:
               path = folder / f"NHL_report_{stamp}.json"
-              path.write_text(
-                  json.dumps(report, indent=2),
-                  encoding="utf-8"
-              )
+              path.write_text(json.dumps(report, indent=2), encoding="utf-8")
               print(json.dumps(report, indent=2))
           PY
 
@@ -228,26 +197,15 @@ jobs:
           stamp = os.environ["STAMP"]
           source = Path(f"data/NHL_join_{stamp}.csv")
           target = Path(f"data/NHL_models_{stamp}.csv")
-
           try:
               d = pd.read_csv(source)
           except pd.errors.EmptyDataError:
               print("NO_VALID_FIXTURES")
               raise SystemExit(0)
-
           if d.empty:
               print("NO_VALID_FIXTURES")
               raise SystemExit(0)
-
-          subprocess.run(
-              [
-                  "python",
-                  "nhl_models762.py",
-                  str(source),
-                  str(target)
-              ],
-              check=True
-          )
+          subprocess.run(["python", "nhl_models762.py", str(source), str(target)], check=True)
           PY
 
       - name: Validate model predictions
@@ -265,64 +223,49 @@ jobs:
 
           stamp = os.environ["STAMP"]
           source = Path(f"data/NHL_models_{stamp}.csv")
-
           if not source.exists():
               print("NO_MODEL_PREDICTIONS")
               raise SystemExit(0)
-
           joined = pd.read_csv(f"data/NHL_join_{stamp}.csv")
           d = pd.read_csv(source)
-
-          expected = {
-              "Maaliero", "M90", "OU50",
-              "OU75", "OU100", "OU50_draw5"
-          }
-
+          expected = {"Maaliero", "M90", "OU50", "OU75", "OU100", "OU50_draw5"}
           assert len(d) == len(joined) * 6
           assert not d.duplicated(["fixture_id", "model"]).any()
           assert set(d.fixture_id) == set(joined.fixture_id)
           assert d.groupby("fixture_id").model.apply(set).eq(expected).all()
-
           p = d[["p1", "px", "p2"]].to_numpy()
           assert np.isfinite(p).all()
           assert (p >= 0).all()
           assert np.allclose(p.sum(axis=1), 1, atol=1e-10)
-
           assert (d.over55 >= d.over65).all()
           assert d.over55.between(0, 1).all()
           assert d.over65.between(0, 1).all()
           assert d.error_1x2.max() < 1e-6
           assert d.error_ou.max() < 1e-6
-
-          with np.load(str(source) + ".npz") as z:
+          with np.load(str(source) + ".npz", allow_pickle=False) as z:
               grids = z["grids"]
               assert grids.shape == (len(d), 25, 25)
               assert np.isfinite(grids).all()
               assert (grids >= 0).all()
-              assert np.allclose(
-                  grids.sum(axis=(1, 2)), 1, atol=1e-10
-              )
-
+              assert np.allclose(grids.sum(axis=(1, 2)), 1, atol=1e-10)
           print("Fixtures:", len(joined))
           print("Models per fixture: 6")
           print("Predictions:", len(d))
           print("Maximum 1X2 error:", d.error_1x2.max())
           print("Maximum OU error:", d.error_ou.max())
           print("MODELS_VALIDATION_OK")
-
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write("valid=true\n")
           PY
 
-      - name: Prepare five-game pilot locks
-        id: pilot
+      - name: Prepare prospective study locks
+        id: study_prepare
         if: steps.model_validation.outputs.valid == 'true'
-        continue-on-error: true
         env:
           STAMP: ${{ steps.collect.outputs.stamp }}
           RAW_FILE: ${{ steps.collect.outputs.raw_file }}
         run: |
-          python nhl_lock.py \
+          python nhl_study_lock.py prepare \
             "data/NHL_join_${STAMP}.csv" \
             "data/NHL_models_${STAMP}.csv" \
             "$RAW_FILE" \
@@ -334,19 +277,15 @@ jobs:
         run: |
           git config user.name "NHL Collector"
           git config user.email "collector@users.noreply.github.com"
-
+          if [ ! -d data ]; then exit 0; fi
           git add data/
-
           if git diff --cached --quiet; then
             echo "No new data to save"
             exit 0
           fi
-
           git commit -m "NHL collection"
-
           for attempt in 1 2 3; do
             echo "Save attempt $attempt"
-
             if git pull --rebase origin "$GITHUB_REF_NAME"; then
               if git push origin "HEAD:$GITHUB_REF_NAME"; then
                 echo "RESEARCH_DATA_SAVED"
@@ -359,93 +298,82 @@ jobs:
               git rebase --abort || true
               exit 1
             fi
-
             sleep 5
           done
-
           echo "RESEARCH_DATA_SAVE_FAILED"
           exit 1
 
-      - name: Verify pilot lock timing
-        if: steps.save.outputs.saved == 'true' && steps.pilot.outcome == 'success'
+      - name: Verify prospective locks after push
+        id: study_verify
+        if: always() && !cancelled() && steps.study_prepare.outcome == 'success' && steps.save.outputs.saved == 'true'
         env:
           SAVED_AT: ${{ steps.save.outputs.saved_at }}
           SAVED_COMMIT: ${{ steps.save.outputs.commit }}
           STAMP: ${{ steps.collect.outputs.stamp }}
         run: |
-          python <<'PY'
-          import os
-          import json
-          import hashlib
-          import subprocess
-          import pandas as pd
-          from pathlib import Path
+          python nhl_study_lock.py verify "$SAVED_COMMIT" "$SAVED_AT" "data/NHL_report_${STAMP}.json"
 
-          saved = pd.Timestamp(os.environ["SAVED_AT"])
-          commit = os.environ["SAVED_COMMIT"]
-          stamp = os.environ["STAMP"]
+      - name: Persist study verification receipts
+        if: always() && !cancelled() && (steps.study_verify.outcome == 'success' || steps.study_verify.outcome == 'failure')
+        run: |
+          if [ ! -d data/study_receipts ]; then exit 0; fi
+          git add data/study_receipts/
+          if git diff --cached --quiet; then
+            echo "NO_NEW_RECEIPTS"
+            exit 0
+          fi
+          git commit -m "NHL study lock verification receipts"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin "$GITHUB_REF_NAME"; then
+              if git push origin "HEAD:$GITHUB_REF_NAME"; then
+                echo "STUDY_RECEIPTS_SAVED"
+                exit 0
+              fi
+            else
+              git rebase --abort || true
+              exit 1
+            fi
+            sleep 5
+          done
+          exit 1
 
-          valid = 0
-          invalid = 0
-
-          for path in sorted(
-              Path("data/pilot_locks").glob("*.json")
-          ):
-              record = json.loads(path.read_text())
-
-              if record["source_files"]["report"] != \
-                  f"data/NHL_report_{stamp}.json":
-                  continue
-
-              checksum = record.pop("record_sha256")
-
-              payload = json.dumps(
-                  record,
-                  sort_keys=True,
-                  ensure_ascii=False,
-                  allow_nan=False,
-                  separators=(",", ":")
-              )
-
-              actual = hashlib.sha256(
-                  payload.encode("utf-8")
-              ).hexdigest()
-
-              start = pd.Timestamp(record["start_utc"])
-              prepared = pd.Timestamp(record["prepared_at_utc"])
-              observed = pd.Timestamp(record["snapshot_utc"])
-
-              remote_record = subprocess.check_output(
-                  ["git", "show", f"{commit}:{path}"]
-              )
-
-              committed = remote_record == path.read_bytes()
-
-              if checksum == actual and committed and \
-                  observed <= prepared <= saved < start:
-
-                  valid += 1
-                  print(
-                      "PILOT_LOCK_CONFIRMED:",
-                      record["fixture_id"],
-                      saved.isoformat()
-                  )
-
-              else:
-                  invalid += 1
-                  print(
-                      "PILOT_LOCK_INVALID:",
-                      record["fixture_id"]
-                  )
-
-          print("New verified pilot locks:", valid)
-          print("Invalid pilot locks:", invalid)
-          print("GitHub commit:", commit)
-          print("Saved at:", saved.isoformat())
-          print("MAIN_STUDY_COUNT: 0")
-
-          if invalid:
-              raise RuntimeError("PILOT_LOCK_TIMING_FAILED")
-
-          print("PILOT_LOCK_VERIFICATION_OK")
-          PY
+  pilot_results:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/research-pipeline-test'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: pip install requests pandas numpy
+      - name: Check official pilot results only
+        run: python nhl_pilot_results.py
+      - name: Save pilot results safely
+        if: always() && !cancelled()
+        run: |
+          if [ ! -d data/pilot_results ]; then exit 0; fi
+          git config user.name "NHL Research"
+          git config user.email "research@users.noreply.github.com"
+          git add data/pilot_results/
+          if git diff --cached --quiet; then
+            echo "NO_NEW_PILOT_RESULTS"
+            exit 0
+          fi
+          git commit -m "NHL official pilot results"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin "$GITHUB_REF_NAME"; then
+              if git push origin "HEAD:$GITHUB_REF_NAME"; then
+                echo "NHL_PILOT_RESULTS_SAVED"
+                exit 0
+              fi
+            else
+              git rebase --abort || true
+              exit 1
+            fi
+            sleep 5
+          done
+          exit 1
