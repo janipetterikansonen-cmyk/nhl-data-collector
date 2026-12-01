@@ -32,31 +32,19 @@ def verified_records():
     for fid, lock in records.items():
         path = s.RECEIPTS / (fid+'.json')
         if not path.exists():
-            rejected.append({'fixture_id':fid,'reason':'missing_receipt'})
+            rejected.append({'fixture_id':fid,'reason':'missing_receipt',
+                             'status':'expired_missing_receipt' if s.now() >= s.utc(lock['start_utc'])
+                             else 'pending_receipt'})
             continue
         try:
-            r = s.read(path)
-            checksum = r.pop('receipt_sha256')
-            require(checksum == s.digest(r), 'Receipt hash mismatch')
-            r['receipt_sha256'] = checksum
-            require(r['study']==s.STUDY and r['fixture_id']==fid and
-                    str(r['nhl_game_id'])==str(lock['nhl_game_id']) and
-                    r['record_sha256']==lock['record_sha256'], 'Receipt identity mismatch')
-            require(r['status']=='verified_prestart', 'Invalid receipt status')
-            require(s.utc(lock['snapshot_utc']) <= s.utc(lock['prepared_at_utc']) <=
-                    s.utc(r['saved_at_utc']) < s.utc(lock['start_utc']), 'Late lock')
-            require(s.utc(r['saved_at_utc']) <= s.utc(r['verified_at_utc']) <= s.now(),
-                    'Invalid verification time')
-            require(bool(r['github_run_id']) and bool(r['github_run_attempt']), 'Missing run identity')
-            committed(path)
-            lp = s.LOCKS / (fid+'.json')
-            committed(lp)
-            require(s.git('show', r['lock_commit']+':'+str(lp))==lp.read_bytes(),
-                    'Original commit differs')
+            state, r = s.receipt_state(lock)
+            if state != 'verified_prestart':
+                rejected.append({'fixture_id':fid,'reason':state,'status':state})
+                continue
             require(set(lock['predictions'])==MODELS, 'Missing models')
             accepted.append((lock,r))
         except (ValueError, KeyError, TypeError, OSError, s.subprocess.CalledProcessError) as e:
-            rejected.append({'fixture_id':fid,'reason':str(e)})
+            rejected.append({'fixture_id':fid,'reason':str(e),'status':'integrity_error'})
     accepted.sort(key=lambda x:(s.utc(x[1]['saved_at_utc']),x[0]['fixture_id']))
     require(len(accepted)<=s.LIMIT,'Too many verified locks')
     return accepted,rejected
@@ -193,6 +181,6 @@ def main():
     print('VERIFIED_LOCKS:',len(rows),'/',s.LIMIT,'SETTLED:',latest['settled'])
     print('UNVERIFIED:',len(rejected),'RESULT_ERRORS:',len(errors))
     if len(rows)==s.LIMIT and latest['settled']==s.LIMIT: print('STUDY_COMPLETE')
-    if rejected or errors: raise SystemExit(1)
+    if any(x.get('status')=='integrity_error' for x in rejected) or errors: raise SystemExit(1)
 
 if __name__=='__main__': main()

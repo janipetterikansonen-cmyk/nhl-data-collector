@@ -148,9 +148,51 @@ def checked_record(path):
 def inventory():
     records = {p.stem: checked_record(p) for p in LOCKS.glob('*.json')}
     ids = {str(r['nhl_game_id']) for r in records.values()}
-    require(len(records) == len(ids) <= LIMIT, 'Duplicate or excess study candidates')
+    require(len(records) == len(ids), 'Duplicate study NHL IDs')
     require(not set(records).intersection(PILOT), 'Pilot in study')
     return records, ids
+
+
+def receipt_state(lock):
+    """Count committed, valid receipts; reserve still-pending candidates.
+    Expired candidates without proof never count, and are never reused.
+    Corrupt or inconsistent receipts fail closed rather than free a slot.
+    """
+    fid = lock['fixture_id']
+    path = RECEIPTS / (fid + '.json')
+    if not path.exists():
+        return ('expired_missing_receipt' if now() >= utc(lock['start_utc'])
+                else 'pending_receipt'), None
+    r = read(path)
+    checksum = r.pop('receipt_sha256')
+    require(checksum == digest(r), 'Receipt hash mismatch')
+    r['receipt_sha256'] = checksum
+    require(r['study'] == STUDY and r['fixture_id'] == fid and
+            str(r['nhl_game_id']) == str(lock['nhl_game_id']) and
+            r['record_sha256'] == lock['record_sha256'], 'Receipt identity mismatch')
+    lp = LOCKS / (fid + '.json')
+    require(git('show', 'HEAD:'+str(path)) == path.read_bytes(), 'Receipt not committed')
+    require(git('show', 'HEAD:'+str(lp)) == lp.read_bytes(), 'Lock not committed')
+    require(re.fullmatch('[0-9a-f]{40}', r['lock_commit']) is not None, 'Invalid commit')
+    require(git('show', r['lock_commit']+':'+str(lp)) == lp.read_bytes(), 'Original lock mismatch')
+    saved = utc(r['saved_at_utc'])
+    require(saved <= utc(r['verified_at_utc']) <= now(), 'Invalid verification time')
+    require(bool(r['github_run_id']) and bool(r['github_run_attempt']), 'Missing run identity')
+    timely = utc(lock['snapshot_utc']) <= utc(lock['prepared_at_utc']) <= saved < utc(lock['start_utc'])
+    require(r['status'] in ('verified_prestart','invalid_late_push'), 'Unknown receipt status')
+    require(timely == (r['status'] == 'verified_prestart'), 'Receipt timing mismatch')
+    return r['status'], r
+
+
+def study_capacity(records):
+    counts = dict(verified_prestart=0, pending_receipt=0,
+                  expired_missing_receipt=0, invalid_late_push=0)
+    for lock in records.values():
+        state, _ = receipt_state(lock)
+        counts[state] += 1
+    occupied = counts['verified_prestart'] + counts['pending_receipt']
+    require(occupied <= LIMIT, 'Study capacity exceeded')
+    return occupied, counts
 
 
 def validate_grid(grid, result):
@@ -197,8 +239,11 @@ def prepare(joined_path, models_path, raw_path, report_path):
     if gate is None: return
     a, pilot_ids = gate
     records, used_ids = inventory()
-    if len(records) >= LIMIT:
-        print('STUDY_CANDIDATE_LIMIT_REACHED'); return
+    occupied, counts = study_capacity(records)
+    print('STUDY_CAPACITY:', counts)
+    if occupied >= LIMIT:
+        print('STUDY_VERIFIED_LIMIT_REACHED' if counts['verified_prestart'] == LIMIT
+              else 'STUDY_SLOTS_RESERVED'); return
     report=read(report_path)
     require(report['success'] is True and report['http_status']==200 and
             report['bookmaker']=='unibet' and report['tournamentId']==234 and
@@ -229,7 +274,7 @@ def prepare(joined_path, models_path, raw_path, report_path):
                 'NPZ mismatch')
         indexes={pair:i for i,pair in enumerate(pairs)}
         for _,row in joined.sort_values(['start_utc','fixture_id']).iterrows():
-            if len(records)+added>=LIMIT: break
+            if occupied+added>=LIMIT: break
             fid=safe_id(row.fixture_id)
             if fid in records or fid in PILOT: continue
             try:
@@ -260,7 +305,8 @@ def prepare(joined_path, models_path, raw_path, report_path):
                 print('STUDY_CANDIDATE_CREATED',fid,gid)
             except (ValueError, KeyError, TypeError) as e:
                 print('STUDY_CANDIDATE_REJECTED',fid,str(e))
-    print('New candidates:',added,'Total candidates:',len(records)+added,'/',LIMIT)
+    print('New candidates:',added,'Occupied slots:',occupied+added,'/',LIMIT,
+          'All archived candidates:',len(records)+added)
 
 
 def verify(commit,saved_at,report_path):
