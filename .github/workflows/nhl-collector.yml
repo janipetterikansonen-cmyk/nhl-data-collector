@@ -251,6 +251,7 @@ jobs:
           PY
 
       - name: Validate model predictions
+        id: model_validation
         if: steps.models.outcome == 'success'
         continue-on-error: true
         env:
@@ -308,10 +309,27 @@ jobs:
           print("Maximum 1X2 error:", d.error_1x2.max())
           print("Maximum OU error:", d.error_ou.max())
           print("MODELS_VALIDATION_OK")
-          print("TECHNICAL_TEST_NOT_LOCKED")
+
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("valid=true\n")
           PY
 
+      - name: Prepare five-game pilot locks
+        id: pilot
+        if: steps.model_validation.outputs.valid == 'true'
+        continue-on-error: true
+        env:
+          STAMP: ${{ steps.collect.outputs.stamp }}
+          RAW_FILE: ${{ steps.collect.outputs.raw_file }}
+        run: |
+          python nhl_lock.py \
+            "data/NHL_join_${STAMP}.csv" \
+            "data/NHL_models_${STAMP}.csv" \
+            "$RAW_FILE" \
+            "data/NHL_report_${STAMP}.json"
+
       - name: Save research data safely
+        id: save
         if: always() && !cancelled()
         run: |
           git config user.name "NHL Collector"
@@ -332,6 +350,9 @@ jobs:
             if git pull --rebase origin "$GITHUB_REF_NAME"; then
               if git push origin "HEAD:$GITHUB_REF_NAME"; then
                 echo "RESEARCH_DATA_SAVED"
+                echo "saved=true" >> "$GITHUB_OUTPUT"
+                echo "saved_at=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_OUTPUT"
+                echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
                 exit 0
               fi
             else
@@ -344,3 +365,87 @@ jobs:
 
           echo "RESEARCH_DATA_SAVE_FAILED"
           exit 1
+
+      - name: Verify pilot lock timing
+        if: steps.save.outputs.saved == 'true' && steps.pilot.outcome == 'success'
+        env:
+          SAVED_AT: ${{ steps.save.outputs.saved_at }}
+          SAVED_COMMIT: ${{ steps.save.outputs.commit }}
+          STAMP: ${{ steps.collect.outputs.stamp }}
+        run: |
+          python <<'PY'
+          import os
+          import json
+          import hashlib
+          import subprocess
+          import pandas as pd
+          from pathlib import Path
+
+          saved = pd.Timestamp(os.environ["SAVED_AT"])
+          commit = os.environ["SAVED_COMMIT"]
+          stamp = os.environ["STAMP"]
+
+          valid = 0
+          invalid = 0
+
+          for path in sorted(
+              Path("data/pilot_locks").glob("*.json")
+          ):
+              record = json.loads(path.read_text())
+
+              if record["source_files"]["report"] != \
+                  f"data/NHL_report_{stamp}.json":
+                  continue
+
+              checksum = record.pop("record_sha256")
+
+              payload = json.dumps(
+                  record,
+                  sort_keys=True,
+                  ensure_ascii=False,
+                  allow_nan=False,
+                  separators=(",", ":")
+              )
+
+              actual = hashlib.sha256(
+                  payload.encode("utf-8")
+              ).hexdigest()
+
+              start = pd.Timestamp(record["start_utc"])
+              prepared = pd.Timestamp(record["prepared_at_utc"])
+              observed = pd.Timestamp(record["snapshot_utc"])
+
+              remote_record = subprocess.check_output(
+                  ["git", "show", f"{commit}:{path}"]
+              )
+
+              committed = remote_record == path.read_bytes()
+
+              if checksum == actual and committed and \
+                  observed <= prepared <= saved < start:
+
+                  valid += 1
+                  print(
+                      "PILOT_LOCK_CONFIRMED:",
+                      record["fixture_id"],
+                      saved.isoformat()
+                  )
+
+              else:
+                  invalid += 1
+                  print(
+                      "PILOT_LOCK_INVALID:",
+                      record["fixture_id"]
+                  )
+
+          print("New verified pilot locks:", valid)
+          print("Invalid pilot locks:", invalid)
+          print("GitHub commit:", commit)
+          print("Saved at:", saved.isoformat())
+          print("MAIN_STUDY_COUNT: 0")
+
+          if invalid:
+              raise RuntimeError("PILOT_LOCK_TIMING_FAILED")
+
+          print("PILOT_LOCK_VERIFICATION_OK")
+          PY
