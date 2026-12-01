@@ -24,8 +24,15 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install dependencies
-        run: pip install requests
+ - name: Install dependencies
+        run: pip install requests pandas numpy scipy
+
+      - name: Download MoneyPuck data
+        run: |
+          mkdir -p cache
+          curl --fail --location --retry 3 --max-time 300 \
+            https://moneypuck.com/moneypuck/playerData/careers/gameByGame/all_teams.csv \
+            -o cache/all_teams.csv 
 
       - name: Collect NHL data
         env:
