@@ -1,0 +1,64 @@
+name: NHL Research Results
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 7 * * *'
+      timezone: 'Europe/Helsinki'
+
+concurrency:
+  group: nhl-collector-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  results:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install requests pandas numpy
+
+      - name: Check official NHL results
+        run: python nhl_pilot_results.py
+
+      - name: Save results safely
+        if: always() && !cancelled()
+        run: |
+          git config user.name "NHL Research"
+          git config user.email "research@users.noreply.github.com"
+
+          git add data/
+
+          if git diff --cached --quiet; then
+            echo "NO_NEW_RESULTS"
+            exit 0
+          fi
+
+          git commit -m "NHL official results"
+
+          for attempt in 1 2 3; do
+            if git pull --rebase origin "$GITHUB_REF_NAME"; then
+              if git push origin "HEAD:$GITHUB_REF_NAME"; then
+                echo "NHL_RESULTS_SAVED"
+                exit 0
+              fi
+            else
+              git rebase --abort || true
+              exit 1
+            fi
+            sleep 5
+          done
+
+          exit 1
