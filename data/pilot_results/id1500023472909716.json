@@ -1,0 +1,537 @@
+{
+  "study": "NHL_762_PILOT",
+  "fixture_id": "id1500023472909716",
+  "nhl_game_id": 2026020437,
+  "lock_commit": "cad8ae0c53fd2de7bffc36e8fa0c6c8dbefbd762",
+  "lock_sha256": "50bc94cce99b71d944300085d274417d676b4292c43c2d029ef440cda88f8b44",
+  "verified_push_time_utc_from_run_log": "2026-12-01T12:31:02+00:00",
+  "checked_at_utc": "2026-12-02T11:23:00.284174+00:00",
+  "source": "https://api-web.nhle.com/v1/gamecenter/2026020437/landing",
+  "source_sha256": "3771956d6daf43fba7380aa5d64ed6822abd1db8d5b319950d7132ebc55dc383",
+  "home": "NJD",
+  "away": "SJS",
+  "home_60": 5,
+  "away_60": 2,
+  "last_period_type": "REG",
+  "official_final": [
+    5,
+    2
+  ],
+  "scoring": [
+    {
+      "periodDescriptor": {
+        "number": 1,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
+        {
+          "situationCode": "1551",
+          "eventId": 88,
+          "strength": "ev",
+          "playerId": 8479996,
+          "firstName": {
+            "default": "Cody"
+          },
+          "lastName": {
+            "default": "Glass"
+          },
+          "name": {
+            "default": "C. Glass"
+          },
+          "teamAbbrev": {
+            "default": "NJD"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8479996.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/sjs-njd-glass-scores-goal-against-yaroslav-askarov-6409122380112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sjs-njd-glass-marque-un-but-contre-yaroslav-askarov-6409120726112",
+          "highlightClip": 6409122380112,
+          "highlightClipFr": 6409120726112,
+          "discreteClip": 6409122185112,
+          "discreteClipFr": 6409120724112,
+          "goalsToDate": 3,
+          "awayScore": 0,
+          "homeScore": 1,
+          "leadingTeamAbbrev": {
+            "default": "NJD"
+          },
+          "timeInPeriod": "02:24",
+          "shotType": "wrist",
+          "goalModifier": "none",
+          "assists": [],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020437/ev88.json",
+          "homeTeamDefendingSide": "left",
+          "isHome": true
+        },
+        {
+          "situationCode": "1451",
+          "eventId": 176,
+          "strength": "pp",
+          "playerId": 8477015,
+          "firstName": {
+            "default": "Connor"
+          },
+          "lastName": {
+            "default": "Brown"
+          },
+          "name": {
+            "default": "C. Brown"
+          },
+          "teamAbbrev": {
+            "default": "NJD"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8477015.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/sjs-njd-brown-scores-ppg-against-yaroslav-askarov-6409122004112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sjs-njd-brown-marque-un-but-en-a-n-contre-yaroslav-askarov-6409122298112",
+          "highlightClip": 6409122004112,
+          "highlightClipFr": 6409122298112,
+          "discreteClip": 6409121306112,
+          "discreteClipFr": 6409120425112,
+          "goalsToDate": 9,
+          "awayScore": 0,
+          "homeScore": 2,
+          "leadingTeamAbbrev": {
+            "default": "NJD"
+          },
+          "timeInPeriod": "05:37",
+          "shotType": "snap",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8480002,
+              "firstName": {
+                "default": "Nico"
+              },
+              "lastName": {
+                "default": "Hischier"
+              },
+              "name": {
+                "default": "N. Hischier"
+              },
+              "assistsToDate": 10,
+              "sweaterNumber": 13
+            },
+            {
+              "playerId": 8479407,
+              "firstName": {
+                "default": "Jesper"
+              },
+              "lastName": {
+                "default": "Bratt"
+              },
+              "name": {
+                "default": "J. Bratt"
+              },
+              "assistsToDate": 20,
+              "sweaterNumber": 63
+            }
+          ],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020437/ev176.json",
+          "homeTeamDefendingSide": "left",
+          "isHome": true
+        },
+        {
+          "situationCode": "1551",
+          "eventId": 187,
+          "strength": "ev",
+          "playerId": 8484801,
+          "firstName": {
+            "default": "Macklin"
+          },
+          "lastName": {
+            "default": "Celebrini"
+          },
+          "name": {
+            "default": "M. Celebrini"
+          },
+          "teamAbbrev": {
+            "default": "SJS"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484801.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/sjs-njd-celebrini-scores-goal-against-connor-hellebuyck-6409122519112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sjs-njd-celebrini-marque-un-but-contre-connor-hellebuyck-6409122823112",
+          "highlightClip": 6409122519112,
+          "highlightClipFr": 6409122823112,
+          "discreteClip": 6409121726112,
+          "discreteClipFr": 6409123274112,
+          "goalsToDate": 13,
+          "awayScore": 1,
+          "homeScore": 2,
+          "leadingTeamAbbrev": {
+            "default": "NJD"
+          },
+          "timeInPeriod": "06:32",
+          "shotType": "wrist",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8486103,
+              "firstName": {
+                "default": "Ivar"
+              },
+              "lastName": {
+                "default": "Stenberg"
+              },
+              "name": {
+                "default": "I. Stenberg"
+              },
+              "assistsToDate": 10,
+              "sweaterNumber": 41
+            }
+          ],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020437/ev187.json",
+          "homeTeamDefendingSide": "left",
+          "isHome": false
+        },
+        {
+          "situationCode": "1451",
+          "eventId": 231,
+          "strength": "pp",
+          "playerId": 8478414,
+          "firstName": {
+            "default": "Timo"
+          },
+          "lastName": {
+            "default": "Meier"
+          },
+          "name": {
+            "default": "T. Meier"
+          },
+          "teamAbbrev": {
+            "default": "NJD"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8478414.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/sjs-njd-meier-scores-ppg-against-yaroslav-askarov-6409121629112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sjs-njd-meier-marque-un-but-en-a-n-contre-yaroslav-askarov-6409122339112",
+          "highlightClip": 6409121629112,
+          "highlightClipFr": 6409122339112,
+          "discreteClip": 6409123290112,
+          "discreteClipFr": 6409123474112,
+          "goalsToDate": 9,
+          "awayScore": 1,
+          "homeScore": 3,
+          "leadingTeamAbbrev": {
+            "default": "NJD"
+          },
+          "timeInPeriod": "09:17",
+          "shotType": "wrist",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8476462,
+              "firstName": {
+                "default": "Dougie"
+              },
+              "lastName": {
+                "default": "Hamilton"
+              },
+              "name": {
+                "default": "D. Hamilton"
+              },
+              "assistsToDate": 13,
+              "sweaterNumber": 7
+            },
+            {
+              "playerId": 8482146,
+              "firstName": {
+                "default": "Luke"
+              },
+              "lastName": {
+                "default": "Evangelista"
+              },
+              "name": {
+                "default": "L. Evangelista"
+              },
+              "assistsToDate": 8,
+              "sweaterNumber": 77
+            }
+          ],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020437/ev231.json",
+          "homeTeamDefendingSide": "left",
+          "isHome": true
+        }
+      ]
+    },
+    {
+      "periodDescriptor": {
+        "number": 2,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
+        {
+          "situationCode": "1451",
+          "eventId": 672,
+          "strength": "pp",
+          "playerId": 8480002,
+          "firstName": {
+            "default": "Nico"
+          },
+          "lastName": {
+            "default": "Hischier"
+          },
+          "name": {
+            "default": "N. Hischier"
+          },
+          "teamAbbrev": {
+            "default": "NJD"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8480002.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/sjs-njd-hischier-scores-ppg-against-yaroslav-askarov-6409124565112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sjs-njd-hischier-marque-un-but-en-a-n-contre-yaroslav-askarov-6409125536112",
+          "highlightClip": 6409124565112,
+          "highlightClipFr": 6409125536112,
+          "discreteClip": 6409125628112,
+          "discreteClipFr": 6409124664112,
+          "goalsToDate": 11,
+          "awayScore": 1,
+          "homeScore": 4,
+          "leadingTeamAbbrev": {
+            "default": "NJD"
+          },
+          "timeInPeriod": "14:43",
+          "shotType": "snap",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8477015,
+              "firstName": {
+                "default": "Connor"
+              },
+              "lastName": {
+                "default": "Brown"
+              },
+              "name": {
+                "default": "C. Brown"
+              },
+              "assistsToDate": 8,
+              "sweaterNumber": 16
+            },
+            {
+              "playerId": 8481559,
+              "firstName": {
+                "default": "Jack"
+              },
+              "lastName": {
+                "default": "Hughes"
+              },
+              "name": {
+                "default": "J. Hughes"
+              },
+              "assistsToDate": 24,
+              "sweaterNumber": 86
+            }
+          ],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020437/ev672.json",
+          "homeTeamDefendingSide": "right",
+          "isHome": true
+        }
+      ]
+    },
+    {
+      "periodDescriptor": {
+        "number": 3,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
+        {
+          "situationCode": "0641",
+          "eventId": 978,
+          "strength": "pp",
+          "playerId": 8477505,
+          "firstName": {
+            "default": "Alexander"
+          },
+          "lastName": {
+            "default": "Wennberg"
+          },
+          "name": {
+            "default": "A. Wennberg"
+          },
+          "teamAbbrev": {
+            "default": "SJS"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8477505.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/sjs-njd-wennberg-scores-ppg-against-connor-hellebuyck-6409128168112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sjs-njd-wennberg-marque-un-but-en-a-n-contre-connor-hellebuyck-6409127183112",
+          "highlightClip": 6409128168112,
+          "highlightClipFr": 6409127183112,
+          "discreteClip": 6409127859112,
+          "discreteClipFr": 6409128054112,
+          "goalsToDate": 2,
+          "awayScore": 2,
+          "homeScore": 4,
+          "leadingTeamAbbrev": {
+            "default": "NJD"
+          },
+          "timeInPeriod": "13:35",
+          "shotType": "wrist",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8486103,
+              "firstName": {
+                "default": "Ivar"
+              },
+              "lastName": {
+                "default": "Stenberg"
+              },
+              "name": {
+                "default": "I. Stenberg"
+              },
+              "assistsToDate": 11,
+              "sweaterNumber": 41
+            },
+            {
+              "playerId": 8484227,
+              "firstName": {
+                "default": "Will"
+              },
+              "lastName": {
+                "default": "Smith"
+              },
+              "name": {
+                "default": "W. Smith"
+              },
+              "assistsToDate": 12,
+              "sweaterNumber": 2
+            }
+          ],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020437/ev978.json",
+          "homeTeamDefendingSide": "left",
+          "isHome": false
+        },
+        {
+          "situationCode": "0651",
+          "eventId": 1056,
+          "strength": "ev",
+          "playerId": 8476474,
+          "firstName": {
+            "default": "Stefan"
+          },
+          "lastName": {
+            "default": "Noesen"
+          },
+          "name": {
+            "default": "S. Noesen"
+          },
+          "teamAbbrev": {
+            "default": "NJD"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8476474.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/stefan-noesen-with-a-goal-vs-san-jose-sharks-6409127192112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/stefan-noesen-with-a-but-vs-les-sharks-de-san-jose-6409127191112",
+          "highlightClip": 6409127192112,
+          "highlightClipFr": 6409127191112,
+          "discreteClip": 6409127777112,
+          "discreteClipFr": 6409128285112,
+          "goalsToDate": 3,
+          "awayScore": 2,
+          "homeScore": 5,
+          "leadingTeamAbbrev": {
+            "default": "NJD"
+          },
+          "timeInPeriod": "19:00",
+          "shotType": "wrist",
+          "goalModifier": "empty-net",
+          "assists": [
+            {
+              "playerId": 8482146,
+              "firstName": {
+                "default": "Luke"
+              },
+              "lastName": {
+                "default": "Evangelista"
+              },
+              "name": {
+                "default": "L. Evangelista"
+              },
+              "assistsToDate": 9,
+              "sweaterNumber": 77
+            },
+            {
+              "playerId": 8478399,
+              "firstName": {
+                "default": "Jonas"
+              },
+              "lastName": {
+                "default": "Siegenthaler"
+              },
+              "name": {
+                "default": "J. Siegenthaler"
+              },
+              "assistsToDate": 7,
+              "sweaterNumber": 71
+            }
+          ],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020437/ev1056.json",
+          "homeTeamDefendingSide": "left",
+          "isHome": true
+        }
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "model": "M90",
+      "probability_exact": 0.045402459021863524,
+      "logloss_exact": 3.092189011924453,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.250357015160793,
+      "logloss_1x2": 0.5243406295786659,
+      "brier_over55": 0.11721059651631782,
+      "brier_over65": 0.2679824157789026
+    },
+    {
+      "model": "Maaliero",
+      "probability_exact": 0.04039542149625084,
+      "logloss_exact": 3.209038829738005,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.33918814309164924,
+      "logloss_1x2": 0.6411904474565366,
+      "brier_over55": 0.11922229286624243,
+      "brier_over65": 0.2725079246203339
+    },
+    {
+      "model": "OU100",
+      "probability_exact": 0.04175028432132164,
+      "logloss_exact": 3.1760490176169247,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.250357015160793,
+      "logloss_1x2": 0.5243406295786659,
+      "brier_over55": 0.15405624999999998,
+      "brier_over65": 0.3118569741482206
+    },
+    {
+      "model": "OU50",
+      "probability_exact": 0.04358092305620537,
+      "logloss_exact": 3.133135768960156,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.250357015160793,
+      "logloss_1x2": 0.5243406295786659,
+      "brier_over55": 0.13500492666632943,
+      "brier_over65": 0.289504118703401
+    },
+    {
+      "model": "OU50_draw5",
+      "probability_exact": 0.04435075760906947,
+      "logloss_exact": 3.115625487868068,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.250357015160793,
+      "logloss_1x2": 0.5243406295786659,
+      "brier_over55": 0.13500492666632943,
+      "brier_over65": 0.289504118703401
+    },
+    {
+      "model": "OU75",
+      "probability_exact": 0.04266673700327495,
+      "logloss_exact": 3.1543356552177317,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.250357015160793,
+      "logloss_1x2": 0.5243406295786659,
+      "brier_over55": 0.14437346414721083,
+      "brier_over65": 0.3005766522930041
+    }
+  ]
+}

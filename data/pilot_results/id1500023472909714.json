@@ -1,0 +1,359 @@
+{
+  "study": "NHL_762_PILOT",
+  "fixture_id": "id1500023472909714",
+  "nhl_game_id": 2026020436,
+  "lock_commit": "cad8ae0c53fd2de7bffc36e8fa0c6c8dbefbd762",
+  "lock_sha256": "cb68d59a2af6d2f0e34af5997e3533c2f50afb7c7e580083d32d174ce2b670d1",
+  "verified_push_time_utc_from_run_log": "2026-12-01T12:31:02+00:00",
+  "checked_at_utc": "2026-12-02T11:22:59.997626+00:00",
+  "source": "https://api-web.nhle.com/v1/gamecenter/2026020436/landing",
+  "source_sha256": "1227b2c305dc72d628242f2b3163ce1cf5d85a7b95954085101d7383bd44bb99",
+  "home": "DET",
+  "away": "CGY",
+  "home_60": 1,
+  "away_60": 3,
+  "last_period_type": "REG",
+  "official_final": [
+    1,
+    3
+  ],
+  "scoring": [
+    {
+      "periodDescriptor": {
+        "number": 1,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
+        {
+          "situationCode": "1551",
+          "eventId": 58,
+          "strength": "ev",
+          "playerId": 8480727,
+          "firstName": {
+            "default": "Zach"
+          },
+          "lastName": {
+            "default": "Whitecloud"
+          },
+          "name": {
+            "default": "Z. Whitecloud"
+          },
+          "teamAbbrev": {
+            "default": "CGY"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8480727.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/cgy-det-whitecloud-scores-goal-against-daniil-tarasov-6409120289112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cgy-det-whitecloud-marque-un-but-contre-daniil-tarasov-6409118615112",
+          "highlightClip": 6409120289112,
+          "highlightClipFr": 6409118615112,
+          "discreteClip": 6409119895112,
+          "discreteClipFr": 6409119896112,
+          "goalsToDate": 3,
+          "awayScore": 1,
+          "homeScore": 0,
+          "leadingTeamAbbrev": {
+            "default": "CGY"
+          },
+          "timeInPeriod": "00:36",
+          "shotType": "slap",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8480797,
+              "firstName": {
+                "default": "Joel"
+              },
+              "lastName": {
+                "default": "Farabee"
+              },
+              "name": {
+                "default": "J. Farabee"
+              },
+              "assistsToDate": 14,
+              "sweaterNumber": 86
+            },
+            {
+              "playerId": 8476458,
+              "firstName": {
+                "default": "Ryan"
+              },
+              "lastName": {
+                "default": "Strome"
+              },
+              "name": {
+                "default": "R. Strome"
+              },
+              "assistsToDate": 9,
+              "sweaterNumber": 22
+            }
+          ],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020436/ev58.json",
+          "homeTeamDefendingSide": "right",
+          "isHome": false
+        },
+        {
+          "situationCode": "1551",
+          "eventId": 377,
+          "strength": "ev",
+          "playerId": 8478136,
+          "firstName": {
+            "default": "Jake",
+            "cs": "Jacob",
+            "de": "Jacob",
+            "es": "Jacob",
+            "fi": "Jacob",
+            "sk": "Jacob",
+            "sv": "Jacob"
+          },
+          "lastName": {
+            "default": "Middleton"
+          },
+          "name": {
+            "default": "J. Middleton"
+          },
+          "teamAbbrev": {
+            "default": "CGY"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8478136.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/cgy-det-middleton-scores-goal-against-daniil-tarasov-6409120821112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cgy-det-middleton-marque-un-but-contre-daniil-tarasov-6409120819112",
+          "highlightClip": 6409120821112,
+          "highlightClipFr": 6409120819112,
+          "discreteClip": 6409123181112,
+          "discreteClipFr": 6409123180112,
+          "goalsToDate": 2,
+          "awayScore": 2,
+          "homeScore": 0,
+          "leadingTeamAbbrev": {
+            "default": "CGY"
+          },
+          "timeInPeriod": "16:21",
+          "shotType": "slap",
+          "goalModifier": "none",
+          "assists": [],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020436/ev377.json",
+          "homeTeamDefendingSide": "right",
+          "isHome": false
+        },
+        {
+          "situationCode": "1451",
+          "eventId": 412,
+          "strength": "pp",
+          "playerId": 8484471,
+          "firstName": {
+            "default": "Emmitt"
+          },
+          "lastName": {
+            "default": "Finnie"
+          },
+          "name": {
+            "default": "E. Finnie"
+          },
+          "teamAbbrev": {
+            "default": "DET"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8484471.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/cgy-det-finnie-scores-ppg-against-devin-cooley-6409122682112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cgy-det-finnie-marque-un-but-en-a-n-contre-devin-cooley-6409120942112",
+          "highlightClip": 6409122682112,
+          "highlightClipFr": 6409120942112,
+          "discreteClip": 6409121516112,
+          "discreteClipFr": 6409122383112,
+          "goalsToDate": 11,
+          "awayScore": 2,
+          "homeScore": 1,
+          "leadingTeamAbbrev": {
+            "default": "CGY"
+          },
+          "timeInPeriod": "18:41",
+          "shotType": "poke",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8478042,
+              "firstName": {
+                "default": "Viktor"
+              },
+              "lastName": {
+                "default": "Arvidsson"
+              },
+              "name": {
+                "default": "V. Arvidsson"
+              },
+              "assistsToDate": 10,
+              "sweaterNumber": 33
+            },
+            {
+              "playerId": 8479337,
+              "firstName": {
+                "default": "Alex"
+              },
+              "lastName": {
+                "default": "DeBrincat"
+              },
+              "name": {
+                "default": "A. DeBrincat"
+              },
+              "assistsToDate": 10,
+              "sweaterNumber": 93
+            }
+          ],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020436/ev412.json",
+          "homeTeamDefendingSide": "right",
+          "isHome": true
+        }
+      ]
+    },
+    {
+      "periodDescriptor": {
+        "number": 2,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": []
+    },
+    {
+      "periodDescriptor": {
+        "number": 3,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
+        {
+          "situationCode": "1560",
+          "eventId": 1118,
+          "strength": "ev",
+          "playerId": 8480797,
+          "firstName": {
+            "default": "Joel"
+          },
+          "lastName": {
+            "default": "Farabee"
+          },
+          "name": {
+            "default": "J. Farabee"
+          },
+          "teamAbbrev": {
+            "default": "CGY"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8480797.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/cgy-det-farabee-scores-empty-net-goal-6409128351112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cgy-det-farabee-cgy-marque-un-but-dans-un-filet-desert-6409127372112",
+          "highlightClip": 6409128351112,
+          "highlightClipFr": 6409127372112,
+          "discreteClip": 6409127391112,
+          "discreteClipFr": 6409127170112,
+          "goalsToDate": 9,
+          "awayScore": 3,
+          "homeScore": 1,
+          "leadingTeamAbbrev": {
+            "default": "CGY"
+          },
+          "timeInPeriod": "19:19",
+          "shotType": "tip-in",
+          "goalModifier": "empty-net",
+          "assists": [
+            {
+              "playerId": 8476458,
+              "firstName": {
+                "default": "Ryan"
+              },
+              "lastName": {
+                "default": "Strome"
+              },
+              "name": {
+                "default": "R. Strome"
+              },
+              "assistsToDate": 10,
+              "sweaterNumber": 22
+            },
+            {
+              "playerId": 8481028,
+              "firstName": {
+                "default": "Martin"
+              },
+              "lastName": {
+                "default": "Pospisil",
+                "cs": "Pospíšil",
+                "sk": "Pospíšil"
+              },
+              "name": {
+                "default": "M. Pospisil",
+                "cs": "M. Pospíšil",
+                "sk": "M. Pospíšil"
+              },
+              "assistsToDate": 7,
+              "sweaterNumber": 76
+            }
+          ],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020436/ev1118.json",
+          "homeTeamDefendingSide": "right",
+          "isHome": false
+        }
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "model": "M90",
+      "probability_exact": 0.025877782180058206,
+      "logloss_exact": 3.6543705093098966,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.7230729401197826,
+      "logloss_1x2": 1.1391169897812423,
+      "brier_over55": 0.36314855359702397,
+      "brier_over65": 0.17643219085647607
+    },
+    {
+      "model": "Maaliero",
+      "probability_exact": 0.028024373566308165,
+      "logloss_exact": 3.5746806629478445,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.6662384770376826,
+      "logloss_1x2": 1.059427143647367,
+      "brier_over55": 0.3629131857420078,
+      "brier_over65": 0.1770211576843119
+    },
+    {
+      "model": "OU100",
+      "probability_exact": 0.031609589820888635,
+      "logloss_exact": 3.4542947290840216,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.7230729401197826,
+      "logloss_1x2": 1.1391169897812423,
+      "brier_over55": 0.26603878117972296,
+      "brier_over65": 0.12317400150628699
+    },
+    {
+      "model": "OU50",
+      "probability_exact": 0.028741333217070578,
+      "logloss_exact": 3.549419010504247,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.7230729401197826,
+      "logloss_1x2": 1.1391169897812423,
+      "brier_over55": 0.3127088655531548,
+      "brier_over65": 0.14861019572160497
+    },
+    {
+      "model": "OU50_draw5",
+      "probability_exact": 0.0280076223020652,
+      "logloss_exact": 3.575278580779698,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.7230729401197826,
+      "logloss_1x2": 1.1391169897812423,
+      "brier_over55": 0.3127088655531548,
+      "brier_over65": 0.14861019572160497
+    },
+    {
+      "model": "OU75",
+      "probability_exact": 0.030174910683471397,
+      "logloss_exact": 3.5007444719541603,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.7230729401197826,
+      "logloss_1x2": 1.1391169897812423,
+      "brier_over55": 0.28890262285388457,
+      "brier_over65": 0.13559387346217877
+    }
+  ]
+}

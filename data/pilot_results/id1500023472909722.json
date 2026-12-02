@@ -1,0 +1,668 @@
+{
+  "study": "NHL_762_PILOT",
+  "fixture_id": "id1500023472909722",
+  "nhl_game_id": 2026020440,
+  "lock_commit": "cad8ae0c53fd2de7bffc36e8fa0c6c8dbefbd762",
+  "lock_sha256": "53099efae584b1c4f117d1181362c9e07a7893b8198877b7c43078142252181d",
+  "verified_push_time_utc_from_run_log": "2026-12-01T12:31:02+00:00",
+  "checked_at_utc": "2026-12-02T11:23:01.311059+00:00",
+  "source": "https://api-web.nhle.com/v1/gamecenter/2026020440/landing",
+  "source_sha256": "7eb714be21ec7d70a131c14b14f402fc25ed4125f6096a821d94605c0f37266d",
+  "home": "BOS",
+  "away": "COL",
+  "home_60": 3,
+  "away_60": 6,
+  "last_period_type": "REG",
+  "official_final": [
+    3,
+    6
+  ],
+  "scoring": [
+    {
+      "periodDescriptor": {
+        "number": 1,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
+        {
+          "situationCode": "1551",
+          "eventId": 68,
+          "strength": "ev",
+          "playerId": 8476455,
+          "firstName": {
+            "default": "Gabriel"
+          },
+          "lastName": {
+            "default": "Landeskog"
+          },
+          "name": {
+            "default": "G. Landeskog"
+          },
+          "teamAbbrev": {
+            "default": "COL"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8476455.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/col-bos-landeskog-scores-goal-against-jeremy-swayman-6409121135112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/col-bos-landeskog-marque-un-but-contre-jeremy-swayman-6409122430112",
+          "highlightClip": 6409121135112,
+          "highlightClipFr": 6409122430112,
+          "discreteClip": 6409122419112,
+          "discreteClipFr": 6409123789112,
+          "goalsToDate": 10,
+          "awayScore": 1,
+          "homeScore": 0,
+          "leadingTeamAbbrev": {
+            "default": "COL"
+          },
+          "timeInPeriod": "01:14",
+          "shotType": "tip-in",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8476967,
+              "firstName": {
+                "default": "Brett"
+              },
+              "lastName": {
+                "default": "Kulak"
+              },
+              "name": {
+                "default": "B. Kulak"
+              },
+              "assistsToDate": 6,
+              "sweaterNumber": 27
+            },
+            {
+              "playerId": 8475172,
+              "firstName": {
+                "default": "Nazem"
+              },
+              "lastName": {
+                "default": "Kadri"
+              },
+              "name": {
+                "default": "N. Kadri"
+              },
+              "assistsToDate": 15,
+              "sweaterNumber": 91
+            }
+          ],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020440/ev68.json",
+          "homeTeamDefendingSide": "left",
+          "isHome": false
+        },
+        {
+          "situationCode": "1451",
+          "eventId": 184,
+          "strength": "pp",
+          "playerId": 8480355,
+          "firstName": {
+            "default": "Mark"
+          },
+          "lastName": {
+            "default": "Kastelic"
+          },
+          "name": {
+            "default": "M. Kastelic"
+          },
+          "teamAbbrev": {
+            "default": "BOS"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8480355.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/col-bos-kastelic-scores-ppg-against-mackenzie-blackwood-6409122452112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/col-bos-kastelic-marque-un-but-en-a-n-contre-mackenzie-blackwood-6409123807112",
+          "highlightClip": 6409122452112,
+          "highlightClipFr": 6409123807112,
+          "discreteClip": 6409124395112,
+          "discreteClipFr": 6409124592112,
+          "goalsToDate": 4,
+          "awayScore": 1,
+          "homeScore": 1,
+          "timeInPeriod": "09:23",
+          "shotType": "tip-in",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8479325,
+              "firstName": {
+                "default": "Charlie"
+              },
+              "lastName": {
+                "default": "McAvoy"
+              },
+              "name": {
+                "default": "C. McAvoy"
+              },
+              "assistsToDate": 13,
+              "sweaterNumber": 73
+            },
+            {
+              "playerId": 8476374,
+              "firstName": {
+                "default": "Sean"
+              },
+              "lastName": {
+                "default": "Kuraly"
+              },
+              "name": {
+                "default": "S. Kuraly"
+              },
+              "assistsToDate": 2,
+              "sweaterNumber": 52
+            }
+          ],
+          "homeTeamDefendingSide": "left",
+          "isHome": true
+        }
+      ]
+    },
+    {
+      "periodDescriptor": {
+        "number": 2,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
+        {
+          "situationCode": "1541",
+          "eventId": 666,
+          "strength": "pp",
+          "playerId": 8480069,
+          "firstName": {
+            "default": "Cale"
+          },
+          "lastName": {
+            "default": "Makar"
+          },
+          "name": {
+            "default": "C. Makar"
+          },
+          "teamAbbrev": {
+            "default": "COL"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8480069.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/col-bos-makar-scores-ppg-against-jeremy-swayman-6409126435112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/col-bos-makar-marque-un-but-en-a-n-contre-jeremy-swayman-6409125564112",
+          "highlightClip": 6409126435112,
+          "highlightClipFr": 6409125564112,
+          "discreteClip": 6409126272112,
+          "discreteClipFr": 6409126624112,
+          "goalsToDate": 6,
+          "awayScore": 2,
+          "homeScore": 1,
+          "leadingTeamAbbrev": {
+            "default": "COL"
+          },
+          "timeInPeriod": "09:04",
+          "shotType": "wrist",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8484258,
+              "firstName": {
+                "default": "Sam"
+              },
+              "lastName": {
+                "default": "Malinski"
+              },
+              "name": {
+                "default": "S. Malinski"
+              },
+              "assistsToDate": 12,
+              "sweaterNumber": 70
+            },
+            {
+              "playerId": 8476455,
+              "firstName": {
+                "default": "Gabriel"
+              },
+              "lastName": {
+                "default": "Landeskog"
+              },
+              "name": {
+                "default": "G. Landeskog"
+              },
+              "assistsToDate": 8,
+              "sweaterNumber": 92
+            }
+          ],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020440/ev666.json",
+          "homeTeamDefendingSide": "right",
+          "isHome": false
+        },
+        {
+          "situationCode": "1551",
+          "eventId": 717,
+          "strength": "ev",
+          "playerId": 8475172,
+          "firstName": {
+            "default": "Nazem"
+          },
+          "lastName": {
+            "default": "Kadri"
+          },
+          "name": {
+            "default": "N. Kadri"
+          },
+          "teamAbbrev": {
+            "default": "COL"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8475172.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/col-bos-kadri-scores-goal-against-jeremy-swayman-6409128015112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/col-bos-kadri-marque-un-but-contre-jeremy-swayman-6409127540112",
+          "highlightClip": 6409128015112,
+          "highlightClipFr": 6409127540112,
+          "discreteClip": 6409126473112,
+          "discreteClipFr": 6409125985112,
+          "goalsToDate": 6,
+          "awayScore": 3,
+          "homeScore": 1,
+          "leadingTeamAbbrev": {
+            "default": "COL"
+          },
+          "timeInPeriod": "12:23",
+          "shotType": "snap",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8478462,
+              "firstName": {
+                "default": "Nicolas"
+              },
+              "lastName": {
+                "default": "Roy"
+              },
+              "name": {
+                "default": "N. Roy"
+              },
+              "assistsToDate": 5,
+              "sweaterNumber": 10
+            },
+            {
+              "playerId": 8476455,
+              "firstName": {
+                "default": "Gabriel"
+              },
+              "lastName": {
+                "default": "Landeskog"
+              },
+              "name": {
+                "default": "G. Landeskog"
+              },
+              "assistsToDate": 9,
+              "sweaterNumber": 92
+            }
+          ],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020440/ev717.json",
+          "homeTeamDefendingSide": "right",
+          "isHome": false
+        },
+        {
+          "situationCode": "1551",
+          "eventId": 740,
+          "strength": "ev",
+          "playerId": 8476374,
+          "firstName": {
+            "default": "Sean"
+          },
+          "lastName": {
+            "default": "Kuraly"
+          },
+          "name": {
+            "default": "S. Kuraly"
+          },
+          "teamAbbrev": {
+            "default": "BOS"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8476374.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/col-bos-kuraly-scores-goal-against-mackenzie-blackwood-6409128318112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/col-bos-kuraly-marque-un-but-contre-mackenzie-blackwood-6409127821112",
+          "highlightClip": 6409128318112,
+          "highlightClipFr": 6409127821112,
+          "discreteClip": 6409127649112,
+          "discreteClipFr": 6409126752112,
+          "goalsToDate": 1,
+          "awayScore": 3,
+          "homeScore": 2,
+          "leadingTeamAbbrev": {
+            "default": "COL"
+          },
+          "timeInPeriod": "14:04",
+          "shotType": "snap",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8480355,
+              "firstName": {
+                "default": "Mark"
+              },
+              "lastName": {
+                "default": "Kastelic"
+              },
+              "name": {
+                "default": "M. Kastelic"
+              },
+              "assistsToDate": 5,
+              "sweaterNumber": 47
+            },
+            {
+              "playerId": 8482511,
+              "firstName": {
+                "default": "Mason"
+              },
+              "lastName": {
+                "default": "Lohrei"
+              },
+              "name": {
+                "default": "M. Lohrei"
+              },
+              "assistsToDate": 9,
+              "sweaterNumber": 6
+            }
+          ],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020440/ev740.json",
+          "homeTeamDefendingSide": "right",
+          "isHome": true
+        }
+      ]
+    },
+    {
+      "periodDescriptor": {
+        "number": 3,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
+        {
+          "situationCode": "1551",
+          "eventId": 928,
+          "strength": "ev",
+          "playerId": 8475768,
+          "firstName": {
+            "default": "Jaden"
+          },
+          "lastName": {
+            "default": "Schwartz"
+          },
+          "name": {
+            "default": "J. Schwartz"
+          },
+          "teamAbbrev": {
+            "default": "COL"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8475768.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/col-bos-schwartz-scores-goal-against-jeremy-swayman-6409127806112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/col-bos-schwartz-marque-un-but-contre-jeremy-swayman-6409127804112",
+          "highlightClip": 6409127806112,
+          "highlightClipFr": 6409127804112,
+          "discreteClip": 6409128395112,
+          "discreteClipFr": 6409129359112,
+          "goalsToDate": 9,
+          "awayScore": 4,
+          "homeScore": 2,
+          "leadingTeamAbbrev": {
+            "default": "COL"
+          },
+          "timeInPeriod": "07:04",
+          "shotType": "snap",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482768,
+              "firstName": {
+                "default": "Fedor"
+              },
+              "lastName": {
+                "default": "Svechkov"
+              },
+              "name": {
+                "default": "F. Svechkov"
+              },
+              "assistsToDate": 6,
+              "sweaterNumber": 9
+            },
+            {
+              "playerId": 8470613,
+              "firstName": {
+                "default": "Brent"
+              },
+              "lastName": {
+                "default": "Burns"
+              },
+              "name": {
+                "default": "B. Burns"
+              },
+              "assistsToDate": 8,
+              "sweaterNumber": 84
+            }
+          ],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020440/ev928.json",
+          "homeTeamDefendingSide": "left",
+          "isHome": false
+        },
+        {
+          "situationCode": "1551",
+          "eventId": 1001,
+          "strength": "ev",
+          "playerId": 8482175,
+          "firstName": {
+            "default": "JJ"
+          },
+          "lastName": {
+            "default": "Peterka"
+          },
+          "name": {
+            "default": "J. Peterka"
+          },
+          "teamAbbrev": {
+            "default": "BOS"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8482175.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/col-bos-peterka-scores-goal-against-mackenzie-blackwood-6409129458112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/col-bos-peterka-marque-un-but-contre-mackenzie-blackwood-6409129065112",
+          "highlightClip": 6409129458112,
+          "highlightClipFr": 6409129065112,
+          "discreteClip": 6409130043112,
+          "discreteClipFr": 6409130340112,
+          "goalsToDate": 8,
+          "awayScore": 4,
+          "homeScore": 3,
+          "leadingTeamAbbrev": {
+            "default": "COL"
+          },
+          "timeInPeriod": "09:51",
+          "shotType": "wrap-around",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8477507,
+              "firstName": {
+                "default": "Nikita"
+              },
+              "lastName": {
+                "default": "Zadorov"
+              },
+              "name": {
+                "default": "N. Zadorov"
+              },
+              "assistsToDate": 9,
+              "sweaterNumber": 91
+            },
+            {
+              "playerId": 8479987,
+              "firstName": {
+                "default": "Morgan"
+              },
+              "lastName": {
+                "default": "Geekie"
+              },
+              "name": {
+                "default": "M. Geekie"
+              },
+              "assistsToDate": 17,
+              "sweaterNumber": 39
+            }
+          ],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020440/ev1001.json",
+          "homeTeamDefendingSide": "left",
+          "isHome": true
+        },
+        {
+          "situationCode": "1560",
+          "eventId": 1002,
+          "strength": "ev",
+          "playerId": 8480069,
+          "firstName": {
+            "default": "Cale"
+          },
+          "lastName": {
+            "default": "Makar"
+          },
+          "name": {
+            "default": "C. Makar"
+          },
+          "teamAbbrev": {
+            "default": "COL"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8480069.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/col-bos-makar-scores-empty-net-goal-6409130263112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/col-bos-makar-col-marque-un-but-dans-un-filet-desert-6409129088112",
+          "highlightClip": 6409130263112,
+          "highlightClipFr": 6409129088112,
+          "discreteClip": 6409128819112,
+          "discreteClipFr": 6409131046112,
+          "goalsToDate": 7,
+          "goalInGame": 2,
+          "awayScore": 5,
+          "homeScore": 3,
+          "leadingTeamAbbrev": {
+            "default": "COL"
+          },
+          "timeInPeriod": "18:23",
+          "shotType": "wrist",
+          "goalModifier": "empty-net",
+          "assists": [],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020440/ev1002.json",
+          "homeTeamDefendingSide": "left",
+          "isHome": false
+        },
+        {
+          "situationCode": "1560",
+          "eventId": 1135,
+          "strength": "ev",
+          "playerId": 8486171,
+          "firstName": {
+            "default": "T.J."
+          },
+          "lastName": {
+            "default": "Hughes"
+          },
+          "name": {
+            "default": "T. Hughes"
+          },
+          "teamAbbrev": {
+            "default": "COL"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8486171.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/col-bos-hughes-scores-empty-net-goal-6409130076112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/col-bos-hughes-col-marque-un-but-dans-un-filet-desert-6409129697112",
+          "highlightClip": 6409130076112,
+          "highlightClipFr": 6409129697112,
+          "discreteClip": 6409129398112,
+          "discreteClipFr": 6409130868112,
+          "goalsToDate": 4,
+          "awayScore": 6,
+          "homeScore": 3,
+          "leadingTeamAbbrev": {
+            "default": "COL"
+          },
+          "timeInPeriod": "19:51",
+          "shotType": "wrist",
+          "goalModifier": "empty-net",
+          "assists": [
+            {
+              "playerId": 8475754,
+              "firstName": {
+                "default": "Brock"
+              },
+              "lastName": {
+                "default": "Nelson"
+              },
+              "name": {
+                "default": "B. Nelson"
+              },
+              "assistsToDate": 13,
+              "sweaterNumber": 11
+            }
+          ],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020440/ev1135.json",
+          "homeTeamDefendingSide": "left",
+          "isHome": false
+        }
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "model": "M90",
+      "probability_exact": 0.01769988156102862,
+      "logloss_exact": 4.034197330892051,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.48350509646127765,
+      "logloss_1x2": 0.8299517658396098,
+      "brier_over55": 0.14756962474764473,
+      "brier_over65": 0.3218708485626718
+    },
+    {
+      "model": "Maaliero",
+      "probability_exact": 0.018825252464002303,
+      "logloss_exact": 3.972556094283728,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.43821143439972177,
+      "logloss_1x2": 0.7683105292737981,
+      "brier_over55": 0.14675090246990258,
+      "brier_over65": 0.31790107548766566
+    },
+    {
+      "model": "OU100",
+      "probability_exact": 0.016376586529175403,
+      "logloss_exact": 4.111902614876203,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.48350509646127765,
+      "logloss_1x2": 0.8299517658396098,
+      "brier_over55": 0.18621343535399454,
+      "brier_over65": 0.36121314150403017
+    },
+    {
+      "model": "OU50",
+      "probability_exact": 0.017039399839754124,
+      "logloss_exact": 4.072226978872936,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.48350509646127765,
+      "logloss_1x2": 0.8299517658396098,
+      "brier_over55": 0.16633039384487003,
+      "brier_over65": 0.34125851932391116
+    },
+    {
+      "model": "OU50_draw5",
+      "probability_exact": 0.01742017878410655,
+      "logloss_exact": 4.05012604445852,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.48350509646127765,
+      "logloss_1x2": 0.8299517658396098,
+      "brier_over55": 0.16633039384487003,
+      "brier_over65": 0.34125851932391116
+    },
+    {
+      "model": "OU75",
+      "probability_exact": 0.01670828429659138,
+      "logloss_exact": 4.091850616895169,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.48350509646127765,
+      "logloss_1x2": 0.8299517658396098,
+      "brier_over55": 0.17613163050597677,
+      "brier_over65": 0.35116496154586985
+    }
+  ]
+}

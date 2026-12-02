@@ -1,0 +1,302 @@
+{
+  "study": "NHL_762_PILOT",
+  "fixture_id": "id1500023472909720",
+  "nhl_game_id": 2026020439,
+  "lock_commit": "cad8ae0c53fd2de7bffc36e8fa0c6c8dbefbd762",
+  "lock_sha256": "84b59b8532be86f1e08b8dfdf842ba27870c762bdd3b72c984d55cf0ec6499e8",
+  "verified_push_time_utc_from_run_log": "2026-12-01T12:31:02+00:00",
+  "checked_at_utc": "2026-12-02T11:23:00.966541+00:00",
+  "source": "https://api-web.nhle.com/v1/gamecenter/2026020439/landing",
+  "source_sha256": "ebb30895cb9684ea2a2967da1f0b3b9d0bcbdc3ecfcce8a10988017d652eb961",
+  "home": "WSH",
+  "away": "VAN",
+  "home_60": 3,
+  "away_60": 0,
+  "last_period_type": "REG",
+  "official_final": [
+    3,
+    0
+  ],
+  "scoring": [
+    {
+      "periodDescriptor": {
+        "number": 1,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": []
+    },
+    {
+      "periodDescriptor": {
+        "number": 2,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
+        {
+          "situationCode": "1551",
+          "eventId": 684,
+          "strength": "ev",
+          "playerId": 8484873,
+          "firstName": {
+            "default": "Cole"
+          },
+          "lastName": {
+            "default": "Hutson"
+          },
+          "name": {
+            "default": "C. Hutson"
+          },
+          "teamAbbrev": {
+            "default": "WSH"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8484873.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/van-wsh-hutson-scores-goal-against-kevin-lankinen-6409125101112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/van-wsh-hutson-marque-un-but-contre-kevin-lankinen-6409124036112",
+          "highlightClip": 6409125101112,
+          "highlightClipFr": 6409124036112,
+          "discreteClip": 6409123944112,
+          "discreteClipFr": 6409123548112,
+          "goalsToDate": 9,
+          "awayScore": 0,
+          "homeScore": 1,
+          "leadingTeamAbbrev": {
+            "default": "WSH"
+          },
+          "timeInPeriod": "16:40",
+          "shotType": "wrist",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8484999,
+              "firstName": {
+                "default": "Ilya"
+              },
+              "lastName": {
+                "default": "Protas"
+              },
+              "name": {
+                "default": "I. Protas"
+              },
+              "assistsToDate": 8,
+              "sweaterNumber": 62
+            },
+            {
+              "playerId": 8477949,
+              "firstName": {
+                "default": "Alex"
+              },
+              "lastName": {
+                "default": "Tuch"
+              },
+              "name": {
+                "default": "A. Tuch"
+              },
+              "assistsToDate": 6,
+              "sweaterNumber": 89
+            }
+          ],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020439/ev684.json",
+          "homeTeamDefendingSide": "left",
+          "isHome": true
+        }
+      ]
+    },
+    {
+      "periodDescriptor": {
+        "number": 3,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
+        {
+          "situationCode": "0651",
+          "eventId": 261,
+          "strength": "ev",
+          "playerId": 8476432,
+          "firstName": {
+            "default": "Boone"
+          },
+          "lastName": {
+            "default": "Jenner"
+          },
+          "name": {
+            "default": "B. Jenner"
+          },
+          "teamAbbrev": {
+            "default": "WSH"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8476432.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/van-wsh-jenner-scores-empty-net-goal-6409127051112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/van-wsh-jenner-wsh-marque-un-but-dans-un-filet-desert-6409127050112",
+          "highlightClip": 6409127051112,
+          "highlightClipFr": 6409127050112,
+          "discreteClip": 6409126954112,
+          "discreteClipFr": 6409126755112,
+          "goalsToDate": 10,
+          "awayScore": 0,
+          "homeScore": 2,
+          "leadingTeamAbbrev": {
+            "default": "WSH"
+          },
+          "timeInPeriod": "18:32",
+          "shotType": "backhand",
+          "goalModifier": "empty-net",
+          "assists": [
+            {
+              "playerId": 8478463,
+              "firstName": {
+                "default": "Anthony"
+              },
+              "lastName": {
+                "default": "Beauvillier"
+              },
+              "name": {
+                "default": "A. Beauvillier"
+              },
+              "assistsToDate": 5,
+              "sweaterNumber": 72
+            },
+            {
+              "playerId": 8478911,
+              "firstName": {
+                "default": "Matt"
+              },
+              "lastName": {
+                "default": "Roy"
+              },
+              "name": {
+                "default": "M. Roy"
+              },
+              "assistsToDate": 6,
+              "sweaterNumber": 3
+            }
+          ],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020439/ev261.json",
+          "homeTeamDefendingSide": "right",
+          "isHome": true
+        },
+        {
+          "situationCode": "0651",
+          "eventId": 1037,
+          "strength": "ev",
+          "playerId": 8481656,
+          "firstName": {
+            "default": "Aliaksei",
+            "cs": "Alexej",
+            "de": "Alexei",
+            "es": "Alexei",
+            "fi": "Aljaksei",
+            "sk": "Alexej"
+          },
+          "lastName": {
+            "default": "Protas"
+          },
+          "name": {
+            "default": "A. Protas"
+          },
+          "teamAbbrev": {
+            "default": "WSH"
+          },
+          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8481656.png",
+          "highlightClipSharingUrl": "https://nhl.com/video/van-wsh-protas-scores-empty-net-goal-6409126768112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/van-wsh-protas-wsh-marque-un-but-dans-un-filet-desert-6409127256112",
+          "highlightClip": 6409126768112,
+          "highlightClipFr": 6409127256112,
+          "discreteClip": 6409126393112,
+          "discreteClipFr": 6409127454112,
+          "goalsToDate": 3,
+          "awayScore": 0,
+          "homeScore": 3,
+          "leadingTeamAbbrev": {
+            "default": "WSH"
+          },
+          "timeInPeriod": "19:21",
+          "shotType": "snap",
+          "goalModifier": "empty-net",
+          "assists": [
+            {
+              "playerId": 8476880,
+              "firstName": {
+                "default": "Tom"
+              },
+              "lastName": {
+                "default": "Wilson"
+              },
+              "name": {
+                "default": "T. Wilson"
+              },
+              "assistsToDate": 6,
+              "sweaterNumber": 43
+            }
+          ],
+          "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020439/ev1037.json",
+          "homeTeamDefendingSide": "right",
+          "isHome": true
+        }
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "model": "M90",
+      "probability_exact": 0.016824393336767433,
+      "logloss_exact": 4.084925461351502,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.21195206246470455,
+      "logloss_1x2": 0.4714420266033889,
+      "brier_over55": 0.450196774805065,
+      "brier_over65": 0.24682488737171182
+    },
+    {
+      "model": "Maaliero",
+      "probability_exact": 0.014031956628208761,
+      "logloss_exact": 4.266417934277215,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.34858369154590413,
+      "logloss_1x2": 0.6529344995694821,
+      "brier_over55": 0.44455227076134346,
+      "brier_over65": 0.241424219122577
+    },
+    {
+      "model": "OU100",
+      "probability_exact": 0.01805798855783553,
+      "logloss_exact": 4.014167112731145,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.21195206246470455,
+      "logloss_1x2": 0.4714420266033889,
+      "brier_over55": 0.4192329589714818,
+      "brier_over65": 0.23070246137617956
+    },
+    {
+      "model": "OU50",
+      "probability_exact": 0.017440658140023196,
+      "logloss_exact": 4.04895112382669,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.21195206246470455,
+      "logloss_1x2": 0.4714420266033889,
+      "brier_over55": 0.43457698016265145,
+      "brier_over65": 0.2386956136326522
+    },
+    {
+      "model": "OU50_draw5",
+      "probability_exact": 0.016933018514562814,
+      "logloss_exact": 4.078489804898314,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.21195206246470455,
+      "logloss_1x2": 0.4714420266033889,
+      "brier_over55": 0.43457698016265145,
+      "brier_over65": 0.2386956136326522
+    },
+    {
+      "model": "OU75",
+      "probability_exact": 0.017749190308727344,
+      "logloss_exact": 4.031415380510899,
+      "zero_probability_exact": false,
+      "brier_1x2": 0.21195206246470455,
+      "logloss_1x2": 0.4714420266033889,
+      "brier_over55": 0.42687049790243536,
+      "brier_over65": 0.2346820223315129
+    }
+  ]
+}
