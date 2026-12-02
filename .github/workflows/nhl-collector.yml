@@ -32,7 +32,8 @@ jobs:
           import json
           import requests
           from pathlib import Path
-          from datetime import datetime
+          from datetime import datetime, timezone
+          from time import monotonic_ns
           from zoneinfo import ZoneInfo
 
           now = datetime.now(ZoneInfo("Europe/Helsinki"))
@@ -42,6 +43,9 @@ jobs:
 
           report = {
               "timestamp": now.isoformat(),
+              "request_started_utc": None,
+              "response_received_utc": None,
+              "request_duration_ms": None,
               "tournamentId": 234,
               "bookmaker": "unibet",
               "required_markets": [153, 1526, 1530],
@@ -52,6 +56,9 @@ jobs:
               key = os.environ.get("ODDSPAPI_API_KEY")
               if not key:
                   raise RuntimeError("CREDENTIAL_MISSING")
+
+              report["request_started_utc"] = datetime.now(timezone.utc).isoformat()
+              started_ns = monotonic_ns()
 
               response = requests.get(
                   "https://api.oddspapi.io/v4/odds-by-tournaments",
@@ -65,6 +72,10 @@ jobs:
                   timeout=90
               )
 
+              report["response_received_utc"] = datetime.now(timezone.utc).isoformat()
+              report["request_duration_ms"] = round(
+                  (monotonic_ns() - started_ns) / 1_000_000, 3
+              )
               report["http_status"] = response.status_code
 
               if response.status_code == 200:
