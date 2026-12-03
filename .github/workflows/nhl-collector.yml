@@ -37,7 +37,12 @@ jobs:
           from zoneinfo import ZoneInfo
 
           now = datetime.now(ZoneInfo("Europe/Helsinki"))
-          stamp = now.strftime("%Y%m%d_%H%M%S")
+                    run_id = os.environ["GITHUB_RUN_ID"]
+          run_attempt = os.environ["GITHUB_RUN_ATTEMPT"]
+          stamp = (
+              now.strftime("%Y%m%d_%H%M%S")
+              + f"_{run_id}_{run_attempt}"
+          )
           folder = Path("data")
           folder.mkdir(exist_ok=True)
 
