@@ -1,0 +1,74 @@
+
+name: NHL General Results
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 7 * * *'
+      timezone: 'Europe/Helsinki'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nhl-general-results-main
+  cancel-in-progress: false
+
+jobs:
+  results:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Check Python syntax
+        run: python -m py_compile nhl_general_results.py
+
+      - name: Collect official NHL results
+        run: python nhl_general_results.py
+
+      - name: Save official results
+        if: always() && !cancelled()
+        run: |
+          git config user.name "NHL Results"
+          git config user.email "results@users.noreply.github.com"
+
+          if [ ! -f data/general_results/latest.json ]; then
+            echo "NO_RESULTS_FILE"
+            exit 1
+          fi
+
+          git add data/general_results/latest.json
+
+          if git diff --cached --quiet; then
+            echo "NO_NEW_RESULTS"
+            exit 0
+          fi
+
+          git commit -m "Update official NHL regulation results"
+
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main; then
+              if git push origin HEAD:main; then
+                echo "NHL_GENERAL_RESULTS_SAVED"
+                exit 0
+              fi
+            else
+              git rebase --abort || true
+              exit 1
+            fi
+            sleep 5
+          done
+
+          exit 1
