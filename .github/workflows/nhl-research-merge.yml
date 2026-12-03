@@ -579,8 +579,8 @@ jobs:
           print('RESEARCH_MERGE',json.dumps(quality))
           PY
 
-            - name: Archive merged research data
-          run: |
+      - name: Archive merged research data
+        run: |
           git config user.name "NHL Research"
           git config user.email "research@users.noreply.github.com"
 
