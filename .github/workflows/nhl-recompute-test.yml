@@ -1,0 +1,84 @@
+name: NHL Recompute Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  recompute-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Test recomputation after conflict
+        run: |
+          git config user.name "NHL Test"
+          git config user.email "test@users.noreply.github.com"
+
+          BRANCH="recompute-test-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          DIR="recompute-test/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+
+          git switch -c "$BRANCH"
+          mkdir -p "$DIR"
+          echo 10 > "$DIR/input.txt"
+          git add "$DIR"
+          git commit -m "Initialize recompute test"
+          git push origin "HEAD:$BRANCH"
+
+          BASE=$(git rev-parse HEAD)
+
+          echo 20 > "$DIR/output.txt"
+          git add "$DIR/output.txt"
+          git commit -m "Calculate initial output"
+          CANDIDATE=$(git rev-parse HEAD)
+
+          git reset --hard "$BASE"
+          echo 15 > "$DIR/input.txt"
+          git add "$DIR/input.txt"
+          git commit -m "Simulate concurrent input update"
+          git push origin "HEAD:$BRANCH"
+
+          git reset --hard "$CANDIDATE"
+
+          if git push origin "HEAD:$BRANCH"; then
+            echo "ERROR: Expected conflict"
+            exit 1
+          fi
+
+          echo "CONFLICT_CONFIRMED"
+
+          for attempt in 2 3; do
+            echo "RESEARCH_ATTEMPT=$attempt"
+
+            git fetch origin "$BRANCH"
+            git reset --hard FETCH_HEAD
+
+            VALUE=$(cat "$DIR/input.txt")
+            echo $((VALUE * 2)) > "$DIR/output.txt"
+
+            git add "$DIR/output.txt"
+            git commit -m "Recompute from updated input"
+
+            if git push origin "HEAD:$BRANCH"; then
+              break
+            fi
+
+            sleep 5
+          done
+
+          git fetch origin "$BRANCH"
+
+          INPUT=$(git show "FETCH_HEAD:$DIR/input.txt")
+          OUTPUT=$(git show "FETCH_HEAD:$DIR/output.txt")
+
+          test "$INPUT" = "15"
+          test "$OUTPUT" = "30"
+
+          echo "RECOMPUTE_TEST_VERIFIED"
+          echo "INPUT=$INPUT OUTPUT=$OUTPUT"
