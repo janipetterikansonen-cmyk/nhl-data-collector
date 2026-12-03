@@ -1,0 +1,66 @@
+name: NHL Backup Recovery Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  backup-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Create simulated collection
+        run: |
+          mkdir -p data
+          STAMP="TEST_${GITHUB_RUN_ID}_${GITHUB_RUN_ATTEMPT}"
+          echo '{"test":true}' > "data/NHL_raw_${STAMP}.json"
+          echo '{"success":true,"test":true}' > "data/NHL_report_${STAMP}.json"
+
+      - name: Simulate save failure
+        run: |
+          echo "INTENTIONAL_SAVE_FAILURE"
+          exit 1
+
+      - name: Backup failed collection
+        if: failure() && !cancelled()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nhl-odds-backup-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            data/NHL_raw_*_${{ github.run_id }}_${{ github.run_attempt }}.json
+            data/NHL_report_*_${{ github.run_id }}_${{ github.run_attempt }}.json
+          retention-days: 30
+          if-no-files-found: error
+
+  verify:
+    needs: backup-test
+    if: always() && !cancelled()
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download backup
+        uses: actions/download-artifact@v4
+        with:
+          name: nhl-odds-backup-${{ github.run_id }}-${{ github.run_attempt }}
+          path: recovered
+
+      - name: Verify recovered files
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          raw = list(Path("recovered").rglob("NHL_raw_*.json"))
+          reports = list(Path("recovered").rglob("NHL_report_*.json"))
+
+          assert len(raw) == 1
+          assert len(reports) == 1
+          assert json.loads(raw[0].read_text()) == {"test": True}
+          assert json.loads(reports[0].read_text()) == {
+              "success": True, "test": True
+          }
+
+          print("BACKUP_RECOVERY_VERIFIED")
+          PY
