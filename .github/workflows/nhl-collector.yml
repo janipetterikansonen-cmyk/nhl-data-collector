@@ -108,6 +108,31 @@ jobs:
         run: |
           git config user.name "NHL Collector"
           git config user.email "collector@users.noreply.github.com"
+
           git add data/
-          git diff --cached --quiet || git commit -m "NHL collection"
-          git push
+
+          if git diff --cached --quiet; then
+            echo "NO_NEW_DATA"
+            exit 0
+          fi
+
+          git commit -m "NHL collection"
+
+          for attempt in 1 2 3; do
+            echo "Save attempt $attempt"
+
+            if git pull --rebase origin main; then
+              if git push origin HEAD:main; then
+                echo "NHL_DATA_SAVED"
+                exit 0
+              fi
+            else
+              git rebase --abort || true
+              exit 1
+            fi
+
+            sleep $((attempt * 10))
+          done
+
+          echo "NHL_SAVE_FAILED"
+          exit 1
