@@ -584,6 +584,8 @@ jobs:
           git config user.name "NHL Research"
           git config user.email "research@users.noreply.github.com"
 
+          SOURCE_HEAD=$(git rev-parse HEAD)
+
           git add data/research/latest.csv
           git add data/research/quality.json
 
@@ -595,7 +597,15 @@ jobs:
           git commit -m "Update verified NHL research dataset"
 
           for attempt in 1 2 3; do
-            if git pull --rebase origin main; then
+            git fetch origin main
+
+            if ! git diff --quiet "$SOURCE_HEAD" origin/main -- data/; then
+              echo "RESEARCH_INPUT_CHANGED"
+              echo "Fresh merge required"
+              exit 1
+            fi
+
+            if git rebase origin/main; then
               if git push origin HEAD:main; then
                 echo "NHL_RESEARCH_SAVED"
                 exit 0
@@ -604,7 +614,9 @@ jobs:
               git rebase --abort || true
               exit 1
             fi
-            sleep 5
+
+            sleep $((attempt * 10))
           done
 
+          echo "RESEARCH_SAVE_FAILED"
           exit 1
