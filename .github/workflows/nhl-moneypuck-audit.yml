@@ -1,0 +1,237 @@
+
+name: NHL MoneyPuck Audit
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Compare individual shot events
+        run: |
+          python <<'PY'
+          import csv, io, json, zipfile, hashlib
+          from collections import Counter, defaultdict
+          from pathlib import Path
+          import requests
+
+          root = Path('data')
+
+          results = json.loads(
+              (root/'general_results/latest.json').read_text()
+          )
+
+          previous = json.loads(
+              (root/'moneypuck_xg/20261203T111306801272Z.json').read_text()
+          )
+
+          wanted = {
+              r['nhl_game_id']: r['fixture_id']
+              for r in previous['records']
+              if r['status'] == 'rejected'
+          }
+
+          assert wanted, 'No rejected games to audit'
+
+          url = previous['source_url']
+
+          def get(url):
+              r = requests.get(url, timeout=(15,120))
+              r.raise_for_status()
+              return r
+
+          def norm(s):
+              return {
+                  'NJ':'NJD',
+                  'SJ':'SJS',
+                  'LA':'LAK',
+                  'TB':'TBL',
+                  'MON':'MTL'
+              }.get(s,s)
+
+          def gid(s):
+              n = int(s)
+              return n + 2026*1000000 if n < 1000000 else n
+
+          blob = get(url).content
+          digest = hashlib.sha256(blob).hexdigest()
+
+          print('SOURCE_SHA256', digest)
+          print(
+              'SAME_SOURCE_AS_FIRST_RUN',
+              digest == previous['source_sha256']
+          )
+
+          grouped = defaultdict(list)
+
+          with zipfile.ZipFile(io.BytesIO(blob)) as z:
+              name = next(
+                  n for n in z.namelist()
+                  if n.rsplit('/',1)[-1] == 'shots_2026.csv'
+              )
+
+              with z.open(name) as f:
+                  rd = csv.DictReader(
+                      io.TextIOWrapper(f, encoding='utf-8-sig')
+                  )
+
+                  print('SHOT_COLUMNS', rd.fieldnames)
+
+                  for row in rd:
+                      g = gid(row['game_id'])
+                      if g in wanted:
+                          grouped[g].append(row)
+
+          report = []
+
+          for g, fid in wanted.items():
+              d = results[fid]['official_payload']
+
+              pbp = get(
+                  f'https://api-web.nhle.com/v1/gamecenter/{g}/play-by-play'
+              ).json()
+
+              assert pbp['id'] == g
+              assert pbp['gameState'] == 'OFF'
+
+              h, a = d['homeTeam'], d['awayTeam']
+
+              assert [
+                  pbp[k]['id']
+                  for k in ('homeTeam','awayTeam')
+              ] == [h['id'],a['id']]
+
+              teams = {
+                  h['id']:norm(h['abbrev']),
+                  a['id']:norm(a['abbrev'])
+              }
+
+              typ = {
+                  'shot-on-goal':'SHOT',
+                  'missed-shot':'MISS',
+                  'goal':'GOAL'
+              }
+
+              nhl = Counter()
+
+              for p in pbp['plays']:
+                  if p['typeDescKey'] not in typ:
+                      continue
+
+                  if p['periodDescriptor']['periodType'] not in ('REG','OT'):
+                      continue
+
+                  m,s = map(int,p['timeInPeriod'].split(':'))
+
+                  key = (
+                      p['periodDescriptor']['number'],
+                      teams[p['details']['eventOwnerTeamId']],
+                      typ[p['typeDescKey']],
+                      m*60+s
+                  )
+
+                  nhl[key] += 1
+
+              options = {}
+
+              for mode in ('elapsed_game','elapsed_period'):
+                  mp = Counter()
+
+                  for r in grouped[g]:
+                      period = int(r['period'])
+
+                      if period > 4:
+                          continue
+
+                      sec = int(float(r['time']))
+
+                      if mode == 'elapsed_game':
+                          sec -= (period-1)*1200
+
+                      key = (
+                          period,
+                          norm(r['teamCode']),
+                          r['event'],
+                          sec
+                      )
+
+                      mp[key] += 1
+
+                  options[mode] = mp
+
+              def counts(c, regulation_only=False):
+                  return [
+                      sum(
+                          n for (p,t,e,s),n in c.items()
+                          if t == norm(v['abbrev'])
+                          and e in ('SHOT','GOAL')
+                          and (not regulation_only or p <= 3)
+                      )
+                      for v in (h,a)
+                  ]
+
+              distances = {
+                  k: sum((v-nhl).values())
+                  + sum((nhl-v).values())
+                  for k,v in options.items()
+              }
+
+              mode = min(distances,key=distances.get)
+              mp = options[mode]
+
+              row = {
+                  'fixture_id':fid,
+                  'nhl_game_id':g,
+                  'home':norm(h['abbrev']),
+                  'away':norm(a['abbrev']),
+                  'official_sog':[h['sog'],a['sog']],
+                  'pbp_sog':counts(nhl),
+                  'moneypuck_sog':counts(mp),
+                  'pbp_sog_60':counts(nhl,True),
+                  'moneypuck_sog_60':counts(mp,True),
+                  'time_mode_diagnostic':mode,
+                  'distances':distances,
+                  'only_moneypuck':list((mp-nhl).items()),
+                  'only_nhl':list((nhl-mp).items())
+              }
+
+              report.append(row)
+
+              print('SHOT_AUDIT',json.dumps(row))
+
+          output = {
+              'source_url':url,
+              'source_sha256':digest,
+              'original_source_sha256':previous['source_sha256'],
+              'games_audited':len(report),
+              'records':report
+          }
+
+          Path('shot-audit.json').write_text(
+              json.dumps(output,indent=2)
+          )
+
+          print('AUDIT_COMPLETE',len(report))
+          PY
+
+      - name: Save audit report
+        uses: actions/upload-artifact@v4
+        with:
+          name: shot-audit
+          path: shot-audit.json
