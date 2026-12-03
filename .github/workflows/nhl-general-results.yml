@@ -72,3 +72,11 @@ jobs:
           done
 
           exit 1
+      - name: Backup failed results
+        if: failure() && !cancelled()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nhl-results-backup-${{ github.run_id }}-${{ github.run_attempt }}
+          path: data/general_results/latest.json
+          retention-days: 30
+          if-no-files-found: warn
