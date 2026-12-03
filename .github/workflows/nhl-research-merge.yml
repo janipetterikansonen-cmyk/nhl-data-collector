@@ -1,0 +1,610 @@
+
+name: NHL Research Merge
+
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows:
+      - NHL OddsPapi Collector
+      - NHL General Results
+      - NHL MoneyPuck xG
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nhl-research-merge-main
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate and merge research data
+        run: |
+          python <<'PY'
+          import csv
+          import json
+          import math
+          import hashlib
+          from pathlib import Path
+          from collections import Counter
+          from datetime import datetime, timezone
+
+          ROOT = Path('data')
+          OUT = ROOT / 'research'
+          BASELINE = 'NHL_report_20261201_050126.json'
+
+          MARKETS = {
+              '153': ['153','154','155'],
+              '1526': ['1526','1527'],
+              '1530': ['1530','1531']
+          }
+
+          def check(ok, msg):
+              if not ok:
+                  raise ValueError(msg)
+
+          def dt(s):
+              t = datetime.fromisoformat(
+                  s.replace('Z','+00:00')
+              )
+              check(t.tzinfo is not None, 'Missing timezone')
+              return t.astimezone(timezone.utc)
+
+          def norm(s):
+              return {
+                  'NJ':'NJD',
+                  'SJ':'SJS',
+                  'LA':'LAK',
+                  'TB':'TBL',
+                  'MON':'MTL'
+              }.get(s,s)
+
+          def digest(path):
+              return hashlib.sha256(
+                  path.read_bytes()
+              ).hexdigest()
+
+          def load(path):
+              return json.loads(path.read_text())
+
+          result_path = ROOT / 'general_results/latest.json'
+          results = load(result_path) if result_path.exists() else {}
+
+          xg_latest = {}
+          xg_files = sorted(
+              (ROOT/'moneypuck_xg').glob('*.json')
+          )
+
+          for path in xg_files:
+              archive = load(path)
+              for r in archive['records']:
+                  fid = r['fixture_id']
+
+                  check(
+                      r['status'] in (
+                          'verified','missing','rejected'
+                      ),
+                      'Invalid xG status'
+                  )
+
+                  check(
+                      r['source_sha256']
+                      == archive['source_sha256'],
+                      'xG source hash mismatch'
+                  )
+
+                  old = xg_latest.get(fid)
+
+                  if old is None or dt(
+                      r['fetched_at_utc']
+                  ) >= dt(old['fetched_at_utc']):
+                      xg_latest[fid] = dict(
+                          r, archive_file=str(path)
+                      )
+
+          rows = {}
+          fixtures = {}
+          rejected = Counter()
+          duplicates = 0
+          report_count = 0
+          snapshots = set()
+
+          def validate_result(fid, home, away, start):
+              r = results.get(fid)
+
+              if not r:
+                  return {'result_status':'missing'}
+
+              if r['status'] != 'verified':
+                  return {'result_status':r['status']}
+
+              d = r['official_payload']
+
+              check(
+                  r['fixture_id'] == fid
+                  and d['id'] == r['nhl_game_id'],
+                  'Result identity mismatch'
+              )
+
+              check(
+                  d['gameState'] == 'OFF'
+                  and d['gameType'] == 2,
+                  'Result not official final'
+              )
+
+              check(
+                  norm(d['homeTeam']['abbrev']) == home
+                  and norm(d['awayTeam']['abbrev']) == away,
+                  'Result team mismatch'
+              )
+
+              check(
+                  dt(r['start_utc']) == start,
+                  'Result start mismatch'
+              )
+
+              last = d['periodDescriptor']['periodType']
+
+              check(
+                  last in ('REG','OT','SO'),
+                  'Invalid final period'
+              )
+
+              goals = [[0,0] for _ in range(3)]
+
+              for block in d['summary']['scoring']:
+                  p = block['periodDescriptor']
+
+                  if p['periodType'] != 'REG':
+                      continue
+
+                  n = p['number']
+                  check(1 <= n <= 3, 'Invalid regulation period')
+
+                  for g in block['goals']:
+                      t = norm(g['teamAbbrev']['default'])
+                      check(t in (home,away), 'Unknown goal team')
+                      goals[n-1][int(t == away)] += 1
+
+              h = sum(g[0] for g in goals)
+              a = sum(g[1] for g in goals)
+
+              check(
+                  goals == [
+                      r['periods'][str(i)]
+                      for i in (1,2,3)
+                  ],
+                  'Period score mismatch'
+              )
+
+              check(
+                  (h,a) == (r['home_60'],r['away_60']),
+                  'Regulation score mismatch'
+              )
+
+              final = [
+                  d['homeTeam']['score'],
+                  d['awayTeam']['score']
+              ]
+
+              if last == 'REG':
+                  check(final == [h,a], 'Final score mismatch')
+              else:
+                  check(
+                      h == a and sorted(final) == [h,h+1],
+                      'OT/SO score mismatch'
+                  )
+
+              return {
+                  'result_status':'verified',
+                  'nhl_game_id':r['nhl_game_id'],
+                  'home_goals_60':h,
+                  'away_goals_60':a,
+                  'last_period_type':last,
+                  'official_start_utc':dt(
+                      d['startTimeUTC']
+                  ).isoformat(),
+                  'result_source':r['source'],
+                  'result_checked_utc':r['checked_at_utc'],
+                  'result_source_sha256':r['source_sha256']
+              }
+
+          def validate_xg(fid, result):
+              x = xg_latest.get(fid)
+
+              if not x:
+                  return {'xg_status':'missing'}
+
+              if x['status'] != 'verified':
+                  return {
+                      'xg_status':x['status'],
+                      'xg_reason':x.get('reason','')
+                  }
+
+              if result['result_status'] != 'verified':
+                  return {'xg_status':'awaiting_result'}
+
+              check(
+                  x['nhl_game_id'] == result['nhl_game_id'],
+                  'xG game ID mismatch'
+              )
+
+              check(
+                  x['scope']
+                  == 'postgame_regulation_periods_1_3',
+                  'Wrong xG scope'
+              )
+
+              d = results[fid]['official_payload']
+
+              check(
+                  x['full_game_sog'] == [
+                      d['homeTeam']['sog'],
+                      d['awayTeam']['sog']
+                  ],
+                  'xG shots mismatch'
+              )
+
+              h = float(x['xg_home_60'])
+              a = float(x['xg_away_60'])
+
+              check(
+                  all(math.isfinite(v) and v >= 0
+                      for v in (h,a)),
+                  'Invalid xG values'
+              )
+
+              return {
+                  'xg_status':'verified',
+                  'xg_home_60':h,
+                  'xg_away_60':a,
+                  'xg_scope':x['scope'],
+                  'xg_source':x['source_url'],
+                  'xg_source_sha256':x['source_sha256'],
+                  'xg_fetched_utc':x['fetched_at_utc'],
+                  'xg_archive':x['archive_file']
+              }
+
+          reports = sorted(
+              p for p in ROOT.glob('NHL_report_*.json')
+              if p.name >= BASELINE
+          )
+
+          check(reports, 'No source reports')
+
+          for path in reports:
+              p = load(path)
+              report_count += 1
+
+              if not (
+                  p.get('success') is True
+                  and p.get('http_status') == 200
+                  and p.get('bookmaker') == 'unibet'
+                  and p.get('tournamentId') == 234
+              ):
+                  rejected['invalid_report'] += 1
+                  continue
+
+              raw = Path(p['raw_file'])
+
+              check(
+                  raw == ROOT / path.name.replace(
+                      'NHL_report_', 'NHL_raw_'
+                  ),
+                  'Raw/report filename mismatch'
+              )
+
+              data = load(raw)
+              raw_hash = digest(raw)
+              report_hash = digest(path)
+
+              observed = dt(p['timestamp'])
+              receipt = p.get('response_received_utc')
+              requested = p.get('request_started_utc')
+
+              if receipt and requested:
+                  received = dt(receipt)
+                  started = dt(requested)
+
+                  check(
+                      observed <= started <= received,
+                      'Invalid receipt chronology'
+                  )
+
+                  receipt_status = 'verified'
+              elif not receipt and not requested:
+                  received = observed
+                  receipt_status = 'legacy_report_only'
+              else:
+                  raise ValueError('Incomplete receipt timestamps')
+
+              for f in data:
+                  try:
+                      fid = f['fixtureId']
+                      start = dt(f['startTime'])
+                      home = norm(f['participant1Abbr'])
+                      away = norm(f['participant2Abbr'])
+
+                      check(
+                          f['sportId'] == 15
+                          and f['tournamentId'] == 234
+                          and f['statusId'] == 0,
+                          'Not NHL pregame'
+                      )
+
+                      check(
+                          observed <= received < start,
+                          'Not before start'
+                      )
+
+                      b = f['bookmakerOdds']['unibet']
+
+                      check(
+                          b['bookmakerIsActive'] is True
+                          and b['suspended'] is False,
+                          'Inactive bookmaker'
+                      )
+
+                      batch = []
+
+                      for mid, outcomes in MARKETS.items():
+                          m = b['markets'][mid]
+
+                          check(
+                              m['marketActive'] is True,
+                              'Inactive market'
+                          )
+
+                          for oid in outcomes:
+                              q = m['outcomes'][oid]['players']['0']
+                              price = float(q['price'])
+
+                              check(
+                                  q['active'] is True
+                                  and math.isfinite(price)
+                                  and price > 1,
+                                  'Invalid outcome'
+                              )
+
+                              bt = dt(q['bookmakerChangedAt'])
+                              pt = dt(q['changedAt'])
+
+                              check(
+                                  bt <= observed and pt <= observed,
+                                  'Odds timestamp after observation'
+                              )
+
+                              batch.append({
+                                  'market_id':mid,
+                                  'outcome_id':oid,
+                                  'price':price,
+                                  'bookmaker_changed_utc':bt.isoformat(),
+                                  'provider_changed_utc':pt.isoformat()
+                              })
+
+                  except (KeyError,ValueError,TypeError) as e:
+                      rejected[str(e)] += 1
+                      continue
+
+                  identity = (home,away,start)
+
+                  check(
+                      fid not in fixtures
+                      or fixtures[fid] == identity,
+                      'Conflicting fixture identity'
+                  )
+
+                  fixtures[fid] = identity
+
+                  result = validate_result(
+                      fid,home,away,start
+                  )
+
+                  if result['result_status'] == 'verified':
+                      check(
+                          received < dt(
+                              result['official_start_utc']
+                          ),
+                          'Observation after official start'
+                      )
+
+                  xg = validate_xg(fid,result)
+
+                  complete = (
+                      result['result_status'] == 'verified'
+                      and xg['xg_status'] == 'verified'
+                  )
+
+                  base = {
+                      'fixture_id':fid,
+                      'home':home,
+                      'away':away,
+                      'start_utc':start.isoformat(),
+                      'bookmaker':'unibet',
+                      'observation_utc':observed.isoformat(),
+                      'request_started_utc':requested or '',
+                      'response_received_utc':receipt or '',
+                      'receipt_status':receipt_status,
+                      'raw_file':str(raw),
+                      'raw_sha256':raw_hash,
+                      'report_file':str(path),
+                      'report_sha256':report_hash,
+                      **result,
+                      **xg,
+                      'complete_postgame':complete,
+                      'research_ready':(
+                          complete
+                          and receipt_status == 'verified'
+                      )
+                  }
+
+                  snapshots.add(
+                      (fid,observed.isoformat())
+                  )
+
+                  for q in batch:
+                      row = {**base,**q}
+
+                      key = (
+                          fid,'unibet',
+                          q['market_id'],
+                          q['outcome_id'],
+                          observed.isoformat()
+                      )
+
+                      if key in rows:
+                          old = rows[key]
+
+                          check(
+                              all(old[k] == row[k] for k in (
+                                  'price',
+                                  'bookmaker_changed_utc',
+                                  'provider_changed_utc',
+                                  'receipt_status',
+                                  'response_received_utc'
+                              )),
+                              'Conflicting duplicate odds'
+                          )
+
+                          duplicates += 1
+                      else:
+                          rows[key] = row
+
+          check(rows, 'No accepted odds')
+
+          check(
+              len(rows) == len(snapshots)*7,
+              'Incomplete seven-price snapshots'
+          )
+
+          game_ids = {}
+          for r in rows.values():
+              if r['result_status'] == 'verified':
+                  gid = r['nhl_game_id']
+                  fid = r['fixture_id']
+
+                  check(
+                      gid not in game_ids
+                      or game_ids[gid] == fid,
+                      'Duplicate official game ID'
+                  )
+
+                  game_ids[gid] = fid
+
+          records = [
+              rows[k] for k in sorted(rows)
+          ]
+
+          fields = sorted({
+              k for r in records for k in r
+          })
+
+          OUT.mkdir(parents=True,exist_ok=True)
+
+          csv_path = OUT/'latest.csv'
+          tmp = OUT/'latest.tmp'
+
+          with tmp.open(
+              'w',newline='',encoding='utf-8'
+          ) as f:
+              w = csv.DictWriter(f,fieldnames=fields)
+              w.writeheader()
+              w.writerows(records)
+
+          tmp.replace(csv_path)
+
+          by_fixture = {
+              r['fixture_id']:r for r in records
+          }
+
+          quality = {
+              'baseline':BASELINE,
+              'source_reports':report_count,
+              'xg_archives':len(xg_files),
+              'odds_rows':len(records),
+              'unique_fixtures':len(by_fixture),
+              'snapshots':len(snapshots),
+              'duplicates_removed':duplicates,
+              'rejected':dict(rejected),
+              'result_status':dict(Counter(
+                  r['result_status']
+                  for r in by_fixture.values()
+              )),
+              'xg_status':dict(Counter(
+                  r['xg_status']
+                  for r in by_fixture.values()
+              )),
+              'complete_postgame_fixtures':sum(
+                  r['complete_postgame']
+                  for r in by_fixture.values()
+              ),
+              'research_ready_fixtures':len({
+                  r['fixture_id'] for r in records
+                  if r['research_ready']
+              }),
+              'legacy_receipt_rows':sum(
+                  r['receipt_status'] == 'legacy_report_only'
+                  for r in records
+              ),
+              'csv_sha256':digest(csv_path),
+              'results_file_sha256':(
+                  digest(result_path)
+                  if result_path.exists() else None
+              )
+          }
+
+          (OUT/'quality.json').write_text(
+              json.dumps(
+                  quality,indent=2,
+                  sort_keys=True,allow_nan=False
+              )
+          )
+
+          print('RESEARCH_MERGE',json.dumps(quality))
+          PY
+
+      - name: Archive merged research data
+        run: |
+          git config user.name "NHL Research"
+          git config user.email "research@users.noreply.github.com"
+
+          git add data/research/latest.csv
+          git add data/research/quality.json
+
+          if git diff --cached --quiet; then
+            echo "NO_RESEARCH_CHANGES"
+            exit 0
+          fi
+
+          git commit -m "Update verified NHL research dataset"
+
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main; then
+              if git push origin HEAD:main; then
+                echo "NHL_RESEARCH_SAVED"
+                exit 0
+              fi
+            else
+              git rebase --abort || true
+              exit 1
+            fi
+            sleep 5
+          done
+
+          exit 1
