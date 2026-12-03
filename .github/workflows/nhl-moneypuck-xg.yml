@@ -1,0 +1,381 @@
+
+name: NHL MoneyPuck xG
+
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["NHL General Results"]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nhl-moneypuck-main
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Download and validate MoneyPuck xG
+        run: |
+          python <<'PY'
+          import csv, hashlib, io, json, math, sys, zipfile
+          from collections import defaultdict
+          from datetime import datetime, timezone
+          from pathlib import Path
+          import requests
+
+          SEASON = 2026
+          URL = f'https://peter-tanner.com/moneypuck/downloads/shots_{SEASON}.zip'
+          RESULTS = Path('data/general_results/latest.json')
+          OUT = Path('data/moneypuck_xg')
+          FIELDS = {
+              'shotID', 'game_id', 'period', 'teamCode',
+              'homeTeamCode', 'awayTeamCode',
+              'xGoal', 'goal', 'event'
+          }
+
+          def check(ok, msg):
+              if not ok:
+                  raise ValueError(msg)
+
+          def team(t):
+              return {
+                  'NJ': 'NJD',
+                  'LA': 'LAK',
+                  'SJ': 'SJS',
+                  'TB': 'TBL',
+                  'MON': 'MTL'
+              }.get(t, t)
+
+          def game_id(s):
+              n = int(s)
+              if 0 < n < 1000000:
+                  n += SEASON * 1000000
+              check(
+                  str(n).startswith(str(SEASON))
+                  and len(str(n)) == 10,
+                  'Wrong season game ID'
+              )
+              return n
+
+          def load_shots(blob, wanted):
+              grouped = defaultdict(list)
+
+              with zipfile.ZipFile(io.BytesIO(blob)) as z:
+                  names = [
+                      n for n in z.namelist()
+                      if n.rsplit('/', 1)[-1]
+                      == f'shots_{SEASON}.csv'
+                  ]
+
+                  check(
+                      len(names) == 1,
+                      'Expected season shot CSV not found'
+                  )
+
+                  with z.open(names[0]) as f:
+                      reader = csv.DictReader(
+                          io.TextIOWrapper(
+                              f, encoding='utf-8-sig'
+                          )
+                      )
+
+                      check(
+                          FIELDS <= set(reader.fieldnames or []),
+                          'Missing shot columns'
+                      )
+
+                      for row in reader:
+                          gid = game_id(row['game_id'])
+                          if gid in wanted:
+                              grouped[gid].append(row)
+
+              return grouped
+
+          def summarize(rows, result):
+              d = result['official_payload']
+              h = team(d['homeTeam']['abbrev'])
+              a = team(d['awayTeam']['abbrev'])
+
+              check(
+                  d['gameState'] == 'OFF'
+                  and d['id'] == result['nhl_game_id'],
+                  'Official identity mismatch'
+              )
+
+              check(
+                  d['gameType'] == 2
+                  and d['periodDescriptor']['periodType']
+                  in ('REG', 'OT', 'SO'),
+                  'Invalid game'
+              )
+
+              last = d['periodDescriptor']['periodType']
+              seen = set()
+              goals = [[0, 0] for _ in range(3)]
+              xg = [[], []]
+              sog = [0, 0]
+              periods = set()
+              attempts = [0, 0]
+
+              for r in rows:
+                  check(
+                      r['shotID'] and r['shotID'] not in seen,
+                      'Duplicate or missing shotID'
+                  )
+
+                  seen.add(r['shotID'])
+
+                  check(
+                      (
+                          team(r['homeTeamCode']),
+                          team(r['awayTeamCode'])
+                      ) == (h, a),
+                      'Shot team mismatch'
+                  )
+
+                  p = int(r['period'])
+                  check(1 <= p <= 5, 'Invalid period')
+
+                  if p == 5:
+                      check(
+                          last == 'SO',
+                          'Unexpected shootout period'
+                      )
+                      continue
+
+                  if p == 4:
+                      check(
+                          last in ('OT', 'SO'),
+                          'Unexpected overtime'
+                      )
+
+                  t = team(r['teamCode'])
+                  check(t in (h, a), 'Unknown shooting team')
+
+                  i = int(t == a)
+                  event = r['event']
+                  g = int(r['goal'])
+                  v = float(r['xGoal'])
+
+                  check(
+                      event in ('SHOT', 'MISS', 'GOAL')
+                      and g == int(event == 'GOAL'),
+                      'Invalid shot event'
+                  )
+
+                  check(
+                      math.isfinite(v) and 0 <= v <= 1,
+                      'Invalid xGoal'
+                  )
+
+                  if event in ('SHOT', 'GOAL'):
+                      sog[i] += 1
+
+                  if p <= 3:
+                      periods.add(p)
+                      goals[p-1][i] += g
+                      xg[i].append(v)
+                      attempts[i] += 1
+
+              check(
+                  periods == {1, 2, 3}
+                  and min(attempts) > 0,
+                  'Incomplete regulation periods'
+              )
+
+              check(
+                  goals == [
+                      result['periods'][str(i)]
+                      for i in (1, 2, 3)
+                  ],
+                  'Regulation goals mismatch'
+              )
+
+              check(
+                  [
+                      sum(g[0] for g in goals),
+                      sum(g[1] for g in goals)
+                  ] == [
+                      result['home_60'],
+                      result['away_60']
+                  ],
+                  'Regulation score mismatch'
+              )
+
+              check(
+                  sog == [
+                      d['homeTeam']['sog'],
+                      d['awayTeam']['sog']
+                  ],
+                  'Official shots on goal mismatch'
+              )
+
+              return dict(
+                  xg_home_60=round(math.fsum(xg[0]), 8),
+                  xg_away_60=round(math.fsum(xg[1]), 8),
+                  regulation_unblocked_attempts=attempts,
+                  full_game_sog=sog
+              )
+
+          def main():
+              results = json.loads(RESULTS.read_text())
+
+              verified = {
+                  k: v for k, v in results.items()
+                  if v['status'] == 'verified'
+              }
+
+              ids = [
+                  v['nhl_game_id']
+                  for v in verified.values()
+              ]
+
+              check(
+                  len(ids) == len(set(ids)) and ids,
+                  'Missing or duplicate official game IDs'
+              )
+
+              response = requests.get(
+                  URL, timeout=(15, 120)
+              )
+
+              response.raise_for_status()
+              blob = response.content
+
+              fetched = datetime.now(timezone.utc)
+              digest = hashlib.sha256(blob).hexdigest()
+              grouped = load_shots(blob, set(ids))
+
+              records = []
+
+              for fid, r in verified.items():
+                  row = dict(
+                      fixture_id=fid,
+                      nhl_game_id=r['nhl_game_id'],
+                      status='missing',
+                      source='MoneyPuck.com',
+                      scope='postgame_regulation_periods_1_3',
+                      source_url=URL,
+                      source_sha256=digest,
+                      fetched_at_utc=fetched.isoformat()
+                  )
+
+                  if grouped.get(r['nhl_game_id']):
+                      try:
+                          row.update(
+                              summarize(
+                                  grouped[r['nhl_game_id']], r
+                              ),
+                              status='verified'
+                          )
+                      except (
+                          ValueError, KeyError, TypeError
+                      ) as e:
+                          row.update(
+                              status='rejected',
+                              reason=str(e)
+                          )
+
+                  records.append(row)
+
+                  print(
+                      fid,
+                      row['status'],
+                      row.get('reason', '')
+                  )
+
+              counts = {
+                  s: sum(
+                      r['status'] == s for r in records
+                  )
+                  for s in (
+                      'verified', 'missing', 'rejected'
+                  )
+              }
+
+              OUT.mkdir(parents=True, exist_ok=True)
+
+              path = OUT / (
+                  fetched.strftime('%Y%m%dT%H%M%S%fZ')
+                  + '.json'
+              )
+
+              with path.open('x') as f:
+                  json.dump(
+                      dict(
+                          source='MoneyPuck.com',
+                          source_url=URL,
+                          source_sha256=digest,
+                          results_sha256=hashlib.sha256(
+                              RESULTS.read_bytes()
+                          ).hexdigest(),
+                          counts=counts,
+                          records=records
+                      ),
+                      f,
+                      indent=2,
+                      allow_nan=False
+                  )
+
+              print('MONEYPUCK_XG', counts)
+
+              if counts['rejected'] or not counts['verified']:
+                  sys.exit(1)
+
+          if __name__ == '__main__':
+              main()
+          PY
+
+      - name: Archive xG observations
+        if: always() && !cancelled()
+        run: |
+          git config user.name "NHL MoneyPuck"
+          git config user.email "research@users.noreply.github.com"
+
+          if [ ! -d data/moneypuck_xg ]; then
+            echo "NO_XG_ARCHIVE"
+            exit 1
+          fi
+
+          git add data/moneypuck_xg/
+
+          if git diff --cached --quiet; then
+            echo "NO_NEW_XG_ARCHIVE"
+            exit 0
+          fi
+
+          git commit -m "Archive MoneyPuck regulation xG observations"
+
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main; then
+              if git push origin HEAD:main; then
+                echo "MONEYPUCK_XG_SAVED"
+                exit 0
+              fi
+            else
+              git rebase --abort || true
+              exit 1
+            fi
+            sleep 5
+          done
+
+          exit 1
