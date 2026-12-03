@@ -141,3 +141,13 @@ jobs:
 
           echo "NHL_SAVE_FAILED"
           exit 1
+                - name: Backup failed collection
+        if: failure() && !cancelled()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nhl-odds-backup-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            data/NHL_raw_*_${{ github.run_id }}_${{ github.run_attempt }}.json
+            data/NHL_report_*_${{ github.run_id }}_${{ github.run_attempt }}.json
+          retention-days: 30
+          if-no-files-found: warn
