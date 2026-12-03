@@ -141,7 +141,7 @@ jobs:
 
           echo "NHL_SAVE_FAILED"
           exit 1
-                - name: Backup failed collection
+        name: Backup failed collection
         if: failure() && !cancelled()
         uses: actions/upload-artifact@v4
         with:
