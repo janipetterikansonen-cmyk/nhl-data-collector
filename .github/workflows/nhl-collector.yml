@@ -37,7 +37,7 @@ jobs:
           from zoneinfo import ZoneInfo
 
           now = datetime.now(ZoneInfo("Europe/Helsinki"))
-                    run_id = os.environ["GITHUB_RUN_ID"]
+          run_id = os.environ["GITHUB_RUN_ID"]
           run_attempt = os.environ["GITHUB_RUN_ATTEMPT"]
           stamp = (
               now.strftime("%Y%m%d_%H%M%S")
