@@ -1,0 +1,103 @@
+name: NHL Concurrent Save Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Create isolated test branch
+        run: |
+          git switch -c concurrency-test-${{ github.run_id }}
+          git push origin HEAD
+
+  writers:
+    needs: prepare
+    runs-on: ubuntu-latest
+
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        writer:
+          - odds
+          - results
+          - xg
+          - audit
+          - merge
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: concurrency-test-${{ github.run_id }}
+          fetch-depth: 0
+
+      - name: Simulate concurrent save
+        run: |
+          BRANCH="concurrency-test-${{ github.run_id }}"
+
+          git config user.name "NHL Concurrency Test"
+          git config user.email "test@users.noreply.github.com"
+
+          mkdir -p concurrency-test/${{ github.run_id }}
+
+          echo "${{ matrix.writer }}" > concurrency-test/${{ github.run_id }}/${{ matrix.writer }}.txt
+
+          git add concurrency-test/
+          git commit -m "Test writer ${{ matrix.writer }}"
+
+          sleep 20
+
+          for attempt in 1 2 3; do
+            echo "SAVE_ATTEMPT=$attempt"
+
+            if git pull --rebase origin "$BRANCH"; then
+              if git push origin "HEAD:$BRANCH"; then
+                echo "SAVE_SUCCESS"
+                exit 0
+              fi
+            else
+              git rebase --abort || true
+              exit 1
+            fi
+
+            sleep $((attempt * 10))
+          done
+
+          echo "SAVE_FAILED"
+          exit 1
+
+  verify:
+    needs: writers
+    if: always()
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: concurrency-test-${{ github.run_id }}
+          fetch-depth: 0
+
+      - name: Verify all five writes
+        run: |
+          DIR="concurrency-test/${{ github.run_id }}"
+
+          for writer in odds results xg audit merge; do
+            test -f "$DIR/$writer.txt"
+            test "$(cat "$DIR/$writer.txt")" = "$writer"
+            echo "VERIFIED: $writer"
+          done
+
+          COUNT=$(find "$DIR" -type f | wc -l)
+          test "$COUNT" -eq 5
+          test "${{ needs.writers.result }}" = "success"
+
+          echo "ALL_FIVE_WRITES_VERIFIED"
