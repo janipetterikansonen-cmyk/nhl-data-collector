@@ -379,3 +379,11 @@ jobs:
           done
 
           exit 1
+      - name: Backup failed MoneyPuck collection
+        if: failure() && !cancelled()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nhl-moneypuck-backup-${{ github.run_id }}-${{ github.run_attempt }}
+          path: data/moneypuck_xg/*.json
+          retention-days: 30
+          if-no-files-found: warn
