@@ -38,7 +38,8 @@ jobs:
           )
 
           previous = json.loads(
-              (root/'moneypuck_xg/20261203T111306801272Z.json').read_text()
+                        previous = json.loads(
+              max((root/'moneypuck_xg').glob('*.json')).read_text()
           )
 
           wanted = {
