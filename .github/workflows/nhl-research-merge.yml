@@ -252,13 +252,14 @@ jobs:
 
               d = results[fid]['official_payload']
 
-              check(
-                  x['full_game_sog'] == [
-                      d['homeTeam']['sog'],
-                      d['awayTeam']['sog']
-                  ],
-                  'xG shots mismatch'
-              )
+                            if x['full_game_sog'] != [
+                  d['homeTeam']['sog'],
+                  d['awayTeam']['sog']
+              ]:
+                  return {
+                      'xg_status': 'rejected',
+                      'xg_reason': 'xG shots mismatch'
+                  }
 
               h = float(x['xg_home_60'])
               a = float(x['xg_away_60'])
