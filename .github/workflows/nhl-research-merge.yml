@@ -251,8 +251,8 @@ jobs:
               )
 
               d = results[fid]['official_payload']
-
-                            if x['full_game_sog'] != [
+              
+              if x['full_game_sog'] != [
                   d['homeTeam']['sog'],
                   d['awayTeam']['sog']
               ]:
