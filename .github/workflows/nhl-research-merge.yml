@@ -6,7 +6,6 @@ on:
   workflow_run:
     workflows:
       - NHL OddsPapi Collector
-      - NHL General Results
       - NHL MoneyPuck xG
     types: [completed]
     branches: [main]
