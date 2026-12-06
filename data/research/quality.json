@@ -1,24 +1,25 @@
 {
   "baseline": "NHL_report_20261201_050126.json",
   "complete_postgame_fixtures": 15,
-  "csv_sha256": "a4e4838d2d99f4a815f4bcbfdbb4e096cc4d5f4eaa371ddd756582c193b5dfff",
+  "csv_sha256": "dd139582fa0615a065ffde954c234c1a81bea1adb6c8a319f21c289ef93e8d65",
   "duplicates_removed": 0,
   "legacy_receipt_rows": 378,
-  "odds_rows": 2471,
+  "odds_rows": 2541,
   "rejected": {},
   "research_ready_fixtures": 10,
   "result_status": {
     "error": 3,
+    "missing": 4,
     "pending": 6,
     "verified": 37
   },
   "results_file_sha256": "64d47b01d255be9b1237178e51a153e9624a76d8e8b41cd8110101c4d46fa708",
-  "snapshots": 353,
-  "source_reports": 31,
-  "unique_fixtures": 46,
+  "snapshots": 363,
+  "source_reports": 32,
+  "unique_fixtures": 50,
   "xg_archives": 4,
   "xg_status": {
-    "missing": 18,
+    "missing": 22,
     "rejected": 13,
     "verified": 15
   }
