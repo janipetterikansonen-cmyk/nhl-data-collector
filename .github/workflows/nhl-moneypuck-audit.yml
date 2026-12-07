@@ -16,6 +16,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: nhl-xg-validation-audit
+  cancel-in-progress: false
+
 jobs:
   audit:
     if: github.ref == 'refs/heads/main'
