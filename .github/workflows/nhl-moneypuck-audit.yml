@@ -631,7 +631,7 @@ jobs:
           dir="data/research/xg-validation"
           mkdir -p "$dir"
 
-          target="$dir/${{ inputs.audit_mode }}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          target="$dir/${{ inputs.audit_mode || 'independent' }}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
 
           cp shot-audit.json "$target"
           sha256sum "$target" > "$target.sha256"
