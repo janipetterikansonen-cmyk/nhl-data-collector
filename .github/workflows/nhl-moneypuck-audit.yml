@@ -148,6 +148,16 @@ jobs:
                   )
 
                   nhl[key] += 1
+                  details = p['details']
+                  nhl_details[key].append({
+                      'event_id': p.get('eventId'),
+                      'shooter_id': details.get(
+                          'shootingPlayerId',
+                          details.get('scoringPlayerId')
+                      ),
+                      'x': details.get('xCoord'),
+                      'y': details.get('yCoord')
+                  })
 
               options = {}
 
