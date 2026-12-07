@@ -265,6 +265,32 @@ jobs:
                   except (ValueError, TypeError) as exc:
                       mp_identity_errors.append(str(exc))
 
+              common = set(nhl_identity) & set(mp_identity)
+              only_nhl = set(nhl_identity) - set(mp_identity)
+              only_mp = set(mp_identity) - set(nhl_identity)
+
+              nhl_duplicates = sum(
+                  len(v) - 1 for v in nhl_identity.values()
+              )
+              mp_duplicates = sum(
+                  len(v) - 1 for v in mp_identity.values()
+              )
+
+              classification_changes = []
+              other_changes = []
+
+              for identity in sorted(common):
+                  n = nhl_identity[identity]
+                  m = mp_identity[identity]
+                  if len(n) != 1 or len(m) != 1:
+                      continue
+                  if n == m:
+                      continue
+                  if set(n + m) == {'SHOT', 'MISS'}:
+                      classification_changes.append(identity)
+                  else:
+                      other_changes.append(identity)
+
               xg_details = []
 
               for r in grouped[g]:
