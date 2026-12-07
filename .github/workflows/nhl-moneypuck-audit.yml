@@ -182,7 +182,7 @@ jobs:
                       'y': details.get('yCoord')
                   })
 
-                            nhl_identity = defaultdict(list)
+              nhl_identity = defaultdict(list)
               nhl_identity_errors = []
 
               for key, events in nhl_details.items():
