@@ -548,6 +548,14 @@ jobs:
               print('SHOT_AUDIT',json.dumps(row))
 
           output = {
+              'protocol_version': 'NHL-XG-V0-V6-200-v1',
+              'audit_mode': audit_mode,
+              'development_game_ids': sorted(development_ids),
+              'selected_game_ids': sorted(wanted),
+              'target_sample_size': 200,
+              'run_id': '${{ github.run_id }}',
+              'run_attempt': '${{ github.run_attempt }}',
+              'code_sha': '${{ github.sha }}',
               'source_url':url,
               'source_sha256':digest,
               'original_source_sha256':previous['source_sha256'],
