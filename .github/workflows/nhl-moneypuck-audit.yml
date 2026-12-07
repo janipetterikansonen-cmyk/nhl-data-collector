@@ -235,7 +235,15 @@ jobs:
                           'y': r.get('yCord')
                       })
 
-              print('XG_DIFFERENCES', g, json.dumps(xg_details))
+                            print('XG_DIFFERENCES', g, json.dumps(xg_details))
+
+              nhl_diff = [
+                  {'event': key, 'details': nhl_details[key]}
+                  for key in (nhl-mp)
+                  if key[0] <= 3
+              ]
+
+              print('NHL_DIFFERENCES', g, json.dumps(nhl_diff))
 
               row = {
                   'fixture_id':fid,
