@@ -51,7 +51,7 @@ jobs:
             echo "NO_RESULTS_FILE"
             exit 1
           fi
-                    if [ ! -f "$RUNNER_TEMP/results_started" ] || [ ! data/general_results/latest.json -nt "$RUNNER_TEMP/results_started" ]; then
+          if [ ! -f "$RUNNER_TEMP/results_started" ] || [ ! data/general_results/latest.json -nt "$RUNNER_TEMP/results_started" ]; then
             echo "RESULTS_NOT_WRITTEN_THIS_RUN"
             exit 1
           fi
