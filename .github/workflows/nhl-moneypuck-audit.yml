@@ -615,12 +615,14 @@ jobs:
           PY
 
       - name: Save audit report
+        if: ${{ hashFiles('shot-audit.json') != '' }}
         uses: actions/upload-artifact@v4
         with:
           name: shot-audit
           path: shot-audit.json
 
       - name: Archive research report
+        if: ${{ hashFiles('shot-audit.json') != '' }}
         run: |
           set -e
           git config user.name "NHL Research"
