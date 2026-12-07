@@ -29,7 +29,7 @@ jobs:
           import csv, io, json, zipfile, hashlib
           from collections import Counter, defaultdict
           from pathlib import Path
-          import requests
+          import request, time
 
           root = Path('data')
 
