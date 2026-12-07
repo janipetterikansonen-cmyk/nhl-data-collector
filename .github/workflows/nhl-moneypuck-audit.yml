@@ -319,6 +319,25 @@ jobs:
 
               print('IDENTITY_AUDIT', g, json.dumps(identity_report))
 
+              team_xg = defaultdict(float)
+              team_xg_errors = []
+
+              for r in grouped[g]:
+                  if int(r['period']) not in (1, 2, 3):
+                      continue
+                  try:
+                      team = norm(r['teamCode'])
+                      value = float(r['xGoal'])
+                      if team not in (norm(h['abbrev']), norm(a['abbrev'])):
+                          raise ValueError("Invalid team")
+                      if r['event'] not in ('SHOT', 'MISS', 'GOAL'):
+                          raise ValueError("Invalid event")
+                      if not 0 <= value <= 1:
+                          raise ValueError("Invalid xG")
+                      team_xg[team] += value
+                  except (ValueError, TypeError, KeyError) as exc:
+                      team_xg_errors.append(str(exc))
+
               xg_details = []
 
               for r in grouped[g]:
