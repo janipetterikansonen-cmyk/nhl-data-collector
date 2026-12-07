@@ -1,6 +1,7 @@
 
 import json
 import hashlib
+import time
 from pathlib import Path
 from datetime import datetime, timezone, timedelta
 import requests
@@ -34,9 +35,28 @@ def require(ok, message):
 
 
 def get(path):
-    r = requests.get(BASE + path, timeout=30)
-    r.raise_for_status()
-    return r.json()
+    for attempt in range(6):
+        time.sleep(1)
+
+        r = requests.get(BASE + path, timeout=30)
+
+        if r.status_code == 429 and attempt < 5:
+            delay = 5 * (2 ** attempt)
+
+            try:
+                delay = max(
+                    delay,
+                    float(r.headers.get("Retry-After", 0))
+                )
+            except ValueError:
+                pass
+
+            print(f"HTTP 429: retry in {delay}s")
+            time.sleep(delay)
+            continue
+
+        r.raise_for_status()
+        return r.json()
 
 
 def regulation(d):
