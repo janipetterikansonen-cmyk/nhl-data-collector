@@ -193,7 +193,34 @@ jobs:
               }
 
               mode = min(distances,key=distances.get)
-              mp = options[mode]
+                            xg_details = []
+
+              for r in grouped[g]:
+                  period = int(r['period'])
+
+                  if period > 3:
+                      continue
+
+                  sec = int(float(r['time']))
+
+                  if mode == 'elapsed_game':
+                      sec -= (period-1)*1200
+
+                  key = (
+                      period,
+                      norm(r['teamCode']),
+                      r['event'],
+                      sec
+                  )
+
+                  if key in (mp-nhl):
+                      xg_details.append({
+                          'event': key,
+                          'shot_id': r['shotID'],
+                          'xg': float(r['xGoal'])
+                      })
+
+              print('XG_DIFFERENCES', g, json.dumps(xg_details))
 
               row = {
                   'fixture_id':fid,
