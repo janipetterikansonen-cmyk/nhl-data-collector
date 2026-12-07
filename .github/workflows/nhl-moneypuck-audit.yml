@@ -573,8 +573,10 @@ jobs:
       - name: Save audit report
         uses: actions/upload-artifact@v4
         with:
-          name: shot-audit
-                - name: Archive research report
+                    name: shot-audit
+          path: shot-audit.json
+
+      - name: Archive research report
         run: |
           set -e
           git config user.name "NHL Research"
