@@ -182,6 +182,23 @@ jobs:
                       'y': details.get('yCoord')
                   })
 
+                            nhl_identity = defaultdict(list)
+              nhl_identity_errors = []
+
+              for key, events in nhl_details.items():
+                  if key[0] > 3:
+                      continue
+                  for event in events:
+                      try:
+                          identity = shot_key(
+                              key[0], key[1], key[3],
+                              event['shooter_id'],
+                              event['x'], event['y']
+                          )
+                          nhl_identity[identity].append(key[2])
+                      except (ValueError, TypeError) as exc:
+                          nhl_identity_errors.append(str(exc))
+
               options = {}
 
               for mode in ('elapsed_game','elapsed_period'):
