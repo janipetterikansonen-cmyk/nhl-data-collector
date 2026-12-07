@@ -218,7 +218,10 @@ jobs:
                       xg_details.append({
                           'event': key,
                           'shot_id': r['shotID'],
-                          'xg': float(r['xGoal'])
+                          'xg': float(r['xGoal']),
+                          'shooter_id': r.get('shooterPlayerId'),
+                          'x': r.get('xCord'),
+                          'y': r.get('yCord')
                       })
 
               print('XG_DIFFERENCES', g, json.dumps(xg_details))
