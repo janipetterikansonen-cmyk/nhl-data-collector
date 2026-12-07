@@ -291,6 +291,34 @@ jobs:
                   else:
                       other_changes.append(identity)
 
+              identity_pass = (
+                  bool(common)
+                  and not only_nhl
+                  and not only_mp
+                  and not nhl_duplicates
+                  and not mp_duplicates
+                  and not nhl_identity_errors
+                  and not mp_identity_errors
+                  and not other_changes
+              )
+
+              identity_report = {
+                  'nhl_events': sum(map(len, nhl_identity.values())),
+                  'mp_events': sum(map(len, mp_identity.values())),
+                  'matched': len(common),
+                  'only_nhl': len(only_nhl),
+                  'only_mp': len(only_mp),
+                  'nhl_duplicates': nhl_duplicates,
+                  'mp_duplicates': mp_duplicates,
+                  'nhl_errors': len(nhl_identity_errors),
+                  'mp_errors': len(mp_identity_errors),
+                  'classification_changes': len(classification_changes),
+                  'other_changes': len(other_changes),
+                  'identity_pass': identity_pass
+              }
+
+              print('IDENTITY_AUDIT', g, json.dumps(identity_report))
+
               xg_details = []
 
               for r in grouped[g]:
