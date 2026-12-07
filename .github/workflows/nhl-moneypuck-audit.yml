@@ -2,6 +2,8 @@
 name: NHL MoneyPuck Audit
 
 on:
+  schedule:
+    - cron: '35 9 * * *'
   workflow_dispatch:
     inputs:
       audit_mode:
