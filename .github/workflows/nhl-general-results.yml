@@ -36,7 +36,10 @@ jobs:
         run: python -m py_compile nhl_general_results.py
 
       - name: Collect official NHL results
-        run: python nhl_general_results.py
+        run: |
+          rm -f data/general_results/latest.tmp
+          touch "$RUNNER_TEMP/results_started"
+          python nhl_general_results.py
 
       - name: Save official results
         if: always() && !cancelled()
@@ -48,7 +51,15 @@ jobs:
             echo "NO_RESULTS_FILE"
             exit 1
           fi
+                    if [ ! -f "$RUNNER_TEMP/results_started" ] || [ ! data/general_results/latest.json -nt "$RUNNER_TEMP/results_started" ]; then
+            echo "RESULTS_NOT_WRITTEN_THIS_RUN"
+            exit 1
+          fi
 
+          python -c 'import json, hashlib, os; from pathlib import Path; p = Path("data/general_results/latest.json"); p.with_name("run_receipt.json").write_text(json.dumps({"run_id": os.environ["GITHUB_RUN_ID"], "run_attempt": os.environ["GITHUB_RUN_ATTEMPT"], "sha256": hashlib.sha256(p.read_bytes()).hexdigest()}))'
+
+          git add data/general_results/run_receipt.json
+          
           git add data/general_results/latest.json
 
           if git diff --cached --quiet; then
