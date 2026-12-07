@@ -70,8 +70,39 @@ jobs:
               if (g in development_ids) == (audit_mode == 'development')
           }
 
-          wanted = dict(list(wanted.items())[:200])
+          completed_ids = set()
 
+          if audit_mode == 'independent':
+              archive_dir = root/'research/xg-validation'
+
+              for path in sorted(archive_dir.glob('independent-*.json')):
+                  checksum = path.with_name(path.name + '.sha256')
+                  expected = checksum.read_text().split()[0]
+                  actual = hashlib.sha256(path.read_bytes()).hexdigest()
+
+                  assert actual == expected, 'Archive checksum mismatch'
+
+                  saved = json.loads(path.read_text())
+
+                  assert saved['protocol_version'] == 'NHL-XG-V0-V6-200-v1'
+                  assert saved['audit_mode'] == 'independent'
+
+                  for record in saved['records']:
+                      gid = record['nhl_game_id']
+                      assert gid not in development_ids
+                      assert gid not in completed_ids, 'Duplicate archived game'
+                      completed_ids.add(gid)
+
+              wanted = {
+                  g: fid for g, fid in wanted.items()
+                  if g not in completed_ids
+              }
+
+          remaining = max(0, 200 - len(completed_ids))
+          wanted = dict(list(wanted.items())[:remaining])
+
+          print('PREVIOUSLY_AUDITED', len(completed_ids))
+          print('NEW_GAMES_AVAILABLE', len(wanted))
           print('AUDIT_MODE', audit_mode)
           print('AUDIT_SAMPLE_SIZE', len(wanted))
 
