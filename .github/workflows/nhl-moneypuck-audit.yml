@@ -338,6 +338,36 @@ jobs:
                   except (ValueError, TypeError, KeyError) as exc:
                       team_xg_errors.append(str(exc))
 
+              unmatched_xg = defaultdict(float)
+              unmatched_xg_details = []
+
+              for r in grouped[g]:
+                  period = int(r['period'])
+                  if period not in (1, 2, 3):
+                      continue
+                  sec = int(float(r['time']))
+                  if mode == 'elapsed_game':
+                      sec -= (period-1)*1200
+                  try:
+                      identity = shot_key(
+                          period, r['teamCode'], sec,
+                          r.get('shooterPlayerId'),
+                          r.get('xCord'), r.get('yCord')
+                      )
+                      if identity not in only_mp:
+                          continue
+                      value = float(r['xGoal'])
+                      if not 0 <= value <= 1:
+                          raise ValueError("Invalid xG")
+                      unmatched_xg[identity[1]] += value
+                      unmatched_xg_details.append({
+                          'identity': identity,
+                          'shot_id': r['shotID'],
+                          'xg': value
+                      })
+                  except (ValueError, TypeError, KeyError) as exc:
+                      team_xg_errors.append(str(exc))
+
               xg_details = []
 
               for r in grouped[g]:
