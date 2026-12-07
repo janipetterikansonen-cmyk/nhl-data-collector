@@ -165,6 +165,13 @@ def main():
     records = {}
     used = set()
     now = datetime.now(timezone.utc)
+        previous = {}
+    previous_file = OUT / "latest.json"
+
+    if previous_file.exists():
+        previous = json.loads(
+            previous_file.read_text(encoding="utf-8")
+        )
 
     for fid, (h, a, start) in sorted(fixtures.items()):
 
@@ -182,7 +189,7 @@ def main():
                 "Conflicting fixture identity"
             )
 
-                        old = previous.get(fid, {})
+            old = previous.get(fid, {})
 
             if old.get("status") == "verified":
                 try:
