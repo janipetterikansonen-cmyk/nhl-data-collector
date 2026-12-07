@@ -397,6 +397,11 @@ jobs:
                       if r['nhl_game_id'] == g
                   ),
                   'identity_audit': identity_report,
+                  'team_xg_60': {
+                      'home': team_xg.get(norm(h['abbrev'])),
+                      'away': team_xg.get(norm(a['abbrev']))
+                  },
+                  'team_xg_errors': team_xg_errors,
                   'classification_changes': classification_changes,
                   'other_changes': other_changes,
                   'unmatched_nhl': sorted(only_nhl),
