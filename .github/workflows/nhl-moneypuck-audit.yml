@@ -44,7 +44,7 @@ jobs:
           wanted = {
               r['nhl_game_id']: r['fixture_id']
               for r in previous['records']
-              if r['status'] == 'rejected'
+              if r['status'] in ('verified', 'rejected')
           }
 
           assert wanted, 'No rejected games to audit'
