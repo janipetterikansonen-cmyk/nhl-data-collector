@@ -61,16 +61,21 @@ jobs:
               | set(range(2026020464, 2026020482))
           )
 
+          audit_mode = '${{ inputs.audit_mode }}'
+
+          assert audit_mode in ('independent', 'development')
+
           wanted = {
               g: fid for g, fid in sorted(wanted.items())
-              if g not in development_ids
+              if (g in development_ids) == (audit_mode == 'development')
           }
 
           wanted = dict(list(wanted.items())[:200])
 
-          print('INDEPENDENT_SAMPLE_SIZE', len(wanted))
+          print('AUDIT_MODE', audit_mode)
+          print('AUDIT_SAMPLE_SIZE', len(wanted))
 
-          assert wanted, 'No independent games available'
+          assert wanted, 'No games available for selected mode'
 
           url = previous['source_url']
 
