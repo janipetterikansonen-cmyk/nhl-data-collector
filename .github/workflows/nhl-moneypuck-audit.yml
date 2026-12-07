@@ -110,7 +110,16 @@ jobs:
           print('AUDIT_MODE', audit_mode)
           print('AUDIT_SAMPLE_SIZE', len(wanted))
 
-          assert wanted, 'No games available for selected mode'
+          if not wanted:
+              if audit_mode == 'development':
+                  raise SystemExit('Development sample missing')
+
+              if len(completed_ids) >= 200:
+                  print('RESEARCH_TARGET_COMPLETE', len(completed_ids))
+              else:
+                  print('NO_NEW_RESEARCH_GAMES')
+
+              raise SystemExit(0)
 
           url = previous['source_url']
 
