@@ -574,4 +574,29 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: shot-audit
-          path: shot-audit.json
+                - name: Archive research report
+        run: |
+          set -e
+          git config user.name "NHL Research"
+          git config user.email "research@users.noreply.github.com"
+
+          dir="data/research/xg-validation"
+          mkdir -p "$dir"
+
+          target="$dir/${{ inputs.audit_mode }}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+
+          cp shot-audit.json "$target"
+          sha256sum "$target" > "$target.sha256"
+
+          git add "$target" "$target.sha256"
+          git commit -m "Archive NHL xG validation report"
+
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              echo "RESEARCH_ARCHIVE_SAVED $target"
+              exit 0
+            fi
+            sleep 5
+          done
+
+          exit 1
