@@ -65,7 +65,7 @@ jobs:
               | set(range(2026020464, 2026020482))
           )
 
-          audit_mode = '${{ inputs.audit_mode }}'
+          audit_mode = '${{ inputs.audit_mode || 'independent' }}'
 
           assert audit_mode in ('independent', 'development')
 
