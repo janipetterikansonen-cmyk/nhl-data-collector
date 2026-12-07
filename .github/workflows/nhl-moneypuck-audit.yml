@@ -573,7 +573,7 @@ jobs:
       - name: Save audit report
         uses: actions/upload-artifact@v4
         with:
-                    name: shot-audit
+          name: shot-audit
           path: shot-audit.json
 
       - name: Archive research report
