@@ -504,6 +504,7 @@ jobs:
                       'away': unmatched_xg.get(norm(a['abbrev']), 0.0)
                   },
                   'unmatched_mp_xg_details': unmatched_xg_details,
+                  'validation_comparison': validation_comparison,
                   'classification_changes': classification_changes,
                   'other_changes': other_changes,
                   'unmatched_nhl': sorted(only_nhl),
