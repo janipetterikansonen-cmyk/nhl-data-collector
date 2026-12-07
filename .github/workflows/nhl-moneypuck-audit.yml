@@ -129,6 +129,7 @@ jobs:
               }
 
               nhl = Counter()
+              nhl_details = defaultdict(list)
 
               for p in pbp['plays']:
                   if p['typeDescKey'] not in typ:
