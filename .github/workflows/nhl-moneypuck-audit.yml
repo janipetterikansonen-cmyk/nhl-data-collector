@@ -67,6 +67,18 @@ jobs:
                   r.raise_for_status()
                   return r
 
+                    def shot_key(period, team, sec, shooter, x, y):
+              if any(v is None or v == '' for v in (shooter, x, y)):
+                  raise ValueError("Missing shot identity")
+              return (
+                  int(period),
+                  norm(team),
+                  int(sec),
+                  int(shooter),
+                  float(x),
+                  float(y)
+              )
+
           def norm(s):
               return {
                   'NJ':'NJD',
