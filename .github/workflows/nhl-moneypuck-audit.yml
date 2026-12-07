@@ -29,7 +29,7 @@ jobs:
           import csv, io, json, zipfile, hashlib
           from collections import Counter, defaultdict
           from pathlib import Path
-          import request, time
+          import requests, time
 
           root = Path('data')
 
@@ -52,9 +52,20 @@ jobs:
           url = previous['source_url']
 
           def get(url):
-              r = requests.get(url, timeout=(15,120))
-              r.raise_for_status()
-              return r
+              for attempt in range(6):
+                  time.sleep(1)
+                  r = requests.get(url, timeout=(15,120))
+                  if r.status_code == 429 and attempt < 5:
+                      delay = 5 * (2 ** attempt)
+                      try:
+                          delay = max(delay, float(r.headers.get("Retry-After", 0)))
+                      except ValueError:
+                          pass
+                      print("HTTP 429: retry in", delay)
+                      time.sleep(delay)
+                      continue
+                  r.raise_for_status()
+                  return r
 
           def norm(s):
               return {
