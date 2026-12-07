@@ -165,7 +165,7 @@ def main():
     records = {}
     used = set()
     now = datetime.now(timezone.utc)
-        previous = {}
+    previous = {}
     previous_file = OUT / "latest.json"
 
     if previous_file.exists():
