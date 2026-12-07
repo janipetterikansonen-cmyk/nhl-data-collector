@@ -372,7 +372,20 @@ jobs:
                   'time_mode_diagnostic':mode,
                   'distances':distances,
                   'only_moneypuck':list((mp-nhl).items()),
-                  'only_nhl':list((nhl-mp).items())
+                  'only_nhl':list((nhl-mp).items()),
+                  'original_status': next(
+                      r['status'] for r in previous['records']
+                      if r['nhl_game_id'] == g
+                  ),
+                  'identity_audit': identity_report,
+                  'classification_changes': classification_changes,
+                  'other_changes': other_changes,
+                  'unmatched_nhl': sorted(only_nhl),
+                  'unmatched_mp': sorted(only_mp),
+                  'nhl_identity_errors': nhl_identity_errors,
+                  'mp_identity_errors': mp_identity_errors,
+                  'xg_differences': xg_details,
+                  'nhl_differences': nhl_diff
               }
 
               report.append(row)
