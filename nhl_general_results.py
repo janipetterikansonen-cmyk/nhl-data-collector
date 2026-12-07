@@ -182,6 +182,49 @@ def main():
                 "Conflicting fixture identity"
             )
 
+                        old = previous.get(fid, {})
+
+            if old.get("status") == "verified":
+                try:
+                    d = old["official_payload"]
+                    gid = old["nhl_game_id"]
+
+                    payload = json.dumps(
+                        d,
+                        sort_keys=True,
+                        separators=(",", ":"),
+                        ensure_ascii=False
+                    )
+
+                    x, y, periods = regulation(d)
+
+                    require(
+                        d["id"] == gid
+                        and gid not in used
+                        and old["fixture_id"] == fid
+                        and norm(d["homeTeam"]["abbrev"]) == h
+                        and norm(d["awayTeam"]["abbrev"]) == a
+                        and abs(
+                            (utc(d["startTimeUTC"]) - start)
+                            .total_seconds()
+                        ) <= 10800
+                        and old["home_60"] == x
+                        and old["away_60"] == y
+                        and old["source_sha256"]
+                        == hashlib.sha256(
+                            payload.encode()
+                        ).hexdigest(),
+                        "Cached result validation failed"
+                    )
+
+                    records[fid] = old
+                    used.add(gid)
+                    print(fid, "cached_verified", x, y)
+                    continue
+
+                except (ValueError, KeyError, TypeError):
+                    pass
+
             if start <= now:
 
                 candidates = {}
