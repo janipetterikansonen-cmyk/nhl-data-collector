@@ -41,6 +41,32 @@ jobs:
           if not path.is_file():
               raise SystemExit("RESULTS_FILE_MISSING")
 
+                    receipt_path = path.with_name("run_receipt.json")
+
+          if not receipt_path.is_file():
+              raise SystemExit("RESULTS_RECEIPT_MISSING")
+
+          receipt = json.loads(receipt_path.read_text())
+          event = json.loads(
+              Path(os.environ["GITHUB_EVENT_PATH"]).read_text()
+          )
+
+          if os.environ["GITHUB_EVENT_NAME"] == "workflow_run":
+              run = event["workflow_run"]
+
+              if str(receipt["run_id"]) != str(run["id"]):
+                  raise SystemExit("RESULTS_RUN_ID_MISMATCH")
+
+              if str(receipt["run_attempt"]) != str(run["run_attempt"]):
+                  raise SystemExit("RESULTS_RUN_ATTEMPT_MISMATCH")
+
+          digest = hashlib.sha256(path.read_bytes()).hexdigest()
+
+          if digest != receipt["sha256"]:
+              raise SystemExit("RESULTS_SHA256_MISMATCH")
+
+          print("RESULTS_RECEIPT_VERIFIED", receipt["run_id"], digest)
+
           records = json.loads(path.read_text(encoding="utf-8"))
 
           if not isinstance(records, dict):
@@ -66,8 +92,10 @@ jobs:
           import csv, hashlib, io, json, math, sys, zipfile
           from collections import defaultdict
           from datetime import datetime, timezone
+          import json
+          import hashlib
+          import os
           from pathlib import Path
-          import requests
 
           SEASON = 2026
           URL = f'https://peter-tanner.com/moneypuck/downloads/shots_{SEASON}.zip'
