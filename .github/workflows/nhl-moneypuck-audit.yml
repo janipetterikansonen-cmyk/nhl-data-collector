@@ -367,6 +367,74 @@ jobs:
                   except (ValueError, TypeError, KeyError) as exc:
                       team_xg_errors.append(str(exc))
 
+              def candidate(n, m, method):
+                  if n[:2] != m[:2]:
+                      return False
+                  dt = abs(n[2] - m[2])
+                  same_player = n[3] == m[3]
+                  distance = ((n[4]-m[4])**2 + (n[5]-m[5])**2)**0.5
+                  if method == 'V2':
+                      return same_player and distance == 0 and dt <= 1
+                  if method == 'V3':
+                      return same_player and distance == 0 and dt <= 20
+                  if method == 'V4':
+                      return dt == 0 and distance == 0 and not same_player
+                  if method.startswith('V5_'):
+                      return same_player and dt == 0 and distance <= int(method.split('_')[1])
+                  return any(candidate(n,m,k) for k in ('V2','V3','V4','V5_10'))
+
+              validation_comparison = {}
+
+              for method in ('V1','V2','V3','V4','V5_1','V5_5','V5_10','V6'):
+                  edges = [
+                      (n,m) for n in sorted(only_nhl)
+                      for m in sorted(only_mp)
+                      if method != 'V1'
+                      and candidate(n,m,method)
+                      and len(nhl_identity[n]) == len(mp_identity[m]) == 1
+                      and (
+                          nhl_identity[n] == mp_identity[m]
+                          or set(nhl_identity[n]+mp_identity[m]) == {'SHOT','MISS'}
+                      )
+                  ]
+
+                  nc = Counter(n for n,m in edges)
+                  mc = Counter(m for n,m in edges)
+
+                  pairs = [
+                      (n,m) for n,m in edges
+                      if nc[n] == mc[m] == 1
+                  ]
+
+                  remaining_n = only_nhl - {n for n,m in pairs}
+                  remaining_m = only_mp - {m for n,m in pairs}
+
+                  remaining_xg = defaultdict(float)
+
+                  for item in unmatched_xg_details:
+                      key = tuple(item['identity'])
+                      if key in remaining_m:
+                          remaining_xg[key[1]] += item['xg']
+
+                  validation_comparison[method] = {
+                      'pairs': pairs,
+                      'ambiguous_edges': len(edges)-len(pairs),
+                      'remaining_nhl': len(remaining_n),
+                      'remaining_mp': len(remaining_m),
+                      'remaining_mp_xg': dict(remaining_xg),
+                      'diagnostic_pass': (
+                          bool(common)
+                          and not remaining_n
+                          and not remaining_m
+                          and not nhl_duplicates
+                          and not mp_duplicates
+                          and not nhl_identity_errors
+                          and not mp_identity_errors
+                          and not other_changes
+                          and not team_xg_errors
+                      )
+                  }
+
               xg_details = []
 
               for r in grouped[g]:
