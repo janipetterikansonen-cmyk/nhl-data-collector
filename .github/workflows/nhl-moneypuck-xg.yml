@@ -30,7 +30,7 @@ jobs:
         with:
           python-version: '3.12'
 
-            - name: Verify results availability
+      - name: Verify results availability
         run: |
           python <<'PY'
           import json
