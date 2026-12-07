@@ -245,7 +245,7 @@ jobs:
 
               mode = min(distances,key=distances.get)
               mp = options[mode]
-                            mp_identity = defaultdict(list)
+              mp_identity = defaultdict(list)
               mp_identity_errors = []
 
               for r in grouped[g]:
