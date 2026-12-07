@@ -34,6 +34,8 @@ jobs:
         run: |
           python <<'PY'
           import json
+          import hashlib
+          import os
           from pathlib import Path
 
           path = Path("data/general_results/latest.json")
@@ -41,7 +43,7 @@ jobs:
           if not path.is_file():
               raise SystemExit("RESULTS_FILE_MISSING")
 
-                    receipt_path = path.with_name("run_receipt.json")
+          receipt_path = path.with_name("run_receipt.json")
 
           if not receipt_path.is_file():
               raise SystemExit("RESULTS_RECEIPT_MISSING")
