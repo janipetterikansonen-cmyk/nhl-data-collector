@@ -193,7 +193,8 @@ jobs:
               }
 
               mode = min(distances,key=distances.get)
-                            xg_details = []
+              mp = options[mode]
+              xg_details = []
 
               for r in grouped[g]:
                   period = int(r['period'])
