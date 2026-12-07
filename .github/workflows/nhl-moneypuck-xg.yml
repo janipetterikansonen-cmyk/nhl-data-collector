@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   collect:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' || github.event.workflow_run.conclusion == 'failure')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -29,6 +29,33 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
+            - name: Verify results availability
+        run: |
+          python <<'PY'
+          import json
+          from pathlib import Path
+
+          path = Path("data/general_results/latest.json")
+
+          if not path.is_file():
+              raise SystemExit("RESULTS_FILE_MISSING")
+
+          records = json.loads(path.read_text(encoding="utf-8"))
+
+          if not isinstance(records, dict):
+              raise SystemExit("INVALID_RESULTS_FORMAT")
+
+          verified = [
+              r for r in records.values()
+              if r.get("status") == "verified"
+          ]
+
+          if not verified:
+              raise SystemExit("NO_VERIFIED_RESULTS")
+
+          print("VERIFIED_RESULTS_AVAILABLE", len(verified))
+          PY
 
       - name: Install dependencies
         run: pip install requests
