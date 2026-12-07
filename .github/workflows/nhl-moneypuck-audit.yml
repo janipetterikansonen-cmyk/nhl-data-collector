@@ -319,14 +319,8 @@ jobs:
 
               print('IDENTITY_AUDIT', g, json.dumps(identity_report))
 
-              team_xg = defaultdict(float)
-              'team_xg_errors': team_xg_errors,
-                  'unmatched_mp_xg_60': {
-                      'home': unmatched_xg.get(norm(h['abbrev']), 0.0),
-                      'away': unmatched_xg.get(norm(a['abbrev']), 0.0)
-                  },
-                  'unmatched_mp_xg_details': unmatched_xg_details,
-
+                            team_xg = defaultdict(float)
+              team_xg_errors = []
               for r in grouped[g]:
                   if int(r['period']) not in (1, 2, 3):
                       continue
