@@ -47,7 +47,21 @@ jobs:
               if r['status'] in ('verified', 'rejected')
           }
 
-          assert wanted, 'No rejected games to audit'
+          development_ids = (
+              set(range(2026020431, 2026020464))
+              | set(range(2026020464, 2026020482))
+          )
+
+          wanted = {
+              g: fid for g, fid in sorted(wanted.items())
+              if g not in development_ids
+          }
+
+          wanted = dict(list(wanted.items())[:200])
+
+          print('INDEPENDENT_SAMPLE_SIZE', len(wanted))
+
+          assert wanted, 'No independent games available'
 
           url = previous['source_url']
 
