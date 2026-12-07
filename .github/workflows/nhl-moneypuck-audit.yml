@@ -235,7 +235,7 @@ jobs:
                           'y': r.get('yCord')
                       })
 
-                            print('XG_DIFFERENCES', g, json.dumps(xg_details))
+              print('XG_DIFFERENCES', g, json.dumps(xg_details))
 
               nhl_diff = [
                   {'event': key, 'details': nhl_details[key]}
