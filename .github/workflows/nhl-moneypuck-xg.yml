@@ -98,6 +98,9 @@ jobs:
           import hashlib
           import os
           from pathlib import Path
+          import requests
+
+          SEASON = 2026
 
           SEASON = 2026
           URL = f'https://peter-tanner.com/moneypuck/downloads/shots_{SEASON}.zip'
