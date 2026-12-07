@@ -3,6 +3,15 @@ name: NHL MoneyPuck Audit
 
 on:
   workflow_dispatch:
+    inputs:
+      audit_mode:
+        description: 'Select audit sample'
+        required: true
+        default: 'independent'
+        type: choice
+        options:
+          - independent
+          - development
 
 permissions:
   contents: read
