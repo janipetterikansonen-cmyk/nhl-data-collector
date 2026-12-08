@@ -39,3 +39,28 @@ jobs:
           assert read("locks",2026029991,root)["staging_only"] is False
           print("PASS: fresh accepted; stale, near-start and duplicate rejected; rerun idempotent")
           PY
+      - name: Verify capacity boundary
+        run: |
+          python - <<'PY'
+          from datetime import datetime, timezone, timedelta
+          from pathlib import Path
+          from nhl_maaliero22b_archive import archive
+          import os
+          now=datetime.now(timezone.utc)
+          start=(now+timedelta(hours=1)).isoformat()
+          root=Path("data/maaliero22b")
+          stage=Path(os.environ["RUNNER_TEMP"])/"capacity-stage"
+          for gid in range(2026028000,2026028189):
+              archive("locks",{"nhl_game_id":gid,"locked_utc":now.isoformat(),"official_start_utc":start},root)
+          for gid in (2026029001,2026029002):
+              archive("locks",{"nhl_game_id":gid,"locked_utc":now.isoformat(),"official_start_utc":start,"start_utc":start,"staging_only":True},stage)
+          PY
+          python nhl_maaliero22b_promote.py "$RUNNER_TEMP/capacity-stage"
+          python - <<'PY'
+          from pathlib import Path
+          p=Path("data/maaliero22b/locks")
+          assert len(list(p.glob("*.json")))==191
+          assert (p/"2026029001.json").exists()
+          assert not (p/"2026029002.json").exists()
+          print("PASS: 9 original + 191 new locks = 200")
+          PY
