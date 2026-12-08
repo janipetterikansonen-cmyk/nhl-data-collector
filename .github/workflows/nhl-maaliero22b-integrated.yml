@@ -56,7 +56,7 @@ jobs:
               assert r["staging_only"] is True
               assert dt(r["locked_utc"])<dt(r["official_start_utc"])
               for name in ("base","shadow"):
-                  assert len(r[name])==61 and all(len(row)==61 for row in r[name])
+                  assert len(r[name])==41 and all(len(row)==41 for row in r[name])
                   assert abs(sum(map(sum,r[name]))-1)<1e-12
           print("Verified staged locks:",len(files))
           assert files, "No eligible future games; staging not exercised"
