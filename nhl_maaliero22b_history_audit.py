@@ -26,5 +26,5 @@ def audit_history(team, selected_ids, now, schedules):
                 raise ValueError("Recent game not officially complete")
     expected=sorted(official,key=lambda gid:official[gid])[-30:]
     if len(expected)<20 or list(map(str,selected_ids))!=expected:
-        raise ValueError("MoneyPuck history differs from latest 30 official completed games")
+        raise ValueError(f"{team}: history mismatch; missing={sorted(set(expected)-set(map(str,selected_ids)))}; extra={sorted(set(map(str,selected_ids))-set(expected))}; expected_order={expected}; selected_order={list(selected_ids)}")
     return expected
