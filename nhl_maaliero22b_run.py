@@ -1,4 +1,4 @@
-"""Read-only integration pilot. Never writes official study locks."""
+"""Pilot and isolated staging of prospective locks."""
 import argparse
 import json
 from datetime import datetime, timezone
@@ -31,6 +31,7 @@ def main():
     p.add_argument("--history",type=Path)
     p.add_argument("--history-fetched-utc")
     p.add_argument("--self-test",action="store_true")
+    p.add_argument("--stage-dir",type=Path)
     args=p.parse_args()
     self_test()
     archive_test()
@@ -47,6 +48,8 @@ def main():
     history_schedules={}
     accepted=[]
     rejected=[]
+    original=json.loads(Path("data/maaliero22b/imports/Maaliero22B_lukitus_20261130.json").read_text())
+    seen={g["nhl_game_id"] for g in original["games"]}
     for s in candidates:
         try:
             official=match_schedule(s,now,schedules)
@@ -58,6 +61,21 @@ def main():
                          [s["odds"]["153:"+str(i)] for i in (153,154,155)])
             if datetime.now(timezone.utc)>=min(start,dt(s["start_utc"])):
                 raise ValueError("Game started during pilot")
+            if official["nhl_game_id"] in seen:
+                continue
+            if args.stage_dir:
+                locked=datetime.now(timezone.utc)
+                if locked>=min(start,dt(s["start_utc"])):
+                    raise ValueError("Late staging")
+                record={**s,**official,**f,"locked_utc":locked.isoformat(),
+                        "history_sha256":digest,"history_fetched_utc":fetched.isoformat(),
+                        "model_version":"Maaliero22B-v1","score_axis":list(range(61)),
+                        "base":[[a[i,j] for j in range(61)] for i in range(61)],
+                        "shadow":[[b[i,j] for j in range(61)] for i in range(61)],
+                        "staging_only":True}
+                archive("locks",record,args.stage_dir)
+                assert read("locks",official["nhl_game_id"],args.stage_dir)==record
+                seen.add(official["nhl_game_id"])
             accepted.append({"fixture_id":s["fixture_id"],
                 "nhl_game_id":official["nhl_game_id"],
                 "lambda_home":f["lambda_home"],"lambda_away":f["lambda_away"],
@@ -66,6 +84,6 @@ def main():
         except (ValueError,KeyError,TypeError) as e:
             rejected.append({"fixture_id":s["fixture_id"],"reason":str(e)})
     print(json.dumps({"mode":"read_only_pilot","history_sha256":digest,
-        "accepted":accepted,"rejected":rejected,"live_locks_created":0},indent=2))
+        "accepted":accepted,"rejected":rejected,"staged_locks":len(accepted) if args.stage_dir else 0,"live_locks_created":0},indent=2))
 if __name__=="__main__":
     main()
