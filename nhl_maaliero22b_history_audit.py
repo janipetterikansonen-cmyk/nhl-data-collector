@@ -1,0 +1,28 @@
+"""Verify selected history against official team schedules before live locking."""
+from nhl_general_results import get, norm, utc
+
+def audit_history(team, selected_ids, now, schedules):
+    if len(selected_ids)!=30 or len(set(selected_ids))!=30:
+        raise ValueError("Expected 30 unique history games")
+    seasons={str(g)[:4] for g in selected_ids}
+    # Include current season even when the selected history is stale.
+    year=now.year if now.month>=7 else now.year-1
+    seasons.add(str(year))
+    official={}
+    for season in sorted(seasons):
+        key=(team,season)
+        if key not in schedules:
+            schedules[key]=get("/club-schedule-season/"+team+"/"+season+str(int(season)+1))["games"]
+        for g in schedules[key]:
+            if g["gameType"]!=2 or utc(g["startTimeUTC"])>=now:
+                continue
+            if norm(team) not in (norm(g["homeTeam"]["abbrev"]),norm(g["awayTeam"]["abbrev"])):
+                raise ValueError("Schedule team mismatch")
+            if g["gameState"]=="OFF":
+                official[str(g["id"])]=utc(g["startTimeUTC"])
+            elif g["gameState"] in ("FINAL","LIVE","CRIT"):
+                raise ValueError("Recent game not officially complete")
+    expected=sorted(official,key=lambda gid:official[gid])[-30:]
+    if list(map(str,selected_ids))!=expected:
+        raise ValueError("MoneyPuck history differs from latest 30 official completed games")
+    return expected
