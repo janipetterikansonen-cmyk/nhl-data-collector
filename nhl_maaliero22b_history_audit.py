@@ -1,13 +1,15 @@
 """Verify selected history against official team schedules before live locking."""
 from nhl_general_results import get, norm, utc
+from nhl_maaliero22b_history import norm as api_team
 
 def audit_history(team, selected_ids, now, schedules):
-    if len(selected_ids)!=30 or len(set(selected_ids))!=30:
-        raise ValueError("Expected 30 unique history games")
+    if not 20<=len(selected_ids)<=30 or len(set(selected_ids))!=len(selected_ids):
+        raise ValueError("Expected 20 to 30 unique history games")
     seasons={str(g)[:4] for g in selected_ids}
     # Include current season even when the selected history is stale.
     year=now.year if now.month>=7 else now.year-1
-    seasons.add(str(year))
+    seasons.update((str(year),str(year-1)))
+    team=api_team(team)
     official={}
     for season in sorted(seasons):
         key=(team,season)
@@ -23,6 +25,6 @@ def audit_history(team, selected_ids, now, schedules):
             elif g["gameState"] in ("FINAL","LIVE","CRIT"):
                 raise ValueError("Recent game not officially complete")
     expected=sorted(official,key=lambda gid:official[gid])[-30:]
-    if list(map(str,selected_ids))!=expected:
+    if len(expected)<20 or list(map(str,selected_ids))!=expected:
         raise ValueError("MoneyPuck history differs from latest 30 official completed games")
     return expected
