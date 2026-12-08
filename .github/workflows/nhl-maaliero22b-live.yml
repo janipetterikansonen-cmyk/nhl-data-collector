@@ -1,4 +1,4 @@
-name: NHL Maaliero22B Live Pilot
+name: NHL Maaliero22B Live Collector
 on:
   push:
     branches: [maaliero22b-integration]
