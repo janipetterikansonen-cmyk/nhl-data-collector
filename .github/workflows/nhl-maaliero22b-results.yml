@@ -3,6 +3,8 @@ on:
   push:
     branches: [maaliero22b-integration]
     paths: ['.github/workflows/nhl-maaliero22b-results.yml','nhl_maaliero22b_results.py']
+  schedule:
+    - cron: '40 6,12,18 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,6 +16,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -27,6 +31,6 @@ jobs:
             git add data/maaliero22b/results
             if ! git diff --cached --quiet; then
               git commit -m "Archive verified Maaliero22B regulation results"
-              git push origin HEAD:maaliero22b-integration
+              git push origin HEAD:${GITHUB_REF_NAME}
             fi
           fi
