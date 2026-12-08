@@ -1,0 +1,91 @@
+name: NHL Maaliero22B Live Collector
+on:
+  push:
+    branches: [maaliero22b-integration]
+    paths: ['.github/workflows/nhl-maaliero22b-live.yml']
+  schedule:
+    - cron: '25 19,21,23,1,3,5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: maaliero22b-live
+  cancel-in-progress: false
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests
+      - name: Pin latest main research snapshot
+        run: |
+          git fetch origin main
+          sha=$(git rev-parse FETCH_HEAD)
+          git show "$sha:data/research/latest.csv" > data/research/latest.csv
+          git show "$sha:data/research/quality.json" > data/research/quality.json
+          echo "Research source commit: $sha"
+      - name: Download team game history
+        run: |
+          curl --fail --location --retry 2 --max-time 300 https://moneypuck.com/moneypuck/playerData/careers/gameByGame/all_teams.csv -o "$RUNNER_TEMP/all_teams.csv"
+          date -u +%Y-%m-%dT%H:%M:%SZ > "$RUNNER_TEMP/history_fetched.txt"
+          sha256sum "$RUNNER_TEMP/all_teams.csv"
+      - name: Validate history and stage test locks
+        run: |
+          python - "$RUNNER_TEMP/all_teams.csv" <<'PY'
+          import sys
+          from collections import Counter
+          from nhl_maaliero22b_history import load_history
+          games,digest=load_history(sys.argv[1])
+          counts=Counter(t for t,g in games)
+          assert len(counts)>=32 and len(games)>10000
+          print("Team-game records:",len(games),"Teams:",len(counts))
+          print("Latest game date:",max(day for day,v in games.values()))
+          print("SHA256:",digest)
+          PY
+          python nhl_maaliero22b_run.py --history "$RUNNER_TEMP/all_teams.csv" --history-fetched-utc "$(cat "$RUNNER_TEMP/history_fetched.txt")" --stage-dir "$RUNNER_TEMP/maaliero22b-stage"
+      - name: Verify staged envelopes
+        run: |
+          python - "$RUNNER_TEMP/maaliero22b-stage" <<'PY'
+          import sys
+          from pathlib import Path
+          from nhl_maaliero22b_archive import read
+          from nhl_maaliero22b_inputs import dt
+          root=Path(sys.argv[1])
+          files=list((root/"locks").glob("*.json"))
+          for p in files:
+              r=read("locks",int(p.stem),root)
+              assert r["staging_only"] is True
+              assert dt(r["locked_utc"])<dt(r["official_start_utc"])
+              for name in ("base","shadow"):
+                  assert len(r[name])==41 and all(len(row)==41 for row in r[name])
+                  assert abs(sum(map(sum,r[name]))-1)<1e-12
+          print("Verified staged locks:",len(files))
+          print("No eligible games is a valid production outcome" if not files else "Staging verified")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: maaliero22b-integrated-rehearsal
+          path: ${{ runner.temp }}/maaliero22b-stage
+          if-no-files-found: ignore
+      - name: Publish guarded prospective locks
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python nhl_maaliero22b_promote.py "$RUNNER_TEMP/maaliero22b-stage"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ ! -d data/maaliero22b/locks ]; then exit 0; fi
+          git add data/maaliero22b/locks
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Archive prospective Maaliero22B locks"
+          git push origin HEAD:${GITHUB_REF_NAME}
+          python nhl_maaliero22b_remote_verify.py
+          git add data/maaliero22b/receipts
+          git commit -m "Archive remote verification receipts"
+          git push origin HEAD:${GITHUB_REF_NAME}

@@ -1,0 +1,36 @@
+name: NHL Maaliero22B Results Pilot
+on:
+  push:
+    branches: [maaliero22b-integration]
+    paths: ['.github/workflows/nhl-maaliero22b-results.yml','nhl_maaliero22b_results.py']
+  schedule:
+    - cron: '40 6,12,18 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: maaliero22b-live
+  cancel-in-progress: false
+jobs:
+  results:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Verify locks and collect official results
+        run: |
+          python nhl_maaliero22b_results.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -d data/maaliero22b/results ]; then
+            git add data/maaliero22b/results
+            if ! git diff --cached --quiet; then
+              git commit -m "Archive verified Maaliero22B regulation results"
+              git push origin HEAD:${GITHUB_REF_NAME}
+            fi
+          fi

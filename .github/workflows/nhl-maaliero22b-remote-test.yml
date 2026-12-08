@@ -1,0 +1,51 @@
+name: NHL Maaliero22B Remote Persistence Test
+on:
+  push:
+    branches: [maaliero22b-integration]
+    paths: ['.github/workflows/nhl-maaliero22b-remote-test.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: maaliero22b-remote-test
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish and independently read remote test receipt
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="data/maaliero22b/audit/remote-test-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+          mkdir -p "$(dirname "$p")"
+          python - "$p" <<'PY'
+          import json,sys
+          from datetime import datetime,timezone,timedelta
+          now=datetime.now(timezone.utc)
+          with open(sys.argv[1],"x") as f:
+              json.dump({"test_only":True,"created_utc":now.isoformat(),"synthetic_start_utc":(now+timedelta(minutes=15)).isoformat()},f)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$p"
+          git commit -m "Archive remote persistence test receipt"
+          git push origin HEAD:maaliero22b-integration
+          sha=$(git rev-parse HEAD)
+          gh api "repos/$GITHUB_REPOSITORY/contents/$p?ref=$sha" --jq .content | base64 -d > "$RUNNER_TEMP/remote-receipt.json"
+          cmp "$p" "$RUNNER_TEMP/remote-receipt.json"
+          gh api -i "repos/$GITHUB_REPOSITORY/commits/$sha" > "$RUNNER_TEMP/remote-response.txt"
+          python - "$p" "$RUNNER_TEMP/remote-response.txt" <<'PY'
+          import json,sys
+          from datetime import datetime
+          from email.utils import parsedate_to_datetime
+          r=json.load(open(sys.argv[1]))
+          headers=open(sys.argv[2]).read().splitlines()
+          date=next(x.split(":",1)[1].strip() for x in headers if x.lower().startswith("date:"))
+          observed=parsedate_to_datetime(date)
+          assert datetime.fromisoformat(r["created_utc"]).timestamp()-1 <= observed.timestamp()
+          assert observed<datetime.fromisoformat(r["synthetic_start_utc"])
+          print("PASS: remote bytes identical; server observation before synthetic start",observed.isoformat())
+          PY
