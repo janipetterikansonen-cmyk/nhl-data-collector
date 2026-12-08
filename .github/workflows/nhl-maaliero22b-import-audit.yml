@@ -24,3 +24,6 @@ jobs:
           assert len(d["games"])==9
           print("Original nine-game snapshot verified")
           PY
+
+      - name: Compare original probability matrices
+        run: python nhl_maaliero22b_parity.py
