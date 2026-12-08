@@ -7,6 +7,7 @@ from nhl_maaliero22b import matrices, self_test
 from nhl_maaliero22b_inputs import snapshots, dt
 from nhl_maaliero22b_history import load_history, forecast
 from nhl_maaliero22b_official import match_schedule
+from nhl_maaliero22b_history_audit import audit_history
 from nhl_maaliero22b_archive import archive, read
 from tempfile import TemporaryDirectory
 
@@ -43,6 +44,7 @@ def main():
     games,digest=load_history(args.history)
     candidates=snapshots(now=now)
     schedules={}
+    history_schedules={}
     accepted=[]
     rejected=[]
     for s in candidates:
@@ -50,6 +52,8 @@ def main():
             official=match_schedule(s,now,schedules)
             start=dt(official["official_start_utc"])
             f=forecast(games,s["home"],s["away"],start,now,fetched)
+            audit_history(s["home"],f["home_history"],now,history_schedules)
+            audit_history(s["away"],f["away_history"],now,history_schedules)
             a,b=matrices(f["lambda_home"],f["lambda_away"],
                          [s["odds"]["153:"+str(i)] for i in (153,154,155)])
             if datetime.now(timezone.utc)>=min(start,dt(s["start_utc"])):
@@ -57,6 +61,7 @@ def main():
             accepted.append({"fixture_id":s["fixture_id"],
                 "nhl_game_id":official["nhl_game_id"],
                 "lambda_home":f["lambda_home"],"lambda_away":f["lambda_away"],
+                "history_audited":True,"home_history":f["home_history"],"away_history":f["away_history"],
                 "base_sum":sum(a.values()),"shadow_sum":sum(b.values())})
         except (ValueError,KeyError,TypeError) as e:
             rejected.append({"fixture_id":s["fixture_id"],"reason":str(e)})
