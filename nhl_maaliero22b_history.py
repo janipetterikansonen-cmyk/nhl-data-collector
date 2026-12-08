@@ -44,11 +44,11 @@ def forecast(games, home, away, start, now, fetched):
         raise ValueError("Missing timezone")
     if not fetched <= now < start:
         raise ValueError("Invalid acquisition or forecast time")
-    # Conservative date cutoff excludes all games on the UTC acquisition day.
-    # This avoids using same-day games whose finish times are not in the CSV.
-    from datetime import timedelta
-    cutoff = min(start.astimezone(timezone.utc).date(),
-                 fetched.astimezone(timezone.utc).date()) - timedelta(days=1)
+    # Exclude the current North American calendar day.
+    # Official completion and freshness still require separate validation.
+    from zoneinfo import ZoneInfo
+    cutoff = min(start.astimezone(ZoneInfo("America/New_York")).date(),
+                 fetched.astimezone(ZoneInfo("America/New_York")).date())
     def select(team):
         rows=sorted((day,gid,values) for (t,gid),(day,values) in games.items()
                     if t==norm(team) and day<cutoff)[-30:]
