@@ -7,7 +7,10 @@ on:
       - .github/workflows/nhl-maaliero22b-import-results.yml
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
+concurrency:
+  group: maaliero22b-original-results
+  cancel-in-progress: false
 jobs:
   verify:
     runs-on: ubuntu-latest
@@ -23,3 +26,15 @@ jobs:
           name: original-nine-verified-results
           path: data/maaliero22b/imports/results_20261130.json
           if-no-files-found: error
+      - name: Persist verified results without replacing archive
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          p=data/maaliero22b/imports/results_20261130.json
+          if git cat-file -e HEAD:"$p" 2>/dev/null; then
+            echo "Archive already exists; refusing replacement"
+            exit 1
+          fi
+          git add "$p"
+          git commit -m "Archive nine verified original regulation results"
+          git push origin HEAD:maaliero22b-integration
