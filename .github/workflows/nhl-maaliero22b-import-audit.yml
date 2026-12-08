@@ -1,0 +1,26 @@
+name: NHL Maaliero22B Import Audit
+on:
+  push:
+    branches: [maaliero22b-integration]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify original snapshot
+        run: |
+          python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          p=Path("data/maaliero22b/imports/Maaliero22B_lukitus_20261130.json")
+          raw=p.read_bytes()
+          digest=hashlib.sha256(raw).hexdigest()
+          print("SHA256:",digest,"Bytes:",len(raw))
+          assert digest=="cdc95e5bc891c0f4bb7b1c5db00e62745785d85cb890f9214af96531b235ca04"
+          d=json.loads(raw)
+          assert len(d["games"])==9
+          print("Original nine-game snapshot verified")
+          PY
