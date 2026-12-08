@@ -58,7 +58,7 @@ def main():
             audit_history(s["home"],f["home_history"],now,history_schedules)
             audit_history(s["away"],f["away_history"],now,history_schedules)
             a,b=matrices(f["lambda_home"],f["lambda_away"],
-                         [s["odds"]["153:"+str(i)] for i in (153,154,155)])
+                         [s["odds"]["153:"+str(i)] for i in (153,154,155)],n=40)
             if datetime.now(timezone.utc)>=min(start,dt(s["start_utc"])):
                 raise ValueError("Game started during pilot")
             if official["nhl_game_id"] in seen:
@@ -69,9 +69,9 @@ def main():
                     raise ValueError("Late staging")
                 record={**s,**official,**f,"locked_utc":locked.isoformat(),
                         "history_sha256":digest,"history_fetched_utc":fetched.isoformat(),
-                        "model_version":"Maaliero22B-v1","score_axis":list(range(61)),
-                        "base":[[a[i,j] for j in range(61)] for i in range(61)],
-                        "shadow":[[b[i,j] for j in range(61)] for i in range(61)],
+                        "model_version":"Maaliero22B-v1","score_axis":list(range(41)),
+                        "base":[[a[i,j] for j in range(41)] for i in range(41)],
+                        "shadow":[[b[i,j] for j in range(41)] for i in range(41)],
                         "staging_only":True}
                 archive("locks",record,args.stage_dir)
                 assert read("locks",official["nhl_game_id"],args.stage_dir)==record
