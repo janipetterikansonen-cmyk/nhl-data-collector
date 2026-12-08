@@ -1,0 +1,66 @@
+"""Read-only integration pilot. Never writes official study locks."""
+import argparse
+import json
+from datetime import datetime, timezone
+from pathlib import Path
+from nhl_maaliero22b import matrices, self_test
+from nhl_maaliero22b_inputs import snapshots, dt
+from nhl_maaliero22b_history import load_history, forecast
+from nhl_maaliero22b_official import match_schedule
+from nhl_maaliero22b_archive import archive, read
+from tempfile import TemporaryDirectory
+
+def archive_test():
+    with TemporaryDirectory() as tmp:
+        root=Path(tmp)
+        record={"nhl_game_id":2026029999,
+                "locked_utc":"2020-01-01T00:00:00Z",
+                "official_start_utc":"2020-01-02T00:00:00Z"}
+        archive("locks",record,root)
+        assert read("locks",2026029999,root)==record
+        try:
+            archive("locks",{**record,"changed":True},root)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("Overwrite accepted")
+
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument("--history",type=Path)
+    p.add_argument("--history-fetched-utc")
+    p.add_argument("--self-test",action="store_true")
+    args=p.parse_args()
+    self_test()
+    archive_test()
+    if args.self_test:
+        print("Archive self-test passed")
+        return
+    if not args.history or not args.history_fetched_utc:
+        p.error("Verified history acquisition required")
+    now=datetime.now(timezone.utc)
+    fetched=dt(args.history_fetched_utc)
+    games,digest=load_history(args.history)
+    candidates=snapshots(now=now)
+    schedules={}
+    accepted=[]
+    rejected=[]
+    for s in candidates:
+        try:
+            official=match_schedule(s,now,schedules)
+            start=dt(official["official_start_utc"])
+            f=forecast(games,s["home"],s["away"],start,now,fetched)
+            a,b=matrices(f["lambda_home"],f["lambda_away"],
+                         [s["odds"]["153:"+str(i)] for i in (153,154,155)])
+            if datetime.now(timezone.utc)>=min(start,dt(s["start_utc"])):
+                raise ValueError("Game started during pilot")
+            accepted.append({"fixture_id":s["fixture_id"],
+                "nhl_game_id":official["nhl_game_id"],
+                "lambda_home":f["lambda_home"],"lambda_away":f["lambda_away"],
+                "base_sum":sum(a.values()),"shadow_sum":sum(b.values())})
+        except (ValueError,KeyError,TypeError) as e:
+            rejected.append({"fixture_id":s["fixture_id"],"reason":str(e)})
+    print(json.dumps({"mode":"read_only_pilot","history_sha256":digest,
+        "accepted":accepted,"rejected":rejected,"live_locks_created":0},indent=2))
+if __name__=="__main__":
+    main()
