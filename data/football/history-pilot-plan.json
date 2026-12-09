@@ -1,0 +1,38 @@
+{
+  "status": "blocked_pending_verified_fixture_ids_and_storage_terms",
+  "bookmaker": "pinnacle",
+  "target_by_tournament": {
+    "8": 2,
+    "17": 2,
+    "18": 2,
+    "23": 2,
+    "34": 1,
+    "35": 1
+  },
+  "fixtures": [],
+  "max_history_attempts": 10,
+  "min_interval_seconds": 6,
+  "stop_on_http_error": true,
+  "stop_on_quota_increase": true,
+  "persist_raw_odds": false,
+  "require_independent_kickoff": true,
+  "require_completed_fixture": true,
+  "require_unique_fixture_ids": true,
+  "markets": {
+    "101": [
+      101,
+      102,
+      103
+    ],
+    "1010": [
+      1010,
+      1011
+    ]
+  },
+  "baseline_evidence": {
+    "run_id": 48401694076,
+    "before": 75,
+    "after": 75,
+    "valid_prematch_snapshots": 428
+  }
+}
