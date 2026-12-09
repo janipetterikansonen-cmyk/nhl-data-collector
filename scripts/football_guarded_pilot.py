@@ -6,17 +6,15 @@ import requests
 from football_account_probe import parse_account
 from football_quota_guard import decide, cycle, ZONE, LIMIT
 from football_quota_ledger import validate
-from football_ledger_store import persist_reservation, LEDGER
-import football_oddspapi_pilot as pilot
+from football_ledger_store import LEDGER
 
 def preflight():
-    now = datetime.now(ZONE)
-    start, _ = cycle(now.date())
     ledger = json.loads(Path(LEDGER).read_text())
-    if ledger.get("status") != "verified_ready":
-        return False, "ledger_not_verified"
-    total, _ = validate(ledger,start)
+    if ledger.get("status") != "verified":
+        return False, "ledger_audit_pending"
     key = os.environ["ODDSPAPI_API_KEY"]
+    if not key:
+        return False, "missing_key"
     response = requests.get("https://api.oddspapi.io/v4/account",
                             params={"apiKey":key}, timeout=30, allow_redirects=False)
     if response.status_code != 200:
@@ -25,28 +23,23 @@ def preflight():
     observed = datetime.now(ZONE)
     if account["request_limit"] != LIMIT:
         return False, "unexpected_limit"
-    allowed, reason = decide(datetime.now(ZONE),account["request_count"],observed,
-                             total,start,ledger.get("reset_confirmed") is True)
-    if not allowed:
-        return False, reason
-    run_id = os.environ["GITHUB_RUN_ID"] + ":" + os.environ["GITHUB_RUN_ATTEMPT"]
-    persist_reservation(start,run_id,datetime.now(ZONE),total)
-    # Fail closed if reservation took too long or cycle changed.
-    allowed, reason = decide(datetime.now(ZONE),account["request_count"],observed,
-                             total,start,ledger.get("reset_confirmed") is True)
-    return allowed, reason
+    start, _ = cycle(observed.date())
+    total, _ = validate(ledger,start)
+    return decide(datetime.now(ZONE),account["request_count"],observed,total,start,
+                  reset_confirmed=ledger.get("reset_confirmed") is True)
 
 def main():
     try:
-        allowed, reason = preflight()
+        eligible, reason = preflight()
     except Exception as exc:
-        allowed, reason = False, type(exc).__name__
-    if not allowed:
-        report = {"allowed":False,"reason":reason,"odds_requests":0}
-        Path("football-pilot-report.json").write_text(json.dumps(report,indent=2))
-        print(json.dumps(report))
-        raise SystemExit(1)
-    pilot.main()
+        eligible, reason = False, type(exc).__name__
+    report = {"budget_eligible":eligible,"allowed":False,
+              "reason":reason if not eligible else "live_activation_pending",
+              "odds_requests":0}
+    Path("football-pilot-report.json").write_text(json.dumps(report,indent=2))
+    print(json.dumps(report))
+    # No live invocation until reservation persistence is integration-tested.
+    raise SystemExit(1)
 
 if __name__ == "__main__":
     main()
