@@ -20,7 +20,7 @@ jobs:
       - name: Run diagnostic
         env:
           ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
-        run: python scripts/football_oddspapi_pilot.py
+        run: python scripts/football_guarded_pilot.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
