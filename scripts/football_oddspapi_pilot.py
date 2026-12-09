@@ -9,6 +9,27 @@ import requests
 def utc():
     return datetime.now(timezone.utc).isoformat()
 
+def discover():
+    key = os.environ.get("ODDSPAPI_API_KEY")
+    if not key: raise SystemExit("CREDENTIAL_MISSING")
+    report = {"mode":"league_discovery","started_utc":utc()}
+    try:
+        response = requests.get("https://api.oddspapi.io/v4/tournaments", params={"apiKey":key,"sportId":10,"language":"en"}, timeout=90)
+        report["http_status"] = response.status_code
+        if response.status_code == 200:
+            data = response.json()
+            if not isinstance(data,list): raise ValueError("unexpected_schema")
+            targets = {"england":{"premierleague","championship","eflchampionship"},"spain":{"laliga","laligaea sports".replace(" ","")},"italy":{"seriea"},"germany":{"bundesliga"},"france":{"ligue1","ligue1mcdonalds"}}
+            def norm(v): return "".join(c for c in str(v).lower() if c.isalnum())
+            report["matches"] = [{k:f.get(k) for k in ("tournamentId","tournamentName","tournamentSlug","categoryName","categorySlug","futureFixtures","upcomingFixtures")} for f in data if isinstance(f,dict) and norm(f.get("categorySlug")) in targets and (norm(f.get("tournamentName")) in targets[norm(f.get("categorySlug"))] or norm(f.get("tournamentSlug")) in targets[norm(f.get("categorySlug"))])]
+            report["total_tournaments"] = len(data)
+        else: report["retry_after"] = response.headers.get("Retry-After")
+    except Exception as exc: report["error"] = type(exc).__name__
+    report["finished_utc"] = utc()
+    Path("football-pilot-report.json").write_text(json.dumps(report,indent=2))
+    print(json.dumps(report,indent=2))
+    if report.get("http_status") != 200 or "error" in report: raise SystemExit(1)
+
 def main():
     key = os.environ.get("ODDSPAPI_API_KEY")
     if not key:
@@ -136,4 +157,4 @@ def main():
         raise SystemExit(1)
 
 if __name__ == "__main__":
-    main()
+    discover()
