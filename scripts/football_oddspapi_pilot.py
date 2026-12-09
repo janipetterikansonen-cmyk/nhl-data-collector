@@ -40,6 +40,28 @@ def main():
                 if isinstance(data, list) and data:
                     item["odds_schema"] = shape(data[0].get("bookmakerOdds", {}))
                     item["fixture_count_with_odds"] = sum(bool(v.get("bookmakerOdds")) for v in data if isinstance(v, dict))
+                    item["target_market_audit"] = {}
+                    for mid, expected in (("101", {"101","102","103"}), ("1010", {"1010","1011"})):
+                        audit = {"present":0,"active":0,"expected_outcomes_present":0,"leaf_shapes":{},"prematch_fixture_count":0}
+                        for f in data:
+                            if not isinstance(f, dict): continue
+                            book = f.get("bookmakerOdds", {}).get("pinnacle", {})
+                            market = book.get("markets", {}).get(mid)
+                            if not isinstance(market, dict): continue
+                            audit["present"] += 1
+                            if market.get("marketActive") is True and book.get("bookmakerIsActive") is True and book.get("suspended") is False:
+                                audit["active"] += 1
+                            outcomes = market.get("outcomes", {})
+                            if expected.issubset(outcomes): audit["expected_outcomes_present"] += 1
+                            try:
+                                if datetime.fromisoformat(f["startTime"].replace("Z","+00:00")) > datetime.fromisoformat(item["response_received_utc"]):
+                                    audit["prematch_fixture_count"] += 1
+                            except (KeyError, ValueError, TypeError): pass
+                            for oid in expected:
+                                leaf = outcomes.get(oid, {}).get("players", {}).get("0", {})
+                                if oid not in audit["leaf_shapes"] and leaf:
+                                    audit["leaf_shapes"][oid] = shape(leaf)
+                        item["target_market_audit"][mid] = audit
                     item["market_key_counts"] = {}
                     def inspect(obj):
                         if isinstance(obj, dict):
