@@ -17,4 +17,4 @@ jobs:
       - name: Compile collector and tests
         run: python -m py_compile scripts/football_oddspapi_pilot.py scripts/test_football_oddspapi_pilot.py
       - name: Run mocked offline tests
-        run: python -m unittest discover -s scripts -p test_football_oddspapi_pilot.py -v
+        run: python -m unittest discover -s scripts -p 'test_football_*.py' -v
