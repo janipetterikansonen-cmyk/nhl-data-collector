@@ -93,6 +93,7 @@ def main():
                     item["league_counts"] = {str(t): {"returned":0,"accepted":0} for t in group}
                     item["quality_audit"] = {"accepted":0,"rejected":0,"reasons":{},"margin_ranges":{}}
                     reasons = Counter()
+                    details = Counter()
                     margins = {"101": [], "1010": []}
                     def parse_time(v):
                         t = datetime.fromisoformat(v.replace("Z","+00:00"))
@@ -101,30 +102,40 @@ def main():
                     received = parse_time(item["response_received_utc"])
                     seen = set()
                     for f in data:
+                        tid = "unknown"
+                        stage = "tournamentId"
                         try:
                             tid = str(f["tournamentId"])
                             if tid in item["league_counts"]: item["league_counts"][tid]["returned"] += 1
+                            stage = "fixtureId"
                             fid = f["fixtureId"]
                             if not fid or fid in seen: raise ValueError("missing_or_duplicate_fixture")
                             seen.add(fid)
                             if str(f["tournamentId"]) not in set(map(str,group)): raise ValueError("wrong_tournament")
+                            stage = "startTime"
                             kickoff = parse_time(f["startTime"])
                             if kickoff <= received or f.get("trueStartTime"): raise ValueError("not_prematch")
+                            stage = "bookmakerOdds.pinnacle"
                             book = f["bookmakerOdds"]["pinnacle"]
                             if book.get("bookmakerIsActive") is not True or book.get("suspended") is not False: raise ValueError("inactive_book")
                             local = {}
                             for mid, ids in (("101", ("101","102","103")), ("1010", ("1010","1011"))):
+                                stage = f"market.{mid}"
                                 market = book["markets"][mid]
                                 if market.get("marketActive") is not True: raise ValueError("inactive_market")
                                 prices = []
                                 for oid in ids:
+                                    stage = f"market.{mid}.outcome.{oid}.players.0"
                                     leaf = market["outcomes"][oid]["players"]["0"]
                                     if leaf.get("active") is not True: raise ValueError("inactive_outcome")
+                                    stage = f"market.{mid}.outcome.{oid}.price"
                                     price = leaf["price"]
                                     if isinstance(price,bool) or not isinstance(price,(int,float)) or not math.isfinite(price) or price <= 1: raise ValueError("invalid_price")
                                     for field in ("changedAt","bookmakerChangedAt"):
+                                        stage = f"market.{mid}.outcome.{oid}.{field}"
                                         if parse_time(leaf[field]) > received: raise ValueError("future_timestamp")
                                     prices.append(price)
+                                stage = f"market.{mid}.normalization"
                                 inv = [1/p for p in prices]
                                 total = sum(inv)
                                 fair = [v/total for v in inv]
@@ -135,8 +146,10 @@ def main():
                             item["league_counts"][tid]["accepted"] += 1
                         except (KeyError, TypeError, ValueError, AttributeError) as exc:
                             reasons[str(exc) if isinstance(exc,ValueError) and str(exc) in ("missing_or_duplicate_fixture","wrong_tournament","not_prematch","inactive_book","inactive_market","inactive_outcome","invalid_price","future_timestamp","normalization_error") else "missing_or_invalid_field"] += 1
+                            details[(tid if tid in item["league_counts"] else "unknown", stage, type(exc).__name__)] += 1
                             item["quality_audit"]["rejected"] += 1
                     item["quality_audit"]["reasons"] = dict(reasons)
+                    item["quality_audit"]["rejection_details"] = [{"tournament_id":t,"stage":stage,"exception_type":kind,"count":n} for (t,stage,kind),n in sorted(details.items())]
                     item["quality_audit"]["margin_ranges"] = {k: {"min":min(v),"max":max(v),"mean":sum(v)/len(v)} for k,v in margins.items() if v}
                     item["market_key_counts"] = {}
                     def inspect(obj):
