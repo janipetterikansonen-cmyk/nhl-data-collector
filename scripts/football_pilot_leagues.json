@@ -9,38 +9,54 @@
       "country": "England",
       "candidate_tournament_id": 17,
       "verified": true,
-      "source": "https://oddspapi.io/en/docs"
+      "source": "https://github.com/janipetterikansonen-cmyk/nhl-data-collector/actions/runs/48385566464",
+      "future_fixtures_at_discovery": 240,
+      "verified_at_utc": "2026-12-09T19:24:57.622892+00:00"
     },
     {
       "name": "Championship",
       "country": "England",
-      "candidate_tournament_id": null,
-      "verified": false
+      "candidate_tournament_id": 18,
+      "verified": true,
+      "future_fixtures_at_discovery": 316,
+      "source": "https://github.com/janipetterikansonen-cmyk/nhl-data-collector/actions/runs/48385566464",
+      "verified_at_utc": "2026-12-09T19:24:57.622892+00:00"
     },
     {
       "name": "La Liga",
       "country": "Spain",
       "candidate_tournament_id": 8,
       "verified": true,
-      "source": "https://oddspapi.io/en/docs"
+      "source": "https://github.com/janipetterikansonen-cmyk/nhl-data-collector/actions/runs/48385566464",
+      "future_fixtures_at_discovery": 228,
+      "verified_at_utc": "2026-12-09T19:24:57.622892+00:00"
     },
     {
       "name": "Serie A",
       "country": "Italy",
-      "candidate_tournament_id": null,
-      "verified": false
+      "candidate_tournament_id": 23,
+      "verified": true,
+      "future_fixtures_at_discovery": 240,
+      "source": "https://github.com/janipetterikansonen-cmyk/nhl-data-collector/actions/runs/48385566464",
+      "verified_at_utc": "2026-12-09T19:24:57.622892+00:00"
     },
     {
       "name": "Bundesliga",
       "country": "Germany",
-      "candidate_tournament_id": null,
-      "verified": false
+      "candidate_tournament_id": 35,
+      "verified": true,
+      "future_fixtures_at_discovery": 198,
+      "source": "https://github.com/janipetterikansonen-cmyk/nhl-data-collector/actions/runs/48385566464",
+      "verified_at_utc": "2026-12-09T19:24:57.622892+00:00"
     },
     {
       "name": "Ligue 1",
       "country": "France",
-      "candidate_tournament_id": null,
-      "verified": false
+      "candidate_tournament_id": 34,
+      "verified": true,
+      "future_fixtures_at_discovery": 193,
+      "source": "https://github.com/janipetterikansonen-cmyk/nhl-data-collector/actions/runs/48385566464",
+      "verified_at_utc": "2026-12-09T19:24:57.622892+00:00"
     }
   ]
 }
