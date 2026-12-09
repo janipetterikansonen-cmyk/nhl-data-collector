@@ -15,7 +15,7 @@ def select(rows):
     groups={k:[] for k in TARGET}
     seen=set()
     for f in rows:
-        if f.get("sportId")!=10 or f.get("statusId")!=2 or f.get("hasOdds") is not True or f.get("tournamentId") not in TARGET:
+        if f.get("sportId")!=10 or f.get("statusId")!=2 or f.get("tournamentId") not in TARGET:
             continue
         fid=f["fixtureId"]
         t=datetime.fromisoformat(f["startTime"].replace("Z","+00:00"))
@@ -40,10 +40,27 @@ def authorize(activate=False):
         return False,"post_reservation_cycle_or_limit_changed"
     return decide(now,account["request_count"],now,total,start,True)
 
+def discover(activate=False):
+    allowed,reason=authorize(activate=activate)
+    report={"allowed":allowed,"reason":reason,"fixture_attempts":0}
+    if not allowed:
+        return report
+    time.sleep(6)
+    report["fixture_attempts"]=1
+    try:
+        rows=get("fixtures",sportId=10,**{"from":START,"to":END},statusId=2,language="en")
+        if not isinstance(rows,list):
+            raise ValueError("unexpected_fixture_response")
+        report["candidates"]=select(rows)
+        report["candidate_count"]=len(report["candidates"])
+        report["verification"]="pending_independent_results_and_history"
+    except Exception as exc:
+        report["error"]=type(exc).__name__
+    return report
+
 def main():
     # Deliberately blocked until shared quota reservation is audited.
-    allowed,reason=authorize(activate=False)
-    report={"allowed":allowed,"reason":reason,"fixture_attempts":0}
+    report=discover(activate=False)
     Path("football-fixture-report.json").write_text(json.dumps(report,indent=2))
     print(json.dumps(report))
     raise SystemExit(1)
