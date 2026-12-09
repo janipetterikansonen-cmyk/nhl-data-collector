@@ -1,0 +1,25 @@
+name: Football History Probe
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: football-oddspapi-pilot
+  cancel-in-progress: false
+jobs:
+  probe:
+    if: github.ref == 'refs/heads/football-oddspapi-pilot'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Offline validation
+        run: python -m unittest discover -s scripts -p 'test_football_history_probe.py' -v
+      - name: Check fixture verification gate
+        run: |
+          echo "Historical fixture identity and cutoff not independently verified; live request disabled."
+          exit 1
