@@ -94,6 +94,8 @@ def main():
                     item["quality_audit"] = {"accepted":0,"rejected":0,"reasons":{},"margin_ranges":{}}
                     reasons = Counter()
                     details = Counter()
+                    classes = Counter()
+                    league_classes = {str(t): Counter() for t in group}
                     margins = {"101": [], "1010": []}
                     def parse_time(v):
                         t = datetime.fromisoformat(v.replace("Z","+00:00"))
@@ -103,6 +105,7 @@ def main():
                     seen = set()
                     for f in data:
                         tid = "unknown"
+                        valid_1x2 = False
                         stage = "tournamentId"
                         try:
                             tid = str(f["tournamentId"])
@@ -141,14 +144,22 @@ def main():
                                 fair = [v/total for v in inv]
                                 if not math.isclose(sum(fair),1,abs_tol=1e-12): raise ValueError("normalization_error")
                                 local[mid] = total-1
+                                if mid == "101": valid_1x2 = True
                             for mid, margin in local.items(): margins[mid].append(margin)
                             item["quality_audit"]["accepted"] += 1
                             item["league_counts"][tid]["accepted"] += 1
+                            classes["A"] += 1
+                            league_classes[tid]["A"] += 1
                         except (KeyError, TypeError, ValueError, AttributeError) as exc:
                             reasons[str(exc) if isinstance(exc,ValueError) and str(exc) in ("missing_or_duplicate_fixture","wrong_tournament","not_prematch","inactive_book","inactive_market","inactive_outcome","invalid_price","future_timestamp","normalization_error") else "missing_or_invalid_field"] += 1
                             details[(tid if tid in item["league_counts"] else "unknown", stage, type(exc).__name__)] += 1
                             item["quality_audit"]["rejected"] += 1
+                            cls = "B" if valid_1x2 else "C"
+                            classes[cls] += 1
+                            if tid in league_classes: league_classes[tid][cls] += 1
                     item["quality_audit"]["reasons"] = dict(reasons)
+                    item["quality_audit"]["classes"] = {k: classes[k] for k in ("A","B","C")}
+                    item["quality_audit"]["league_classes"] = {t: {k: v[k] for k in ("A","B","C")} for t,v in league_classes.items()}
                     item["quality_audit"]["rejection_details"] = [{"tournament_id":t,"stage":stage,"exception_type":kind,"count":n} for (t,stage,kind),n in sorted(details.items())]
                     item["quality_audit"]["margin_ranges"] = {k: {"min":min(v),"max":max(v),"mean":sum(v)/len(v)} for k,v in margins.items() if v}
                     item["market_key_counts"] = {}
