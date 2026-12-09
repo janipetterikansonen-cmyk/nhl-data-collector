@@ -1,4 +1,5 @@
 import os
+import time
 import math
 from collections import Counter
 import json
@@ -34,14 +35,18 @@ def main():
     key = os.environ.get("ODDSPAPI_API_KEY")
     if not key:
         raise SystemExit("CREDENTIAL_MISSING")
-    report = {"started_utc": utc(), "tournament_id": 17,
-              "status": "diagnostic_only", "requests": []}
-    for bookmaker in ("pinnacle",):
-        item = {"bookmaker": bookmaker, "request_started_utc": utc()}
+    report = {"started_utc": utc(), "status": "diagnostic_only", "requests": []}
+    config = json.loads(Path(__file__).with_name("football_pilot_leagues.json").read_text())
+    ids = {l["name"]: l["candidate_tournament_id"] for l in config["leagues"] if l["verified"] is True}
+    groups = [[ids[n] for n in names] for names in (("Premier League","Championship","La Liga"),("Serie A","Bundesliga","Ligue 1"))]
+    if len(set(sum(groups, []))) != 6: raise SystemExit("INVALID_CONFIG")
+    bookmaker = "pinnacle"
+    for group in groups:
+        item = {"bookmaker": bookmaker, "tournament_ids": group, "request_started_utc": utc()}
         try:
             response = requests.get(
                 "https://api.oddspapi.io/v4/odds-by-tournaments",
-                params={"apiKey": key, "tournamentIds": 17,
+                params={"apiKey": key, "tournamentIds": ",".join(map(str,group)),
                         "bookmaker": bookmaker, "language": "en", "verbosity": 3},
                 timeout=90)
             item["http_status"] = response.status_code
@@ -85,6 +90,7 @@ def main():
                                 if oid not in audit["leaf_shapes"] and leaf:
                                     audit["leaf_shapes"][oid] = shape(leaf)
                         item["target_market_audit"][mid] = audit
+                    item["league_counts"] = {str(t): {"returned":0,"accepted":0} for t in group}
                     item["quality_audit"] = {"accepted":0,"rejected":0,"reasons":{},"margin_ranges":{}}
                     reasons = Counter()
                     margins = {"101": [], "1010": []}
@@ -96,10 +102,12 @@ def main():
                     seen = set()
                     for f in data:
                         try:
+                            tid = str(f["tournamentId"])
+                            if tid in item["league_counts"]: item["league_counts"][tid]["returned"] += 1
                             fid = f["fixtureId"]
                             if not fid or fid in seen: raise ValueError("missing_or_duplicate_fixture")
                             seen.add(fid)
-                            if str(f["tournamentId"]) != "17": raise ValueError("wrong_tournament")
+                            if str(f["tournamentId"]) not in set(map(str,group)): raise ValueError("wrong_tournament")
                             kickoff = parse_time(f["startTime"])
                             if kickoff <= received or f.get("trueStartTime"): raise ValueError("not_prematch")
                             book = f["bookmakerOdds"]["pinnacle"]
@@ -124,6 +132,7 @@ def main():
                                 local[mid] = total-1
                             for mid, margin in local.items(): margins[mid].append(margin)
                             item["quality_audit"]["accepted"] += 1
+                            item["league_counts"][tid]["accepted"] += 1
                         except (KeyError, TypeError, ValueError, AttributeError) as exc:
                             reasons[str(exc) if isinstance(exc,ValueError) and str(exc) in ("missing_or_duplicate_fixture","wrong_tournament","not_prematch","inactive_book","inactive_market","inactive_outcome","invalid_price","future_timestamp","normalization_error") else "missing_or_invalid_field"] += 1
                             item["quality_audit"]["rejected"] += 1
@@ -148,13 +157,14 @@ def main():
         except Exception as exc:
             item["error"] = type(exc).__name__
         report["requests"].append(item)
-        if item.get("http_status") in (401, 403, 429):
+        if item.get("http_status") != 200 or "error" in item or not item.get("league_counts"):
             break
+        if group != groups[-1]: time.sleep(3)
     report["finished_utc"] = utc()
     Path("football-pilot-report.json").write_text(json.dumps(report, indent=2))
     print(json.dumps(report, indent=2))
-    if len(report["requests"]) != 1 or any(x.get("http_status") != 200 or "error" in x for x in report["requests"]):
+    if len(report["requests"]) != 2 or any(x.get("http_status") != 200 or "error" in x for x in report["requests"]):
         raise SystemExit(1)
 
 if __name__ == "__main__":
-    discover()
+    main()
