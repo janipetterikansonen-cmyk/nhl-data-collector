@@ -11,7 +11,8 @@
       "verified": true,
       "source": "https://github.com/janipetterikansonen-cmyk/nhl-data-collector/actions/runs/48385566464",
       "future_fixtures_at_discovery": 240,
-      "verified_at_utc": "2026-12-09T19:24:57.622892+00:00"
+      "verified_at_utc": "2026-12-09T19:24:57.622892+00:00",
+      "verified_utc": "2026-12-09T19:24:57Z"
     },
     {
       "name": "Championship",
@@ -20,7 +21,8 @@
       "verified": true,
       "future_fixtures_at_discovery": 316,
       "source": "https://github.com/janipetterikansonen-cmyk/nhl-data-collector/actions/runs/48385566464",
-      "verified_at_utc": "2026-12-09T19:24:57.622892+00:00"
+      "verified_at_utc": "2026-12-09T19:24:57.622892+00:00",
+      "verified_utc": "2026-12-09T19:24:57Z"
     },
     {
       "name": "La Liga",
@@ -29,7 +31,8 @@
       "verified": true,
       "source": "https://github.com/janipetterikansonen-cmyk/nhl-data-collector/actions/runs/48385566464",
       "future_fixtures_at_discovery": 228,
-      "verified_at_utc": "2026-12-09T19:24:57.622892+00:00"
+      "verified_at_utc": "2026-12-09T19:24:57.622892+00:00",
+      "verified_utc": "2026-12-09T19:24:57Z"
     },
     {
       "name": "Serie A",
@@ -38,7 +41,8 @@
       "verified": true,
       "future_fixtures_at_discovery": 240,
       "source": "https://github.com/janipetterikansonen-cmyk/nhl-data-collector/actions/runs/48385566464",
-      "verified_at_utc": "2026-12-09T19:24:57.622892+00:00"
+      "verified_at_utc": "2026-12-09T19:24:57.622892+00:00",
+      "verified_utc": "2026-12-09T19:24:57Z"
     },
     {
       "name": "Bundesliga",
@@ -47,7 +51,8 @@
       "verified": true,
       "future_fixtures_at_discovery": 198,
       "source": "https://github.com/janipetterikansonen-cmyk/nhl-data-collector/actions/runs/48385566464",
-      "verified_at_utc": "2026-12-09T19:24:57.622892+00:00"
+      "verified_at_utc": "2026-12-09T19:24:57.622892+00:00",
+      "verified_utc": "2026-12-09T19:24:57Z"
     },
     {
       "name": "Ligue 1",
@@ -56,7 +61,8 @@
       "verified": true,
       "future_fixtures_at_discovery": 193,
       "source": "https://github.com/janipetterikansonen-cmyk/nhl-data-collector/actions/runs/48385566464",
-      "verified_at_utc": "2026-12-09T19:24:57.622892+00:00"
+      "verified_at_utc": "2026-12-09T19:24:57.622892+00:00",
+      "verified_utc": "2026-12-09T19:24:57Z"
     }
   ]
 }
