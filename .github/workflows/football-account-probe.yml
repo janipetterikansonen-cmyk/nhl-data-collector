@@ -1,0 +1,29 @@
+name: Football Account Probe
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: football-oddspapi-pilot
+  cancel-in-progress: false
+jobs:
+  account:
+    if: github.ref == 'refs/heads/football-oddspapi-pilot'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Read quota only
+        env:
+          ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
+        run: python scripts/football_account_probe.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: football-account-report
+          path: football-account-report.json
+          retention-days: 7
