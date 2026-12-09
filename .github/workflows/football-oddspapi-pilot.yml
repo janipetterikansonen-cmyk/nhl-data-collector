@@ -1,0 +1,26 @@
+name: Football OddsPapi Pilot
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pilot:
+    if: github.ref == 'refs/heads/football-oddspapi-pilot'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Run diagnostic
+        env:
+          ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
+        run: python scripts/football_oddspapi_pilot.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: football-pilot-report
+          path: football-pilot-report.json
+          retention-days: 7
