@@ -1,0 +1,32 @@
+name: Football Fixture Probe
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: football-oddspapi-pilot
+  cancel-in-progress: false
+jobs:
+  probe:
+    if: github.ref == 'refs/heads/football-oddspapi-pilot'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Offline validation
+        run: python -m unittest discover -s scripts -p 'test_football_fixture_probe.py' -v
+      - name: Verify disabled discovery
+        run: |
+          python -c 'import sys; sys.path.insert(0,"scripts"); import football_fixture_probe as p; import json; from pathlib import Path; r=p.discover(False); assert r["allowed"] is False and r["fixture_attempts"] == 0; Path("football-fixture-report.json").write_text(json.dumps(r)); print(json.dumps(r))'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: football-fixture-report
+          path: football-fixture-report.json
+          retention-days: 7
