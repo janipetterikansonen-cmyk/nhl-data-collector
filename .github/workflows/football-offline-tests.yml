@@ -1,0 +1,20 @@
+name: Football Offline Tests
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    if: github.ref == 'refs/heads/football-oddspapi-pilot'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Compile collector and tests
+        run: python -m py_compile scripts/football_oddspapi_pilot.py scripts/test_football_oddspapi_pilot.py
+      - name: Run mocked offline tests
+        run: python -m unittest discover -s scripts -p test_football_oddspapi_pilot.py -v
