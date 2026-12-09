@@ -2,7 +2,7 @@
   "cycle_start": "2026-11-27",
   "baseline_reserved": 11,
   "reservations": [],
-  "status": "audited_known_runs_pending_completeness_check",
+  "status": "pilot_workflow_history_verified_shared_audit_pending",
   "baseline_audit": {
     "date": "2026-12-09",
     "http_200": 10,
@@ -16,6 +16,23 @@
       48385566464,
       48386613027,
       48396720207
-    ]
+    ],
+    "workflow_history_screenshot": {
+      "date": "2026-12-09",
+      "visible_run_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "successful_runs": 7,
+      "failed_runs": 1,
+      "scope": "Football OddsPapi Pilot only",
+      "other_workflows_and_rerun_attempts_not_verified": true
+    }
   }
 }
