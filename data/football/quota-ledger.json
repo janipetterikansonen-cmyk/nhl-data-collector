@@ -1,6 +1,21 @@
 {
-  "cycle_start": null,
-  "baseline_reserved": null,
+  "cycle_start": "2026-11-27",
+  "baseline_reserved": 11,
   "reservations": [],
-  "status": "uninitialized_pending_reconciliation"
+  "status": "audited_known_runs_pending_completeness_check",
+  "baseline_audit": {
+    "date": "2026-12-09",
+    "http_200": 10,
+    "http_429": 1,
+    "run_ids": [
+      48383374511,
+      48383742889,
+      48384072285,
+      48384374500,
+      48384701480,
+      48385566464,
+      48386613027,
+      48396720207
+    ]
+  }
 }
