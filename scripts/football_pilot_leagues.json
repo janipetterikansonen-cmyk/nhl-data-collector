@@ -8,7 +8,8 @@
       "name": "Premier League",
       "country": "England",
       "candidate_tournament_id": 17,
-      "verified": false
+      "verified": true,
+      "source": "https://oddspapi.io/en/docs"
     },
     {
       "name": "Championship",
@@ -19,8 +20,9 @@
     {
       "name": "La Liga",
       "country": "Spain",
-      "candidate_tournament_id": null,
-      "verified": false
+      "candidate_tournament_id": 8,
+      "verified": true,
+      "source": "https://oddspapi.io/en/docs"
     },
     {
       "name": "Serie A",
