@@ -1,0 +1,44 @@
+{
+  "mode": "diagnostic_only",
+  "persist_raw_odds": false,
+  "bookmaker": "pinnacle",
+  "max_requests_per_run": 1,
+  "leagues": [
+    {
+      "name": "Premier League",
+      "country": "England",
+      "candidate_tournament_id": 17,
+      "verified": false
+    },
+    {
+      "name": "Championship",
+      "country": "England",
+      "candidate_tournament_id": null,
+      "verified": false
+    },
+    {
+      "name": "La Liga",
+      "country": "Spain",
+      "candidate_tournament_id": null,
+      "verified": false
+    },
+    {
+      "name": "Serie A",
+      "country": "Italy",
+      "candidate_tournament_id": null,
+      "verified": false
+    },
+    {
+      "name": "Bundesliga",
+      "country": "Germany",
+      "candidate_tournament_id": null,
+      "verified": false
+    },
+    {
+      "name": "Ligue 1",
+      "country": "France",
+      "candidate_tournament_id": null,
+      "verified": false
+    }
+  ]
+}
