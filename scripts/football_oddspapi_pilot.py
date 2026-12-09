@@ -29,6 +29,30 @@ def main():
                 item["top_level_count"] = len(data) if isinstance(data, (list, dict)) else None
                 item["top_level_keys"] = list(data)[:30] if isinstance(data, dict) else []
                 item["first_record_keys"] = list(data[0]) if isinstance(data, list) and data and isinstance(data[0], dict) else []
+                def shape(obj, depth=0):
+                    if depth >= 7:
+                        return type(obj).__name__
+                    if isinstance(obj, dict):
+                        return {str(k): shape(v, depth+1) for k,v in list(obj.items())[:12]}
+                    if isinstance(obj, list):
+                        return [shape(obj[0], depth+1)] if obj else []
+                    return type(obj).__name__
+                if isinstance(data, list) and data:
+                    item["odds_schema"] = shape(data[0].get("bookmakerOdds", {}))
+                    item["fixture_count_with_odds"] = sum(bool(v.get("bookmakerOdds")) for v in data if isinstance(v, dict))
+                    item["market_key_counts"] = {}
+                    def inspect(obj):
+                        if isinstance(obj, dict):
+                            for k,v in obj.items():
+                                if str(k) in ("101", "1010"):
+                                    item["market_key_counts"][str(k)] = item["market_key_counts"].get(str(k), 0) + 1
+                                inspect(v)
+                        elif isinstance(obj, list):
+                            for v in obj:
+                                inspect(v)
+                    for fixture in data:
+                        if isinstance(fixture, dict):
+                            inspect(fixture.get("bookmakerOdds", {}))
             else:
                 item["error"] = "HTTP_" + str(response.status_code)
                 item["retry_after"] = response.headers.get("Retry-After")
