@@ -1,4 +1,6 @@
 import os
+import math
+from collections import Counter
 import json
 from datetime import datetime, timezone
 from pathlib import Path
@@ -62,6 +64,50 @@ def main():
                                 if oid not in audit["leaf_shapes"] and leaf:
                                     audit["leaf_shapes"][oid] = shape(leaf)
                         item["target_market_audit"][mid] = audit
+                    item["quality_audit"] = {"accepted":0,"rejected":0,"reasons":{},"margin_ranges":{}}
+                    reasons = Counter()
+                    margins = {"101": [], "1010": []}
+                    def parse_time(v):
+                        t = datetime.fromisoformat(v.replace("Z","+00:00"))
+                        if t.tzinfo is None: raise ValueError("timezone missing")
+                        return t
+                    received = parse_time(item["response_received_utc"])
+                    seen = set()
+                    for f in data:
+                        try:
+                            fid = f["fixtureId"]
+                            if not fid or fid in seen: raise ValueError("missing_or_duplicate_fixture")
+                            seen.add(fid)
+                            if str(f["tournamentId"]) != "17": raise ValueError("wrong_tournament")
+                            kickoff = parse_time(f["startTime"])
+                            if kickoff <= received or f.get("trueStartTime"): raise ValueError("not_prematch")
+                            book = f["bookmakerOdds"]["pinnacle"]
+                            if book.get("bookmakerIsActive") is not True or book.get("suspended") is not False: raise ValueError("inactive_book")
+                            local = {}
+                            for mid, ids in (("101", ("101","102","103")), ("1010", ("1010","1011"))):
+                                market = book["markets"][mid]
+                                if market.get("marketActive") is not True: raise ValueError("inactive_market")
+                                prices = []
+                                for oid in ids:
+                                    leaf = market["outcomes"][oid]["players"]["0"]
+                                    if leaf.get("active") is not True: raise ValueError("inactive_outcome")
+                                    price = leaf["price"]
+                                    if isinstance(price,bool) or not isinstance(price,(int,float)) or not math.isfinite(price) or price <= 1: raise ValueError("invalid_price")
+                                    for field in ("changedAt","bookmakerChangedAt"):
+                                        if parse_time(leaf[field]) > received: raise ValueError("future_timestamp")
+                                    prices.append(price)
+                                inv = [1/p for p in prices]
+                                total = sum(inv)
+                                fair = [v/total for v in inv]
+                                if not math.isclose(sum(fair),1,abs_tol=1e-12): raise ValueError("normalization_error")
+                                local[mid] = total-1
+                            for mid, margin in local.items(): margins[mid].append(margin)
+                            item["quality_audit"]["accepted"] += 1
+                        except (KeyError, TypeError, ValueError, AttributeError) as exc:
+                            reasons[str(exc) if isinstance(exc,ValueError) and str(exc) in ("missing_or_duplicate_fixture","wrong_tournament","not_prematch","inactive_book","inactive_market","inactive_outcome","invalid_price","future_timestamp","normalization_error") else "missing_or_invalid_field"] += 1
+                            item["quality_audit"]["rejected"] += 1
+                    item["quality_audit"]["reasons"] = dict(reasons)
+                    item["quality_audit"]["margin_ranges"] = {k: {"min":min(v),"max":max(v),"mean":sum(v)/len(v)} for k,v in margins.items() if v}
                     item["market_key_counts"] = {}
                     def inspect(obj):
                         if isinstance(obj, dict):
