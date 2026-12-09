@@ -35,9 +35,9 @@ def main():
     report={"fixture_id":FIXTURE,"cutoff":CUTOFF.isoformat(),"history_attempts":0}
     try:
         before=parse_account(get("account"))
-        if before["request_limit"]!=250 or before["request_remaining"]<150:
-            raise ValueError("quota_safety_stop")
         report["before"]=before["request_count"]
+        if before["request_limit"]!=250 or before["remaining"]<150:
+            raise ValueError("quota_safety_stop")
         time.sleep(6)
         report["history_attempts"]=1
         try:
