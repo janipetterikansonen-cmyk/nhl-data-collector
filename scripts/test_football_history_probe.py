@@ -16,6 +16,6 @@ class HistoryTests(unittest.TestCase):
         data["fixtureId"]="wrong"
         with self.assertRaises(ValueError): p.inspect(data)
     def test_quota_stop(self):
-        with patch.object(p,"get") as get, patch.object(p,"parse_account",return_value={"request_limit":250,"request_remaining":149}), patch.object(p.Path,"write_text"), patch("builtins.print"):
+        with patch.object(p,"get") as get, patch.object(p,"parse_account",return_value={"request_limit":250,"remaining":149,"request_count":101}), patch.object(p.Path,"write_text"), patch("builtins.print"):
             with self.assertRaises(SystemExit): p.main()
             get.assert_called_once_with("account")
