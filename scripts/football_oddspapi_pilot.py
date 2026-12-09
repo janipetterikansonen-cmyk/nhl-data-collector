@@ -13,7 +13,7 @@ def main():
         raise SystemExit("CREDENTIAL_MISSING")
     report = {"started_utc": utc(), "tournament_id": 17,
               "status": "diagnostic_only", "requests": []}
-    for bookmaker in ("pinnacle", "unibet"):
+    for bookmaker in ("pinnacle",):
         item = {"bookmaker": bookmaker, "request_started_utc": utc()}
         try:
             response = requests.get(
@@ -28,8 +28,10 @@ def main():
                 item["response_type"] = type(data).__name__
                 item["top_level_count"] = len(data) if isinstance(data, (list, dict)) else None
                 item["top_level_keys"] = list(data)[:30] if isinstance(data, dict) else []
+                item["first_record_keys"] = list(data[0]) if isinstance(data, list) and data and isinstance(data[0], dict) else []
             else:
                 item["error"] = "HTTP_" + str(response.status_code)
+                item["retry_after"] = response.headers.get("Retry-After")
         except Exception as exc:
             item["error"] = type(exc).__name__
         report["requests"].append(item)
@@ -38,7 +40,7 @@ def main():
     report["finished_utc"] = utc()
     Path("football-pilot-report.json").write_text(json.dumps(report, indent=2))
     print(json.dumps(report, indent=2))
-    if len(report["requests"]) != 2 or any(x.get("http_status") != 200 or "error" in x for x in report["requests"]):
+    if len(report["requests"]) != 1 or any(x.get("http_status") != 200 or "error" in x for x in report["requests"]):
         raise SystemExit(1)
 
 if __name__ == "__main__":
