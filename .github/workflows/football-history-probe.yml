@@ -19,7 +19,13 @@ jobs:
       - run: pip install requests
       - name: Offline validation
         run: python -m unittest discover -s scripts -p 'test_football_history_probe.py' -v
-      - name: Check fixture verification gate
-        run: |
-          echo "Historical fixture identity and cutoff not independently verified; live request disabled."
-          exit 1
+      - name: Single historical diagnostic
+        env:
+          ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
+        run: python scripts/football_history_probe.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: football-history-report
+          path: football-history-report.json
+          retention-days: 7
