@@ -1,6 +1,9 @@
 name: Football OddsPapi Pilot
 on:
   workflow_dispatch:
+concurrency:
+  group: football-oddspapi-pilot
+  cancel-in-progress: false
 permissions:
   contents: read
 jobs:
