@@ -1,0 +1,33 @@
+name: Football Write Probe
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: football-oddspapi-pilot
+  cancel-in-progress: false
+jobs:
+  probe:
+    if: github.ref == 'refs/heads/football-oddspapi-pilot'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify branch write
+        shell: bash
+        run: |
+          set -euo pipefail
+          branch=football-oddspapi-pilot
+          git fetch origin "$branch"
+          test "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)"
+          mkdir -p data/football/write-probes
+          path="data/football/write-probes/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.txt"
+          test ! -e "$path"
+          printf '%s\n' "$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" > "$path"
+          git add -- "$path"
+          git -c user.name="Football Write Probe" -c user.email="football-probe@users.noreply.github.com" commit -m "Football isolated write probe" -- "$path"
+          git push origin "HEAD:refs/heads/$branch"
+          git fetch origin "$branch"
+          test "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)"
+          test "$(git show "FETCH_HEAD:$path")" = "$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          echo "FOOTBALL_WRITE_VERIFIED"
