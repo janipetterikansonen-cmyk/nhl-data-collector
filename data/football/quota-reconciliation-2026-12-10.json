@@ -1,0 +1,33 @@
+{
+  "audit": "XG-21J",
+  "cycle_start": "2026-11-27",
+  "limit": 250,
+  "observations": [
+    {
+      "run_id": 48398518597,
+      "utc": "2026-12-09T20:31:04.182692Z",
+      "used": 75,
+      "remaining": 175
+    },
+    {
+      "run_id": 48530223004,
+      "utc": "2026-12-10T10:56:38.814508Z",
+      "used": 79,
+      "remaining": 171
+    }
+  ],
+  "nhl_report_http_200": 57,
+  "nhl_before_first_observation": 53,
+  "nhl_between_observations": 4,
+  "football_pilot_http_200": 10,
+  "football_pilot_http_429": 1,
+  "football_baseline_reserved": 11,
+  "unattributed_conservative_reserve": 11,
+  "incremental_difference": 0,
+  "limitations": [
+    "HTTP 429 billing not independently established",
+    "Historical attribution incomplete; 11 is residual after conservative football reservation, not proven exact unknown usage",
+    "No production activation or reset confirmation"
+  ],
+  "status": "increment_reconciled_historical_attribution_pending"
+}
