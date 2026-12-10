@@ -93,7 +93,10 @@ jobs:
           git add data/maaliero22b/locks
           if git diff --cached --quiet; then exit 0; fi
           python nhl_maaliero22b_history_evidence.py "$RUNNER_TEMP/all_teams.csv" data/maaliero22b/history_evidence
-          find data/maaliero22b/history_evidence -name '*.csv.gz' -size +95M -print -quit | grep -q . && { echo "History evidence exceeds safe GitHub file limit"; exit 1; }
+          if find data/maaliero22b/history_evidence -name '*.csv.gz' -size +95M -print -quit | grep -q .; then
+            echo "History evidence exceeds safe GitHub file limit"
+            exit 1
+          fi
           git add data/maaliero22b/history_evidence
           git commit -m "Archive prospective Maaliero22B locks"
           git push origin HEAD:${GITHUB_REF_NAME}
