@@ -1,6 +1,13 @@
 name: Football Offline Tests
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - football-oddspapi-pilot
+    paths:
+      - 'scripts/football_*.py'
+      - 'scripts/test_football_*.py'
+      - '.github/workflows/football-offline-tests.yml'
 permissions:
   contents: read
 jobs:
