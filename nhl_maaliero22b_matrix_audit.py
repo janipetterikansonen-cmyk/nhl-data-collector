@@ -20,3 +20,20 @@ def verify(r):
     for i,j,g,v in shadow:
         if abs(r["shadow"][i][j]-v*targets[g]/ss[g])>1e-12: raise ValueError("shadow matrix mismatch")
     return True
+
+def audit(root):
+    from pathlib import Path
+    from nhl_maaliero22b_audit import envelope
+    passed=[]; errors=[]
+    for p in sorted((Path(root)/"locks").glob("*.json")):
+        try:
+            verify(envelope(p)["record"])
+            passed.append(int(p.stem))
+        except (ValueError,KeyError,TypeError,IndexError,ArithmeticError,OSError) as e:
+            errors.append({"file":p.name,"error":str(e)})
+    return {"matrix_passed":passed,"errors":errors}
+if __name__=="__main__":
+    import json
+    report=audit("data/maaliero22b")
+    print(json.dumps(report))
+    if report["errors"]: raise SystemExit(1)
