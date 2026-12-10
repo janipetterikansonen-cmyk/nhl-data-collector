@@ -19,6 +19,7 @@ jobs:
       - run: python nhl_maaliero22b_legacy_audit.py
       - run: python nhl_maaliero22b_odds_audit.py
       - run: python nhl_maaliero22b_xg_audit.py
+      - run: python nhl_maaliero22b_matrix_audit.py
       - run: python nhl_maaliero22b_approve.py
       - name: Rehearse approval and finalization without remote writes
         run: |
