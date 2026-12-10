@@ -56,6 +56,21 @@ class Tests(unittest.TestCase):
         verify(r,raw)
         r["lambda_home"]+=.1
         with self.assertRaisesRegex(ValueError,"lambda mismatch"): verify(r,raw)
+    def test_approval_persistence(self):
+        from nhl_maaliero22b_approve import persist
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            a={"1":{"lock_sha256":"a","result_sha256":"b","raw_inputs_verified":True}}
+            self.assertEqual(persist(root,a),1)
+            p=root/"audit"/"independent_approvals.json"
+            original=p.read_bytes()
+            self.assertEqual(persist(root,a),0)
+            self.assertEqual(p.read_bytes(),original)
+            with self.assertRaisesRegex(ValueError,"Existing approval differs"):
+                persist(root,{"1":{**a["1"],"lock_sha256":"changed"}})
+            self.assertEqual(p.read_bytes(),original)
+            self.assertEqual(persist(root,{"2":a["1"]}),1)
+            self.assertEqual(set(json.loads(p.read_text())),{"1","2"})
     def test_analysis(self):
         m=[[0.0]*41 for _ in range(41)]
         m[1][0]=1.0
