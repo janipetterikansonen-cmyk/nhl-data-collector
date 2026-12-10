@@ -1,0 +1,25 @@
+name: Maaliero22B History Rehearsal
+on:
+  push:
+    branches: [maaliero22b-audit-stop]
+    paths: ['.github/workflows/maaliero22b-history-rehearsal.yml']
+permissions:
+  contents: read
+jobs:
+  rehearsal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          curl --fail --location --retry 2 --max-time 300 https://moneypuck.com/moneypuck/playerData/careers/gameByGame/all_teams.csv -o "$RUNNER_TEMP/all_teams.csv"
+          python nhl_maaliero22b_history_evidence.py "$RUNNER_TEMP/all_teams.csv" "$RUNNER_TEMP/evidence"
+          python -c 'import pathlib,os; p=next((pathlib.Path(os.environ["RUNNER_TEMP"])/"evidence").glob("*.csv.gz")); assert p.stat().st_size<95*1024*1024; print("Compressed bytes:",p.stat().st_size)'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: history-rehearsal-evidence
+          path: ${{ runner.temp }}/evidence
+          retention-days: 90
