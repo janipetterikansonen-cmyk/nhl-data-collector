@@ -6,6 +6,7 @@ concurrency:
   cancel-in-progress: false
 permissions:
   contents: read
+  actions: read
 jobs:
   pilot:
     if: github.ref == 'refs/heads/football-oddspapi-pilot'
@@ -19,6 +20,7 @@ jobs:
       - run: pip install requests
       - name: Run diagnostic
         env:
+          GH_TOKEN: ${{ github.token }}
           ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
         run: python scripts/football_guarded_pilot.py
       - uses: actions/upload-artifact@v4
