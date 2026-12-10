@@ -29,13 +29,14 @@ def verify(r,raw):
     if max(abs(lh-r["lambda_home"]),abs(la-r["lambda_away"]))>1e-12: raise ValueError("lambda mismatch")
     return lh,la
 def audit(root):
-    root=Path(root); passed=[]; missing=[]; errors=[]; cache={}
+    root=Path(root); passed=[]; missing=[]; errors=[]; cache_sha=None; raw=None
     for p in sorted((root/"locks").glob("*.json")):
         try:
             r=envelope(p)["record"]; sha=r["history_sha256"]; f=root/"history_evidence"/(sha+".csv.gz")
             if not f.exists(): missing.append(int(p.stem)); continue
-            if sha not in cache: cache[sha]=gzip.decompress(f.read_bytes())
-            verify(r,cache[sha]); passed.append(int(p.stem))
+            if sha!=cache_sha:
+                raw=gzip.decompress(f.read_bytes()); cache_sha=sha
+            verify(r,raw); passed.append(int(p.stem))
         except (ValueError,KeyError,TypeError,OSError) as e: errors.append({"file":p.name,"error":str(e)})
     return {"xg_passed":passed,"missing_evidence":missing,"errors":errors}
 if __name__=="__main__": print(json.dumps(audit("data/maaliero22b"),indent=2))
