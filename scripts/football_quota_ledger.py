@@ -1,5 +1,5 @@
 from datetime import date, datetime, timezone
-from football_quota_guard import FOOTBALL_LIMIT
+from football_quota_guard import FOOTBALL_LIMIT, ZONE, cycle
 
 def validate(ledger, start):
     if ledger["cycle_start"] != start.isoformat():
@@ -27,6 +27,15 @@ def reserve(ledger, start, run_id, now):
         raise ValueError("duplicate_or_invalid_run")
     if now.tzinfo is None:
         raise ValueError("missing_timezone")
+    day = now.astimezone(ZONE).date()
+    if cycle(day)[0] != start:
+        raise ValueError("wrong_reservation_cycle")
+    for entry in ledger["reservations"]:
+        stamp = datetime.fromisoformat(entry["reserved_at"])
+        if stamp.tzinfo is None:
+            raise ValueError("missing_reservation_timezone")
+        if stamp.astimezone(ZONE).date() == day:
+            raise ValueError("daily_cap")
     if total + 2 > FOOTBALL_LIMIT:
         raise ValueError("football_cap")
     return {**ledger,"reservations":[*ledger["reservations"],{
