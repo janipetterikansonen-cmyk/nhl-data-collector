@@ -33,6 +33,17 @@ class Tests(unittest.TestCase):
             rows,errors=audit(root)
             self.assertEqual(rows,[])
             self.assertEqual(errors[0]["error"],"late lock")
+    def test_history_evidence(self):
+        import gzip
+        from nhl_maaliero22b_history_evidence import preserve
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d); source=root/"source.csv"
+            source.write_bytes(b"team,xG\nABC,2.5\n")
+            p=preserve(source,root/"evidence")
+            self.assertEqual(gzip.decompress(p.read_bytes()),source.read_bytes())
+            self.assertEqual(preserve(source,root/"evidence"),p)
+            p.write_bytes(gzip.compress(b"changed"))
+            with self.assertRaises(ValueError): preserve(source,root/"evidence")
     def test_analysis(self):
         m=[[0.0]*41 for _ in range(41)]
         m[1][0]=1.0
