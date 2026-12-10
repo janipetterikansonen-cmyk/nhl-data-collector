@@ -1,0 +1,59 @@
+name: Football Joint Rehearsal
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: football-lock-race-test
+  cancel-in-progress: false
+jobs:
+  rehearsal:
+    if: github.ref == 'refs/heads/football-oddspapi-pilot'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rehearse shared remote lock without API credentials
+        run: |
+          git config user.name "Joint Rehearsal"
+          git config user.email "lock-test@example.invalid"
+          PYTHONPATH=scripts python - <<'PY'
+          import json, uuid, tempfile, shutil
+          from pathlib import Path
+          from datetime import datetime, timedelta, timezone
+          from football_git_lock_backend import GitBackend
+          from football_lock_cas import change
+          from football_nhl_lock_adapter import rehearse_nhl
+          from football_nhl_retry_runner import run_with_retry
+          from football_locked_collection import collect_locked
+          with tempfile.TemporaryDirectory() as d:
+              shutil.copytree(".", Path(d)/"other")
+              f=GitBackend(".")
+              n=GitBackend(Path(d)/"other")
+              _,initial=f.read()
+              assert initial["owner"] is None
+              fo="football-"+uuid.uuid4().hex
+              nh="nhl-"+uuid.uuid4().hex
+              events=[]
+              s=datetime.now(timezone.utc)
+              assert change(f,fo,"acquire")
+              def wait():
+                  assert not events
+                  assert change(f,fo,"release")
+              def collect():
+                  assert n.read()[1]["owner"]==nh
+                  events.append("nhl_collect")
+                  return True
+              def persist():
+                  events.append("nhl_save")
+                  return True
+              assert run_with_retry(lambda:rehearse_nhl(n,nh,collect,persist),lambda:(0,True),lambda:s,wait,s,s+timedelta(hours=2))==(True,"completed")
+              def execute(**kwargs):
+                  assert f.read()[1]["owner"]==fo
+                  events.append("football_collect")
+                  return True,"collected"
+              assert collect_locked(f,fo,d,execute,lambda:events.append("football_save"))==(True,"collected")
+              assert events==["nhl_collect","nhl_save","football_collect","football_save"]
+              assert f.read()[1]=={"owner":None,"generation":initial["generation"]+6}
+              print(json.dumps({"joint_rehearsal":"PASS","events":events,"oddspapi_requests":0}))
+          PY
