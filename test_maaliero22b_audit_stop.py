@@ -44,6 +44,18 @@ class Tests(unittest.TestCase):
             self.assertEqual(preserve(source,root/"evidence"),p)
             p.write_bytes(gzip.compress(b"changed"))
             with self.assertRaises(ValueError): preserve(source,root/"evidence")
+    def test_xg_recalculation(self):
+        import hashlib
+        from nhl_maaliero22b_xg_audit import verify
+        lines=["team,gameId,situation,playoffGame,gameDate,xGoalsFor,xGoalsAgainst"]
+        ids=[str(2026020000+i) for i in range(1,31)]
+        for t in ("ABC","DEF"):
+            for i,g in enumerate(ids): lines.append(f"{t},{g},all,0,202611{i+1:02d},3,2")
+        raw=("\n".join(lines)+"\n").encode()
+        r={"home":"ABC","away":"DEF","home_history":ids,"away_history":ids,"history_sha256":hashlib.sha256(raw).hexdigest(),"history_fetched_utc":"2026-12-01T10:00:00Z","locked_utc":"2026-12-01T11:00:00Z","official_start_utc":"2026-12-02T00:00:00Z","history_cutoff_exclusive":"2026-12-01","lambda_home":2.5*1.00869,"lambda_away":2.5*.88508978}
+        verify(r,raw)
+        r["lambda_home"]+=.1
+        with self.assertRaisesRegex(ValueError,"lambda mismatch"): verify(r,raw)
     def test_analysis(self):
         m=[[0.0]*41 for _ in range(41)]
         m[1][0]=1.0
