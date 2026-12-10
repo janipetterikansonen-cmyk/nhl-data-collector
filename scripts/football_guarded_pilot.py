@@ -9,6 +9,13 @@ from football_quota_ledger import validate
 from football_ledger_store import LEDGER, persist_reservation
 from football_oddspapi_pilot import main as collect
 
+from football_nhl_state import nhl_state
+from football_nhl_priority import admit
+
+def priority_check():
+    busy, verified = nhl_state(os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GH_TOKEN"))
+    return admit(datetime.now(ZONE), busy, verified)
+
 def preflight():
     ledger = json.loads(Path(LEDGER).read_text())
     if ledger.get("status") != "verified":
@@ -31,6 +38,10 @@ def preflight():
     return allowed, reason, start, total
 
 def execute(activate=False):
+    if activate:
+        allowed, reason = priority_check()
+        if not allowed:
+            return False, reason
     eligible, reason, start, total = preflight()
     if not eligible:
         return False, reason
@@ -49,6 +60,9 @@ def execute(activate=False):
     if account["request_limit"] != LIMIT or cycle(now.date())[0] != start:
         return False, "post_reservation_cycle_or_limit_changed"
     allowed, reason = decide(now,account["request_count"],now,total,start,True)
+    if not allowed:
+        return False, reason
+    allowed, reason = priority_check()
     if not allowed:
         return False, reason
     collect()
