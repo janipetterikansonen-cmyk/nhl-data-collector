@@ -1,0 +1,44 @@
+name: Football Archive Storage Probe
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: football-archive-storage-probe
+  cancel-in-progress: false
+jobs:
+  probe:
+    if: github.ref == 'refs/heads/football-oddspapi-pilot'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Isolated archive write and verification
+        run: |
+          git config user.name "Football Archive Test"
+          git config user.email "archive-test@users.noreply.github.com"
+          export PYTHONPATH="$PWD/scripts"
+          python - <<'PY'
+          import os, subprocess, tempfile, json
+          from pathlib import Path
+          from football_archive_git import persist, REF
+          from football_market_store import store
+          def git(*args):
+              return subprocess.run(["git",*args],check=True,capture_output=True,text=True).stdout.strip()
+          if git("ls-remote","origin",REF):
+              raise SystemExit("test branch already exists; no overwrite")
+          with tempfile.TemporaryDirectory() as d:
+              git("worktree","add","--detach",d)
+              try:
+                  subprocess.run(["git","-C",d,"switch","--orphan","football-archive-storage-test"],check=True)
+                  subprocess.run(["git","-C",d,"commit","--allow-empty","-m","Initialize isolated archive test"],check=True)
+                  subprocess.run(["git","-C",d,"push","origin","HEAD:"+REF],check=True)
+                  p=Path(d)/"data/football/archive-test/market.json"
+                  row={"snapshot_id":"synthetic-"+os.environ["GITHUB_RUN_ID"],"prices":[2,3,4],"synthetic":True}
+                  assert store(p,[row])["added"]==1
+                  sha=persist(d)
+                  assert store(p,[row])["duplicates"]==1
+                  assert persist(d)==sha
+                  print(json.dumps({"archive_probe":"PASS","sha":sha,"oddspapi_requests":0}))
+              finally:
+                  git("worktree","remove","--force",d)
+          PY
