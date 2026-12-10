@@ -1,0 +1,23 @@
+{
+  "status": "prototype_validated_production_blocked",
+  "offline": {
+    "run_id": 48646235585,
+    "tests": 56,
+    "passed": 56
+  },
+  "remote_tests": {
+    "initial_contention": 48644696084,
+    "lifecycle": 48645453161,
+    "git_race": 48645732345
+  },
+  "limitations": [
+    "Simulated collectors only",
+    "Git race used separate worktrees on one runner",
+    "Production NHL collector does not participate",
+    "Football activation disabled",
+    "Quota historical attribution and reset confirmation pending",
+    "Production ref protection and recovery procedure require verification"
+  ],
+  "next_gate": "Prepare isolated integration of actual collector entrypoints with mocked HTTP and verify quota accounting; no production changes without approval",
+  "oddspapi_requests_in_lock_tests": 0
+}
