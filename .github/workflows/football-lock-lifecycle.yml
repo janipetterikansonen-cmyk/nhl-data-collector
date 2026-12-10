@@ -1,0 +1,44 @@
+name: Football Lock Lifecycle
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  lifecycle:
+    if: github.ref == 'refs/heads/football-oddspapi-pilot'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify isolated remote lock lifecycle
+        run: |
+          git config user.name "Lock Test"
+          git config user.email "lock-test@example.invalid"
+          PYTHONPATH=scripts python - <<'PY'
+          import json, os, uuid
+          from football_git_lock_backend import GitBackend, REF
+          from football_lock_cas import change
+          from football_lock_transition import owner_id
+          b=GitBackend(".")
+          # Never reset an existing test ref.
+          existing=b.git("ls-remote","--heads","origin",REF)
+          if existing:
+              raise SystemExit("Test ref already exists; stop for audit")
+          blob=b.git("hash-object","-w","--stdin",data='{"owner":null,"generation":0}')
+          tree=b.git("mktree",data=f"100644 blob {blob}\tlock-state.json\n")
+          initial=b.git("commit-tree",tree,"-m","Initial isolated lock state")
+          b.git("push","origin",initial+":"+REF)
+          a=owner_id(os.environ["GITHUB_RUN_ID"],os.environ["GITHUB_RUN_ATTEMPT"],"a",uuid.uuid4().hex)
+          c=owner_id(os.environ["GITHUB_RUN_ID"],os.environ["GITHUB_RUN_ATTEMPT"],"b",uuid.uuid4().hex)
+          assert change(b,a,"acquire")
+          assert not change(b,c,"release")
+          assert not change(b,c,"acquire")
+          assert change(b,a,"release")
+          assert change(b,c,"acquire")
+          assert change(b,c,"release")
+          assert b.read()[1]=={"owner":None,"generation":4}
+          print(json.dumps({"lifecycle":"PASS","generation":4,"oddspapi_requests":0}))
+          PY
