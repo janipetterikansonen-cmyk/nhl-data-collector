@@ -16,8 +16,25 @@ def approval_preview(root):
     rows,_=audit(root)
     ids=set(report["candidate_ids"])
     return {str(r["id"]):{"lock_sha256":r["lock_sha256"],"result_sha256":r["result_sha256"],"raw_inputs_verified":True} for r in rows if r["id"] in ids}
+def persist(root,proposed):
+    root=Path(root)
+    p=root/"audit"/"independent_approvals.json"
+    old=json.loads(p.read_text()) if p.exists() else {}
+    for gid,entry in proposed.items():
+        if gid in old and old[gid]!=entry: raise ValueError("Existing approval differs: "+gid)
+    merged={**old,**proposed}
+    if merged==old: return 0
+    p.parent.mkdir(parents=True,exist_ok=True)
+    tmp=p.with_suffix(".tmp")
+    with tmp.open("x") as f: json.dump(merged,f,sort_keys=True,indent=2)
+    tmp.replace(p)
+    return len(merged)-len(old)
 if __name__=="__main__":
     root="data/maaliero22b"
     report=candidates(root)
     report["proposed_approvals"]=approval_preview(root)
+    import sys
+    if "--write" in sys.argv:
+        report["new_approvals"]=persist(root,report["proposed_approvals"])
+        report["approval_written"]=bool(report["new_approvals"])
     print(json.dumps(report,indent=2))
