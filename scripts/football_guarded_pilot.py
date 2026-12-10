@@ -74,7 +74,7 @@ def main():
         allowed, reason = execute(activate=False)
     except Exception as exc:
         allowed, reason = False, type(exc).__name__
-    Path("football-pilot-report.json").write_text(json.dumps({"allowed":allowed,"reason":reason,"odds_requests":0},indent=2))
+    Path("football-guard-report.json").write_text(json.dumps({"allowed":allowed,"reason":reason,"odds_requests":0},indent=2))
     print(json.dumps({"allowed":allowed,"reason":reason}))
     raise SystemExit(1)
 
