@@ -35,6 +35,15 @@ jobs:
           curl --fail --location --retry 2 --max-time 300 https://moneypuck.com/moneypuck/playerData/careers/gameByGame/all_teams.csv -o "$RUNNER_TEMP/all_teams.csv"
           date -u +%Y-%m-%dT%H:%M:%SZ > "$RUNNER_TEMP/history_fetched.txt"
           sha256sum "$RUNNER_TEMP/all_teams.csv"
+      - name: Preserve exact MoneyPuck source for independent audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: maaliero22b-history-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/all_teams.csv
+            ${{ runner.temp }}/history_fetched.txt
+          retention-days: 90
+          if-no-files-found: error
       - name: Validate history and stage test locks
         run: |
           python - "$RUNNER_TEMP/all_teams.csv" <<'PY'
