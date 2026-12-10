@@ -8,9 +8,9 @@ import football_oddspapi_pilot as pilot
 class SnapshotIntegrationTests(unittest.TestCase):
     def test_two_responses_archived_without_network(self):
         with tempfile.TemporaryDirectory() as d, patch.dict("os.environ",{"ODDSPAPI_API_KEY":"fake","GITHUB_RUN_ID":"123","GITHUB_RUN_ATTEMPT":"1"}), patch.object(pilot.requests,"get") as get, patch.object(pilot.time,"sleep"), patch.object(pilot,"print",create=True), patch.object(pilot.Path,"write_text",autospec=True):
-            raw=b"[]"
+            raw=b'[{"fixtureId":1,"tournamentId":17,"bookmakerOdds":{}}]'
             get.return_value=Mock(status_code=200,content=raw)
-            get.return_value.json.return_value=[]
+            get.return_value.json.return_value=json.loads(raw)
             pilot.main(archive_root=d)
             self.assertEqual(get.call_count,2)
             for group in (1,2):
