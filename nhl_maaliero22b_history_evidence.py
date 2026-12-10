@@ -12,4 +12,12 @@ def preserve(source,root):
     if hashlib.sha256(gzip.decompress(p.read_bytes())).hexdigest()!=sha: raise ValueError("History hash")
     print(sha,p.stat().st_size)
     return p
-if __name__=="__main__": preserve(sys.argv[1],sys.argv[2])
+def check_budget(root, file_limit=95*1024**2, total_limit=1024**3):
+    files=list(Path(root).glob("*.csv.gz"))
+    sizes=[p.stat().st_size for p in files]
+    if any(n>file_limit for n in sizes): raise ValueError("Evidence file limit exceeded")
+    if sum(sizes)>total_limit: raise ValueError("Evidence storage budget exceeded")
+    return sum(sizes)
+if __name__=="__main__":
+    if sys.argv[1]=="--check-budget": print(check_budget(sys.argv[2]))
+    else: preserve(sys.argv[1],sys.argv[2])
