@@ -6,12 +6,16 @@ def norm(t): return ALIASES.get(t,t)
 def verify(r,raw):
     if hashlib.sha256(raw).hexdigest()!=r["history_sha256"]: raise ValueError("history hash")
     if not dt(r["history_fetched_utc"])<=dt(r["locked_utc"])<dt(r["official_start_utc"]): raise ValueError("history timing")
-    cutoff=r["history_cutoff_exclusive"].replace("-","")
+    from zoneinfo import ZoneInfo
+    zone=ZoneInfo("America/New_York")
+    expected=min(dt(r["official_start_utc"]).astimezone(zone).date(),dt(r["history_fetched_utc"]).astimezone(zone).date()).isoformat()
+    if r["history_cutoff_exclusive"]!=expected: raise ValueError("history cutoff")
+    cutoff=expected.replace("-","")
     teams={norm(r["home"]),norm(r["away"])}
     data={}
     for q in csv.DictReader(io.StringIO(raw.decode("utf-8-sig"))):
         t=norm(q["team"]); gid=str(int(q["gameId"]))
-        if t not in teams or q["situation"]!="all" or q["playoffGame"]!="0" or gid[4:6]!="02" or q["gameDate"]>=cutoff: continue
+        if t not in teams or q["situation"]!="all" or q["playoffGame"]!="0" or len(gid)!=10 or gid[4:6]!="02" or q["gameDate"]>=cutoff: continue
         v=(q["gameDate"],float(q["xGoalsFor"]),float(q["xGoalsAgainst"]))
         if any(not math.isfinite(x) or x<0 for x in v[1:]): raise ValueError("invalid xG")
         if (t,gid) in data and data[t,gid]!=v: raise ValueError("conflicting xG")
