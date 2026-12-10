@@ -12,10 +12,12 @@ class LedgerTests(unittest.TestCase):
         self.assertEqual(validate(ledger,start)[0],26)
         with self.assertRaises(ValueError):
             reserve(first,start,"run-1",now)
-        second=reserve(first,start,"run-2",now)
+        with self.assertRaisesRegex(ValueError, "daily_cap"):
+            reserve(first,start,"run-2",now)
+        second=reserve(first,start,"run-2",now.replace(day=10))
         self.assertEqual(validate(second,start)[0],30)
         with self.assertRaises(ValueError):
-            reserve(second,start,"run-3",now)
+            reserve(second,start,"run-3",now.replace(day=11))
         with self.assertRaises(ValueError):
             validate(second,date(2026,12,27))
         with self.assertRaises(ValueError):
