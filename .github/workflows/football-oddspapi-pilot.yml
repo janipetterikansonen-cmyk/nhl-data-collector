@@ -27,5 +27,7 @@ jobs:
         if: always()
         with:
           name: football-pilot-report
-          path: football-pilot-report.json
+          path: |
+            football-guard-report.json
+            football-pilot-report.json
           retention-days: 7
