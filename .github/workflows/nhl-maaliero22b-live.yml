@@ -22,8 +22,22 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Check approved research target
+        id: target
+        run: |
+          python - <<'PY'
+          import os
+          from nhl_maaliero22b_stop import approved
+          rows,errors=approved("data/maaliero22b")
+          if errors: raise SystemExit("Archive audit errors")
+          stop=len(rows)>=200
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f: print("stop="+str(stop).lower(),file=f)
+          print("Approved:",len(rows),"Stop:",stop)
+          PY
       - run: python -m pip install requests
+        if: steps.target.outputs.stop == 'false'
       - name: Pin latest main research snapshot
+        if: steps.target.outputs.stop == 'false'
         run: |
           git fetch origin main
           sha=$(git rev-parse FETCH_HEAD)
@@ -31,11 +45,13 @@ jobs:
           git show "$sha:data/research/quality.json" > data/research/quality.json
           echo "Research source commit: $sha"
       - name: Download team game history
+        if: steps.target.outputs.stop == 'false'
         run: |
           curl --fail --location --retry 2 --max-time 300 https://moneypuck.com/moneypuck/playerData/careers/gameByGame/all_teams.csv -o "$RUNNER_TEMP/all_teams.csv"
           date -u +%Y-%m-%dT%H:%M:%SZ > "$RUNNER_TEMP/history_fetched.txt"
           sha256sum "$RUNNER_TEMP/all_teams.csv"
       - name: Preserve exact MoneyPuck source for independent audit
+        if: steps.target.outputs.stop == 'false'
         uses: actions/upload-artifact@v4
         with:
           name: maaliero22b-history-${{ github.run_id }}-${{ github.run_attempt }}
@@ -45,6 +61,7 @@ jobs:
           retention-days: 90
           if-no-files-found: error
       - name: Validate history and stage test locks
+        if: steps.target.outputs.stop == 'false'
         run: |
           python - "$RUNNER_TEMP/all_teams.csv" <<'PY'
           import sys
@@ -59,6 +76,7 @@ jobs:
           PY
           python nhl_maaliero22b_run.py --history "$RUNNER_TEMP/all_teams.csv" --history-fetched-utc "$(cat "$RUNNER_TEMP/history_fetched.txt")" --stage-dir "$RUNNER_TEMP/maaliero22b-stage"
       - name: Verify staged envelopes
+        if: steps.target.outputs.stop == 'false'
         run: |
           python - "$RUNNER_TEMP/maaliero22b-stage" <<'PY'
           import sys
@@ -78,11 +96,13 @@ jobs:
           print("No eligible games is a valid production outcome" if not files else "Staging verified")
           PY
       - uses: actions/upload-artifact@v4
+        if: steps.target.outputs.stop == 'false'
         with:
           name: maaliero22b-integrated-rehearsal
           path: ${{ runner.temp }}/maaliero22b-stage
           if-no-files-found: ignore
       - name: Publish guarded prospective locks
+        if: steps.target.outputs.stop == 'false'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
