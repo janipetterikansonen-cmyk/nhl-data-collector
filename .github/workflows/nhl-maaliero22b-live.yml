@@ -117,6 +117,14 @@ jobs:
             echo "History evidence exceeds safe GitHub file limit"
             exit 1
           fi
+          python - <<'PY'
+          from pathlib import Path
+          files=list(Path("data/maaliero22b/history_evidence").glob("*.csv.gz"))
+          total=sum(p.stat().st_size for p in files)
+          print("Compressed evidence bytes:",total)
+          if total>1024**3:
+              raise SystemExit("Evidence storage budget exceeded; no locks published")
+          PY
           git add data/maaliero22b/history_evidence
           git commit -m "Archive prospective Maaliero22B locks"
           git push origin HEAD:${GITHUB_REF_NAME}
