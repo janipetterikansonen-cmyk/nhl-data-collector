@@ -6,7 +6,7 @@ def run_locked(backend, owner, work):
         return False, "lock_unavailable"
     try:
         work()
-    except Exception:
+    except (Exception, SystemExit):
         # Preserve ownership on uncertain work outcome for operator audit.
         return False, "work_failed_lock_retained"
     if not change(backend, owner, "release"):
