@@ -34,3 +34,14 @@ jobs:
               git push origin HEAD:${GITHUB_REF_NAME}
             fi
           fi
+      - name: Audit and finalize research
+        run: |
+          python nhl_maaliero22b_approve.py --write
+          python nhl_maaliero22b_finalize.py
+          if [ -d data/maaliero22b/audit ]; then
+            git add data/maaliero22b/audit
+            if ! git diff --cached --quiet; then
+              git commit -m "Archive Maaliero22B independent approvals and final report"
+              git push origin HEAD:${GITHUB_REF_NAME}
+            fi
+          fi
