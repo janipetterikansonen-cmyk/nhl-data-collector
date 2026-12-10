@@ -90,6 +90,16 @@ class Tests(unittest.TestCase):
                 calc.return_value={"test":2}
                 with self.assertRaisesRegex(ValueError,"Final report differs"): finalize(root)
                 self.assertEqual(p.read_bytes(),original)
+    def test_evidence_budget(self):
+        from nhl_maaliero22b_history_evidence import check_budget
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            (root/"a.csv.gz").write_bytes(b"a"*10)
+            (root/"b.csv.gz").write_bytes(b"b"*10)
+            self.assertEqual(check_budget(root,10,20),20)
+            with self.assertRaisesRegex(ValueError,"file limit"): check_budget(root,9,20)
+            with self.assertRaisesRegex(ValueError,"storage budget"): check_budget(root,10,19)
+            self.assertEqual(len(list(root.glob("*.csv.gz"))),2)
     def test_analysis(self):
         m=[[0.0]*41 for _ in range(41)]
         m[1][0]=1.0
