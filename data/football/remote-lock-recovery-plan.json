@@ -1,0 +1,23 @@
+{
+  "status": "design_only",
+  "verified_probe": {
+    "run_id": 48644696084,
+    "nhl_simulated": true,
+    "football_simulated": false,
+    "oddspapi_requests": 0
+  },
+  "test_ref": "refs/heads/oddspapi-lock-test",
+  "limitations": [
+    "Both contenders used same commit SHA; ref does not identify individual owner",
+    "Ref deletion lacks verified compare-and-delete semantics",
+    "No production collector participates yet"
+  ],
+  "recovery": {
+    "automatic_takeover": false,
+    "automatic_delete": false,
+    "require_all_contenders_stopped": true,
+    "require_operator_verified_ref": true,
+    "require_new_admissions_disabled": true
+  },
+  "next_design": "Use atomic non-force Git ref updates with unique ownership commits and append-only lock state; validate concurrent acquire and release before production integration."
+}
