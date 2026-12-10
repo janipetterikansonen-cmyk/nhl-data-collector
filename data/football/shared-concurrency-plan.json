@@ -1,0 +1,35 @@
+{
+  "stage": "XG-21K",
+  "status": "design_only_production_blocked",
+  "observed": {
+    "nhl_workflow": ".github/workflows/nhl-collector.yml",
+    "nhl_concurrency": null,
+    "football_group": "football-oddspapi-pilot"
+  },
+  "proposed": {
+    "shared_group": "oddspapi-shared-collection",
+    "cancel_in_progress": false,
+    "football_preferred_local_time": "12:00",
+    "scope": "all credit-consuming workflows in repository",
+    "critical_section": [
+      "fresh account observation",
+      "budget check",
+      "durable reservation",
+      "recheck",
+      "credit-consuming requests"
+    ],
+    "limitations": [
+      "GitHub concurrency may replace pending runs; test queue behavior and protect NHL priority before rollout",
+      "External API clients are not covered",
+      "Schedule separation alone is not mutual exclusion"
+    ],
+    "acceptance": [
+      "offline overlapping simulated jobs never overlap critical sections",
+      "NHL scheduled and manual runs preserved or explicitly accounted for",
+      "failed reservation prevents requests",
+      "no live calls during rehearsal",
+      "explicit approval before modifying NHL production"
+    ]
+  },
+  "production_changes": false
+}
