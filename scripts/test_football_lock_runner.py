@@ -28,3 +28,8 @@ class RunnerTests(unittest.TestCase):
         work=Mock()
         self.assertEqual(run_locked(Mock(),"nhl",work),(False,"release_unverified"))
         work.assert_called_once()
+
+    @patch("football_lock_runner.change",return_value=True)
+    def test_system_exit_retains_lock(self,change):
+        self.assertEqual(run_locked(Mock(),"football",Mock(side_effect=SystemExit(1))),(False,"work_failed_lock_retained"))
+        change.assert_called_once()
