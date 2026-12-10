@@ -16,6 +16,23 @@ class Tests(unittest.TestCase):
             self.assertEqual(envelope(p)["record"],r)
             p.write_bytes(canonical({"record":{"a":2},"sha256":digest(r)}))
             with self.assertRaises(ValueError): envelope(p)
+    def test_late_lock(self):
+        import hashlib
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d); gid=2026020496
+            for k in ("locks","results","receipts"): (root/k).mkdir()
+            def put(k,r):
+                p=root/k/f"{gid}.json"
+                p.write_bytes(canonical({"record":r,"sha256":digest(r)}))
+                return p
+            r={"nhl_game_id":gid,"locked_utc":"2026-12-10T00:01:00Z","official_start_utc":"2026-12-10T00:00:00Z"}
+            p=put("locks",r)
+            payload={"id":gid,"gameType":2,"gameState":"OFF","startTimeUTC":r["official_start_utc"]}
+            put("results",{"nhl_game_id":gid,"lock_sha256":digest(r),"official_payload":payload,"source_sha256":digest(payload)})
+            (root/"receipts"/p.name).write_text(json.dumps({"nhl_game_id":gid,"file_sha256":hashlib.sha256(p.read_bytes()).hexdigest(),"server_observed_utc":"2026-12-10T00:02:00Z"}))
+            rows,errors=audit(root)
+            self.assertEqual(rows,[])
+            self.assertEqual(errors[0]["error"],"late lock")
     def test_analysis(self):
         m=[[0.0]*41 for _ in range(41)]
         m[1][0]=1.0
