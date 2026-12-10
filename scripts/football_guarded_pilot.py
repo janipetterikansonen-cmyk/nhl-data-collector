@@ -37,7 +37,7 @@ def preflight():
                   reset_confirmed=ledger.get("reset_confirmed") is True)
     return allowed, reason, start, total
 
-def execute(activate=False):
+def execute(activate=False, archive_root=None):
     if activate:
         allowed, reason = priority_check()
         if not allowed:
@@ -65,7 +65,10 @@ def execute(activate=False):
     allowed, reason = priority_check()
     if not allowed:
         return False, reason
-    collect()
+    if archive_root is None:
+        collect()
+    else:
+        collect(archive_root=archive_root)
     return True, "collected"
 
 def main():
