@@ -6,6 +6,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 import requests
+from football_snapshot_archive import save_snapshot
 
 def utc():
     return datetime.now(timezone.utc).isoformat()
@@ -31,7 +32,7 @@ def discover():
     print(json.dumps(report,indent=2))
     if report.get("http_status") != 200 or "error" in report: raise SystemExit(1)
 
-def main():
+def main(archive_root=None):
     key = os.environ.get("ODDSPAPI_API_KEY")
     if not key:
         raise SystemExit("CREDENTIAL_MISSING")
@@ -41,7 +42,7 @@ def main():
     groups = [[ids[n] for n in names] for names in (("Premier League","Championship","La Liga"),("Serie A","Bundesliga","Ligue 1"))]
     if len(set(sum(groups, []))) != 6: raise SystemExit("INVALID_CONFIG")
     bookmaker = "pinnacle"
-    for group in groups:
+    for group_number, group in enumerate(groups, 1):
         item = {"bookmaker": bookmaker, "tournament_ids": group, "request_started_utc": utc()}
         try:
             response = requests.get(
@@ -52,6 +53,9 @@ def main():
             item["http_status"] = response.status_code
             item["response_received_utc"] = utc()
             if response.status_code == 200:
+                if archive_root is not None:
+                    run_id = os.environ["GITHUB_RUN_ID"] + "-" + os.environ["GITHUB_RUN_ATTEMPT"]
+                    item["snapshot"] = save_snapshot(archive_root, run_id, group_number, item["response_received_utc"], response.content)
                 data = response.json()
                 item["response_type"] = type(data).__name__
                 item["top_level_count"] = len(data) if isinstance(data, (list, dict)) else None
