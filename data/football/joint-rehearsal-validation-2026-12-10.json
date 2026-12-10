@@ -1,0 +1,32 @@
+{
+  "audit": "XG-21L.15I",
+  "status": "rehearsal_pass_production_blocked",
+  "offline_tests": {
+    "passed": 90,
+    "total": 90,
+    "run_id": 48649524474
+  },
+  "remote_rehearsal": {
+    "run_id": 48649789216,
+    "result": "PASS",
+    "events": [
+      "nhl_collect",
+      "nhl_save",
+      "football_collect",
+      "football_save"
+    ],
+    "oddspapi_requests": 0,
+    "lock_readback": {
+      "owner": null,
+      "generation": 12
+    }
+  },
+  "limitations": [
+    "Collection and persistence callbacks simulated",
+    "Two checkouts on one runner",
+    "Production NHL workflow unchanged",
+    "Football production entrypoint not enabled",
+    "Quota reconciliation and reset confirmation pending",
+    "Production lock protection and uncertain acquisition recovery require review"
+  ]
+}
