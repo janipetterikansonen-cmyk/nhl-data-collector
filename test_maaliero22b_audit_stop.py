@@ -71,6 +71,25 @@ class Tests(unittest.TestCase):
             self.assertEqual(p.read_bytes(),original)
             self.assertEqual(persist(root,{"2":a["1"]}),1)
             self.assertEqual(set(json.loads(p.read_text())),{"1","2"})
+    def test_finalize(self):
+        from unittest.mock import patch
+        from nhl_maaliero22b_finalize import finalize
+        rows=[{"id":i,"lock_sha256":str(i),"result_sha256":str(i)} for i in range(201)]
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            with patch("nhl_maaliero22b_finalize.approved",return_value=(rows[:199],[])):
+                self.assertFalse(finalize(root))
+            with patch("nhl_maaliero22b_finalize.approved",return_value=(rows,[])), patch("nhl_maaliero22b_finalize.analyze",return_value={"test":1}) as calc:
+                self.assertTrue(finalize(root))
+                self.assertEqual(len(calc.call_args.args[0]),200)
+                p=root/"audit"/"final_200.json"
+                self.assertEqual([x["id"] for x in json.loads(p.read_text())["cohort"]],list(range(200)))
+                original=p.read_bytes()
+                self.assertTrue(finalize(root))
+                self.assertEqual(p.read_bytes(),original)
+                calc.return_value={"test":2}
+                with self.assertRaisesRegex(ValueError,"Final report differs"): finalize(root)
+                self.assertEqual(p.read_bytes(),original)
     def test_analysis(self):
         m=[[0.0]*41 for _ in range(41)]
         m[1][0]=1.0
