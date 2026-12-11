@@ -34,3 +34,9 @@ class RecoveryGitTests(unittest.TestCase):
             files=restore(backup,work)
             self.assertTrue(persist_candidate(work,files,approved=True))
             self.assertEqual(subprocess.check_output(["git","show","refs/heads/football-oddspapi-pilot:"+name],cwd=remote),raw)
+            self.assertTrue(persist_candidate(work,files,approved=True))
+            (work/name).write_bytes(b"changed")
+            with self.assertRaisesRegex(ValueError,"raw_overwrite_forbidden"):
+                persist_candidate(work,files,approved=True)
+            self.assertEqual(subprocess.check_output(["git","show","refs/heads/football-oddspapi-pilot:"+name],cwd=remote),raw)
+            self.assertEqual(git(work,"diff","--cached","--name-only"),b"")
