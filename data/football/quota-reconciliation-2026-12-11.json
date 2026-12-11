@@ -1,0 +1,32 @@
+{
+  "audit": "XG-21L.20",
+  "date": "2026-12-11",
+  "observation_source": "user_reported_current_account_balance",
+  "limit": 250,
+  "used": 85,
+  "remaining": 165,
+  "previous_verified_used": 79,
+  "subsequent_nhl_http_200_runs": [
+    48614435628,
+    48637831753,
+    48658030481,
+    48677004426,
+    48699472544,
+    48713093537
+  ],
+  "increment": 6,
+  "increment_difference": 0,
+  "historical_unattributed_conservative_reserve": 11,
+  "football_reserved": 11,
+  "football_limit": 30,
+  "nhl_reserve": 96,
+  "buffer": 34,
+  "remaining_after_reserves": 35,
+  "reset_confirmed": false,
+  "status": "user_balance_matches_increment_production_blocked",
+  "limitations": [
+    "User-reported balance, not independently fetched account response",
+    "Historical attribution and reset confirmation pending",
+    "No live activation"
+  ]
+}
