@@ -1,5 +1,5 @@
 """Disabled by default; candidate for review, not scheduled."""
-import json,os,uuid,re
+import json,os,uuid,re,subprocess
 from pathlib import Path
 from football_nhl_production_pipeline import run_nhl
 from football_nhl_production_storage import persist_nhl
@@ -17,9 +17,21 @@ def run(directory,identity,recovery_destination,approved=False):
         raise ValueError("invalid_identity")
     if (os.environ.get("GITHUB_RUN_ID"),os.environ.get("GITHUB_RUN_ATTEMPT"))!=(run_id,attempt):
         raise ValueError("environment_identity_mismatch")
+    def git(*args):
+        return subprocess.check_output(["git",*args],cwd=root,text=True).strip()
+    def verify_checkout():
+        if git("symbolic-ref","HEAD")!="refs/heads/main":
+            raise RuntimeError("wrong_branch_before_request")
+        git("fetch","origin","refs/heads/main")
+        if git("rev-parse","HEAD")!=git("rev-parse","FETCH_HEAD"):
+            raise RuntimeError("stale_main_before_request")
+        if git("status","--porcelain"):
+            raise RuntimeError("dirty_checkout_before_request")
+    verify_checkout()
     def files():
         return sorted(str(p.relative_to(root)) for p in (root/"data").glob(f"NHL_*_{run_id}_{attempt}.json"))
     def collect():
+        verify_checkout()
         if files():
             raise RuntimeError("run_files_already_exist")
         exec(compile(COLLECTOR,"nhl-collector","exec"),{})
