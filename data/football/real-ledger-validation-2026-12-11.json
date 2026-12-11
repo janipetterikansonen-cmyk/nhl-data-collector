@@ -1,0 +1,20 @@
+{
+  "audit": "XG-21L.27",
+  "failed_run": 48854977745,
+  "corrected_run": 48855103552,
+  "tests_passed": 112,
+  "status": "offline_pass_production_disabled",
+  "oddspapi_requests": 0,
+  "fix": "Restore actual Path.write_text for reservation",
+  "verified": "Real ledger reservation persisted to local Git before synthetic odds collection",
+  "limitations": [
+    "synthetic verified ledger",
+    "mocked preflight and HTTP",
+    "no actual quota cycle approval"
+  ],
+  "remaining": [
+    "partial failure recovery",
+    "quota cycle confirmation",
+    "production wiring and approval"
+  ]
+}
