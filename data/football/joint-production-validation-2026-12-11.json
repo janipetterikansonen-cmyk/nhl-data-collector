@@ -1,0 +1,26 @@
+{
+  "audit": "XG-21L.26",
+  "run_id": 48779820526,
+  "tests_passed": 111,
+  "status": "offline_joint_pass_production_disabled",
+  "oddspapi_requests": 0,
+  "verified": [
+    "competing checkout denied while NHL holds lock",
+    "football execute not called on denial",
+    "NHL verified archive",
+    "football verified archive after release",
+    "final free generation 4"
+  ],
+  "limitations": [
+    "nested competing attempt rather than simultaneous HTTP calls",
+    "local Git remote",
+    "mocked HTTP and quota reservation",
+    "live workflows unchanged"
+  ],
+  "remaining": [
+    "real ledger integration",
+    "partial failure recovery",
+    "quota cycle confirmation",
+    "production approval"
+  ]
+}
