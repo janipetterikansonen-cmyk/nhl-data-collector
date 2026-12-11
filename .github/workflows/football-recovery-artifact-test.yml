@@ -1,0 +1,49 @@
+name: Football Recovery Artifact Test
+on:
+  push:
+    branches: [football-oddspapi-pilot]
+    paths:
+      - '.github/workflows/football-recovery-artifact-test.yml'
+permissions:
+  contents: read
+jobs:
+  recovery:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Simulate failed storage
+        id: simulated
+        continue-on-error: true
+        run: |
+          mkdir -p data/football/archive/123-1/1
+          printf '{"synthetic":true}\n' > data/football/archive/123-1/1/response.json
+          exit 1
+      - name: Build recovery bundle
+        if: always()
+        run: |
+          PYTHONPATH=scripts python -c "from football_recovery_bundle import bundle; bundle('.', 'recovery-backup', '123-1')"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: synthetic-recovery-${{ github.run_id }}-${{ github.run_attempt }}
+          path: recovery-backup/
+          if-no-files-found: error
+          retention-days: 7
+      - uses: actions/download-artifact@v4
+        with:
+          name: synthetic-recovery-${{ github.run_id }}-${{ github.run_attempt }}
+          path: restored-backup
+      - name: Verify recovered bytes
+        run: |
+          test "${{ steps.simulated.outcome }}" = failure
+          python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          root=Path('restored-backup')
+          m=json.loads((root/'manifest.json').read_text())
+          assert len(m['files'])==1
+          for p,h in m['files'].items():
+              assert hashlib.sha256((root/p).read_bytes()).hexdigest()==h
+              assert (root/p).read_bytes()==Path(p).read_bytes()
+          print('RECOVERY_ARTIFACT_PASS')
+          PY
