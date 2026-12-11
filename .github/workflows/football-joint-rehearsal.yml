@@ -52,7 +52,11 @@ jobs:
                   assert f.read()[1]["owner"]==fo
                   events.append("football_collect")
                   return True,"collected"
-              assert collect_locked(f,fo,d,execute,lambda:events.append("football_save"))==(True,"collected")
+              def finalize():
+                  assert f.read()[1]["owner"]==fo
+                  events.append("football_save")
+                  return True
+              assert collect_locked(f,fo,d,execute,finalize)==(True,"collected")
               assert events==["nhl_collect","nhl_save","football_collect","football_save"]
               assert f.read()[1]=={"owner":None,"generation":initial["generation"]+6}
               print(json.dumps({"joint_rehearsal":"PASS","events":events,"oddspapi_requests":0}))
