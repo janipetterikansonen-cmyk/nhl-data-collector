@@ -32,4 +32,9 @@ def persist_reservation(start, run_id, now, expected_total):
     remote = git("ls-remote","--exit-code","origin","refs/heads/"+BRANCH).split()[0]
     if remote != commit:
         raise RuntimeError("reservation_not_verified")
+    git("fetch","origin",BRANCH)
+    if git("rev-parse","FETCH_HEAD") != commit:
+        raise RuntimeError("reservation_readback_head_changed")
+    if json.loads(git("show",commit+":"+LEDGER)) != updated:
+        raise RuntimeError("reservation_readback_mismatch")
     return commit
