@@ -30,6 +30,11 @@ def persist_candidate(directory, files, approved=False):
         raise ValueError("stale_checkout")
     if git("diff","--cached","--name-only"):
         raise ValueError("unexpected_staged_files")
+    tracked=set(git("ls-tree","-r","--name-only","-z","HEAD").decode().split("\0"))
+    for p,digest in hashes.items():
+        if p!="data/football/archive/market.json" and p in tracked:
+            if hashlib.sha256(git("show","HEAD:"+p)).digest()!=digest:
+                raise ValueError("raw_overwrite_forbidden")
     git("add","--",*paths)
     staged=git("diff","--cached","--name-only","-z").decode().split("\0")
     if any(p and p not in hashes for p in staged):
