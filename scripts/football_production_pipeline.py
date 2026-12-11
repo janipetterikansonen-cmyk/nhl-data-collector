@@ -6,8 +6,9 @@ from football_production_archive import persist_candidate
 from football_archive_pipeline import process
 from football_oddspapi_pilot import __file__ as collector_file
 from football_guarded_pilot import execute
+from football_recovery_bundle import bundle
 
-def run_football(directory, identity, approved=False):
+def run_football(directory, identity, approved=False, recovery_destination=None):
     if approved is not True:
         return False,"production_disabled"
     root=Path(directory).resolve()
@@ -44,4 +45,7 @@ def run_football(directory, identity, approved=False):
                 if persist_candidate(root,files,approved=True) is not True:
                     raise RuntimeError("partial_archive_unverified")
             raise
-    return run_candidate("football",root,identity,guarded_execute,finalize,archive,approved=True)
+    outcome=run_candidate("football",root,identity,guarded_execute,finalize,archive,approved=True)
+    if recovery_destination is not None and outcome[1] in ("work_failed_lock_retained","release_unverified"):
+        bundle(root,recovery_destination,run_id)
+    return outcome
