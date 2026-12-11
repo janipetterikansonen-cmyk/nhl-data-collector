@@ -1,0 +1,51 @@
+# Review-only template; outside .github/workflows and not active.
+name: NHL OddsPapi Collector
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 19,21,23,1,3,5 * * *'
+      timezone: Europe/Helsinki
+permissions:
+  contents: write
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main' && vars.NHL_SHARED_LOCK_APPROVED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Configure Git
+        run: |
+          git config user.name "NHL Collector"
+          git config user.email "collector@users.noreply.github.com"
+      - name: Collect and verify under shared lock
+        env:
+          ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
+          PYTHONPATH: scripts
+        run: |
+          python - <<'PY'
+          import os,uuid
+          from pathlib import Path
+          from football_nhl_live_candidate import run
+          identity=(os.environ["GITHUB_RUN_ID"],os.environ["GITHUB_RUN_ATTEMPT"],os.environ["GITHUB_JOB"],uuid.uuid4().hex)
+          ok,reason=run(Path.cwd(),identity,Path(os.environ["RUNNER_TEMP"])/"nhl-backup",approved=True)
+          print("NHL_SHARED_RESULT",reason)
+          raise SystemExit(0 if ok else 1)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: failure() && !cancelled()
+        with:
+          name: nhl-odds-backup-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/nhl-backup
+            data/NHL_raw_*_${{ github.run_id }}_${{ github.run_attempt }}.json
+            data/NHL_report_*_${{ github.run_id }}_${{ github.run_attempt }}.json
+          retention-days: 30
+          if-no-files-found: warn
