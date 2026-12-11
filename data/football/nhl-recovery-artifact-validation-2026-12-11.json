@@ -1,0 +1,24 @@
+{
+  "audit": "XG-21L.32F",
+  "status": "offline_and_artifact_verified",
+  "offline_run": 48865785315,
+  "offline_tests_passed": 138,
+  "artifact_run": 48865939800,
+  "artifact_id": 16563024966,
+  "artifact_bytes": 966,
+  "retention_days": 7,
+  "verified": [
+    "failed persistence retains lock",
+    "exact raw and report recovery bundle",
+    "artifact upload and download",
+    "byte and SHA256 verification"
+  ],
+  "limitations": [
+    "synthetic HTTP",
+    "production workflow not wired",
+    "hard runner loss not tested",
+    "artifact expires"
+  ],
+  "oddspapi_requests": 0,
+  "main_modified": false
+}
