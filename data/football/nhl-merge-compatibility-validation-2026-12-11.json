@@ -1,0 +1,15 @@
+{
+  "audit": "XG-21L.32B",
+  "status": "offline_verified",
+  "run": 48864161080,
+  "tests_passed": 130,
+  "verified": {
+    "odds_rows": 7,
+    "invalid_reports_rejected": 1,
+    "research_ready_fixtures": 0,
+    "csv_sha256_match": true
+  },
+  "scope": "frozen current collector and merge Python code with synthetic fixture; not live workflow trigger or full postgame merge",
+  "oddspapi_requests": 0,
+  "main_modified": false
+}
