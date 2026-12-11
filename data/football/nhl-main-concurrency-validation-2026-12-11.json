@@ -1,0 +1,23 @@
+{
+  "audit": "XG-21L.32D",
+  "status": "offline_verified",
+  "runs": [
+    48864726406,
+    48864919037
+  ],
+  "tests_passed": 134,
+  "verified": [
+    "stale checkout rejected",
+    "other writer preserved",
+    "local report preserved",
+    "fast-forward recovery tested for stale checkout",
+    "competing push rejected and local commit preserved"
+  ],
+  "limitations": [
+    "local Git remote",
+    "no automatic recovery after competing push",
+    "production backup integration pending"
+  ],
+  "oddspapi_requests": 0,
+  "main_modified": false
+}
