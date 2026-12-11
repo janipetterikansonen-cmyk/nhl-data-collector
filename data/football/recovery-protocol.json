@@ -1,0 +1,24 @@
+{
+  "audit": "XG-21L.29",
+  "status": "design_only",
+  "automatic_unlock": false,
+  "automatic_refund": false,
+  "automatic_api_retry": false,
+  "steps": [
+    "Disable new football launches and establish that the lock owner and all its attempts have stopped.",
+    "Read protected lock ref and record owner, generation and commit.",
+    "Inspect remote quota reservation and archive commits; do not infer missing data from absent files.",
+    "Recover exact raw bytes and metadata from retained runner artifacts if available; verify hashes and run identity.",
+    "Persist recovered files using normal fast-forward commit; verify remote bytes. Mark incomplete runs as incomplete.",
+    "If runner artifacts are absent, record irrecoverable data loss and retain conservative quota reservation.",
+    "Require explicit operator approval and verified unchanged owner/generation before normal CAS release.",
+    "Verify free lock by independent readback; never force push or delete lock ref."
+  ],
+  "required_before_activation": [
+    "Always-upload recovery artifact for failed jobs, without secrets",
+    "Test push failure and recovery artifact restoration",
+    "Test runner termination with missing artifacts",
+    "NHL failure report persistence",
+    "Confirm quota cycle and approve production wiring"
+  ]
+}
