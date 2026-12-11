@@ -1,0 +1,23 @@
+{
+  "audit": "XG-21L.29I",
+  "status": "offline_and_artifact_verified",
+  "offline_run": 48861324057,
+  "tests_passed": 125,
+  "artifact_run": 48861461055,
+  "artifact_id": 16562845826,
+  "artifact_bytes": 1070,
+  "retention_days": 7,
+  "verified": [
+    "actual guarded collector with mocked HTTP",
+    "simulated persistence failure",
+    "local Git lock and ledger",
+    "artifact upload and download",
+    "exact bytes and SHA256"
+  ],
+  "oddspapi_requests": 0,
+  "limitations": [
+    "test workflow only",
+    "hard runner loss not tested",
+    "main unchanged"
+  ]
+}
