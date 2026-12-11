@@ -1,0 +1,14 @@
+{
+  "audit": "XG-21L.22A",
+  "run_id": 48778265493,
+  "tests_passed": 101,
+  "status": "candidate_routing_pass_production_disabled",
+  "oddspapi_requests": 0,
+  "limitations": [
+    "Mocked adapters",
+    "No scheduled workflow wiring",
+    "Production persistence not wired",
+    "Quota cycle unconfirmed"
+  ],
+  "next": "Prepare production persistence candidate without changing main"
+}
