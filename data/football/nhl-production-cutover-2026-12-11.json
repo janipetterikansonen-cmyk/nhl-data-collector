@@ -1,0 +1,21 @@
+{
+  "audit": "XG-21L.36C",
+  "status": "installed_awaiting_first_scheduled_run",
+  "approval": "explicit user approval NHL only",
+  "main_workflow_commit": "a5d03ea02079abc689c6662dfa5889bc93fb3fa4",
+  "backup_commit": "c357000137cf12f3aefea913e588ec8f1a66c9bb",
+  "dependencies_verified": 11,
+  "offline_tests": 146,
+  "lock": {
+    "owner": null,
+    "generation": 2
+  },
+  "last_legacy_run": 48866494255,
+  "football_enabled": false,
+  "extra_oddspapi_requests": 0,
+  "limitations": [
+    "first production run not observed",
+    "workflow approval gate replaced by explicit installation approval",
+    "quota reset unverified"
+  ]
+}
