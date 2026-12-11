@@ -4,11 +4,13 @@ import re
 import subprocess
 from pathlib import Path
 
-def persist_nhl(directory, files, run_id, attempt, approved=False):
+def persist_nhl(directory, files, run_id, attempt, approved=False, target_branch='football-oddspapi-pilot'):
     if approved is not True:
         return False
     root=Path(directory).resolve()
-    ref="refs/heads/football-oddspapi-pilot"
+    if target_branch not in ("football-oddspapi-pilot","main"):
+        raise ValueError("invalid_target_branch")
+    ref="refs/heads/"+target_branch
     def git(*args):
         return subprocess.run(["git",*args],cwd=root,check=True,capture_output=True,timeout=60).stdout
     if not all(re.fullmatch(r"[0-9]+",v) for v in (run_id,attempt)):
