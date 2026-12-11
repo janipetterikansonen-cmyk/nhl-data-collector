@@ -1,0 +1,52 @@
+# Review only. Do not install or activate until NHL shared locking and quota audit are verified.
+name: Football OddsPapi Production
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: football-oddspapi-production
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/football-oddspapi-pilot' && vars.FOOTBALL_SHARED_LOCK_APPROVED == 'true' && vars.NHL_SHARED_LOCK_APPROVED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: football-oddspapi-pilot
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Configure Git
+        run: |
+          git config user.name "Football Collector"
+          git config user.email "collector@users.noreply.github.com"
+      - name: Guarded collection
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
+          PYTHONPATH: scripts
+        run: |
+          python - <<'PY'
+          import os,uuid
+          from pathlib import Path
+          from football_production_pipeline import run_football
+          identity=(os.environ["GITHUB_RUN_ID"],os.environ["GITHUB_RUN_ATTEMPT"],os.environ["GITHUB_JOB"],uuid.uuid4().hex)
+          ok,reason=run_football(Path.cwd(),identity,approved=True,recovery_destination=Path(os.environ["RUNNER_TEMP"])/"football-backup")
+          print("FOOTBALL_SHARED_RESULT",reason)
+          raise SystemExit(0 if ok else 1)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: failure() && !cancelled()
+        with:
+          name: football-odds-backup-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/football-backup
+            data/football/archive/${{ github.run_id }}-${{ github.run_attempt }}/
+          retention-days: 30
+          if-no-files-found: warn
