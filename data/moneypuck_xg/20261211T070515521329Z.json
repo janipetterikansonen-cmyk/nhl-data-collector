@@ -1,0 +1,1392 @@
+{
+  "source": "MoneyPuck.com",
+  "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+  "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+  "results_sha256": "179e2c09ee20928af773fc92bc74dcf181d36dabce1a52c2739870e34fe8d1bd",
+  "counts": {
+    "verified": 57,
+    "missing": 3,
+    "rejected": 19
+  },
+  "records": [
+    {
+      "fixture_id": "id1500023472909702",
+      "nhl_game_id": 2026020431,
+      "status": "rejected",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "reason": "Official shots on goal mismatch"
+    },
+    {
+      "fixture_id": "id1500023472909704",
+      "nhl_game_id": 2026020432,
+      "status": "rejected",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "reason": "Official shots on goal mismatch"
+    },
+    {
+      "fixture_id": "id1500023472909706",
+      "nhl_game_id": 2026020433,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 3.09487,
+      "xg_away_60": 2.45282,
+      "regulation_unblocked_attempts": [
+        49,
+        31
+      ],
+      "full_game_sog": [
+        31,
+        21
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909708",
+      "nhl_game_id": 2026020434,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 3.09659,
+      "xg_away_60": 2.26344,
+      "regulation_unblocked_attempts": [
+        39,
+        30
+      ],
+      "full_game_sog": [
+        26,
+        16
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909710",
+      "nhl_game_id": 2026020435,
+      "status": "rejected",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "reason": "Official shots on goal mismatch"
+    },
+    {
+      "fixture_id": "id1500023472909714",
+      "nhl_game_id": 2026020436,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 3.31678,
+      "xg_away_60": 2.51805,
+      "regulation_unblocked_attempts": [
+        44,
+        26
+      ],
+      "full_game_sog": [
+        30,
+        17
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909716",
+      "nhl_game_id": 2026020437,
+      "status": "rejected",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "reason": "Official shots on goal mismatch"
+    },
+    {
+      "fixture_id": "id1500023472909718",
+      "nhl_game_id": 2026020438,
+      "status": "rejected",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "reason": "Official shots on goal mismatch"
+    },
+    {
+      "fixture_id": "id1500023472909720",
+      "nhl_game_id": 2026020439,
+      "status": "rejected",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "reason": "Official shots on goal mismatch"
+    },
+    {
+      "fixture_id": "id1500023472909722",
+      "nhl_game_id": 2026020440,
+      "status": "rejected",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "reason": "Official shots on goal mismatch"
+    },
+    {
+      "fixture_id": "id1500023472909724",
+      "nhl_game_id": 2026020441,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 3.68617,
+      "xg_away_60": 1.85064,
+      "regulation_unblocked_attempts": [
+        40,
+        30
+      ],
+      "full_game_sog": [
+        22,
+        31
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909726",
+      "nhl_game_id": 2026020442,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 1.96333,
+      "xg_away_60": 4.92473,
+      "regulation_unblocked_attempts": [
+        30,
+        50
+      ],
+      "full_game_sog": [
+        16,
+        34
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909728",
+      "nhl_game_id": 2026020443,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 2.90963,
+      "xg_away_60": 3.09953,
+      "regulation_unblocked_attempts": [
+        43,
+        39
+      ],
+      "full_game_sog": [
+        26,
+        29
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909730",
+      "nhl_game_id": 2026020444,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 3.30899,
+      "xg_away_60": 2.18027,
+      "regulation_unblocked_attempts": [
+        40,
+        40
+      ],
+      "full_game_sog": [
+        28,
+        25
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909732",
+      "nhl_game_id": 2026020445,
+      "status": "rejected",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "reason": "Official shots on goal mismatch"
+    },
+    {
+      "fixture_id": "id1500023472909734",
+      "nhl_game_id": 2026020446,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 2.03041,
+      "xg_away_60": 2.42058,
+      "regulation_unblocked_attempts": [
+        38,
+        36
+      ],
+      "full_game_sog": [
+        22,
+        28
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909736",
+      "nhl_game_id": 2026020447,
+      "status": "rejected",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "reason": "Official shots on goal mismatch"
+    },
+    {
+      "fixture_id": "id1500023472909738",
+      "nhl_game_id": 2026020448,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 2.66937,
+      "xg_away_60": 2.33838,
+      "regulation_unblocked_attempts": [
+        48,
+        39
+      ],
+      "full_game_sog": [
+        29,
+        24
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909740",
+      "nhl_game_id": 2026020449,
+      "status": "rejected",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "reason": "Official shots on goal mismatch"
+    },
+    {
+      "fixture_id": "id1500023472909742",
+      "nhl_game_id": 2026020450,
+      "status": "rejected",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "reason": "Official shots on goal mismatch"
+    },
+    {
+      "fixture_id": "id1500023472909744",
+      "nhl_game_id": 2026020451,
+      "status": "rejected",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "reason": "Official shots on goal mismatch"
+    },
+    {
+      "fixture_id": "id1500023472909746",
+      "nhl_game_id": 2026020452,
+      "status": "rejected",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "reason": "Official shots on goal mismatch"
+    },
+    {
+      "fixture_id": "id1500023472909748",
+      "nhl_game_id": 2026020453,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 5.00662,
+      "xg_away_60": 3.35872,
+      "regulation_unblocked_attempts": [
+        57,
+        38
+      ],
+      "full_game_sog": [
+        42,
+        28
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909750",
+      "nhl_game_id": 2026020454,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 4.1551,
+      "xg_away_60": 1.26443,
+      "regulation_unblocked_attempts": [
+        50,
+        23
+      ],
+      "full_game_sog": [
+        34,
+        11
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909752",
+      "nhl_game_id": 2026020455,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 4.93149,
+      "xg_away_60": 4.06339,
+      "regulation_unblocked_attempts": [
+        55,
+        42
+      ],
+      "full_game_sog": [
+        35,
+        23
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909754",
+      "nhl_game_id": 2026020456,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 4.97686,
+      "xg_away_60": 3.52378,
+      "regulation_unblocked_attempts": [
+        47,
+        49
+      ],
+      "full_game_sog": [
+        31,
+        33
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909756",
+      "nhl_game_id": 2026020457,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 1.78209,
+      "xg_away_60": 3.33582,
+      "regulation_unblocked_attempts": [
+        19,
+        43
+      ],
+      "full_game_sog": [
+        15,
+        28
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909758",
+      "nhl_game_id": 2026020458,
+      "status": "rejected",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "reason": "Official shots on goal mismatch"
+    },
+    {
+      "fixture_id": "id1500023472909760",
+      "nhl_game_id": 2026020459,
+      "status": "rejected",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "reason": "Official shots on goal mismatch"
+    },
+    {
+      "fixture_id": "id1500023472909762",
+      "nhl_game_id": 2026020460,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 2.35434,
+      "xg_away_60": 3.97983,
+      "regulation_unblocked_attempts": [
+        41,
+        48
+      ],
+      "full_game_sog": [
+        29,
+        31
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909764",
+      "nhl_game_id": 2026020461,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 4.71869,
+      "xg_away_60": 3.76333,
+      "regulation_unblocked_attempts": [
+        46,
+        45
+      ],
+      "full_game_sog": [
+        34,
+        19
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909766",
+      "nhl_game_id": 2026020462,
+      "status": "rejected",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "reason": "Official shots on goal mismatch"
+    },
+    {
+      "fixture_id": "id1500023472909768",
+      "nhl_game_id": 2026020463,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 3.31953,
+      "xg_away_60": 2.52623,
+      "regulation_unblocked_attempts": [
+        42,
+        28
+      ],
+      "full_game_sog": [
+        27,
+        16
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909770",
+      "nhl_game_id": 2026020469,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 2.65526,
+      "xg_away_60": 1.74322,
+      "regulation_unblocked_attempts": [
+        33,
+        41
+      ],
+      "full_game_sog": [
+        17,
+        27
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909772",
+      "nhl_game_id": 2026020470,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 2.54856,
+      "xg_away_60": 3.96495,
+      "regulation_unblocked_attempts": [
+        31,
+        64
+      ],
+      "full_game_sog": [
+        18,
+        39
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909774",
+      "nhl_game_id": 2026020471,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 3.35885,
+      "xg_away_60": 2.19948,
+      "regulation_unblocked_attempts": [
+        53,
+        37
+      ],
+      "full_game_sog": [
+        39,
+        25
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909776",
+      "nhl_game_id": 2026020472,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 3.89408,
+      "xg_away_60": 1.9845,
+      "regulation_unblocked_attempts": [
+        60,
+        31
+      ],
+      "full_game_sog": [
+        33,
+        21
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909778",
+      "nhl_game_id": 2026020473,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 3.38733,
+      "xg_away_60": 2.38618,
+      "regulation_unblocked_attempts": [
+        45,
+        34
+      ],
+      "full_game_sog": [
+        22,
+        17
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909780",
+      "nhl_game_id": 2026020474,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 3.88276,
+      "xg_away_60": 2.17963,
+      "regulation_unblocked_attempts": [
+        46,
+        41
+      ],
+      "full_game_sog": [
+        35,
+        24
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909782",
+      "nhl_game_id": 2026020475,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 1.41883,
+      "xg_away_60": 3.62176,
+      "regulation_unblocked_attempts": [
+        22,
+        39
+      ],
+      "full_game_sog": [
+        12,
+        31
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909784",
+      "nhl_game_id": 2026020464,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 3.57348,
+      "xg_away_60": 3.4031,
+      "regulation_unblocked_attempts": [
+        34,
+        48
+      ],
+      "full_game_sog": [
+        21,
+        31
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909786",
+      "nhl_game_id": 2026020465,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 5.39923,
+      "xg_away_60": 2.36683,
+      "regulation_unblocked_attempts": [
+        53,
+        35
+      ],
+      "full_game_sog": [
+        30,
+        25
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909788",
+      "nhl_game_id": 2026020466,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 3.11768,
+      "xg_away_60": 2.09127,
+      "regulation_unblocked_attempts": [
+        36,
+        34
+      ],
+      "full_game_sog": [
+        21,
+        25
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909790",
+      "nhl_game_id": 2026020467,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 2.86107,
+      "xg_away_60": 4.04268,
+      "regulation_unblocked_attempts": [
+        44,
+        47
+      ],
+      "full_game_sog": [
+        32,
+        35
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909792",
+      "nhl_game_id": 2026020468,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 2.91621,
+      "xg_away_60": 4.22165,
+      "regulation_unblocked_attempts": [
+        38,
+        38
+      ],
+      "full_game_sog": [
+        25,
+        28
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909794",
+      "nhl_game_id": 2026020478,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 3.8231,
+      "xg_away_60": 2.53825,
+      "regulation_unblocked_attempts": [
+        50,
+        35
+      ],
+      "full_game_sog": [
+        33,
+        19
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909796",
+      "nhl_game_id": 2026020479,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 2.53437,
+      "xg_away_60": 3.55501,
+      "regulation_unblocked_attempts": [
+        37,
+        57
+      ],
+      "full_game_sog": [
+        28,
+        34
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909798",
+      "nhl_game_id": 2026020480,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 3.36296,
+      "xg_away_60": 3.30612,
+      "regulation_unblocked_attempts": [
+        43,
+        30
+      ],
+      "full_game_sog": [
+        27,
+        24
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909800",
+      "nhl_game_id": 2026020481,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 2.64101,
+      "xg_away_60": 3.70487,
+      "regulation_unblocked_attempts": [
+        38,
+        62
+      ],
+      "full_game_sog": [
+        22,
+        38
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909802",
+      "nhl_game_id": 2026020476,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 3.06627,
+      "xg_away_60": 2.8107,
+      "regulation_unblocked_attempts": [
+        45,
+        40
+      ],
+      "full_game_sog": [
+        33,
+        31
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909804",
+      "nhl_game_id": 2026020477,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 2.83648,
+      "xg_away_60": 3.76852,
+      "regulation_unblocked_attempts": [
+        40,
+        56
+      ],
+      "full_game_sog": [
+        28,
+        35
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909806",
+      "nhl_game_id": 2026020483,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 2.38578,
+      "xg_away_60": 3.53277,
+      "regulation_unblocked_attempts": [
+        47,
+        33
+      ],
+      "full_game_sog": [
+        37,
+        21
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909808",
+      "nhl_game_id": 2026020484,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 2.88142,
+      "xg_away_60": 4.54055,
+      "regulation_unblocked_attempts": [
+        38,
+        53
+      ],
+      "full_game_sog": [
+        23,
+        40
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909810",
+      "nhl_game_id": 2026020485,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 1.85079,
+      "xg_away_60": 3.51795,
+      "regulation_unblocked_attempts": [
+        37,
+        34
+      ],
+      "full_game_sog": [
+        19,
+        22
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909812",
+      "nhl_game_id": 2026020482,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 2.46231,
+      "xg_away_60": 3.09328,
+      "regulation_unblocked_attempts": [
+        40,
+        46
+      ],
+      "full_game_sog": [
+        28,
+        36
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909814",
+      "nhl_game_id": 2026020486,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 5.71004,
+      "xg_away_60": 3.90928,
+      "regulation_unblocked_attempts": [
+        65,
+        39
+      ],
+      "full_game_sog": [
+        40,
+        28
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909816",
+      "nhl_game_id": 2026020487,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 3.14512,
+      "xg_away_60": 1.79004,
+      "regulation_unblocked_attempts": [
+        41,
+        36
+      ],
+      "full_game_sog": [
+        28,
+        24
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909818",
+      "nhl_game_id": 2026020488,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 4.72981,
+      "xg_away_60": 2.90212,
+      "regulation_unblocked_attempts": [
+        50,
+        40
+      ],
+      "full_game_sog": [
+        38,
+        25
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909820",
+      "nhl_game_id": 2026020489,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 2.06373,
+      "xg_away_60": 2.87056,
+      "regulation_unblocked_attempts": [
+        33,
+        34
+      ],
+      "full_game_sog": [
+        19,
+        21
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909822",
+      "nhl_game_id": 2026020490,
+      "status": "rejected",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "reason": "Official shots on goal mismatch"
+    },
+    {
+      "fixture_id": "id1500023472909824",
+      "nhl_game_id": 2026020491,
+      "status": "rejected",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "reason": "Official shots on goal mismatch"
+    },
+    {
+      "fixture_id": "id1500023472909826",
+      "nhl_game_id": 2026020492,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 2.25457,
+      "xg_away_60": 5.54359,
+      "regulation_unblocked_attempts": [
+        31,
+        64
+      ],
+      "full_game_sog": [
+        19,
+        40
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909828",
+      "nhl_game_id": 2026020493,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 3.65283,
+      "xg_away_60": 3.30277,
+      "regulation_unblocked_attempts": [
+        42,
+        46
+      ],
+      "full_game_sog": [
+        33,
+        34
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909830",
+      "nhl_game_id": 2026020494,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 2.09872,
+      "xg_away_60": 3.68188,
+      "regulation_unblocked_attempts": [
+        34,
+        40
+      ],
+      "full_game_sog": [
+        18,
+        32
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909832",
+      "nhl_game_id": 2026020495,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 3.0217,
+      "xg_away_60": 1.81012,
+      "regulation_unblocked_attempts": [
+        52,
+        27
+      ],
+      "full_game_sog": [
+        39,
+        20
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909834",
+      "nhl_game_id": 2026020496,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 2.43545,
+      "xg_away_60": 1.91821,
+      "regulation_unblocked_attempts": [
+        36,
+        40
+      ],
+      "full_game_sog": [
+        27,
+        26
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909836",
+      "nhl_game_id": 2026020497,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 1.58849,
+      "xg_away_60": 2.48205,
+      "regulation_unblocked_attempts": [
+        25,
+        39
+      ],
+      "full_game_sog": [
+        21,
+        30
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909838",
+      "nhl_game_id": 2026020498,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 2.91359,
+      "xg_away_60": 2.94686,
+      "regulation_unblocked_attempts": [
+        40,
+        42
+      ],
+      "full_game_sog": [
+        29,
+        30
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909840",
+      "nhl_game_id": 2026020499,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 3.57329,
+      "xg_away_60": 4.31533,
+      "regulation_unblocked_attempts": [
+        45,
+        41
+      ],
+      "full_game_sog": [
+        26,
+        29
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909842",
+      "nhl_game_id": 2026020500,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 1.96178,
+      "xg_away_60": 2.12091,
+      "regulation_unblocked_attempts": [
+        33,
+        29
+      ],
+      "full_game_sog": [
+        23,
+        24
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909844",
+      "nhl_game_id": 2026020501,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 3.93546,
+      "xg_away_60": 2.14527,
+      "regulation_unblocked_attempts": [
+        26,
+        36
+      ],
+      "full_game_sog": [
+        17,
+        17
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909846",
+      "nhl_game_id": 2026020502,
+      "status": "rejected",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "reason": "Official shots on goal mismatch"
+    },
+    {
+      "fixture_id": "id1500023472909848",
+      "nhl_game_id": 2026020503,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 2.68011,
+      "xg_away_60": 2.51896,
+      "regulation_unblocked_attempts": [
+        44,
+        46
+      ],
+      "full_game_sog": [
+        28,
+        25
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909850",
+      "nhl_game_id": 2026020504,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 4.79453,
+      "xg_away_60": 2.10212,
+      "regulation_unblocked_attempts": [
+        63,
+        36
+      ],
+      "full_game_sog": [
+        41,
+        24
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909852",
+      "nhl_game_id": 2026020505,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 2.41153,
+      "xg_away_60": 4.19323,
+      "regulation_unblocked_attempts": [
+        31,
+        64
+      ],
+      "full_game_sog": [
+        22,
+        36
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909854",
+      "nhl_game_id": 2026020506,
+      "status": "verified",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00",
+      "xg_home_60": 3.92165,
+      "xg_away_60": 3.35826,
+      "regulation_unblocked_attempts": [
+        44,
+        48
+      ],
+      "full_game_sog": [
+        33,
+        28
+      ]
+    },
+    {
+      "fixture_id": "id1500023472909856",
+      "nhl_game_id": 2026020507,
+      "status": "missing",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00"
+    },
+    {
+      "fixture_id": "id1500023472909858",
+      "nhl_game_id": 2026020508,
+      "status": "missing",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00"
+    },
+    {
+      "fixture_id": "id1500023472909860",
+      "nhl_game_id": 2026020509,
+      "status": "missing",
+      "source": "MoneyPuck.com",
+      "scope": "postgame_regulation_periods_1_3",
+      "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "fetched_at_utc": "2026-12-11T07:05:15.521329+00:00"
+    }
+  ]
+}
