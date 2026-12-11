@@ -1,0 +1,54 @@
+name: Football Integrated Recovery Test
+on:
+  push:
+    branches: [football-oddspapi-pilot]
+    paths:
+      - '.github/workflows/football-integrated-recovery-test.yml'
+permissions:
+  contents: read
+jobs:
+  recovery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Simulate collection and persistence failure
+        env:
+          RECOVERY_TEST_EXPORT: ${{ runner.temp }}/recovery-export
+        run: |
+          cd scripts
+          python -m unittest test_football_recovery_storage_failure -v
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: integrated-recovery-test
+          path: ${{ runner.temp }}/recovery-export
+          retention-days: 7
+          if-no-files-found: error
+      - uses: actions/download-artifact@v4
+        with:
+          name: integrated-recovery-test
+          path: ${{ runner.temp }}/recovery-download
+      - name: Verify downloaded bytes
+        env:
+          RECOVERY_TEST_EXPORT: ${{ runner.temp }}/recovery-export
+          RECOVERY_TEST_DOWNLOAD: ${{ runner.temp }}/recovery-download
+        run: |
+          python - <<'PY'
+          import os,json,hashlib
+          from pathlib import Path
+          source=Path(os.environ["RECOVERY_TEST_EXPORT"])
+          target=Path(os.environ["RECOVERY_TEST_DOWNLOAD"])
+          assert (source/"manifest.json").read_bytes()==(target/"manifest.json").read_bytes()
+          manifest=json.loads((target/"manifest.json").read_text())
+          assert len(manifest["files"])==2
+          for name,digest in manifest["files"].items():
+              raw=(target/name).read_bytes()
+              assert raw==(source/name).read_bytes()
+              assert hashlib.sha256(raw).hexdigest()==digest
+          print("INTEGRATED_RECOVERY_ARTIFACT_PASS")
+          PY
