@@ -1,0 +1,47 @@
+name: NHL Recovery Artifact Test
+on:
+  push:
+    branches: [football-oddspapi-pilot]
+    paths: ['.github/workflows/football-nhl-recovery-artifact-test.yml']
+permissions:
+  contents: read
+jobs:
+  recovery:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Simulate failed persistence
+        env:
+          NHL_RECOVERY_TEST_EXPORT: ${{ runner.temp }}/nhl-backup
+        run: PYTHONPATH=scripts python -m unittest test_football_nhl_main_recovery
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nhl-recovery-test
+          path: ${{ runner.temp }}/nhl-backup
+          retention-days: 7
+          if-no-files-found: error
+      - uses: actions/download-artifact@v4
+        with:
+          name: nhl-recovery-test
+          path: ${{ runner.temp }}/nhl-restored
+      - name: Verify downloaded bytes
+        run: |
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          root=Path(os.environ["RUNNER_TEMP"])
+          a=root/"nhl-backup"
+          b=root/"nhl-restored"
+          assert (a/"manifest.json").read_bytes()==(b/"manifest.json").read_bytes()
+          m=json.loads((b/"manifest.json").read_text())
+          assert len(m["files"])==2
+          for name,digest in m["files"].items():
+              assert (a/name).read_bytes()==(b/name).read_bytes()
+              assert hashlib.sha256((b/name).read_bytes()).hexdigest()==digest
+          print("NHL_RECOVERY_ARTIFACT_PASS")
+          PY
