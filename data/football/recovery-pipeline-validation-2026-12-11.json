@@ -1,0 +1,23 @@
+{
+  "audit": "XG-21L.29H",
+  "run": 48861062631,
+  "tests_passed": 124,
+  "status": "offline_verified",
+  "verified": [
+    "bundle generated on mocked failed candidate",
+    "exact bytes and SHA256",
+    "no bundle on denied lock"
+  ],
+  "oddspapi_requests": 0,
+  "limitations": [
+    "candidate outcome mocked",
+    "optional recovery destination",
+    "production upload not wired",
+    "hard runner loss not tested"
+  ],
+  "remaining": [
+    "integrated actual artifact upload after simulated persistence failure",
+    "quota confirmation",
+    "production audit and explicit approval"
+  ]
+}
