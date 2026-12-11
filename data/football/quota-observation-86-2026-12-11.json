@@ -1,0 +1,20 @@
+{
+  "audit": "XG-21L.30",
+  "date": "2026-12-11",
+  "source": "user_reported_account_display",
+  "used": 86,
+  "previous_used": 85,
+  "increment": 1,
+  "limit": 250,
+  "remaining": 164,
+  "nhl_reserve": 102,
+  "buffer": 34,
+  "free": 28,
+  "football_reserved": 11,
+  "football_limit": 30,
+  "max_two_credit_runs": 9,
+  "increment_attribution": "unverified",
+  "reset_confirmed": false,
+  "activation": "blocked",
+  "oddspapi_requests": 0
+}
