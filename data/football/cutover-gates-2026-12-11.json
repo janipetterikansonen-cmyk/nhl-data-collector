@@ -1,0 +1,36 @@
+{
+  "audit": "XG-21L.34",
+  "status": "activation_blocked",
+  "offline_tests": 143,
+  "run": 48867230812,
+  "quota": {
+    "source": "last user observation",
+    "used": 86,
+    "limit": 250,
+    "remaining": 164,
+    "nhl_reserve": 102,
+    "buffer": 34,
+    "free": 28,
+    "football_reserved": 11,
+    "football_limit": 30,
+    "max_two_credit_runs": 9,
+    "ledger_status": "pilot_workflow_history_verified_shared_audit_pending",
+    "reset_confirmed": false
+  },
+  "sequence": [
+    "verify current quota and historical attribution without assuming reset",
+    "review and obtain explicit NHL main change approval",
+    "install NHL candidate and verify actual shared lock participation and merge trigger",
+    "verify football ledger and cycle reset before enabling football",
+    "manual guarded football run only after separate approval",
+    "verify archive and actual quota delta before scheduling"
+  ],
+  "limitations": [
+    "workflow templates static tested only",
+    "no actual joint production run",
+    "account observation stale",
+    "external API clients not covered"
+  ],
+  "oddspapi_requests": 0,
+  "main_modified": false
+}
