@@ -76,6 +76,11 @@ class PartialFailureTests(unittest.TestCase):
                 self.assertEqual((archive/"1-1/1/response.json").read_bytes(),responses[0].content)
                 self.assertFalse((archive/"1-1/2/response.json").exists())
                 self.assertFalse((archive/"market.json").exists())
+                import subprocess
+                for name in ("response.json","metadata.json"):
+                    p=archive/"1-1/1"/name
+                    remote_bytes=subprocess.check_output(["git","show",head+":"+str(p.relative_to(work))],cwd=remote)
+                    self.assertEqual(remote_bytes,p.read_bytes())
                 self.assertEqual(get.call_count,3)
                 saved=json.loads(git(remote,"show",head+":data/football/quota-ledger.json"))
                 self.assertEqual(saved["reservations"][0]["run_id"],"1-1")
