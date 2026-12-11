@@ -1,0 +1,22 @@
+{
+  "audit": "XG-21L.31B",
+  "status": "offline_verified",
+  "run": 48863218360,
+  "tests_passed": 127,
+  "verified": [
+    "86 to 0 blocked",
+    "86 to 85 blocked",
+    "valid_from change blocked",
+    "valid_until change blocked",
+    "86 to 86 allowed subject to other guards",
+    "86 to 87 allowed subject to other guards"
+  ],
+  "limitations": [
+    "mock account observations",
+    "actual reset not verified",
+    "subscription identity not compared",
+    "reset after final account check not covered"
+  ],
+  "oddspapi_requests": 0,
+  "activation": "blocked"
+}
