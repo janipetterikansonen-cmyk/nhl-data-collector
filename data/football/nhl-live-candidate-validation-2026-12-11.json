@@ -1,0 +1,21 @@
+{
+  "audit": "XG-21L.33A",
+  "status": "offline_verified",
+  "run": 48866397811,
+  "tests_passed": 140,
+  "verified": [
+    "disabled default",
+    "one mocked request under shared lock",
+    "main-target persistence",
+    "remote verification",
+    "lock release"
+  ],
+  "limitations": [
+    "local Git remote",
+    "live workflow not activated",
+    "candidate-specific failure paths not yet exercised",
+    "quota reset unverified"
+  ],
+  "oddspapi_requests": 0,
+  "main_modified": false
+}
