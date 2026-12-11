@@ -1,0 +1,18 @@
+{
+  "audit": "XG-21L.35A",
+  "status": "offline_verified",
+  "run": 48868120021,
+  "tests_passed": 146,
+  "verified": [
+    "wrong branch",
+    "stale main",
+    "dirty checkout"
+  ],
+  "limitations": [
+    "mocked git outputs in rejection tests",
+    "live workflow not installed",
+    "quota reset and historical attribution pending"
+  ],
+  "oddspapi_requests": 0,
+  "main_modified": false
+}
