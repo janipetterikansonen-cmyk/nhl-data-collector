@@ -1,0 +1,21 @@
+{
+  "status": "design_only_activation_blocked",
+  "evidence": {
+    "offline_tests": 90,
+    "protected_rehearsal": 48757637674,
+    "ruleset": 29231733
+  },
+  "proposed_ref": "refs/heads/oddspapi-lock-production",
+  "gates": [
+    "Initialize separate production lock with free state and unique owners",
+    "Protect production ref against deletion and non-fast-forward updates",
+    "Verify protection and normal transitions",
+    "Wire actual NHL and football entrypoints with mocked HTTP and persistent storage in isolated branch",
+    "Verify failure recovery and distinguish uncertain acquisition from confirmed denial",
+    "Verify current account balance, ledger and cycle reset",
+    "Obtain explicit approval before NHL main workflow change",
+    "Keep football live disabled until NHL lock participation verified"
+  ],
+  "rollback": "Disable football admissions first; verify all contenders stopped and lock state before reverting NHL. Never delete or force-update lock.",
+  "oddspapi_requests": 0
+}
