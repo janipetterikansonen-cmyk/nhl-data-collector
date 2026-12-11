@@ -28,4 +28,20 @@ def run_football(directory, identity, approved=False):
         for folder,_ in folders:
             files.extend(archive/folder/name for name in ("response.json","metadata.json"))
         return persist_candidate(root,[str(p.relative_to(root)) for p in files],approved=True)
-    return run_candidate("football",root,identity,execute,finalize,archive,approved=True)
+    def guarded_execute(**kwargs):
+        try:
+            return execute(**kwargs)
+        except (Exception,SystemExit):
+            # Preserve partial raw files without declaring collection complete.
+            partial=archive/run_id
+            files=[]
+            for group in ("1","2"):
+                for name in ("response.json","metadata.json"):
+                    p=partial/group/name
+                    if p.is_file():
+                        files.append(str(p.relative_to(root)))
+            if files:
+                if persist_candidate(root,files,approved=True) is not True:
+                    raise RuntimeError("partial_archive_unverified")
+            raise
+    return run_candidate("football",root,identity,guarded_execute,finalize,archive,approved=True)
