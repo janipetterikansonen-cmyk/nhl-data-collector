@@ -1,0 +1,35 @@
+name: Football Production Lock Probe
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: football-production-lock-probe
+  cancel-in-progress: false
+jobs:
+  probe:
+    if: github.ref == 'refs/heads/football-oddspapi-pilot'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name "Lock probe"
+          git config user.email "lock-probe@users.noreply.github.com"
+          PYTHONPATH=scripts python - <<'PY'
+          import json, uuid, os
+          import football_git_lock_backend as backend
+          from football_lock_cas import change
+          backend.REF = "refs/heads/oddspapi-lock-production"
+          b = backend.GitBackend(".")
+          _, before = b.read()
+          assert before["owner"] is None
+          owner = "probe:" + os.environ["GITHUB_RUN_ID"] + ":" + uuid.uuid4().hex
+          assert change(b, owner, "acquire")
+          _, held = b.read()
+          assert held == {"owner": owner, "generation": before["generation"]+1}
+          assert change(b, owner, "release")
+          _, after = b.read()
+          assert after == {"owner": None, "generation": before["generation"]+2}
+          print(json.dumps({"production_lock_probe":"PASS","before":before,"after":after,"oddspapi_requests":0}))
+          PY
