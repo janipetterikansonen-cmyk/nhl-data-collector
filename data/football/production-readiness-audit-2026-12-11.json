@@ -1,0 +1,36 @@
+{
+  "audit": "XG-21L.32",
+  "status": "not_ready_for_live_activation",
+  "offline_tests": {
+    "passed": 127,
+    "run": 48863218360
+  },
+  "artifact_test": {
+    "run": 48861461055,
+    "status": "success"
+  },
+  "observed": {
+    "production_lock": {
+      "owner": null,
+      "generation": 2
+    },
+    "nhl_main_shared_lock": false,
+    "nhl_schedule": "six daily slots unchanged",
+    "ledger_status": "pilot_workflow_history_verified_shared_audit_pending",
+    "user_reported_usage": 86
+  },
+  "blockers": [
+    "NHL main does not participate in shared lock",
+    "candidate persistence targets pilot branch rather than NHL main",
+    "production artifact upload not wired",
+    "actual quota cycle reset and historical attribution unverified",
+    "explicit approval required for NHL production changes"
+  ],
+  "next": [
+    "prepare isolated main-target storage and workflow rehearsal",
+    "verify downstream NHL merge compatibility",
+    "confirm quota cycle before enabling football"
+  ],
+  "oddspapi_requests": 0,
+  "main_modified": false
+}
