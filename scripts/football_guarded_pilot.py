@@ -16,7 +16,12 @@ def priority_check():
     busy, verified = nhl_state(os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GH_TOKEN"))
     return admit(datetime.now(ZONE), busy, verified)
 
-def preflight():
+def account_continuity(before, after):
+    if after['request_count'] < before['request_count']:
+        return False
+    return all(before.get(k)==after.get(k) for k in ('valid_from','valid_until'))
+
+def preflight(observation=None):
     ledger = json.loads(Path(LEDGER).read_text())
     if ledger.get("status") != "verified":
         return False, "ledger_audit_pending", None, None
@@ -28,6 +33,8 @@ def preflight():
     if response.status_code != 200:
         return False, "account_http_failure", None, None
     account = parse_account(response.json())
+    if observation is not None:
+        observation.update(account)
     observed = datetime.now(ZONE)
     if account["request_limit"] != LIMIT:
         return False, "unexpected_limit", None, None
@@ -42,7 +49,8 @@ def execute(activate=False, archive_root=None):
         allowed, reason = priority_check()
         if not allowed:
             return False, reason
-    eligible, reason, start, total = preflight()
+    observation = {}
+    eligible, reason, start, total = preflight(observation)
     if not eligible:
         return False, reason
     if not activate:
@@ -56,6 +64,8 @@ def execute(activate=False, archive_root=None):
     if response.status_code != 200:
         return False, "post_reservation_account_failure"
     account = parse_account(response.json())
+    if not observation or not account_continuity(observation,account):
+        return False, "account_continuity_unverified"
     now = datetime.now(ZONE)
     if account["request_limit"] != LIMIT or cycle(now.date())[0] != start:
         return False, "post_reservation_cycle_or_limit_changed"
