@@ -57,10 +57,12 @@ class RealLedgerIntegrationTests(unittest.TestCase):
                 response.json.return_value=json.loads(raw)
                 responses.append(response)
             events=[]
+            original_write_text=Path.write_text
             from football_ledger_store import persist_reservation
             def reserve(*args):
                 self.assertEqual(b.read()[1]["owner"],"1:1:job:nonce")
-                persist_reservation(*args)
+                with patch.object(collector.Path,"write_text",original_write_text):
+                    persist_reservation(*args)
                 events.append("reserve")
             with patch.dict("os.environ",{"GITHUB_RUN_ID":"1","GITHUB_RUN_ATTEMPT":"1","ODDSPAPI_API_KEY":"fake"}), patch.object(guard,"priority_check",return_value=(True,"ok")), patch.object(guard,"preflight",return_value=(True,"ok",start,11)), patch.object(guard,"persist_reservation",side_effect=reserve), patch.object(guard,"parse_account",return_value={"request_limit":250,"request_count":100}), patch.object(guard,"datetime") as clock, patch.object(collector.requests,"get",side_effect=[Mock(status_code=200)]+responses) as get, patch.object(collector,"utc",return_value="2026-12-10T12:00:00Z"), patch.object(collector.time,"sleep"), patch.object(collector.Path,"write_text",autospec=True), patch("builtins.print"):
                 clock.now.return_value=now
