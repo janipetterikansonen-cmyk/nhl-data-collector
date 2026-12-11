@@ -1,0 +1,31 @@
+"""Disabled candidate joining football collection, transformation and persistence."""
+import json
+from pathlib import Path
+from football_production_entrypoint import run_candidate
+from football_production_archive import persist_candidate
+from football_archive_pipeline import process
+from football_oddspapi_pilot import __file__ as collector_file
+from football_guarded_pilot import execute
+
+def run_football(directory, identity, approved=False):
+    if approved is not True:
+        return False,"production_disabled"
+    root=Path(directory).resolve()
+    if root!=Path.cwd().resolve():
+        raise ValueError("wrong_working_directory")
+    run_id=identity[0]+"-"+identity[1]
+    if not all(x.isascii() and x.isdigit() for x in identity[:2]):
+        raise ValueError("invalid_run_id")
+    archive=root/"data/football/archive"
+    config=json.loads(Path(collector_file).with_name("football_pilot_leagues.json").read_text())
+    ids={x["name"]:x["candidate_tournament_id"] for x in config["leagues"] if x["verified"] is True}
+    groups=[[ids[n] for n in names] for names in (("Premier League","Championship","La Liga"),("Serie A","Bundesliga","Ligue 1"))]
+    def finalize():
+        folders=[(f"{run_id}/{i}",g) for i,g in enumerate(groups,1)]
+        destination=archive/"market.json"
+        process(archive,destination,folders)
+        files=[destination]
+        for folder,_ in folders:
+            files.extend(archive/folder/name for name in ("response.json","metadata.json"))
+        return persist_candidate(root,[str(p.relative_to(root)) for p in files],approved=True)
+    return run_candidate("football",root,identity,execute,finalize,archive,approved=True)
