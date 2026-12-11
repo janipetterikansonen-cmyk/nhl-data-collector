@@ -1,0 +1,37 @@
+{
+  "audit": "XG-21L.29C-D",
+  "status": "offline_verified",
+  "runs": [
+    {
+      "id": 48859488858,
+      "tests": 119
+    },
+    {
+      "id": 48859624029,
+      "tests": 120
+    }
+  ],
+  "verified": [
+    "exact restore",
+    "idempotence",
+    "corruption rejection",
+    "overwrite refusal",
+    "missing file rejection",
+    "restore after source deletion into local bare Git remote"
+  ],
+  "oddspapi_requests": 0,
+  "limitations": [
+    "synthetic data",
+    "local Git remote",
+    "no production wiring",
+    "no recovery possible if no durable copy exists"
+  ],
+  "remaining": [
+    "missing backup fail-closed integration",
+    "raw overwrite guard",
+    "NHL failed report persistence",
+    "production artifact wiring",
+    "quota confirmation",
+    "explicit activation approval"
+  ]
+}
