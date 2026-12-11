@@ -1,0 +1,21 @@
+{
+  "audit": "XG-21L.32C",
+  "status": "offline_verified",
+  "run": 48864451331,
+  "tests_passed": 132,
+  "scope": "isolated local Git main and production lock refs; mocked HTTP",
+  "verified": [
+    "lock held during collection",
+    "lock held during persistence",
+    "remote hash verification",
+    "release after persistence",
+    "disabled default"
+  ],
+  "limitations": [
+    "live workflow not wired",
+    "production backup not wired",
+    "main concurrent writers not exercised"
+  ],
+  "oddspapi_requests": 0,
+  "main_modified": false
+}
