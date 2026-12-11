@@ -1,0 +1,21 @@
+{
+  "audit": "XG-21L.29A-B",
+  "offline": {
+    "run": 48856198840,
+    "passed": 115
+  },
+  "artifact": {
+    "run": 48856327119,
+    "id": 16560034042,
+    "bytes": 483,
+    "retention_days": 7,
+    "result": "RECOVERY_ARTIFACT_PASS"
+  },
+  "oddspapi_requests": 0,
+  "limitations": [
+    "synthetic payload and simulated failure",
+    "not wired to production",
+    "hard runner loss not recoverable without prior durable copy",
+    "restoration into Git archive not tested"
+  ]
+}
