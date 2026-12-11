@@ -1,0 +1,20 @@
+{
+  "audit": "XG-21L.33B",
+  "status": "offline_verified",
+  "run": 48866655309,
+  "tests_passed": 142,
+  "verified": [
+    "mock HTTP429",
+    "single request",
+    "report persisted",
+    "no raw file",
+    "backup exact bytes and SHA256",
+    "lock retained"
+  ],
+  "limitations": [
+    "simulated HTTP and local Git",
+    "live workflow not wired"
+  ],
+  "oddspapi_requests": 0,
+  "main_modified": false
+}
