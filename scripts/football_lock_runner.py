@@ -1,14 +1,14 @@
-"""Test-only shared critical section. No collector or network calls here."""
-from football_lock_cas import change
+"""Shared critical section; uncertain acquisition never permits retry."""
+from football_lock_cas import change_status
 
 def run_locked(backend, owner, work):
-    if not change(backend, owner, "acquire"):
-        return False, "lock_unavailable"
+    status = change_status(backend, owner, "acquire")
+    if status != "confirmed":
+        return False, "lock_unavailable" if status == "denied" else "acquisition_unverified"
     try:
         work()
     except (Exception, SystemExit):
-        # Preserve ownership on uncertain work outcome for operator audit.
         return False, "work_failed_lock_retained"
-    if not change(backend, owner, "release"):
+    if change_status(backend, owner, "release") != "confirmed":
         return False, "release_unverified"
     return True, "completed"
