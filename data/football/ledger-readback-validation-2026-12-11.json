@@ -1,0 +1,15 @@
+{
+  "audit": "XG-21L.31A",
+  "status": "offline_verified",
+  "run": 48862494278,
+  "tests_passed": 126,
+  "verified": [
+    "remote ledger content readback",
+    "simulated mismatch rejected"
+  ],
+  "limitations": [
+    "mismatch simulated",
+    "production not activated"
+  ],
+  "oddspapi_requests": 0
+}
