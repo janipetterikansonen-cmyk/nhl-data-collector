@@ -1,0 +1,18 @@
+{
+  "audit": "XG-21L.20B",
+  "run_id": 48777263086,
+  "tests_passed": 97,
+  "user_reported_used": 85,
+  "limit": 250,
+  "remaining": 165,
+  "inclusive_nhl_reserve": 102,
+  "buffer": 34,
+  "remaining_after_reserves": 29,
+  "football_reserved": 11,
+  "football_limit": 30,
+  "maximum_additional_two_credit_runs": 9,
+  "reset_confirmed": false,
+  "historical_attribution_pending": 11,
+  "status": "guard_validated_activation_blocked",
+  "oddspapi_requests": 0
+}
