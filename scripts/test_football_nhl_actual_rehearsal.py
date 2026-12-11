@@ -32,5 +32,5 @@ class ActualNHLTests(unittest.TestCase):
                     self.assertIsNone(b.state["owner"])
                 else:
                     self.assertEqual(result,(False,"work_failed_lock_retained"))
-                    persist.assert_not_called()
+                    persist.assert_called_once()
                     self.assertEqual(b.state["owner"],"nhl")
