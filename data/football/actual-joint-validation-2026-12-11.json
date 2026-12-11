@@ -1,0 +1,28 @@
+{
+  "audit": "XG-21L.19",
+  "status": "offline_joint_pass_production_blocked",
+  "runs": [
+    {
+      "id": 48775388176,
+      "tests": 95,
+      "scenario": "nhl_persistence_failure_blocks_football"
+    },
+    {
+      "id": 48776678216,
+      "tests": 96,
+      "scenario": "sequential_nhl_football_git_lock_and_archive"
+    }
+  ],
+  "oddspapi_requests": 0,
+  "limitations": [
+    "Synthetic HTTP and quota reservation",
+    "Local Git remote",
+    "Frozen NHL workflow source",
+    "Sequential success test, not simultaneous actual collectors"
+  ],
+  "remaining": [
+    "Production entrypoint wiring and verification",
+    "Quota reconciliation and reset confirmation",
+    "Explicit production approval"
+  ]
+}
