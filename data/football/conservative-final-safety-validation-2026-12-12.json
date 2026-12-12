@@ -1,0 +1,15 @@
+{
+  "status": "offline_verified_live_pending",
+  "run_id": 49021852390,
+  "commit": "5b1610ca20e29eb5b65b335265d970d211d3d244",
+  "tests_passed": 150,
+  "account_floor": 93,
+  "baseline_reserved": 24,
+  "first_run_only": true,
+  "owner_checks": 2,
+  "account_counter_change_denied": true,
+  "account_probe_billing_independently_verified": false,
+  "repository_gate_user_reported_absent": true,
+  "live_approved": false,
+  "extra_requests": 0
+}
