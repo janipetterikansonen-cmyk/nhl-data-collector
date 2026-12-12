@@ -19,7 +19,7 @@ def observe():
         raise RuntimeError("account_http_failure")
     return parse_account(response.json()), datetime.now(ZONE)
 
-def execute_conservative(activate=False, archive_root=None, approved=False, lock_verified=False):
+def execute_conservative(activate=False, archive_root=None, approved=False, lock_verified=False, verify_owner=None):
     if activate is not True or approved is not True or lock_verified is not True:
         return False,"approval_or_lock_missing"
     ledger=json.loads(Path(LEDGER).read_text())
@@ -50,5 +50,7 @@ def execute_conservative(activate=False, archive_root=None, approved=False, lock
     allowed,reason=priority_check()
     if not allowed:
         return False,reason
+    if not callable(verify_owner) or verify_owner() is not True:
+        raise RuntimeError('shared_lock_owner_unverified')
     collect(archive_root=archive_root)
     return True,"collected"
