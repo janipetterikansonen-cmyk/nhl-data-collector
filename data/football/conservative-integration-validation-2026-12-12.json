@@ -1,0 +1,18 @@
+{
+  "status": "offline_verified",
+  "run_id": 49019909873,
+  "commit": "389b01944d72a15a089816101c35f624614b1741",
+  "tests_passed": 149,
+  "local_git_lock": true,
+  "local_git_ledger": true,
+  "local_git_archive": true,
+  "mocked_http": true,
+  "football_enabled": false,
+  "extra_requests": 0,
+  "remaining": [
+    "production ledger approval",
+    "single run workflow wiring",
+    "fresh account verification",
+    "live validation"
+  ]
+}
