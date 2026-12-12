@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-12",
+  "source": "user reported dashboard",
+  "used": 91,
+  "limit": 250,
+  "previous": 86,
+  "delta": 5,
+  "verified_nhl_successful_runs": 4,
+  "unattributed_delta_assuming_one_credit_per_run": 1,
+  "remaining": 159,
+  "nhl_reserve_inclusive": 96,
+  "buffer": 34,
+  "free": 29,
+  "football_baseline_reserved": 11,
+  "football_cap": 30,
+  "max_two_credit_runs": 9,
+  "reset_confirmed": false,
+  "activation": false
+}
