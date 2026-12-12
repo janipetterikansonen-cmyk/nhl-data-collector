@@ -44,5 +44,16 @@
     "approval_scope": "preparation only; separate approval for each live run",
     "expires_before": "2026-12-27",
     "policy": "data/football/conservative-pilot-policy-2026-12-12.json"
+  },
+  "account_floor": 93,
+  "account_floor_evidence": {
+    "date": "2026-12-12",
+    "source": "user dashboard observation, corroborated by two successful NHL runs",
+    "previous_independent_count": 91,
+    "nhl_run_ids": [
+      49006293116,
+      49020377901
+    ],
+    "independent_current_account_probe": false
   }
 }
