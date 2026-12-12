@@ -7,6 +7,8 @@ from football_archive_pipeline import process
 from football_oddspapi_pilot import __file__ as collector_file
 from football_guarded_pilot import execute
 from football_conservative_execute import execute_conservative
+from football_git_lock_backend import GitBackend, PRODUCTION_REF
+from football_lock_transition import owner_id
 from football_recovery_bundle import bundle
 
 def run_football(directory, identity, approved=False, recovery_destination=None, conservative_approved=False):
@@ -34,7 +36,12 @@ def run_football(directory, identity, approved=False, recovery_destination=None,
         try:
             if conservative_approved is True:
                 # Callback is invoked only after confirmed shared-lock acquisition.
-                return execute_conservative(**kwargs, approved=True, lock_verified=True)
+                def verify_owner():
+                    _, state = GitBackend(root, PRODUCTION_REF).read()
+                    return state['owner'] == owner_id(*identity)
+                if not verify_owner():
+                    raise RuntimeError('shared_lock_owner_unverified')
+                return execute_conservative(**kwargs, approved=True, lock_verified=True, verify_owner=verify_owner)
             return execute(**kwargs)
         except (Exception,SystemExit):
             # Preserve partial raw files without declaring collection complete.
