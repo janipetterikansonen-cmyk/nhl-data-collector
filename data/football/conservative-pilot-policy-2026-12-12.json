@@ -1,0 +1,36 @@
+{
+  "status": "design_only_not_authorized_for_live_collection",
+  "cycle_start": "2026-11-27",
+  "expires_before": "2026-12-27",
+  "subscription_valid_from": "2026-11-27T20:57:41.215706+00:00",
+  "baseline_reserved": 24,
+  "baseline_components": {
+    "documented": 11,
+    "historical_unattributed": 11,
+    "recent_unattributed": 2
+  },
+  "football_cap": 30,
+  "maximum_additional_reservations": 3,
+  "credits_per_reservation": 2,
+  "nhl_daily_reserve": 6,
+  "buffer": 34,
+  "require_fresh_account": true,
+  "require_shared_lock": true,
+  "require_explicit_single_run_approval": true,
+  "reset_confirmed": false,
+  "activation": false,
+  "required_tests": [
+    "wrong subscription",
+    "expired policy",
+    "counter decrease",
+    "stale observation",
+    "cap exceeded",
+    "insufficient reserve",
+    "unverified lock",
+    "missing approval"
+  ],
+  "limitations": [
+    "baseline is conservative allocation not verified football consumption",
+    "account endpoint billing not independently established"
+  ]
+}
