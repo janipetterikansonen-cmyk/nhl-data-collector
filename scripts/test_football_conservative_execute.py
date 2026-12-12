@@ -11,7 +11,7 @@ class ConservativeExecuteTests(unittest.TestCase):
         now=datetime(2026,12,12,12,0,tzinfo=ZONE)
         account=dict(valid_from=VALID_FROM,valid_until=None,request_count=91,request_limit=250)
         ledger=dict(status="conservative_pilot_verified",baseline_reserved=24,cycle_start="2026-11-27",reservations=[])
-        for scenario in ("success","disabled","no_lock","bad_ledger","reserve_failure","counter_drop","counter_rise","floor","second_run","priority_denied"):
+        for scenario in ("success","disabled","no_lock","bad_ledger","reserve_failure","counter_drop","counter_rise","floor","second_run","priority_denied","owner_lost","owner_unknown"):
             with self.subTest(scenario=scenario):
                 events=[]
                 def observe():
@@ -29,8 +29,9 @@ class ConservativeExecuteTests(unittest.TestCase):
                 if scenario=="second_run": data=dict(data,reservations=[{"run_id":"9-1","reserved":2,"reserved_at":now.isoformat()}])
                 with patch.object(m.Path,"read_text",return_value=json.dumps(data)), patch.object(m,"validate",return_value=(26 if scenario=="second_run" else 24,None)), patch.object(m,"datetime") as clock, patch.object(m,"observe",side_effect=observe), patch.object(m,"persist_reservation",side_effect=reserve), patch.object(m,"collect",side_effect=collect), patch.object(m,"priority_check",side_effect=priority), patch.dict(m.os.environ,{"GITHUB_RUN_ID":"1","GITHUB_RUN_ATTEMPT":"1"}):
                     clock.now.return_value=now
-                    args=dict(activate=scenario!="disabled",approved=True,lock_verified=scenario!="no_lock")
-                    if scenario=="reserve_failure":
+                    args=dict(activate=scenario!="disabled",approved=True,lock_verified=scenario!="no_lock",verify_owner=lambda: scenario!="owner_lost")
+                    if scenario=="owner_unknown": args["verify_owner"]=None
+                    if scenario in ("reserve_failure","owner_lost","owner_unknown"):
                         with self.assertRaises(RuntimeError): m.execute_conservative(**args)
                     else:
                         self.assertEqual(m.execute_conservative(**args)[0],scenario=="success")
