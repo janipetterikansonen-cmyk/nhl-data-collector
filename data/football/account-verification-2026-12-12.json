@@ -1,0 +1,15 @@
+{
+  "run_id": 48943632676,
+  "observed_at": "2026-12-12T06:49:47.851413+00:00",
+  "request_limit": 250,
+  "request_count": 91,
+  "remaining": 159,
+  "valid_from": "2026-11-27T20:57:41.215706+00:00",
+  "valid_until": null,
+  "last_request": null,
+  "user_dashboard_matches": true,
+  "subscription_start_matches_previous": true,
+  "reset_confirmed": false,
+  "unattributed_increment": 1,
+  "football_enabled": false
+}
