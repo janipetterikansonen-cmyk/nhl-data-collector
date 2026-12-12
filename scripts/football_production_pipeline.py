@@ -6,9 +6,10 @@ from football_production_archive import persist_candidate
 from football_archive_pipeline import process
 from football_oddspapi_pilot import __file__ as collector_file
 from football_guarded_pilot import execute
+from football_conservative_execute import execute_conservative
 from football_recovery_bundle import bundle
 
-def run_football(directory, identity, approved=False, recovery_destination=None):
+def run_football(directory, identity, approved=False, recovery_destination=None, conservative_approved=False):
     if approved is not True:
         return False,"production_disabled"
     root=Path(directory).resolve()
@@ -31,6 +32,9 @@ def run_football(directory, identity, approved=False, recovery_destination=None)
         return persist_candidate(root,[str(p.relative_to(root)) for p in files],approved=True)
     def guarded_execute(**kwargs):
         try:
+            if conservative_approved is True:
+                # Callback is invoked only after confirmed shared-lock acquisition.
+                return execute_conservative(**kwargs, approved=True, lock_verified=True)
             return execute(**kwargs)
         except (Exception,SystemExit):
             # Preserve partial raw files without declaring collection complete.
