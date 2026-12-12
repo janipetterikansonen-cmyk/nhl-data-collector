@@ -10,6 +10,7 @@ class ConservativeWorkflowTests(unittest.TestCase):
             self.assertIn(token,s)
         self.assertNotIn("schedule:",s)
         self.assertNotIn("\n  push:",s)
-        self.assertFalse((root/".github/workflows/football-conservative-production.yml").exists())
+        installed=(root/".github/workflows/football-conservative-production.yml").read_text()
+        self.assertEqual(installed.splitlines()[1:],s.splitlines()[1:])
         code=s.split("python - <<'PY'\n",1)[1].split("\n          PY",1)[0]
         ast.parse("\n".join(line[10:] for line in code.splitlines()))
