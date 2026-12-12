@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-12-12T22:08:29.978193+02:00",
+  "request_started_utc": "2026-12-12T20:08:29.978286+00:00",
+  "response_received_utc": "2026-12-12T20:08:30.746196+00:00",
+  "request_duration_ms": 767.931,
+  "tournamentId": 234,
+  "bookmaker": "unibet",
+  "required_markets": [
+    153,
+    1526,
+    1530
+  ],
+  "success": true,
+  "http_status": 200,
+  "raw_file": "data/NHL_raw_20261212_220829_49020377901_1.json",
+  "bytes": 3083941
+}
