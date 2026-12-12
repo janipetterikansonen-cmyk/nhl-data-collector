@@ -1,0 +1,10 @@
+{
+  "status": "offline_static_verified",
+  "run_id": 49020159016,
+  "commit": "23820d70468be742abee9e60cf45e129001c93dd",
+  "tests_passed": 150,
+  "workflow_installed": false,
+  "ledger_changed": false,
+  "football_enabled": false,
+  "extra_requests": 0
+}
