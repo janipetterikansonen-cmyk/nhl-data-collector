@@ -26,17 +26,23 @@ def execute_conservative(activate=False, archive_root=None, approved=False, lock
     if ledger.get("status") != "conservative_pilot_verified" or ledger.get("baseline_reserved") != 24:
         return False,"ledger_audit_pending"
     total,_=validate(ledger,START)
+    # First live run only; subsequent runs require a new audited baseline.
+    if total != 24:
+        return False,"new_account_audit_required"
+    floor=ledger.get("account_floor",91)
+    if type(floor) is not int or floor < 91:
+        return False,"invalid_account_floor"
     allowed,reason=priority_check()
     if not allowed:
         return False,reason
     before,stamp=observe()
-    allowed,reason=eligible(datetime.now(ZONE),stamp,before,total,91,lock_verified,approved)
+    allowed,reason=eligible(datetime.now(ZONE),stamp,before,total,floor,lock_verified,approved)
     if not allowed:
         return False,reason
     rid=os.environ["GITHUB_RUN_ID"]+"-"+os.environ["GITHUB_RUN_ATTEMPT"]
     persist_reservation(START,rid,datetime.now(ZONE),total)
     after,stamp=observe()
-    if not account_continuity(before,after):
+    if not account_continuity(before,after) or after["request_count"] != before["request_count"]:
         return False,"account_continuity_unverified"
     allowed,reason=eligible(datetime.now(ZONE),stamp,after,total,before["request_count"],lock_verified,approved)
     if not allowed:
