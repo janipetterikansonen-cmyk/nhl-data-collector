@@ -1,0 +1,10 @@
+{
+  "status": "offline_verified",
+  "run_id": 49019164521,
+  "commit": "1ad1e8c8ced1fd0f81cacfbfc6ee4ee76e0ebc07",
+  "tests_passed": 147,
+  "policy_subcases": 15,
+  "policy_integrated": false,
+  "football_enabled": false,
+  "extra_requests": 0
+}
