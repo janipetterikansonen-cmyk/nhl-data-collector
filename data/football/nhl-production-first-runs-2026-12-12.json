@@ -1,0 +1,28 @@
+{
+  "status": "first_four_production_runs_verified",
+  "runs": [
+    48883469363,
+    48901450689,
+    48920804974,
+    48930297415
+  ],
+  "merge_runs": [
+    48883532040,
+    48901529943,
+    48920858090,
+    48930347122
+  ],
+  "http_200": 4,
+  "raw_files_present": 4,
+  "raw_bytes_reported": 12805671,
+  "lock": {
+    "owner": null,
+    "generation": 10
+  },
+  "limitations": [
+    "independent raw SHA256 not recomputed",
+    "actual account delta not verified"
+  ],
+  "football_enabled": false,
+  "extra_requests": 0
+}
