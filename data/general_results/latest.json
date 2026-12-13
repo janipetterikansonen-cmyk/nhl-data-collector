@@ -68754,90 +68754,4676 @@
     "home": "BUF",
     "away": "ANA",
     "start_utc": "2026-12-13T00:00:00+00:00",
-    "status": "pending"
+    "status": "error",
+    "reason": "HTTPSConnectionPool(host='api-web.nhle.com', port=443): Read timed out. (read timeout=30)"
   },
   "id1500023472909872": {
     "fixture_id": "id1500023472909872",
     "home": "TOR",
     "away": "VGK",
     "start_utc": "2026-12-13T00:00:00+00:00",
-    "status": "pending"
+    "status": "error",
+    "reason": "HTTPSConnectionPool(host='api-web.nhle.com', port=443): Read timed out. (read timeout=30)"
   },
   "id1500023472909874": {
     "fixture_id": "id1500023472909874",
     "home": "OTT",
     "away": "EDM",
     "start_utc": "2026-12-13T00:00:00+00:00",
-    "status": "pending"
+    "status": "error",
+    "reason": "HTTPSConnectionPool(host='api-web.nhle.com', port=443): Read timed out. (read timeout=30)"
   },
   "id1500023472909876": {
     "fixture_id": "id1500023472909876",
     "home": "DET",
     "away": "FLA",
     "start_utc": "2026-12-13T00:00:00+00:00",
-    "status": "pending"
+    "status": "error",
+    "reason": "HTTPSConnectionPool(host='api-web.nhle.com', port=443): Read timed out. (read timeout=30)"
   },
   "id1500023472909878": {
     "fixture_id": "id1500023472909878",
     "home": "CHI",
     "away": "UTA",
     "start_utc": "2026-12-13T00:00:00+00:00",
-    "status": "pending"
+    "status": "error",
+    "reason": "HTTPSConnectionPool(host='api-web.nhle.com', port=443): Read timed out. (read timeout=30)"
   },
   "id1500023472909880": {
     "fixture_id": "id1500023472909880",
     "home": "DAL",
     "away": "STL",
     "start_utc": "2026-12-13T01:00:00+00:00",
-    "status": "pending"
+    "status": "error",
+    "reason": "HTTPSConnectionPool(host='api-web.nhle.com', port=443): Read timed out. (read timeout=30)"
   },
   "id1500023472909882": {
     "fixture_id": "id1500023472909882",
     "home": "COL",
     "away": "WSH",
     "start_utc": "2026-12-13T02:00:00+00:00",
-    "status": "pending"
+    "status": "error",
+    "reason": "HTTPSConnectionPool(host='api-web.nhle.com', port=443): Read timed out. (read timeout=30)"
   },
   "id1500023472909884": {
     "fixture_id": "id1500023472909884",
     "home": "LA",
     "away": "VAN",
     "start_utc": "2026-12-13T03:00:00+00:00",
-    "status": "pending"
+    "status": "verified",
+    "nhl_game_id": 2026020525,
+    "home_60": 2,
+    "away_60": 3,
+    "periods": {
+      "1": [
+        0,
+        1
+      ],
+      "2": [
+        2,
+        1
+      ],
+      "3": [
+        0,
+        1
+      ]
+    },
+    "source": "https://api-web.nhle.com/v1/gamecenter/2026020525/landing",
+    "source_sha256": "0b25657c6865d9f48a74fec7b130b286383569c55e54722ec8f91ba4324eb35b",
+    "official_payload": {
+      "id": 2026020525,
+      "season": 20262027,
+      "gameType": 2,
+      "limitedScoring": false,
+      "gameDate": "2026-12-12",
+      "venue": {
+        "default": "Crypto.com Arena"
+      },
+      "venueLocation": {
+        "default": "Los Angeles"
+      },
+      "startTimeUTC": "2026-12-13T03:00:00Z",
+      "easternUTCOffset": "-05:00",
+      "venueUTCOffset": "-08:00",
+      "venueTimezone": "America/Los_Angeles",
+      "periodDescriptor": {
+        "number": 3,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "tvBroadcasts": [
+        {
+          "id": 282,
+          "market": "N",
+          "countryCode": "CA",
+          "network": "SN",
+          "sequenceNumber": 107
+        },
+        {
+          "id": 651,
+          "market": "H",
+          "countryCode": "US",
+          "network": "ABTV ",
+          "sequenceNumber": 202
+        }
+      ],
+      "gameState": "OFF",
+      "gameScheduleState": "OK",
+      "awayTeam": {
+        "id": 23,
+        "commonName": {
+          "default": "Canucks"
+        },
+        "abbrev": "VAN",
+        "placeName": {
+          "default": "Vancouver"
+        },
+        "placeNameWithPreposition": {
+          "default": "Vancouver",
+          "fr": "de Vancouver"
+        },
+        "score": 3,
+        "sog": 32,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
+        "darkLogo": "https://assets.nhle.com/logos/nhl/svg/VAN_dark.svg"
+      },
+      "homeTeam": {
+        "id": 26,
+        "commonName": {
+          "default": "Kings"
+        },
+        "abbrev": "LAK",
+        "placeName": {
+          "default": "Los Angeles"
+        },
+        "placeNameWithPreposition": {
+          "default": "Los Angeles",
+          "fr": "de Los Angeles"
+        },
+        "score": 2,
+        "sog": 25,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
+        "darkLogo": "https://assets.nhle.com/logos/nhl/svg/LAK_dark.svg"
+      },
+      "shootoutInUse": true,
+      "maxPeriods": 5,
+      "regPeriods": 3,
+      "otInUse": true,
+      "tiesInUse": false,
+      "summary": {
+        "scoring": [
+          {
+            "periodDescriptor": {
+              "number": 1,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "goals": [
+              {
+                "situationCode": "1551",
+                "eventId": 187,
+                "strength": "ev",
+                "playerId": 8482055,
+                "firstName": {
+                  "default": "Drew"
+                },
+                "lastName": {
+                  "default": "O'Connor"
+                },
+                "name": {
+                  "default": "D. O'Connor"
+                },
+                "teamAbbrev": {
+                  "default": "VAN"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8482055.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/van-lak-o-connor-scores-goal-against-anton-forsberg-6409642625112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/van-lak-o-connor-marque-un-but-contre-anton-forsberg-6409640479112",
+                "highlightClip": 6409642625112,
+                "highlightClipFr": 6409640479112,
+                "discreteClip": 6409640682112,
+                "discreteClipFr": 6409640965112,
+                "goalsToDate": 5,
+                "awayScore": 1,
+                "homeScore": 0,
+                "leadingTeamAbbrev": {
+                  "default": "VAN"
+                },
+                "timeInPeriod": "05:28",
+                "shotType": "wrist",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8484406,
+                    "firstName": {
+                      "default": "Ty"
+                    },
+                    "lastName": {
+                      "default": "Mueller"
+                    },
+                    "name": {
+                      "default": "T. Mueller"
+                    },
+                    "assistsToDate": 3,
+                    "sweaterNumber": 39
+                  },
+                  {
+                    "playerId": 8481024,
+                    "firstName": {
+                      "default": "Linus"
+                    },
+                    "lastName": {
+                      "default": "Karlsson"
+                    },
+                    "name": {
+                      "default": "L. Karlsson"
+                    },
+                    "assistsToDate": 7,
+                    "sweaterNumber": 94
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020525/ev187.json",
+                "homeTeamDefendingSide": "right",
+                "isHome": false
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 2,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "goals": [
+              {
+                "situationCode": "1551",
+                "eventId": 438,
+                "strength": "ev",
+                "playerId": 8482155,
+                "firstName": {
+                  "default": "Alex"
+                },
+                "lastName": {
+                  "default": "Laferriere"
+                },
+                "name": {
+                  "default": "A. Laferriere"
+                },
+                "teamAbbrev": {
+                  "default": "LAK"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482155.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/van-lak-laferriere-scores-goal-against-kevin-lankinen-6409643061112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/van-lak-laferriere-marque-un-but-contre-kevin-lankinen-6409642775112",
+                "highlightClip": 6409643061112,
+                "highlightClipFr": 6409642775112,
+                "discreteClip": 6409641688112,
+                "discreteClipFr": 6409642771112,
+                "goalsToDate": 11,
+                "awayScore": 1,
+                "homeScore": 1,
+                "timeInPeriod": "00:42",
+                "shotType": "wrist",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8477960,
+                    "firstName": {
+                      "default": "Adrian"
+                    },
+                    "lastName": {
+                      "default": "Kempe"
+                    },
+                    "name": {
+                      "default": "A. Kempe"
+                    },
+                    "assistsToDate": 15,
+                    "sweaterNumber": 9
+                  },
+                  {
+                    "playerId": 8479998,
+                    "firstName": {
+                      "default": "Mikey",
+                      "cs": "Michael",
+                      "de": "Michael",
+                      "fi": "Michael",
+                      "sk": "Michael",
+                      "sv": "Michael"
+                    },
+                    "lastName": {
+                      "default": "Anderson"
+                    },
+                    "name": {
+                      "default": "M. Anderson"
+                    },
+                    "assistsToDate": 4,
+                    "sweaterNumber": 44
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020525/ev438.json",
+                "homeTeamDefendingSide": "left",
+                "isHome": true
+              },
+              {
+                "situationCode": "1451",
+                "eventId": 627,
+                "strength": "sh",
+                "playerId": 8483678,
+                "firstName": {
+                  "default": "Elias"
+                },
+                "lastName": {
+                  "default": "Pettersson"
+                },
+                "name": {
+                  "default": "E. Pettersson"
+                },
+                "teamAbbrev": {
+                  "default": "VAN"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8483678.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/van-lak-pettersson-d-scores-shg-against-anton-forsberg-6409643563112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/van-lak-pettersson-d-marque-un-but-en-i-n-contre-anton-forsberg-6409644237112",
+                "highlightClip": 6409643563112,
+                "highlightClipFr": 6409644237112,
+                "discreteClip": 6409644530112,
+                "discreteClipFr": 6409643654112,
+                "goalsToDate": 4,
+                "awayScore": 2,
+                "homeScore": 1,
+                "leadingTeamAbbrev": {
+                  "default": "VAN"
+                },
+                "timeInPeriod": "06:28",
+                "shotType": "snap",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8480012,
+                    "firstName": {
+                      "default": "Elias"
+                    },
+                    "lastName": {
+                      "default": "Pettersson"
+                    },
+                    "name": {
+                      "default": "E. Pettersson"
+                    },
+                    "assistsToDate": 18,
+                    "sweaterNumber": 40
+                  },
+                  {
+                    "playerId": 8484406,
+                    "firstName": {
+                      "default": "Ty"
+                    },
+                    "lastName": {
+                      "default": "Mueller"
+                    },
+                    "name": {
+                      "default": "T. Mueller"
+                    },
+                    "assistsToDate": 4,
+                    "sweaterNumber": 39
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020525/ev627.json",
+                "homeTeamDefendingSide": "left",
+                "isHome": false
+              },
+              {
+                "situationCode": "1451",
+                "eventId": 768,
+                "strength": "pp",
+                "playerId": 8477960,
+                "firstName": {
+                  "default": "Adrian"
+                },
+                "lastName": {
+                  "default": "Kempe"
+                },
+                "name": {
+                  "default": "A. Kempe"
+                },
+                "teamAbbrev": {
+                  "default": "LAK"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8477960.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/van-lak-kempe-scores-ppg-against-kevin-lankinen-6409644150112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/van-lak-kempe-marque-un-but-en-a-n-contre-kevin-lankinen-6409643877112",
+                "highlightClip": 6409644150112,
+                "highlightClipFr": 6409643877112,
+                "discreteClip": 6409644847112,
+                "discreteClipFr": 6409644351112,
+                "goalsToDate": 9,
+                "awayScore": 2,
+                "homeScore": 2,
+                "timeInPeriod": "16:59",
+                "shotType": "snap",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8482155,
+                    "firstName": {
+                      "default": "Alex"
+                    },
+                    "lastName": {
+                      "default": "Laferriere"
+                    },
+                    "name": {
+                      "default": "A. Laferriere"
+                    },
+                    "assistsToDate": 17,
+                    "sweaterNumber": 14
+                  },
+                  {
+                    "playerId": 8478550,
+                    "firstName": {
+                      "default": "Artemi",
+                      "cs": "Artěmij",
+                      "sk": "Artemij"
+                    },
+                    "lastName": {
+                      "default": "Panarin"
+                    },
+                    "name": {
+                      "default": "A. Panarin"
+                    },
+                    "assistsToDate": 20,
+                    "sweaterNumber": 10
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020525/ev768.json",
+                "homeTeamDefendingSide": "left",
+                "isHome": true
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 3,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "goals": [
+              {
+                "situationCode": "1551",
+                "eventId": 995,
+                "strength": "ev",
+                "playerId": 8482079,
+                "firstName": {
+                  "default": "Marco"
+                },
+                "lastName": {
+                  "default": "Rossi"
+                },
+                "name": {
+                  "default": "M. Rossi"
+                },
+                "teamAbbrev": {
+                  "default": "VAN"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8482079.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/van-lak-rossi-scores-goal-against-anton-forsberg-6409646358112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/van-lak-rossi-marque-un-but-contre-anton-forsberg-6409644197112",
+                "highlightClip": 6409646358112,
+                "highlightClipFr": 6409644197112,
+                "discreteClip": 6409644311112,
+                "discreteClipFr": 6409645592112,
+                "goalsToDate": 8,
+                "awayScore": 3,
+                "homeScore": 2,
+                "leadingTeamAbbrev": {
+                  "default": "VAN"
+                },
+                "timeInPeriod": "14:22",
+                "shotType": "wrist",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8476467,
+                    "firstName": {
+                      "default": "Jamie"
+                    },
+                    "lastName": {
+                      "default": "Oleksiak"
+                    },
+                    "name": {
+                      "default": "J. Oleksiak"
+                    },
+                    "assistsToDate": 8,
+                    "sweaterNumber": 4
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020525/ev995.json",
+                "homeTeamDefendingSide": "right",
+                "isHome": false
+              }
+            ]
+          }
+        ],
+        "threeStars": [
+          {
+            "star": 1,
+            "playerId": 8482079,
+            "teamAbbrev": "VAN",
+            "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8482079.png",
+            "name": {
+              "default": "M. Rossi"
+            },
+            "sweaterNo": 23,
+            "position": "C",
+            "goals": 1,
+            "assists": 0,
+            "points": 1
+          },
+          {
+            "star": 2,
+            "playerId": 8477960,
+            "teamAbbrev": "LAK",
+            "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8477960.png",
+            "name": {
+              "default": "A. Kempe"
+            },
+            "sweaterNo": 9,
+            "position": "R",
+            "goals": 1,
+            "assists": 1,
+            "points": 2
+          },
+          {
+            "star": 3,
+            "playerId": 8484406,
+            "teamAbbrev": "VAN",
+            "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8484406.png",
+            "name": {
+              "default": "T. Mueller"
+            },
+            "sweaterNo": 39,
+            "position": "C",
+            "goals": 0,
+            "assists": 2,
+            "points": 2
+          }
+        ],
+        "penalties": [
+          {
+            "periodDescriptor": {
+              "number": 1,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "penalties": [
+              {
+                "timeInPeriod": "18:25",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Adrian"
+                  },
+                  "lastName": {
+                    "default": "Kempe"
+                  },
+                  "sweaterNumber": 9
+                },
+                "teamAbbrev": {
+                  "default": "LAK"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Elias"
+                  },
+                  "lastName": {
+                    "default": "Pettersson"
+                  },
+                  "sweaterNumber": 25
+                },
+                "descKey": "roughing"
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 2,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "penalties": [
+              {
+                "timeInPeriod": "05:59",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Jacob"
+                  },
+                  "lastName": {
+                    "default": "Quillan"
+                  },
+                  "sweaterNumber": 62
+                },
+                "teamAbbrev": {
+                  "default": "VAN"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Joel"
+                  },
+                  "lastName": {
+                    "default": "Edmundson"
+                  },
+                  "sweaterNumber": 6
+                },
+                "descKey": "boarding",
+                "servedBy": {
+                  "default": "Braeden Cootes"
+                }
+              },
+              {
+                "timeInPeriod": "05:59",
+                "type": "MAJ",
+                "duration": 5,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Jacob"
+                  },
+                  "lastName": {
+                    "default": "Quillan"
+                  },
+                  "sweaterNumber": 62
+                },
+                "teamAbbrev": {
+                  "default": "VAN"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Samuel"
+                  },
+                  "lastName": {
+                    "default": "Helenius"
+                  },
+                  "sweaterNumber": 79
+                },
+                "descKey": "fighting"
+              },
+              {
+                "timeInPeriod": "05:59",
+                "type": "MAJ",
+                "duration": 5,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Samuel"
+                  },
+                  "lastName": {
+                    "default": "Helenius"
+                  },
+                  "sweaterNumber": 79
+                },
+                "teamAbbrev": {
+                  "default": "LAK"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Jacob"
+                  },
+                  "lastName": {
+                    "default": "Quillan"
+                  },
+                  "sweaterNumber": 62
+                },
+                "descKey": "fighting"
+              },
+              {
+                "timeInPeriod": "16:32",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Jamie"
+                  },
+                  "lastName": {
+                    "default": "Oleksiak"
+                  },
+                  "sweaterNumber": 4
+                },
+                "teamAbbrev": {
+                  "default": "VAN"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Joel"
+                  },
+                  "lastName": {
+                    "default": "Armia"
+                  },
+                  "sweaterNumber": 40
+                },
+                "descKey": "slashing"
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 3,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "penalties": [
+              {
+                "timeInPeriod": "12:44",
+                "type": "MAJ",
+                "duration": 5,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Luke"
+                  },
+                  "lastName": {
+                    "default": "Schenn"
+                  },
+                  "sweaterNumber": 2
+                },
+                "teamAbbrev": {
+                  "default": "VAN"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Samuel"
+                  },
+                  "lastName": {
+                    "default": "Helenius"
+                  },
+                  "sweaterNumber": 79
+                },
+                "descKey": "fighting"
+              },
+              {
+                "timeInPeriod": "12:44",
+                "type": "MAJ",
+                "duration": 5,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Samuel"
+                  },
+                  "lastName": {
+                    "default": "Helenius"
+                  },
+                  "sweaterNumber": 79
+                },
+                "teamAbbrev": {
+                  "default": "LAK"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Luke"
+                  },
+                  "lastName": {
+                    "default": "Schenn"
+                  },
+                  "sweaterNumber": 2
+                },
+                "descKey": "fighting"
+              }
+            ]
+          }
+        ]
+      },
+      "clock": {
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
+        "running": false,
+        "inIntermission": false
+      }
+    },
+    "checked_at_utc": "2026-12-13T07:28:37.214530+00:00"
   },
   "id1500023472909886": {
     "fixture_id": "id1500023472909886",
     "home": "SEA",
     "away": "NSH",
     "start_utc": "2026-12-13T03:00:00+00:00",
-    "status": "pending"
+    "status": "verified",
+    "nhl_game_id": 2026020526,
+    "home_60": 2,
+    "away_60": 2,
+    "periods": {
+      "1": [
+        2,
+        1
+      ],
+      "2": [
+        0,
+        0
+      ],
+      "3": [
+        0,
+        1
+      ]
+    },
+    "source": "https://api-web.nhle.com/v1/gamecenter/2026020526/landing",
+    "source_sha256": "028a21cb088ba8c2bc6b7b8ad86945b2285c09ffa074b4408657304f99b5cba7",
+    "official_payload": {
+      "id": 2026020526,
+      "season": 20262027,
+      "gameType": 2,
+      "limitedScoring": false,
+      "gameDate": "2026-12-12",
+      "venue": {
+        "default": "Climate Pledge Arena"
+      },
+      "venueLocation": {
+        "default": "Seattle"
+      },
+      "startTimeUTC": "2026-12-13T03:00:00Z",
+      "easternUTCOffset": "-05:00",
+      "venueUTCOffset": "-08:00",
+      "venueTimezone": "US/Pacific",
+      "periodDescriptor": {
+        "number": 4,
+        "periodType": "OT",
+        "maxRegulationPeriods": 3
+      },
+      "tvBroadcasts": [
+        {
+          "id": 652,
+          "market": "H",
+          "countryCode": "US",
+          "network": "Prime Video",
+          "sequenceNumber": 331
+        },
+        {
+          "id": 388,
+          "market": "H",
+          "countryCode": "US",
+          "network": "KONG",
+          "sequenceNumber": 654
+        },
+        {
+          "id": 521,
+          "market": "A",
+          "countryCode": "US",
+          "network": "SCRIPPS",
+          "sequenceNumber": 657
+        }
+      ],
+      "gameState": "OFF",
+      "gameScheduleState": "OK",
+      "awayTeam": {
+        "id": 18,
+        "commonName": {
+          "default": "Predators"
+        },
+        "abbrev": "NSH",
+        "placeName": {
+          "default": "Nashville"
+        },
+        "placeNameWithPreposition": {
+          "default": "Nashville",
+          "fr": "de Nashville"
+        },
+        "score": 3,
+        "sog": 32,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
+        "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NSH_dark.svg"
+      },
+      "homeTeam": {
+        "id": 55,
+        "commonName": {
+          "default": "Kraken"
+        },
+        "abbrev": "SEA",
+        "placeName": {
+          "default": "Seattle"
+        },
+        "placeNameWithPreposition": {
+          "default": "Seattle",
+          "fr": "de Seattle"
+        },
+        "score": 2,
+        "sog": 26,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+        "darkLogo": "https://assets.nhle.com/logos/nhl/svg/SEA_dark.svg"
+      },
+      "shootoutInUse": true,
+      "maxPeriods": 5,
+      "regPeriods": 3,
+      "otInUse": true,
+      "tiesInUse": false,
+      "summary": {
+        "scoring": [
+          {
+            "periodDescriptor": {
+              "number": 1,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "goals": [
+              {
+                "situationCode": "1551",
+                "eventId": 93,
+                "strength": "ev",
+                "playerId": 8484241,
+                "firstName": {
+                  "default": "Matthew"
+                },
+                "lastName": {
+                  "default": "Wood"
+                },
+                "name": {
+                  "default": "M. Wood"
+                },
+                "teamAbbrev": {
+                  "default": "SEA"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8484241.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/nsh-sea-wood-scores-goal-against-juuse-saros-6409642137112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nsh-sea-wood-marque-un-but-contre-juuse-saros-6409642033112",
+                "highlightClip": 6409642137112,
+                "highlightClipFr": 6409642033112,
+                "discreteClip": 6409641925112,
+                "discreteClipFr": 6409642312112,
+                "goalsToDate": 5,
+                "awayScore": 0,
+                "homeScore": 1,
+                "leadingTeamAbbrev": {
+                  "default": "SEA"
+                },
+                "timeInPeriod": "02:53",
+                "shotType": "wrist",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8482751,
+                    "firstName": {
+                      "default": "Ryan"
+                    },
+                    "lastName": {
+                      "default": "Winterton"
+                    },
+                    "name": {
+                      "default": "R. Winterton"
+                    },
+                    "assistsToDate": 6,
+                    "sweaterNumber": 26
+                  },
+                  {
+                    "playerId": 8483442,
+                    "firstName": {
+                      "default": "Jagger"
+                    },
+                    "lastName": {
+                      "default": "Firkus"
+                    },
+                    "name": {
+                      "default": "J. Firkus"
+                    },
+                    "assistsToDate": 3,
+                    "sweaterNumber": 57
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020526/ev93.json",
+                "homeTeamDefendingSide": "left",
+                "isHome": true
+              },
+              {
+                "situationCode": "1551",
+                "eventId": 204,
+                "strength": "ev",
+                "playerId": 8482145,
+                "firstName": {
+                  "default": "Mavrik"
+                },
+                "lastName": {
+                  "default": "Bourque"
+                },
+                "name": {
+                  "default": "M. Bourque"
+                },
+                "teamAbbrev": {
+                  "default": "NSH"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8482145.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/nsh-sea-bourque-scores-goal-against-philipp-grubauer-6409641464112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nsh-sea-bourque-marque-un-but-contre-philipp-grubauer-6409643015112",
+                "highlightClip": 6409641464112,
+                "highlightClipFr": 6409643015112,
+                "discreteClip": 6409642154112,
+                "discreteClipFr": 6409643116112,
+                "goalsToDate": 3,
+                "awayScore": 1,
+                "homeScore": 1,
+                "timeInPeriod": "06:46",
+                "shotType": "tip-in",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8474564,
+                    "firstName": {
+                      "default": "Steven"
+                    },
+                    "lastName": {
+                      "default": "Stamkos"
+                    },
+                    "name": {
+                      "default": "S. Stamkos"
+                    },
+                    "assistsToDate": 19,
+                    "sweaterNumber": 91
+                  },
+                  {
+                    "playerId": 8482482,
+                    "firstName": {
+                      "default": "Adam"
+                    },
+                    "lastName": {
+                      "default": "Wilsby"
+                    },
+                    "name": {
+                      "default": "A. Wilsby"
+                    },
+                    "assistsToDate": 12,
+                    "sweaterNumber": 2
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020526/ev204.json",
+                "homeTeamDefendingSide": "left",
+                "isHome": false
+              },
+              {
+                "situationCode": "1451",
+                "eventId": 323,
+                "strength": "pp",
+                "playerId": 8482259,
+                "firstName": {
+                  "default": "Bobby"
+                },
+                "lastName": {
+                  "default": "McMann"
+                },
+                "name": {
+                  "default": "B. McMann"
+                },
+                "teamAbbrev": {
+                  "default": "SEA"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8482259.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/nsh-sea-mcmann-scores-ppg-against-juuse-saros-6409642547112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nsh-sea-mcmann-marque-un-but-en-a-n-contre-juuse-saros-6409641968112",
+                "highlightClip": 6409642547112,
+                "highlightClipFr": 6409641968112,
+                "discreteClip": 6409641862112,
+                "discreteClipFr": 6409641961112,
+                "goalsToDate": 4,
+                "awayScore": 1,
+                "homeScore": 2,
+                "leadingTeamAbbrev": {
+                  "default": "SEA"
+                },
+                "timeInPeriod": "14:58",
+                "shotType": "wrist",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8478407,
+                    "firstName": {
+                      "default": "Vince"
+                    },
+                    "lastName": {
+                      "default": "Dunn"
+                    },
+                    "name": {
+                      "default": "V. Dunn"
+                    },
+                    "assistsToDate": 11,
+                    "sweaterNumber": 29
+                  },
+                  {
+                    "playerId": 8474586,
+                    "firstName": {
+                      "default": "Jordan"
+                    },
+                    "lastName": {
+                      "default": "Eberle"
+                    },
+                    "name": {
+                      "default": "J. Eberle"
+                    },
+                    "assistsToDate": 11,
+                    "sweaterNumber": 7
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020526/ev323.json",
+                "homeTeamDefendingSide": "left",
+                "isHome": true
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 2,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "goals": []
+          },
+          {
+            "periodDescriptor": {
+              "number": 3,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "goals": [
+              {
+                "situationCode": "1551",
+                "eventId": 991,
+                "strength": "ev",
+                "playerId": 8483524,
+                "firstName": {
+                  "default": "Shane"
+                },
+                "lastName": {
+                  "default": "Wright"
+                },
+                "name": {
+                  "default": "S. Wright"
+                },
+                "teamAbbrev": {
+                  "default": "NSH"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8483524.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/nsh-sea-wright-scores-goal-against-philipp-grubauer-6409646356112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nsh-sea-wright-marque-un-but-contre-philipp-grubauer-6409644804112",
+                "highlightClip": 6409646356112,
+                "highlightClipFr": 6409644804112,
+                "discreteClip": 6409645490112,
+                "discreteClipFr": 6409646367112,
+                "goalsToDate": 5,
+                "awayScore": 2,
+                "homeScore": 2,
+                "timeInPeriod": "16:38",
+                "shotType": "wrist",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8476887,
+                    "firstName": {
+                      "default": "Filip"
+                    },
+                    "lastName": {
+                      "default": "Forsberg"
+                    },
+                    "name": {
+                      "default": "F. Forsberg"
+                    },
+                    "assistsToDate": 25,
+                    "sweaterNumber": 9
+                  },
+                  {
+                    "playerId": 8479980,
+                    "firstName": {
+                      "default": "Nicolas"
+                    },
+                    "lastName": {
+                      "default": "Hague"
+                    },
+                    "name": {
+                      "default": "N. Hague"
+                    },
+                    "assistsToDate": 6,
+                    "sweaterNumber": 41
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020526/ev991.json",
+                "homeTeamDefendingSide": "left",
+                "isHome": false
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 4,
+              "periodType": "OT",
+              "maxRegulationPeriods": 3
+            },
+            "goals": [
+              {
+                "situationCode": "1331",
+                "eventId": 1054,
+                "strength": "ev",
+                "playerId": 8477021,
+                "firstName": {
+                  "default": "Alexander",
+                  "fr": "Alex"
+                },
+                "lastName": {
+                  "default": "Kerfoot"
+                },
+                "name": {
+                  "default": "A. Kerfoot"
+                },
+                "teamAbbrev": {
+                  "default": "NSH"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8477021.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/nsh-sea-kerfoot-scores-goal-against-philipp-grubauer-6409646282112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nsh-sea-kerfoot-marque-un-but-contre-philipp-grubauer-6409645496112",
+                "highlightClip": 6409646282112,
+                "highlightClipFr": 6409645496112,
+                "discreteClip": 6409646558112,
+                "discreteClipFr": 6409645978112,
+                "goalsToDate": 4,
+                "awayScore": 3,
+                "homeScore": 2,
+                "leadingTeamAbbrev": {
+                  "default": "NSH"
+                },
+                "timeInPeriod": "01:10",
+                "shotType": "wrist",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8482482,
+                    "firstName": {
+                      "default": "Adam"
+                    },
+                    "lastName": {
+                      "default": "Wilsby"
+                    },
+                    "name": {
+                      "default": "A. Wilsby"
+                    },
+                    "assistsToDate": 13,
+                    "sweaterNumber": 2
+                  },
+                  {
+                    "playerId": 8474564,
+                    "firstName": {
+                      "default": "Steven"
+                    },
+                    "lastName": {
+                      "default": "Stamkos"
+                    },
+                    "name": {
+                      "default": "S. Stamkos"
+                    },
+                    "assistsToDate": 20,
+                    "sweaterNumber": 91
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020526/ev1054.json",
+                "homeTeamDefendingSide": "right",
+                "isHome": false
+              }
+            ]
+          }
+        ],
+        "threeStars": [
+          {
+            "star": 1,
+            "playerId": 8477021,
+            "teamAbbrev": "NSH",
+            "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8477021.png",
+            "name": {
+              "default": "A. Kerfoot"
+            },
+            "sweaterNo": 14,
+            "position": "C",
+            "goals": 1,
+            "assists": 0,
+            "points": 1
+          },
+          {
+            "star": 2,
+            "playerId": 8484241,
+            "teamAbbrev": "SEA",
+            "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8484241.png",
+            "name": {
+              "default": "M. Wood"
+            },
+            "sweaterNo": 71,
+            "position": "R",
+            "goals": 1,
+            "assists": 0,
+            "points": 1
+          },
+          {
+            "star": 3,
+            "playerId": 8482259,
+            "teamAbbrev": "SEA",
+            "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8482259.png",
+            "name": {
+              "default": "B. McMann"
+            },
+            "sweaterNo": 74,
+            "position": "C",
+            "goals": 1,
+            "assists": 0,
+            "points": 1
+          }
+        ],
+        "penalties": [
+          {
+            "periodDescriptor": {
+              "number": 1,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "penalties": [
+              {
+                "timeInPeriod": "13:09",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Shane"
+                  },
+                  "lastName": {
+                    "default": "Wright"
+                  },
+                  "sweaterNumber": 15
+                },
+                "teamAbbrev": {
+                  "default": "NSH"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Matty"
+                  },
+                  "lastName": {
+                    "default": "Beniers"
+                  },
+                  "sweaterNumber": 10
+                },
+                "descKey": "cross-checking"
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 2,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "penalties": [
+              {
+                "timeInPeriod": "18:23",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Jack"
+                  },
+                  "lastName": {
+                    "default": "Drury"
+                  },
+                  "sweaterNumber": 18
+                },
+                "teamAbbrev": {
+                  "default": "NSH"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Josh"
+                  },
+                  "lastName": {
+                    "default": "Mahura"
+                  },
+                  "sweaterNumber": 28
+                },
+                "descKey": "roughing"
+              },
+              {
+                "timeInPeriod": "18:23",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Josh"
+                  },
+                  "lastName": {
+                    "default": "Mahura"
+                  },
+                  "sweaterNumber": 28
+                },
+                "teamAbbrev": {
+                  "default": "SEA"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Jack"
+                  },
+                  "lastName": {
+                    "default": "Drury"
+                  },
+                  "sweaterNumber": 18
+                },
+                "descKey": "roughing"
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 3,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "penalties": [
+              {
+                "timeInPeriod": "09:23",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Jacob"
+                  },
+                  "lastName": {
+                    "default": "Melanson"
+                  },
+                  "sweaterNumber": 63
+                },
+                "teamAbbrev": {
+                  "default": "SEA"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Jack"
+                  },
+                  "lastName": {
+                    "default": "Drury"
+                  },
+                  "sweaterNumber": 18
+                },
+                "descKey": "high-sticking"
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 4,
+              "periodType": "OT",
+              "maxRegulationPeriods": 3
+            },
+            "penalties": []
+          }
+        ]
+      },
+      "clock": {
+        "timeRemaining": "03:50",
+        "secondsRemaining": 230,
+        "running": false,
+        "inIntermission": false
+      }
+    },
+    "checked_at_utc": "2026-12-13T07:28:38.239011+00:00"
   },
   "id1500023472909888": {
     "fixture_id": "id1500023472909888",
     "home": "BOS",
     "away": "NJ",
     "start_utc": "2026-12-12T18:00:00+00:00",
-    "status": "pending"
+    "status": "verified",
+    "nhl_game_id": 2026020514,
+    "home_60": 3,
+    "away_60": 5,
+    "periods": {
+      "1": [
+        1,
+        2
+      ],
+      "2": [
+        1,
+        3
+      ],
+      "3": [
+        1,
+        0
+      ]
+    },
+    "source": "https://api-web.nhle.com/v1/gamecenter/2026020514/landing",
+    "source_sha256": "caaf0bb7ac9f98363733cd04ab4558bad767e684466a1630435defb799de161b",
+    "official_payload": {
+      "id": 2026020514,
+      "season": 20262027,
+      "gameType": 2,
+      "limitedScoring": false,
+      "gameDate": "2026-12-12",
+      "venue": {
+        "default": "TD Garden"
+      },
+      "venueLocation": {
+        "default": "Boston"
+      },
+      "startTimeUTC": "2026-12-12T18:00:00Z",
+      "easternUTCOffset": "-05:00",
+      "venueUTCOffset": "-05:00",
+      "venueTimezone": "US/Eastern",
+      "periodDescriptor": {
+        "number": 3,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "tvBroadcasts": [
+        {
+          "id": 324,
+          "market": "N",
+          "countryCode": "US",
+          "network": "NHLN",
+          "sequenceNumber": 35
+        },
+        {
+          "id": 284,
+          "market": "N",
+          "countryCode": "CA",
+          "network": "SN1",
+          "sequenceNumber": 113
+        },
+        {
+          "id": 31,
+          "market": "H",
+          "countryCode": "US",
+          "network": "NESN",
+          "sequenceNumber": 418
+        },
+        {
+          "id": 409,
+          "market": "A",
+          "countryCode": "US",
+          "network": "MSGSN",
+          "sequenceNumber": 424
+        }
+      ],
+      "gameState": "OFF",
+      "gameScheduleState": "OK",
+      "awayTeam": {
+        "id": 1,
+        "commonName": {
+          "default": "Devils"
+        },
+        "abbrev": "NJD",
+        "placeName": {
+          "default": "New Jersey"
+        },
+        "placeNameWithPreposition": {
+          "default": "New Jersey",
+          "fr": "du New Jersey"
+        },
+        "score": 5,
+        "sog": 24,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
+        "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NJD_dark.svg"
+      },
+      "homeTeam": {
+        "id": 6,
+        "commonName": {
+          "default": "Bruins"
+        },
+        "abbrev": "BOS",
+        "placeName": {
+          "default": "Boston"
+        },
+        "placeNameWithPreposition": {
+          "default": "Boston",
+          "fr": "de Boston"
+        },
+        "score": 3,
+        "sog": 20,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
+        "darkLogo": "https://assets.nhle.com/logos/nhl/svg/BOS_dark.svg"
+      },
+      "shootoutInUse": true,
+      "maxPeriods": 5,
+      "regPeriods": 3,
+      "otInUse": true,
+      "tiesInUse": false,
+      "summary": {
+        "scoring": [
+          {
+            "periodDescriptor": {
+              "number": 1,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "goals": [
+              {
+                "situationCode": "1551",
+                "eventId": 90,
+                "strength": "ev",
+                "playerId": 8483397,
+                "firstName": {
+                  "default": "Marc"
+                },
+                "lastName": {
+                  "default": "McLaughlin"
+                },
+                "name": {
+                  "default": "M. McLaughlin"
+                },
+                "teamAbbrev": {
+                  "default": "NJD"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8483397.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/njd-bos-mclaughlin-scores-goal-against-jeremy-swayman-6409623527112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/njd-bos-mclaughlin-marque-un-but-contre-jeremy-swayman-6409623341112",
+                "highlightClip": 6409623527112,
+                "highlightClipFr": 6409623341112,
+                "discreteClip": 6409623152112,
+                "discreteClipFr": 6409623342112,
+                "goalsToDate": 1,
+                "awayScore": 1,
+                "homeScore": 0,
+                "leadingTeamAbbrev": {
+                  "default": "NJD"
+                },
+                "timeInPeriod": "02:56",
+                "shotType": "wrist",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8484177,
+                    "firstName": {
+                      "default": "Lenni"
+                    },
+                    "lastName": {
+                      "default": "Hameenaho"
+                    },
+                    "name": {
+                      "default": "L. Hameenaho"
+                    },
+                    "assistsToDate": 6,
+                    "sweaterNumber": 29
+                  },
+                  {
+                    "playerId": 8484834,
+                    "firstName": {
+                      "default": "Ben"
+                    },
+                    "lastName": {
+                      "default": "Steeves"
+                    },
+                    "name": {
+                      "default": "B. Steeves"
+                    },
+                    "assistsToDate": 1,
+                    "sweaterNumber": 68
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020514/ev90.json",
+                "homeTeamDefendingSide": "left",
+                "isHome": false
+              },
+              {
+                "situationCode": "1351",
+                "eventId": 150,
+                "strength": "pp",
+                "playerId": 8479325,
+                "firstName": {
+                  "default": "Charlie"
+                },
+                "lastName": {
+                  "default": "McAvoy"
+                },
+                "name": {
+                  "default": "C. McAvoy"
+                },
+                "teamAbbrev": {
+                  "default": "BOS"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8479325.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/njd-bos-mcavoy-scores-ppg-against-connor-hellebuyck-6409623927112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/njd-bos-mcavoy-marque-un-but-en-a-n-contre-connor-hellebuyck-6409623171112",
+                "highlightClip": 6409623927112,
+                "highlightClipFr": 6409623171112,
+                "discreteClip": 6409623641112,
+                "discreteClipFr": 6409623642112,
+                "goalsToDate": 2,
+                "awayScore": 1,
+                "homeScore": 1,
+                "timeInPeriod": "07:19",
+                "shotType": "wrist",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8479987,
+                    "firstName": {
+                      "default": "Morgan"
+                    },
+                    "lastName": {
+                      "default": "Geekie"
+                    },
+                    "name": {
+                      "default": "M. Geekie"
+                    },
+                    "assistsToDate": 20,
+                    "sweaterNumber": 39
+                  },
+                  {
+                    "playerId": 8482175,
+                    "firstName": {
+                      "default": "JJ"
+                    },
+                    "lastName": {
+                      "default": "Peterka"
+                    },
+                    "name": {
+                      "default": "J. Peterka"
+                    },
+                    "assistsToDate": 16,
+                    "sweaterNumber": 10
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020514/ev150.json",
+                "homeTeamDefendingSide": "left",
+                "isHome": true
+              },
+              {
+                "situationCode": "1451",
+                "eventId": 411,
+                "strength": "sh",
+                "playerId": 8478414,
+                "firstName": {
+                  "default": "Timo"
+                },
+                "lastName": {
+                  "default": "Meier"
+                },
+                "name": {
+                  "default": "T. Meier"
+                },
+                "teamAbbrev": {
+                  "default": "NJD"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8478414.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/njd-bos-meier-scores-shg-against-jeremy-swayman-6409623100112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/njd-bos-meier-marque-un-but-en-i-n-contre-jeremy-swayman-6409623098112",
+                "highlightClip": 6409623100112,
+                "highlightClipFr": 6409623098112,
+                "discreteClip": 6409624951112,
+                "discreteClipFr": 6409622708112,
+                "goalsToDate": 13,
+                "awayScore": 2,
+                "homeScore": 1,
+                "leadingTeamAbbrev": {
+                  "default": "NJD"
+                },
+                "timeInPeriod": "18:46",
+                "shotType": "wrist",
+                "goalModifier": "none",
+                "assists": [],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020514/ev411.json",
+                "homeTeamDefendingSide": "left",
+                "isHome": false
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 2,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "goals": [
+              {
+                "situationCode": "1551",
+                "eventId": 537,
+                "strength": "ev",
+                "playerId": 8481559,
+                "firstName": {
+                  "default": "Jack"
+                },
+                "lastName": {
+                  "default": "Hughes"
+                },
+                "name": {
+                  "default": "J. Hughes"
+                },
+                "teamAbbrev": {
+                  "default": "NJD"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8481559.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/njd-bos-hughes-scores-goal-against-jeremy-swayman-6409624692112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/njd-bos-hughes-marque-un-but-contre-jeremy-swayman-6409626048112",
+                "highlightClip": 6409624692112,
+                "highlightClipFr": 6409626048112,
+                "discreteClip": 6409625273112,
+                "discreteClipFr": 6409622912112,
+                "goalsToDate": 16,
+                "awayScore": 3,
+                "homeScore": 1,
+                "leadingTeamAbbrev": {
+                  "default": "NJD"
+                },
+                "timeInPeriod": "04:59",
+                "shotType": "slap",
+                "goalModifier": "none",
+                "assists": [],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020514/ev537.json",
+                "homeTeamDefendingSide": "right",
+                "isHome": false
+              },
+              {
+                "situationCode": "1551",
+                "eventId": 544,
+                "strength": "ev",
+                "playerId": 8482684,
+                "firstName": {
+                  "default": "Luke"
+                },
+                "lastName": {
+                  "default": "Hughes"
+                },
+                "name": {
+                  "default": "L. Hughes"
+                },
+                "teamAbbrev": {
+                  "default": "NJD"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8482684.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/njd-bos-hughes-scores-goal-against-jeremy-swayman-6409626246112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/njd-bos-hughes-marque-un-but-contre-jeremy-swayman-6409624990112",
+                "highlightClip": 6409626246112,
+                "highlightClipFr": 6409624990112,
+                "discreteClip": 6409625186112,
+                "discreteClipFr": 6409624500112,
+                "goalsToDate": 13,
+                "awayScore": 4,
+                "homeScore": 1,
+                "leadingTeamAbbrev": {
+                  "default": "NJD"
+                },
+                "timeInPeriod": "05:35",
+                "shotType": "wrist",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8481721,
+                    "firstName": {
+                      "default": "Arseny"
+                    },
+                    "lastName": {
+                      "default": "Gritsyuk"
+                    },
+                    "name": {
+                      "default": "A. Gritsyuk"
+                    },
+                    "assistsToDate": 17,
+                    "sweaterNumber": 81
+                  },
+                  {
+                    "playerId": 8480002,
+                    "firstName": {
+                      "default": "Nico"
+                    },
+                    "lastName": {
+                      "default": "Hischier"
+                    },
+                    "name": {
+                      "default": "N. Hischier"
+                    },
+                    "assistsToDate": 16,
+                    "sweaterNumber": 13
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020514/ev544.json",
+                "homeTeamDefendingSide": "right",
+                "isHome": false
+              },
+              {
+                "situationCode": "1551",
+                "eventId": 753,
+                "strength": "ev",
+                "playerId": 8479999,
+                "firstName": {
+                  "default": "Casey"
+                },
+                "lastName": {
+                  "default": "Mittelstadt"
+                },
+                "name": {
+                  "default": "C. Mittelstadt"
+                },
+                "teamAbbrev": {
+                  "default": "BOS"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8479999.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/njd-bos-mittelstadt-scores-goal-against-connor-hellebuyck-6409625791112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/njd-bos-mittelstadt-marque-un-but-contre-connor-hellebuyck-6409625403112",
+                "highlightClip": 6409625791112,
+                "highlightClipFr": 6409625403112,
+                "discreteClip": 6409625790112,
+                "discreteClipFr": 6409625691112,
+                "goalsToDate": 12,
+                "awayScore": 4,
+                "homeScore": 2,
+                "leadingTeamAbbrev": {
+                  "default": "NJD"
+                },
+                "timeInPeriod": "12:46",
+                "shotType": "wrist",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8483017,
+                    "firstName": {
+                      "default": "Frederic"
+                    },
+                    "lastName": {
+                      "default": "Brunet"
+                    },
+                    "name": {
+                      "default": "F. Brunet"
+                    },
+                    "assistsToDate": 7,
+                    "sweaterNumber": 42
+                  },
+                  {
+                    "playerId": 8485395,
+                    "firstName": {
+                      "default": "James"
+                    },
+                    "lastName": {
+                      "default": "Hagens"
+                    },
+                    "name": {
+                      "default": "J. Hagens"
+                    },
+                    "assistsToDate": 9,
+                    "sweaterNumber": 44
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020514/ev753.json",
+                "homeTeamDefendingSide": "right",
+                "isHome": true
+              },
+              {
+                "situationCode": "1541",
+                "eventId": 806,
+                "strength": "pp",
+                "playerId": 8478414,
+                "firstName": {
+                  "default": "Timo"
+                },
+                "lastName": {
+                  "default": "Meier"
+                },
+                "name": {
+                  "default": "T. Meier"
+                },
+                "teamAbbrev": {
+                  "default": "NJD"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8478414.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/njd-bos-meier-scores-ppg-against-jeremy-swayman-6409626375112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/njd-bos-meier-marque-un-but-en-a-n-contre-jeremy-swayman-6409625024112",
+                "highlightClip": 6409626375112,
+                "highlightClipFr": 6409625024112,
+                "discreteClip": 6409625133112,
+                "discreteClipFr": 6409625229112,
+                "goalsToDate": 14,
+                "goalInGame": 2,
+                "awayScore": 5,
+                "homeScore": 2,
+                "leadingTeamAbbrev": {
+                  "default": "NJD"
+                },
+                "timeInPeriod": "16:41",
+                "shotType": "wrist",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8482684,
+                    "firstName": {
+                      "default": "Luke"
+                    },
+                    "lastName": {
+                      "default": "Hughes"
+                    },
+                    "name": {
+                      "default": "L. Hughes"
+                    },
+                    "assistsToDate": 13,
+                    "sweaterNumber": 43
+                  },
+                  {
+                    "playerId": 8481559,
+                    "firstName": {
+                      "default": "Jack"
+                    },
+                    "lastName": {
+                      "default": "Hughes"
+                    },
+                    "name": {
+                      "default": "J. Hughes"
+                    },
+                    "assistsToDate": 32,
+                    "sweaterNumber": 86
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020514/ev806.json",
+                "homeTeamDefendingSide": "right",
+                "isHome": false
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 3,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "goals": [
+              {
+                "situationCode": "1551",
+                "eventId": 903,
+                "strength": "ev",
+                "playerId": 8479987,
+                "firstName": {
+                  "default": "Morgan"
+                },
+                "lastName": {
+                  "default": "Geekie"
+                },
+                "name": {
+                  "default": "M. Geekie"
+                },
+                "teamAbbrev": {
+                  "default": "BOS"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8479987.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/njd-bos-geekie-scores-goal-against-connor-hellebuyck-6409627605112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/njd-bos-geekie-marque-un-but-contre-connor-hellebuyck-6409628471112",
+                "highlightClip": 6409627605112,
+                "highlightClipFr": 6409628471112,
+                "discreteClip": 6409626143112,
+                "discreteClipFr": 6409626231112,
+                "goalsToDate": 11,
+                "awayScore": 5,
+                "homeScore": 3,
+                "leadingTeamAbbrev": {
+                  "default": "NJD"
+                },
+                "timeInPeriod": "03:34",
+                "shotType": "wrist",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8478401,
+                    "firstName": {
+                      "default": "Pavel"
+                    },
+                    "lastName": {
+                      "default": "Zacha"
+                    },
+                    "name": {
+                      "default": "P. Zacha"
+                    },
+                    "assistsToDate": 16,
+                    "sweaterNumber": 18
+                  },
+                  {
+                    "playerId": 8479325,
+                    "firstName": {
+                      "default": "Charlie"
+                    },
+                    "lastName": {
+                      "default": "McAvoy"
+                    },
+                    "name": {
+                      "default": "C. McAvoy"
+                    },
+                    "assistsToDate": 16,
+                    "sweaterNumber": 73
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020514/ev903.json",
+                "homeTeamDefendingSide": "left",
+                "isHome": true
+              }
+            ]
+          }
+        ],
+        "threeStars": [
+          {
+            "star": 1,
+            "playerId": 8478414,
+            "teamAbbrev": "NJD",
+            "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8478414.png",
+            "name": {
+              "default": "T. Meier"
+            },
+            "sweaterNo": 28,
+            "position": "R",
+            "goals": 2,
+            "assists": 0,
+            "points": 2
+          },
+          {
+            "star": 2,
+            "playerId": 8481559,
+            "teamAbbrev": "NJD",
+            "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8481559.png",
+            "name": {
+              "default": "J. Hughes"
+            },
+            "sweaterNo": 86,
+            "position": "C",
+            "goals": 1,
+            "assists": 1,
+            "points": 2
+          },
+          {
+            "star": 3,
+            "playerId": 8479987,
+            "teamAbbrev": "BOS",
+            "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8479987.png",
+            "name": {
+              "default": "M. Geekie"
+            },
+            "sweaterNo": 39,
+            "position": "C",
+            "goals": 1,
+            "assists": 1,
+            "points": 2
+          }
+        ],
+        "penalties": [
+          {
+            "periodDescriptor": {
+              "number": 1,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "penalties": [
+              {
+                "timeInPeriod": "05:52",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Jonas"
+                  },
+                  "lastName": {
+                    "default": "Siegenthaler"
+                  },
+                  "sweaterNumber": 71
+                },
+                "teamAbbrev": {
+                  "default": "NJD"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Hampus"
+                  },
+                  "lastName": {
+                    "default": "Lindholm"
+                  },
+                  "sweaterNumber": 27
+                },
+                "descKey": "tripping"
+              },
+              {
+                "timeInPeriod": "06:00",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Brenden"
+                  },
+                  "lastName": {
+                    "default": "Dillon"
+                  },
+                  "sweaterNumber": 5
+                },
+                "teamAbbrev": {
+                  "default": "NJD"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Morgan"
+                  },
+                  "lastName": {
+                    "default": "Geekie"
+                  },
+                  "sweaterNumber": 39
+                },
+                "descKey": "high-sticking"
+              },
+              {
+                "timeInPeriod": "09:56",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Luke"
+                  },
+                  "lastName": {
+                    "default": "Evangelista"
+                  },
+                  "sweaterNumber": 77
+                },
+                "teamAbbrev": {
+                  "default": "NJD"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Charlie"
+                  },
+                  "lastName": {
+                    "default": "McAvoy"
+                  },
+                  "sweaterNumber": 73
+                },
+                "descKey": "slashing"
+              },
+              {
+                "timeInPeriod": "09:56",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Charlie"
+                  },
+                  "lastName": {
+                    "default": "McAvoy"
+                  },
+                  "sweaterNumber": 73
+                },
+                "teamAbbrev": {
+                  "default": "BOS"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Luke"
+                  },
+                  "lastName": {
+                    "default": "Evangelista"
+                  },
+                  "sweaterNumber": 77
+                },
+                "descKey": "roughing"
+              },
+              {
+                "timeInPeriod": "12:08",
+                "type": "BEN",
+                "duration": 2,
+                "teamAbbrev": {
+                  "default": "BOS"
+                },
+                "descKey": "too-many-men-on-the-ice",
+                "servedBy": {
+                  "default": "M. Geekie"
+                }
+              },
+              {
+                "timeInPeriod": "16:39",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Timo"
+                  },
+                  "lastName": {
+                    "default": "Meier"
+                  },
+                  "sweaterNumber": 28
+                },
+                "teamAbbrev": {
+                  "default": "NJD"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Hampus"
+                  },
+                  "lastName": {
+                    "default": "Lindholm"
+                  },
+                  "sweaterNumber": 27
+                },
+                "descKey": "boarding"
+              },
+              {
+                "timeInPeriod": "18:20",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Brenden"
+                  },
+                  "lastName": {
+                    "default": "Dillon"
+                  },
+                  "sweaterNumber": 5
+                },
+                "teamAbbrev": {
+                  "default": "NJD"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "James"
+                  },
+                  "lastName": {
+                    "default": "Hagens"
+                  },
+                  "sweaterNumber": 44
+                },
+                "descKey": "tripping"
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 2,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "penalties": [
+              {
+                "timeInPeriod": "06:31",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Connor"
+                  },
+                  "lastName": {
+                    "default": "Clifton"
+                  },
+                  "sweaterNumber": 75
+                },
+                "teamAbbrev": {
+                  "default": "BOS"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Luke"
+                  },
+                  "lastName": {
+                    "default": "Evangelista"
+                  },
+                  "sweaterNumber": 77
+                },
+                "descKey": "interference"
+              },
+              {
+                "timeInPeriod": "09:14",
+                "type": "MAJ",
+                "duration": 5,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Morgan"
+                  },
+                  "lastName": {
+                    "default": "Geekie"
+                  },
+                  "sweaterNumber": 39
+                },
+                "teamAbbrev": {
+                  "default": "BOS"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Declan"
+                  },
+                  "lastName": {
+                    "default": "Chisholm"
+                  },
+                  "sweaterNumber": 47
+                },
+                "descKey": "fighting"
+              },
+              {
+                "timeInPeriod": "09:14",
+                "type": "MAJ",
+                "duration": 5,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Declan"
+                  },
+                  "lastName": {
+                    "default": "Chisholm"
+                  },
+                  "sweaterNumber": 47
+                },
+                "teamAbbrev": {
+                  "default": "NJD"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Morgan"
+                  },
+                  "lastName": {
+                    "default": "Geekie"
+                  },
+                  "sweaterNumber": 39
+                },
+                "descKey": "fighting"
+              },
+              {
+                "timeInPeriod": "09:57",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Fraser"
+                  },
+                  "lastName": {
+                    "default": "Minten"
+                  },
+                  "sweaterNumber": 93
+                },
+                "teamAbbrev": {
+                  "default": "BOS"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Jack"
+                  },
+                  "lastName": {
+                    "default": "Hughes"
+                  },
+                  "sweaterNumber": 86
+                },
+                "descKey": "holding-the-stick"
+              },
+              {
+                "timeInPeriod": "15:44",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Mark"
+                  },
+                  "lastName": {
+                    "default": "Kastelic"
+                  },
+                  "sweaterNumber": 47
+                },
+                "teamAbbrev": {
+                  "default": "BOS"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Jack"
+                  },
+                  "lastName": {
+                    "default": "Hughes"
+                  },
+                  "sweaterNumber": 86
+                },
+                "descKey": "tripping"
+              },
+              {
+                "timeInPeriod": "19:20",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Jonas"
+                  },
+                  "lastName": {
+                    "default": "Siegenthaler"
+                  },
+                  "sweaterNumber": 71
+                },
+                "teamAbbrev": {
+                  "default": "NJD"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "JJ"
+                  },
+                  "lastName": {
+                    "default": "Peterka"
+                  },
+                  "sweaterNumber": 10
+                },
+                "descKey": "tripping"
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 3,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "penalties": [
+              {
+                "timeInPeriod": "19:13",
+                "type": "BEN",
+                "duration": 2,
+                "teamAbbrev": {
+                  "default": "BOS"
+                },
+                "descKey": "too-many-men-on-the-ice",
+                "servedBy": {
+                  "default": "Ivan Ivan"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "clock": {
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
+        "running": false,
+        "inIntermission": false
+      }
+    },
+    "checked_at_utc": "2026-12-13T07:28:40.395556+00:00"
   },
   "id1500023472909890": {
     "fixture_id": "id1500023472909890",
     "home": "CBJ",
     "away": "MTL",
     "start_utc": "2026-12-12T18:00:00+00:00",
-    "status": "pending"
+    "status": "verified",
+    "nhl_game_id": 2026020515,
+    "home_60": 2,
+    "away_60": 5,
+    "periods": {
+      "1": [
+        1,
+        2
+      ],
+      "2": [
+        0,
+        0
+      ],
+      "3": [
+        1,
+        3
+      ]
+    },
+    "source": "https://api-web.nhle.com/v1/gamecenter/2026020515/landing",
+    "source_sha256": "52cff8bd3e6e75806c5c921dae9d3a338280f9042ed36f66124830ee73ff3aca",
+    "official_payload": {
+      "id": 2026020515,
+      "season": 20262027,
+      "gameType": 2,
+      "limitedScoring": false,
+      "gameDate": "2026-12-12",
+      "venue": {
+        "default": "Nationwide Arena"
+      },
+      "venueLocation": {
+        "default": "Columbus"
+      },
+      "startTimeUTC": "2026-12-12T18:00:00Z",
+      "easternUTCOffset": "-05:00",
+      "venueUTCOffset": "-05:00",
+      "venueTimezone": "US/Eastern",
+      "periodDescriptor": {
+        "number": 3,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "tvBroadcasts": [
+        {
+          "id": 131,
+          "market": "A",
+          "countryCode": "CA",
+          "network": "TSN2",
+          "sequenceNumber": 112
+        },
+        {
+          "id": 33,
+          "market": "A",
+          "countryCode": "CA",
+          "network": "RDS",
+          "sequenceNumber": 145
+        },
+        {
+          "id": 755,
+          "market": "H",
+          "countryCode": "US",
+          "network": "CBJHN",
+          "sequenceNumber": 229
+        },
+        {
+          "id": 647,
+          "market": "H",
+          "countryCode": "US",
+          "network": "CBJNHL",
+          "sequenceNumber": 435
+        }
+      ],
+      "gameState": "OFF",
+      "gameScheduleState": "OK",
+      "awayTeam": {
+        "id": 8,
+        "commonName": {
+          "default": "Canadiens"
+        },
+        "abbrev": "MTL",
+        "placeName": {
+          "default": "Montréal"
+        },
+        "placeNameWithPreposition": {
+          "default": "Montréal",
+          "fr": "de Montréal"
+        },
+        "score": 5,
+        "sog": 22,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+        "darkLogo": "https://assets.nhle.com/logos/nhl/svg/MTL_dark.svg"
+      },
+      "homeTeam": {
+        "id": 29,
+        "commonName": {
+          "default": "Blue Jackets"
+        },
+        "abbrev": "CBJ",
+        "placeName": {
+          "default": "Columbus"
+        },
+        "placeNameWithPreposition": {
+          "default": "Columbus",
+          "fr": "de Columbus"
+        },
+        "score": 2,
+        "sog": 27,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
+        "darkLogo": "https://assets.nhle.com/logos/nhl/svg/CBJ_dark.svg"
+      },
+      "shootoutInUse": true,
+      "maxPeriods": 5,
+      "regPeriods": 3,
+      "otInUse": true,
+      "tiesInUse": false,
+      "summary": {
+        "scoring": [
+          {
+            "periodDescriptor": {
+              "number": 1,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "goals": [
+              {
+                "situationCode": "1541",
+                "eventId": 115,
+                "strength": "pp",
+                "playerId": 8481540,
+                "firstName": {
+                  "default": "Cole"
+                },
+                "lastName": {
+                  "default": "Caufield"
+                },
+                "name": {
+                  "default": "C. Caufield"
+                },
+                "teamAbbrev": {
+                  "default": "MTL"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8481540.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/mtl-cbj-caufield-scores-ppg-against-cam-talbot-6409622376112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/mtl-cbj-caufield-marque-un-but-en-a-n-contre-cam-talbot-6409623249112",
+                "highlightClip": 6409622376112,
+                "highlightClipFr": 6409623249112,
+                "discreteClip": 6409623166112,
+                "discreteClipFr": 6409622280112,
+                "goalsToDate": 13,
+                "awayScore": 1,
+                "homeScore": 0,
+                "leadingTeamAbbrev": {
+                  "default": "MTL"
+                },
+                "timeInPeriod": "05:37",
+                "shotType": "wrist",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8480018,
+                    "firstName": {
+                      "default": "Nick"
+                    },
+                    "lastName": {
+                      "default": "Suzuki"
+                    },
+                    "name": {
+                      "default": "N. Suzuki"
+                    },
+                    "assistsToDate": 17,
+                    "sweaterNumber": 14
+                  },
+                  {
+                    "playerId": 8483457,
+                    "firstName": {
+                      "default": "Lane"
+                    },
+                    "lastName": {
+                      "default": "Hutson"
+                    },
+                    "name": {
+                      "default": "L. Hutson"
+                    },
+                    "assistsToDate": 24,
+                    "sweaterNumber": 48
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020515/ev115.json",
+                "homeTeamDefendingSide": "left",
+                "isHome": false
+              },
+              {
+                "situationCode": "1551",
+                "eventId": 260,
+                "strength": "ev",
+                "playerId": 8482720,
+                "firstName": {
+                  "default": "Matthew"
+                },
+                "lastName": {
+                  "default": "Knies"
+                },
+                "name": {
+                  "default": "M. Knies"
+                },
+                "teamAbbrev": {
+                  "default": "CBJ"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482720.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/mtl-cbj-knies-scores-goal-against-jakub-dobes-6409622200112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/mtl-cbj-knies-marque-un-but-contre-jakub-dobes-6409623566112",
+                "highlightClip": 6409622200112,
+                "highlightClipFr": 6409623566112,
+                "discreteClip": 6409623765112,
+                "discreteClipFr": 6409623784112,
+                "goalsToDate": 9,
+                "awayScore": 1,
+                "homeScore": 1,
+                "timeInPeriod": "09:06",
+                "shotType": "snap",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8483432,
+                    "firstName": {
+                      "default": "Luca"
+                    },
+                    "lastName": {
+                      "default": "Del Bel Belluz"
+                    },
+                    "name": {
+                      "default": "L. Del Bel Belluz"
+                    },
+                    "assistsToDate": 5,
+                    "sweaterNumber": 93
+                  },
+                  {
+                    "playerId": 8481161,
+                    "firstName": {
+                      "default": "Jake",
+                      "sv": "v"
+                    },
+                    "lastName": {
+                      "default": "Christiansen"
+                    },
+                    "name": {
+                      "default": "J. Christiansen"
+                    },
+                    "assistsToDate": 5,
+                    "sweaterNumber": 2
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020515/ev260.json",
+                "homeTeamDefendingSide": "left",
+                "isHome": true
+              },
+              {
+                "situationCode": "1551",
+                "eventId": 281,
+                "strength": "ev",
+                "playerId": 8483515,
+                "firstName": {
+                  "default": "Juraj"
+                },
+                "lastName": {
+                  "default": "Slafkovský"
+                },
+                "name": {
+                  "default": "J. Slafkovský"
+                },
+                "teamAbbrev": {
+                  "default": "MTL"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8483515.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/mtl-cbj-slafkovsky-scores-goal-against-cam-talbot-6409622684112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/mtl-cbj-slafkovsky-marque-un-but-contre-cam-talbot-6409623287112",
+                "highlightClip": 6409622684112,
+                "highlightClipFr": 6409623287112,
+                "discreteClip": 6409624235112,
+                "discreteClipFr": 6409622863112,
+                "goalsToDate": 6,
+                "awayScore": 2,
+                "homeScore": 1,
+                "leadingTeamAbbrev": {
+                  "default": "MTL"
+                },
+                "timeInPeriod": "11:01",
+                "shotType": "tip-in",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8483457,
+                    "firstName": {
+                      "default": "Lane"
+                    },
+                    "lastName": {
+                      "default": "Hutson"
+                    },
+                    "name": {
+                      "default": "L. Hutson"
+                    },
+                    "assistsToDate": 25,
+                    "sweaterNumber": 48
+                  },
+                  {
+                    "playerId": 8480018,
+                    "firstName": {
+                      "default": "Nick"
+                    },
+                    "lastName": {
+                      "default": "Suzuki"
+                    },
+                    "name": {
+                      "default": "N. Suzuki"
+                    },
+                    "assistsToDate": 18,
+                    "sweaterNumber": 14
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020515/ev281.json",
+                "homeTeamDefendingSide": "left",
+                "isHome": false
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 2,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "goals": []
+          },
+          {
+            "periodDescriptor": {
+              "number": 3,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "goals": [
+              {
+                "situationCode": "1551",
+                "eventId": 791,
+                "strength": "ev",
+                "playerId": 8482737,
+                "firstName": {
+                  "default": "Zachary"
+                },
+                "lastName": {
+                  "default": "Bolduc"
+                },
+                "name": {
+                  "default": "Z. Bolduc"
+                },
+                "teamAbbrev": {
+                  "default": "MTL"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8482737.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/mtl-cbj-bolduc-scores-goal-against-cam-talbot-6409626793112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/mtl-cbj-bolduc-marque-un-but-contre-cam-talbot-6409626714112",
+                "highlightClip": 6409626793112,
+                "highlightClipFr": 6409626714112,
+                "discreteClip": 6409626883112,
+                "discreteClipFr": 6409625434112,
+                "goalsToDate": 8,
+                "awayScore": 3,
+                "homeScore": 1,
+                "leadingTeamAbbrev": {
+                  "default": "MTL"
+                },
+                "timeInPeriod": "04:50",
+                "shotType": "tip-in",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8483457,
+                    "firstName": {
+                      "default": "Lane"
+                    },
+                    "lastName": {
+                      "default": "Hutson"
+                    },
+                    "name": {
+                      "default": "L. Hutson"
+                    },
+                    "assistsToDate": 26,
+                    "sweaterNumber": 48
+                  },
+                  {
+                    "playerId": 8484220,
+                    "firstName": {
+                      "default": "David"
+                    },
+                    "lastName": {
+                      "default": "Reinbacher"
+                    },
+                    "name": {
+                      "default": "D. Reinbacher"
+                    },
+                    "assistsToDate": 2,
+                    "sweaterNumber": 64
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020515/ev791.json",
+                "homeTeamDefendingSide": "left",
+                "isHome": false
+              },
+              {
+                "situationCode": "1551",
+                "eventId": 154,
+                "strength": "ev",
+                "playerId": 8477946,
+                "firstName": {
+                  "default": "Dylan"
+                },
+                "lastName": {
+                  "default": "Larkin"
+                },
+                "name": {
+                  "default": "D. Larkin"
+                },
+                "teamAbbrev": {
+                  "default": "MTL"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8477946.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/mtl-cbj-larkin-scores-goal-against-cam-talbot-6409627801112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/mtl-cbj-larkin-marque-un-but-contre-cam-talbot-6409627215112",
+                "highlightClip": 6409627801112,
+                "highlightClipFr": 6409627215112,
+                "discreteClip": 6409626315112,
+                "discreteClipFr": 6409626901112,
+                "goalsToDate": 5,
+                "awayScore": 4,
+                "homeScore": 1,
+                "leadingTeamAbbrev": {
+                  "default": "MTL"
+                },
+                "timeInPeriod": "09:22",
+                "shotType": "bat",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8482775,
+                    "firstName": {
+                      "default": "Oliver"
+                    },
+                    "lastName": {
+                      "default": "Kapanen"
+                    },
+                    "name": {
+                      "default": "O. Kapanen"
+                    },
+                    "assistsToDate": 3,
+                    "sweaterNumber": 91
+                  },
+                  {
+                    "playerId": 8481618,
+                    "firstName": {
+                      "default": "Alex"
+                    },
+                    "lastName": {
+                      "default": "Newhook"
+                    },
+                    "name": {
+                      "default": "A. Newhook"
+                    },
+                    "assistsToDate": 7,
+                    "sweaterNumber": 15
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020515/ev154.json",
+                "homeTeamDefendingSide": "left",
+                "isHome": false
+              },
+              {
+                "situationCode": "1560",
+                "eventId": 936,
+                "strength": "ev",
+                "playerId": 8476479,
+                "firstName": {
+                  "default": "Phillip"
+                },
+                "lastName": {
+                  "default": "Danault"
+                },
+                "name": {
+                  "default": "P. Danault"
+                },
+                "teamAbbrev": {
+                  "default": "MTL"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8476479.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/mtl-cbj-danault-scores-empty-net-goal-6409627341112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/mtl-cbj-danault-mtl-marque-un-but-dans-un-filet-desert-6409626447112",
+                "highlightClip": 6409627341112,
+                "highlightClipFr": 6409626447112,
+                "discreteClip": 6409628675112,
+                "discreteClipFr": 6409626634112,
+                "goalsToDate": 4,
+                "awayScore": 5,
+                "homeScore": 1,
+                "leadingTeamAbbrev": {
+                  "default": "MTL"
+                },
+                "timeInPeriod": "17:16",
+                "shotType": "wrist",
+                "goalModifier": "empty-net",
+                "assists": [
+                  {
+                    "playerId": 8482775,
+                    "firstName": {
+                      "default": "Oliver"
+                    },
+                    "lastName": {
+                      "default": "Kapanen"
+                    },
+                    "name": {
+                      "default": "O. Kapanen"
+                    },
+                    "assistsToDate": 4,
+                    "sweaterNumber": 91
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020515/ev936.json",
+                "homeTeamDefendingSide": "left",
+                "isHome": false
+              },
+              {
+                "situationCode": "1551",
+                "eventId": 967,
+                "strength": "ev",
+                "playerId": 8480806,
+                "firstName": {
+                  "default": "Isac"
+                },
+                "lastName": {
+                  "default": "Lundeström"
+                },
+                "name": {
+                  "default": "I. Lundestrom",
+                  "cs": "I. Lundeström",
+                  "fi": "I. Lundeström",
+                  "sk": "I. Lundeström",
+                  "sv": "I. Lundeström"
+                },
+                "teamAbbrev": {
+                  "default": "CBJ"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8480806.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/isac-lundestrom-with-a-goal-vs-montreal-canadiens-6409627434112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/mtl-cbj-lundestrom-marque-un-but-contre-jakub-dobes-6409628201112",
+                "highlightClip": 6409627434112,
+                "highlightClipFr": 6409628201112,
+                "discreteClip": 6409626543112,
+                "discreteClipFr": 6409626938112,
+                "goalsToDate": 2,
+                "awayScore": 5,
+                "homeScore": 2,
+                "leadingTeamAbbrev": {
+                  "default": "MTL"
+                },
+                "timeInPeriod": "19:23",
+                "shotType": "tip-in",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8478500,
+                    "firstName": {
+                      "default": "Ivan"
+                    },
+                    "lastName": {
+                      "default": "Provorov"
+                    },
+                    "name": {
+                      "default": "I. Provorov"
+                    },
+                    "assistsToDate": 3,
+                    "sweaterNumber": 9
+                  },
+                  {
+                    "playerId": 8482451,
+                    "firstName": {
+                      "default": "Mikael"
+                    },
+                    "lastName": {
+                      "default": "Pyyhtia",
+                      "cs": "Pyyhtiä",
+                      "fi": "Pyyhtiä",
+                      "sk": "Pyyhtiä",
+                      "sv": "Pyyhtiä"
+                    },
+                    "name": {
+                      "default": "M. Pyyhtia",
+                      "cs": "M. Pyyhtiä",
+                      "fi": "M. Pyyhtiä",
+                      "sk": "M. Pyyhtiä",
+                      "sv": "M. Pyyhtiä"
+                    },
+                    "assistsToDate": 2,
+                    "sweaterNumber": 82
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020515/ev967.json",
+                "homeTeamDefendingSide": "left",
+                "isHome": true
+              }
+            ]
+          }
+        ],
+        "threeStars": [
+          {
+            "star": 1,
+            "playerId": 8483457,
+            "teamAbbrev": "MTL",
+            "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8483457.png",
+            "name": {
+              "default": "L. Hutson"
+            },
+            "sweaterNo": 48,
+            "position": "D",
+            "goals": 0,
+            "assists": 3,
+            "points": 3
+          },
+          {
+            "star": 2,
+            "playerId": 8482487,
+            "teamAbbrev": "MTL",
+            "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8482487.png",
+            "name": {
+              "default": "J. Dobes"
+            },
+            "sweaterNo": 75,
+            "position": "G",
+            "goalsAgainstAverage": 2.0,
+            "savePctg": 0.926
+          },
+          {
+            "star": 3,
+            "playerId": 8483515,
+            "teamAbbrev": "MTL",
+            "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8483515.png",
+            "name": {
+              "default": "J. Slafkovský"
+            },
+            "sweaterNo": 20,
+            "position": "L",
+            "goals": 1,
+            "assists": 0,
+            "points": 1
+          }
+        ],
+        "penalties": [
+          {
+            "periodDescriptor": {
+              "number": 1,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "penalties": [
+              {
+                "timeInPeriod": "05:14",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Zach"
+                  },
+                  "lastName": {
+                    "default": "Werenski"
+                  },
+                  "sweaterNumber": 8
+                },
+                "teamAbbrev": {
+                  "default": "CBJ"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Dylan"
+                  },
+                  "lastName": {
+                    "default": "Larkin"
+                  },
+                  "sweaterNumber": 89
+                },
+                "descKey": "hooking"
+              },
+              {
+                "timeInPeriod": "11:48",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Damon"
+                  },
+                  "lastName": {
+                    "default": "Severson"
+                  },
+                  "sweaterNumber": 78
+                },
+                "teamAbbrev": {
+                  "default": "CBJ"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Zachary"
+                  },
+                  "lastName": {
+                    "default": "Bolduc"
+                  },
+                  "sweaterNumber": 76
+                },
+                "descKey": "roughing"
+              },
+              {
+                "timeInPeriod": "16:45",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Dylan"
+                  },
+                  "lastName": {
+                    "default": "Larkin"
+                  },
+                  "sweaterNumber": 89
+                },
+                "teamAbbrev": {
+                  "default": "MTL"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Valeri",
+                    "cs": "Valerij",
+                    "sk": "Valerij"
+                  },
+                  "lastName": {
+                    "default": "Nichushkin",
+                    "cs": "Ničuškin",
+                    "fi": "Nitshushkin",
+                    "sk": "Ničuškin"
+                  },
+                  "sweaterNumber": 43
+                },
+                "descKey": "tripping"
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 2,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "penalties": [
+              {
+                "timeInPeriod": "00:08",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Ivan"
+                  },
+                  "lastName": {
+                    "default": "Provorov"
+                  },
+                  "sweaterNumber": 9
+                },
+                "teamAbbrev": {
+                  "default": "CBJ"
+                },
+                "descKey": "delaying-game-puck-over-glass"
+              },
+              {
+                "timeInPeriod": "17:59",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Alexandre"
+                  },
+                  "lastName": {
+                    "default": "Texier"
+                  },
+                  "sweaterNumber": 85
+                },
+                "teamAbbrev": {
+                  "default": "MTL"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Charlie"
+                  },
+                  "lastName": {
+                    "default": "Coyle"
+                  },
+                  "sweaterNumber": 3
+                },
+                "descKey": "holding-the-stick"
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 3,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "penalties": [
+              {
+                "timeInPeriod": "05:13",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Conor"
+                  },
+                  "lastName": {
+                    "default": "Garland"
+                  },
+                  "sweaterNumber": 83
+                },
+                "teamAbbrev": {
+                  "default": "CBJ"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Arber"
+                  },
+                  "lastName": {
+                    "default": "Xhekaj"
+                  },
+                  "sweaterNumber": 72
+                },
+                "descKey": "high-sticking"
+              }
+            ]
+          }
+        ]
+      },
+      "clock": {
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
+        "running": false,
+        "inIntermission": false
+      }
+    },
+    "checked_at_utc": "2026-12-13T07:29:05.783367+00:00"
   },
   "id1500023472909892": {
     "fixture_id": "id1500023472909892",
     "home": "TB",
     "away": "PIT",
     "start_utc": "2026-12-12T20:30:00+00:00",
-    "status": "pending"
+    "status": "verified",
+    "nhl_game_id": 2026020516,
+    "home_60": 1,
+    "away_60": 1,
+    "periods": {
+      "1": [
+        0,
+        0
+      ],
+      "2": [
+        0,
+        1
+      ],
+      "3": [
+        1,
+        0
+      ]
+    },
+    "source": "https://api-web.nhle.com/v1/gamecenter/2026020516/landing",
+    "source_sha256": "a6ca4c8ff26ce4edf672cd1201c9b0c9604518d94045a8645d24d344ec939265",
+    "official_payload": {
+      "id": 2026020516,
+      "season": 20262027,
+      "gameType": 2,
+      "limitedScoring": false,
+      "gameDate": "2026-12-12",
+      "venue": {
+        "default": "Benchmark International Arena"
+      },
+      "venueLocation": {
+        "default": "Tampa"
+      },
+      "startTimeUTC": "2026-12-12T20:30:00Z",
+      "easternUTCOffset": "-05:00",
+      "venueUTCOffset": "-05:00",
+      "venueTimezone": "US/Eastern",
+      "periodDescriptor": {
+        "number": 5,
+        "periodType": "SO",
+        "maxRegulationPeriods": 3
+      },
+      "tvBroadcasts": [
+        {
+          "id": 281,
+          "market": "N",
+          "countryCode": "CA",
+          "network": "TVAS",
+          "sequenceNumber": 120
+        },
+        {
+          "id": 581,
+          "market": "H",
+          "countryCode": "US",
+          "network": "The Spot",
+          "sequenceNumber": 223
+        },
+        {
+          "id": 528,
+          "market": "A",
+          "countryCode": "US",
+          "network": "SN-PIT",
+          "sequenceNumber": 397
+        }
+      ],
+      "gameState": "OFF",
+      "gameScheduleState": "OK",
+      "awayTeam": {
+        "id": 5,
+        "commonName": {
+          "default": "Penguins"
+        },
+        "abbrev": "PIT",
+        "placeName": {
+          "default": "Pittsburgh"
+        },
+        "placeNameWithPreposition": {
+          "default": "Pittsburgh",
+          "fr": "de Pittsburgh"
+        },
+        "score": 2,
+        "sog": 22,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
+        "darkLogo": "https://assets.nhle.com/logos/nhl/svg/PIT_dark.svg"
+      },
+      "homeTeam": {
+        "id": 14,
+        "commonName": {
+          "default": "Lightning"
+        },
+        "abbrev": "TBL",
+        "placeName": {
+          "default": "Tampa Bay"
+        },
+        "placeNameWithPreposition": {
+          "default": "Tampa Bay",
+          "fr": "de Tampa Bay"
+        },
+        "score": 1,
+        "sog": 23,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
+        "darkLogo": "https://assets.nhle.com/logos/nhl/svg/TBL_dark.svg"
+      },
+      "shootoutInUse": true,
+      "maxPeriods": 5,
+      "regPeriods": 3,
+      "otInUse": true,
+      "tiesInUse": false,
+      "summary": {
+        "scoring": [
+          {
+            "periodDescriptor": {
+              "number": 1,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "goals": []
+          },
+          {
+            "periodDescriptor": {
+              "number": 2,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "goals": [
+              {
+                "situationCode": "1541",
+                "eventId": 735,
+                "strength": "pp",
+                "playerId": 8471675,
+                "firstName": {
+                  "default": "Sidney"
+                },
+                "lastName": {
+                  "default": "Crosby"
+                },
+                "name": {
+                  "default": "S. Crosby"
+                },
+                "teamAbbrev": {
+                  "default": "PIT"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8471675.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/sidney-crosby-with-a-powerplay-goal-vs-tampa-bay-lightning-6409631708112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sidney-crosby-with-a-powerplay-goal-vs-le-lightning-de-tampa-bay-6409631311112",
+                "highlightClip": 6409631708112,
+                "highlightClipFr": 6409631311112,
+                "discreteClip": 6409630360112,
+                "discreteClipFr": 6409631220112,
+                "goalsToDate": 10,
+                "awayScore": 1,
+                "homeScore": 0,
+                "leadingTeamAbbrev": {
+                  "default": "PIT"
+                },
+                "timeInPeriod": "14:23",
+                "shotType": "wrist",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8475810,
+                    "firstName": {
+                      "default": "Bryan"
+                    },
+                    "lastName": {
+                      "default": "Rust"
+                    },
+                    "name": {
+                      "default": "B. Rust"
+                    },
+                    "assistsToDate": 4,
+                    "sweaterNumber": 17
+                  },
+                  {
+                    "playerId": 8474578,
+                    "firstName": {
+                      "default": "Erik"
+                    },
+                    "lastName": {
+                      "default": "Karlsson"
+                    },
+                    "name": {
+                      "default": "E. Karlsson"
+                    },
+                    "assistsToDate": 24,
+                    "sweaterNumber": 65
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020516/ev735.json",
+                "homeTeamDefendingSide": "right",
+                "isHome": false
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 3,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "goals": [
+              {
+                "situationCode": "1551",
+                "eventId": 946,
+                "strength": "ev",
+                "playerId": 8479705,
+                "firstName": {
+                  "default": "Jeffrey"
+                },
+                "lastName": {
+                  "default": "Viel"
+                },
+                "name": {
+                  "default": "J. Viel"
+                },
+                "teamAbbrev": {
+                  "default": "TBL"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8479705.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/pit-tbl-viel-scores-goal-against-sergey-murashov-6409631943112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/pit-tbl-viel-marque-un-but-contre-sergey-murashov-6409631357112",
+                "highlightClip": 6409631943112,
+                "highlightClipFr": 6409631357112,
+                "discreteClip": 6409633128112,
+                "discreteClipFr": 6409631443112,
+                "goalsToDate": 1,
+                "awayScore": 1,
+                "homeScore": 1,
+                "timeInPeriod": "10:18",
+                "shotType": "wrist",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8476826,
+                    "firstName": {
+                      "default": "Yanni"
+                    },
+                    "lastName": {
+                      "default": "Gourde"
+                    },
+                    "name": {
+                      "default": "Y. Gourde"
+                    },
+                    "assistsToDate": 2,
+                    "sweaterNumber": 37
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020516/ev946.json",
+                "homeTeamDefendingSide": "left",
+                "isHome": true
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 4,
+              "periodType": "OT",
+              "maxRegulationPeriods": 3
+            },
+            "goals": []
+          },
+          {
+            "periodDescriptor": {
+              "number": 5,
+              "periodType": "SO",
+              "maxRegulationPeriods": 3
+            },
+            "goals": [
+              {
+                "situationCode": "0101",
+                "eventId": 1206,
+                "strength": "ev",
+                "playerId": 8471675,
+                "firstName": {
+                  "default": "Sidney"
+                },
+                "lastName": {
+                  "default": "Crosby"
+                },
+                "name": {
+                  "default": "S. Crosby"
+                },
+                "teamAbbrev": {
+                  "default": "PIT"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8471675.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/crosby-scores-shootout-winner-against-lightning-6409632297112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/crosby-marque-le-but-decisif-en-tir-de-barrage-contre-le-lightning-6409631689112",
+                "highlightClip": 6409632297112,
+                "highlightClipFr": 6409631689112,
+                "discreteClip": 6409633729112,
+                "discreteClipFr": 6409632663112,
+                "awayScore": 2,
+                "homeScore": 1,
+                "leadingTeamAbbrev": {
+                  "default": "PIT"
+                },
+                "timeInPeriod": "00:00",
+                "shotType": "wrist",
+                "goalModifier": "none",
+                "assists": [],
+                "homeTeamDefendingSide": "left",
+                "isHome": false
+              }
+            ]
+          }
+        ],
+        "shootout": {
+          "liveScore": {
+            "home": 0,
+            "away": 1
+          },
+          "events": [
+            {
+              "sequence": 1,
+              "playerId": 8475167,
+              "teamAbbrev": {
+                "default": "TBL"
+              },
+              "firstName": {
+                "default": "Victor"
+              },
+              "lastName": {
+                "default": "Hedman"
+              },
+              "shotType": "wrist",
+              "result": "save",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8475167.png",
+              "gameWinner": false,
+              "homeScore": 0,
+              "awayScore": 0
+            },
+            {
+              "sequence": 2,
+              "playerId": 8485414,
+              "teamAbbrev": {
+                "default": "PIT"
+              },
+              "firstName": {
+                "default": "Ben"
+              },
+              "lastName": {
+                "default": "Kindel"
+              },
+              "shotType": "wrist",
+              "result": "save",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8485414.png",
+              "gameWinner": false,
+              "homeScore": 0,
+              "awayScore": 0
+            },
+            {
+              "sequence": 3,
+              "playerId": 8477404,
+              "teamAbbrev": {
+                "default": "TBL"
+              },
+              "firstName": {
+                "default": "Jake"
+              },
+              "lastName": {
+                "default": "Guentzel"
+              },
+              "shotType": "wrist",
+              "result": "save",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8477404.png",
+              "gameWinner": false,
+              "homeScore": 0,
+              "awayScore": 0
+            },
+            {
+              "sequence": 4,
+              "playerId": 8471675,
+              "teamAbbrev": {
+                "default": "PIT"
+              },
+              "firstName": {
+                "default": "Sidney"
+              },
+              "lastName": {
+                "default": "Crosby"
+              },
+              "shotType": "wrist",
+              "result": "goal",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8471675.png",
+              "gameWinner": true,
+              "highlightClipSharingUrl": "https://nhl.com/video/crosby-scores-shootout-winner-against-lightning-6409632297112",
+              "highlightClipSharingUrlFr": "https://nhl.com/fr/video/crosby-marque-le-but-decisif-en-tir-de-barrage-contre-le-lightning-6409631689112",
+              "highlightClip": 6409632297112,
+              "highlightClipFr": 6409631689112,
+              "discreteClip": 6409633729112,
+              "discreteClipFr": 6409632663112,
+              "homeScore": 0,
+              "awayScore": 1
+            },
+            {
+              "sequence": 5,
+              "playerId": 8478010,
+              "teamAbbrev": {
+                "default": "TBL"
+              },
+              "firstName": {
+                "default": "Brayden"
+              },
+              "lastName": {
+                "default": "Point"
+              },
+              "shotType": "wrist",
+              "result": "save",
+              "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8478010.png",
+              "gameWinner": false,
+              "homeScore": 0,
+              "awayScore": 1
+            }
+          ],
+          "fullVideoId": {
+            "default": 6409632369112,
+            "fr": 6409632196112
+          },
+          "fullShootoutSharingUrl": {
+            "default": "https://nhl.com/video/pit-at-tbl-full-shootout-6409632369112",
+            "fr": "https://nhl.com/fr/video/pit-vs-tbl-tirs-de-barrage-6409632196112"
+          }
+        },
+        "threeStars": [
+          {
+            "star": 1,
+            "playerId": 8483703,
+            "teamAbbrev": "PIT",
+            "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8483703.png",
+            "name": {
+              "default": "S. Murashov"
+            },
+            "sweaterNo": 1,
+            "position": "G",
+            "goalsAgainstAverage": 0.93,
+            "savePctg": 0.957
+          },
+          {
+            "star": 2,
+            "playerId": 8476883,
+            "teamAbbrev": "TBL",
+            "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8476883.png",
+            "name": {
+              "default": "A. Vasilevskiy",
+              "cs": "A. Vasilevskij",
+              "fi": "A. Vasilevski",
+              "sk": "A. Vasilevskij"
+            },
+            "sweaterNo": 88,
+            "position": "G",
+            "goalsAgainstAverage": 0.92,
+            "savePctg": 0.955
+          },
+          {
+            "star": 3,
+            "playerId": 8475167,
+            "teamAbbrev": "TBL",
+            "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8475167.png",
+            "name": {
+              "default": "V. Hedman"
+            },
+            "sweaterNo": 77,
+            "position": "D",
+            "goals": 0,
+            "assists": 0,
+            "points": 0
+          }
+        ],
+        "penalties": [
+          {
+            "periodDescriptor": {
+              "number": 1,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "penalties": [
+              {
+                "timeInPeriod": "08:44",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Blake"
+                  },
+                  "lastName": {
+                    "default": "Lizotte"
+                  },
+                  "sweaterNumber": 46
+                },
+                "teamAbbrev": {
+                  "default": "PIT"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Jansen"
+                  },
+                  "lastName": {
+                    "default": "Harkins"
+                  },
+                  "sweaterNumber": 10
+                },
+                "descKey": "hooking"
+              },
+              {
+                "timeInPeriod": "11:38",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Ilya",
+                    "cs": "Ilja",
+                    "fi": "Ilja",
+                    "sk": "Iľja"
+                  },
+                  "lastName": {
+                    "default": "Mikheyev",
+                    "cs": "Michejev",
+                    "fi": "Mihejev",
+                    "sk": "Michejev"
+                  },
+                  "sweaterNumber": 95
+                },
+                "teamAbbrev": {
+                  "default": "TBL"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Evgeni",
+                    "cs": "Jevgenij",
+                    "fi": "Jevgeni",
+                    "sk": "Jevgenij"
+                  },
+                  "lastName": {
+                    "default": "Malkin"
+                  },
+                  "sweaterNumber": 71
+                },
+                "descKey": "interference"
+              },
+              {
+                "timeInPeriod": "12:30",
+                "type": "MIN",
+                "duration": 4,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Bryan"
+                  },
+                  "lastName": {
+                    "default": "Rust"
+                  },
+                  "sweaterNumber": 17
+                },
+                "teamAbbrev": {
+                  "default": "PIT"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Erik"
+                  },
+                  "lastName": {
+                    "default": "Cernak",
+                    "cs": "Černák",
+                    "sk": "Černák"
+                  },
+                  "sweaterNumber": 81
+                },
+                "descKey": "high-sticking-double-minor"
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 2,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "penalties": [
+              {
+                "timeInPeriod": "12:18",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Lucas"
+                  },
+                  "lastName": {
+                    "default": "Mercuri"
+                  },
+                  "sweaterNumber": 11
+                },
+                "teamAbbrev": {
+                  "default": "TBL"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Sidney"
+                  },
+                  "lastName": {
+                    "default": "Crosby"
+                  },
+                  "sweaterNumber": 87
+                },
+                "descKey": "holding"
+              },
+              {
+                "timeInPeriod": "13:53",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Max"
+                  },
+                  "lastName": {
+                    "default": "Crozier"
+                  },
+                  "sweaterNumber": 24
+                },
+                "teamAbbrev": {
+                  "default": "TBL"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Tommy"
+                  },
+                  "lastName": {
+                    "default": "Novak"
+                  },
+                  "sweaterNumber": 18
+                },
+                "descKey": "slashing"
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 3,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "penalties": []
+          },
+          {
+            "periodDescriptor": {
+              "number": 4,
+              "periodType": "OT",
+              "maxRegulationPeriods": 3
+            },
+            "penalties": [
+              {
+                "timeInPeriod": "01:22",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "John"
+                  },
+                  "lastName": {
+                    "default": "Carlson"
+                  },
+                  "sweaterNumber": 74
+                },
+                "teamAbbrev": {
+                  "default": "TBL"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Ben"
+                  },
+                  "lastName": {
+                    "default": "Kindel"
+                  },
+                  "sweaterNumber": 81
+                },
+                "descKey": "holding"
+              }
+            ]
+          }
+        ]
+      },
+      "clock": {
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
+        "running": false,
+        "inIntermission": false
+      }
+    },
+    "checked_at_utc": "2026-12-13T07:29:06.845292+00:00"
   },
   "id1500023472909894": {
     "fixture_id": "id1500023472909894",
     "home": "MIN",
     "away": "WPG",
     "start_utc": "2026-12-12T20:30:00+00:00",
+    "status": "verified",
+    "nhl_game_id": 2026020517,
+    "home_60": 3,
+    "away_60": 1,
+    "periods": {
+      "1": [
+        2,
+        1
+      ],
+      "2": [
+        0,
+        0
+      ],
+      "3": [
+        1,
+        0
+      ]
+    },
+    "source": "https://api-web.nhle.com/v1/gamecenter/2026020517/landing",
+    "source_sha256": "d3654dc59ea050ac3a5d9b57bf7ca678605f22c8f4f5bc2159d39cc887c623eb",
+    "official_payload": {
+      "id": 2026020517,
+      "season": 20262027,
+      "gameType": 2,
+      "limitedScoring": false,
+      "gameDate": "2026-12-12",
+      "venue": {
+        "default": "Grand Casino Arena"
+      },
+      "venueLocation": {
+        "default": "St. Paul"
+      },
+      "startTimeUTC": "2026-12-12T20:30:00Z",
+      "easternUTCOffset": "-05:00",
+      "venueUTCOffset": "-06:00",
+      "venueTimezone": "US/Central",
+      "periodDescriptor": {
+        "number": 3,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "tvBroadcasts": [
+        {
+          "id": 282,
+          "market": "N",
+          "countryCode": "CA",
+          "network": "SN",
+          "sequenceNumber": 107
+        },
+        {
+          "id": 758,
+          "market": "H",
+          "countryCode": "US",
+          "network": "Wild+",
+          "sequenceNumber": 211
+        },
+        {
+          "id": 648,
+          "market": "H",
+          "countryCode": "US",
+          "network": "MINNHL",
+          "sequenceNumber": 436
+        }
+      ],
+      "gameState": "OFF",
+      "gameScheduleState": "OK",
+      "awayTeam": {
+        "id": 52,
+        "commonName": {
+          "default": "Jets"
+        },
+        "abbrev": "WPG",
+        "placeName": {
+          "default": "Winnipeg"
+        },
+        "placeNameWithPreposition": {
+          "default": "Winnipeg",
+          "fr": "de Winnipeg"
+        },
+        "score": 1,
+        "sog": 21,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
+        "darkLogo": "https://assets.nhle.com/logos/nhl/svg/WPG_dark.svg"
+      },
+      "homeTeam": {
+        "id": 30,
+        "commonName": {
+          "default": "Wild"
+        },
+        "abbrev": "MIN",
+        "placeName": {
+          "default": "Minnesota"
+        },
+        "placeNameWithPreposition": {
+          "default": "Minnesota",
+          "fr": "du Minnesota"
+        },
+        "score": 3,
+        "sog": 36,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
+        "darkLogo": "https://assets.nhle.com/logos/nhl/svg/MIN_dark.svg"
+      },
+      "shootoutInUse": true,
+      "maxPeriods": 5,
+      "regPeriods": 3,
+      "otInUse": true,
+      "tiesInUse": false,
+      "summary": {
+        "scoring": [
+          {
+            "periodDescriptor": {
+              "number": 1,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "goals": [
+              {
+                "situationCode": "1551",
+                "eventId": 88,
+                "strength": "ev",
+                "playerId": 8476460,
+                "firstName": {
+                  "default": "Mark"
+                },
+                "lastName": {
+                  "default": "Scheifele"
+                },
+                "name": {
+                  "default": "M. Scheifele"
+                },
+                "teamAbbrev": {
+                  "default": "WPG"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8476460.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/wpg-min-scheifele-scores-goal-against-jesper-wallstedt-6409628826112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/wpg-min-scheifele-marque-un-but-contre-jesper-wallstedt-6409629791112",
+                "highlightClip": 6409628826112,
+                "highlightClipFr": 6409629791112,
+                "discreteClip": 6409628411112,
+                "discreteClipFr": 6409629492112,
+                "goalsToDate": 13,
+                "awayScore": 1,
+                "homeScore": 0,
+                "leadingTeamAbbrev": {
+                  "default": "WPG"
+                },
+                "timeInPeriod": "02:36",
+                "shotType": "slap",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8478398,
+                    "firstName": {
+                      "default": "Kyle"
+                    },
+                    "lastName": {
+                      "default": "Connor"
+                    },
+                    "name": {
+                      "default": "K. Connor"
+                    },
+                    "assistsToDate": 19,
+                    "sweaterNumber": 81
+                  },
+                  {
+                    "playerId": 8483510,
+                    "firstName": {
+                      "default": "Elias"
+                    },
+                    "lastName": {
+                      "default": "Salomonsson"
+                    },
+                    "name": {
+                      "default": "E. Salomonsson"
+                    },
+                    "assistsToDate": 5,
+                    "sweaterNumber": 57
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020517/ev88.json",
+                "homeTeamDefendingSide": "right",
+                "isHome": false
+              },
+              {
+                "situationCode": "1551",
+                "eventId": 309,
+                "strength": "ev",
+                "playerId": 8485702,
+                "firstName": {
+                  "default": "Maxim"
+                },
+                "lastName": {
+                  "default": "Shabanov"
+                },
+                "name": {
+                  "default": "M. Shabanov"
+                },
+                "teamAbbrev": {
+                  "default": "MIN"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8485702.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/wpg-min-shabanov-scores-goal-against-nicolas-daws-6409628556112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/wpg-min-shabanov-marque-un-but-contre-nicolas-daws-6409628836112",
+                "highlightClip": 6409628556112,
+                "highlightClipFr": 6409628836112,
+                "discreteClip": 6409629907112,
+                "discreteClipFr": 6409629312112,
+                "goalsToDate": 12,
+                "awayScore": 1,
+                "homeScore": 1,
+                "timeInPeriod": "11:44",
+                "shotType": "wrist",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8481553,
+                    "firstName": {
+                      "default": "Bobby"
+                    },
+                    "lastName": {
+                      "default": "Brink"
+                    },
+                    "name": {
+                      "default": "B. Brink"
+                    },
+                    "assistsToDate": 12,
+                    "sweaterNumber": 10
+                  },
+                  {
+                    "playerId": 8480800,
+                    "firstName": {
+                      "default": "Quinn"
+                    },
+                    "lastName": {
+                      "default": "Hughes"
+                    },
+                    "name": {
+                      "default": "Q. Hughes"
+                    },
+                    "assistsToDate": 29,
+                    "sweaterNumber": 43
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020517/ev309.json",
+                "homeTeamDefendingSide": "right",
+                "isHome": true
+              },
+              {
+                "situationCode": "1551",
+                "eventId": 317,
+                "strength": "ev",
+                "playerId": 8478493,
+                "firstName": {
+                  "default": "Joel"
+                },
+                "lastName": {
+                  "default": "Eriksson Ek"
+                },
+                "name": {
+                  "default": "J. Eriksson Ek"
+                },
+                "teamAbbrev": {
+                  "default": "MIN"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8478493.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/wpg-min-eriksson-ek-scores-goal-against-nicolas-daws-6409628562112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/wpg-min-eriksson-ek-marque-un-but-contre-nicolas-daws-6409629825112",
+                "highlightClip": 6409628562112,
+                "highlightClipFr": 6409629825112,
+                "discreteClip": 6409629031112,
+                "discreteClipFr": 6409628265112,
+                "goalsToDate": 13,
+                "awayScore": 1,
+                "homeScore": 2,
+                "leadingTeamAbbrev": {
+                  "default": "MIN"
+                },
+                "timeInPeriod": "12:23",
+                "shotType": "wrist",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8476399,
+                    "firstName": {
+                      "default": "Blake"
+                    },
+                    "lastName": {
+                      "default": "Coleman"
+                    },
+                    "name": {
+                      "default": "B. Coleman"
+                    },
+                    "assistsToDate": 10,
+                    "sweaterNumber": 20
+                  },
+                  {
+                    "playerId": 8482641,
+                    "firstName": {
+                      "default": "Matt"
+                    },
+                    "lastName": {
+                      "default": "Kiersted"
+                    },
+                    "name": {
+                      "default": "M. Kiersted"
+                    },
+                    "assistsToDate": 4,
+                    "sweaterNumber": 26
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020517/ev317.json",
+                "homeTeamDefendingSide": "right",
+                "isHome": true
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 2,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "goals": []
+          },
+          {
+            "periodDescriptor": {
+              "number": 3,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "goals": [
+              {
+                "situationCode": "1551",
+                "eventId": 978,
+                "strength": "ev",
+                "playerId": 8477446,
+                "firstName": {
+                  "default": "Michael"
+                },
+                "lastName": {
+                  "default": "McCarron"
+                },
+                "name": {
+                  "default": "M. McCarron"
+                },
+                "teamAbbrev": {
+                  "default": "MIN"
+                },
+                "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8477446.png",
+                "highlightClipSharingUrl": "https://nhl.com/video/wpg-min-mccarron-scores-goal-against-nicolas-daws-6409633419112",
+                "highlightClipSharingUrlFr": "https://nhl.com/fr/video/wpg-min-mccarron-marque-un-but-contre-nicolas-daws-6409632160112",
+                "highlightClip": 6409633419112,
+                "highlightClipFr": 6409632160112,
+                "discreteClip": 6409632766112,
+                "discreteClipFr": 6409631663112,
+                "goalsToDate": 7,
+                "awayScore": 1,
+                "homeScore": 3,
+                "leadingTeamAbbrev": {
+                  "default": "MIN"
+                },
+                "timeInPeriod": "14:48",
+                "shotType": "tip-in",
+                "goalModifier": "none",
+                "assists": [
+                  {
+                    "playerId": 8483525,
+                    "firstName": {
+                      "default": "Danila"
+                    },
+                    "lastName": {
+                      "default": "Yurov"
+                    },
+                    "name": {
+                      "default": "D. Yurov"
+                    },
+                    "assistsToDate": 4,
+                    "sweaterNumber": 22
+                  },
+                  {
+                    "playerId": 8474567,
+                    "firstName": {
+                      "default": "Zach"
+                    },
+                    "lastName": {
+                      "default": "Bogosian"
+                    },
+                    "name": {
+                      "default": "Z. Bogosian"
+                    },
+                    "assistsToDate": 4,
+                    "sweaterNumber": 24
+                  }
+                ],
+                "pptReplayUrl": "https://wsr.nhle.com/sprites/20262027/2026020517/ev978.json",
+                "homeTeamDefendingSide": "right",
+                "isHome": true
+              }
+            ]
+          }
+        ],
+        "threeStars": [
+          {
+            "star": 1,
+            "playerId": 8482661,
+            "teamAbbrev": "MIN",
+            "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8482661.png",
+            "name": {
+              "default": "J. Wallstedt"
+            },
+            "sweaterNo": 30,
+            "position": "G",
+            "goalsAgainstAverage": 1.0,
+            "savePctg": 0.952
+          },
+          {
+            "star": 2,
+            "playerId": 8478493,
+            "teamAbbrev": "MIN",
+            "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8478493.png",
+            "name": {
+              "default": "J. Eriksson Ek"
+            },
+            "sweaterNo": 14,
+            "position": "C",
+            "goals": 1,
+            "assists": 0,
+            "points": 1
+          },
+          {
+            "star": 3,
+            "playerId": 8482122,
+            "teamAbbrev": "MIN",
+            "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8482122.png",
+            "name": {
+              "default": "B. Faber"
+            },
+            "sweaterNo": 7,
+            "position": "D",
+            "goals": 0,
+            "assists": 0,
+            "points": 0
+          }
+        ],
+        "penalties": [
+          {
+            "periodDescriptor": {
+              "number": 1,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "penalties": [
+              {
+                "timeInPeriod": "08:52",
+                "type": "BEN",
+                "duration": 2,
+                "teamAbbrev": {
+                  "default": "MIN"
+                },
+                "descKey": "too-many-men-on-the-ice",
+                "servedBy": {
+                  "default": "B. Brink"
+                }
+              },
+              {
+                "timeInPeriod": "16:56",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Henry"
+                  },
+                  "lastName": {
+                    "default": "Thrun"
+                  },
+                  "sweaterNumber": 8
+                },
+                "teamAbbrev": {
+                  "default": "WPG"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Nico"
+                  },
+                  "lastName": {
+                    "default": "Sturm"
+                  },
+                  "sweaterNumber": 78
+                },
+                "descKey": "holding"
+              },
+              {
+                "timeInPeriod": "19:52",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Kyle"
+                  },
+                  "lastName": {
+                    "default": "Connor"
+                  },
+                  "sweaterNumber": 81
+                },
+                "teamAbbrev": {
+                  "default": "WPG"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Nico"
+                  },
+                  "lastName": {
+                    "default": "Sturm"
+                  },
+                  "sweaterNumber": 78
+                },
+                "descKey": "hooking"
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 2,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "penalties": [
+              {
+                "timeInPeriod": "09:46",
+                "type": "MIN",
+                "duration": 2,
+                "committedByPlayer": {
+                  "firstName": {
+                    "default": "Elias"
+                  },
+                  "lastName": {
+                    "default": "Salomonsson"
+                  },
+                  "sweaterNumber": 57
+                },
+                "teamAbbrev": {
+                  "default": "WPG"
+                },
+                "drawnBy": {
+                  "firstName": {
+                    "default": "Matt"
+                  },
+                  "lastName": {
+                    "default": "Kiersted"
+                  },
+                  "sweaterNumber": 26
+                },
+                "descKey": "boarding"
+              }
+            ]
+          },
+          {
+            "periodDescriptor": {
+              "number": 3,
+              "periodType": "REG",
+              "maxRegulationPeriods": 3
+            },
+            "penalties": []
+          }
+        ]
+      },
+      "clock": {
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
+        "running": false,
+        "inIntermission": false
+      }
+    },
+    "checked_at_utc": "2026-12-13T07:29:07.869336+00:00"
+  },
+  "id1500023472909896": {
+    "fixture_id": "id1500023472909896",
+    "home": "TOR",
+    "away": "ANA",
+    "start_utc": "2026-12-14T00:00:00+00:00",
+    "status": "pending"
+  },
+  "id1500023472909898": {
+    "fixture_id": "id1500023472909898",
+    "home": "STL",
+    "away": "TB",
+    "start_utc": "2026-12-14T01:00:00+00:00",
+    "status": "pending"
+  },
+  "id1500023472909900": {
+    "fixture_id": "id1500023472909900",
+    "home": "CAR",
+    "away": "BOS",
+    "start_utc": "2026-12-13T18:00:00+00:00",
+    "status": "pending"
+  },
+  "id1500023472909902": {
+    "fixture_id": "id1500023472909902",
+    "home": "NYR",
+    "away": "CBJ",
+    "start_utc": "2026-12-13T23:00:00+00:00",
     "status": "pending"
   }
 }
