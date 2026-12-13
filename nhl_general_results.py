@@ -38,7 +38,13 @@ def get(path):
     for attempt in range(6):
         time.sleep(1)
 
-        r = requests.get(BASE + path, timeout=30)
+        try:
+            r = requests.get(BASE + path, timeout=30)
+        except (requests.Timeout, requests.ConnectionError):
+            if attempt >= 2:
+                raise
+            time.sleep(2 ** attempt)
+            continue
 
         if r.status_code == 429 and attempt < 5:
             delay = 5 * (2 ** attempt)

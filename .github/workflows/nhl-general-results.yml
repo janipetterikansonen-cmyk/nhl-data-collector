@@ -23,6 +23,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0
 
       - uses: actions/setup-python@v5
@@ -70,7 +71,13 @@ jobs:
           git commit -m "Update official NHL regulation results"
 
           for attempt in 1 2 3; do
-            if git pull --rebase origin main; then
+            git fetch origin main
+            # A concurrent results update must never be overwritten by this snapshot.
+            if ! git diff --quiet HEAD^ FETCH_HEAD -- data/general_results/; then
+              echo "Results changed during collection. Keeping the remote copy and backing up this run."
+              exit 1
+            fi
+            if git rebase FETCH_HEAD; then
               if git push origin HEAD:main; then
                 echo "NHL_GENERAL_RESULTS_SAVED"
                 exit 0
