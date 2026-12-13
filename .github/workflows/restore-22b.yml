@@ -1,0 +1,58 @@
+name: Verify restored Maaliero22B source
+on:
+  push:
+    branches: ['audit/restore-22b-499-509']
+    paths: ['.github/workflows/restore-22b.yml']
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Recover exact bytes and verify all production gates
+        run: |
+          python -u <<'PY'
+          import hashlib, gzip, json
+          from pathlib import Path
+          from nhl_maaliero22b_stop import approved, reached
+          from nhl_maaliero22b_approve import candidates, persist
+          root=Path('data/maaliero22b')
+          evidence=root/'history_evidence'
+          target='2ece15feeb95ea57d7fd03d2c9d3fb1c56607b9d7ffb32bc66db42d6d97bb132'
+          ids=set(range(2026020499,2026020510))
+          old,errors=approved(root)
+          assert not errors and len(old)==17
+          for p in sorted(evidence.glob('*.csv.gz')):
+              raw=gzip.decompress(p.read_bytes())
+              assert hashlib.sha256(raw).hexdigest()==p.name.split('.')[0]
+              restored=b''.join(line for line in raw.splitlines(keepends=True) if not (b',2026,' in line[:12] and int(line.split(b',',4)[3])>2026020495))
+              assert hashlib.sha256(restored).hexdigest()==target and len(restored)==129187145
+              print('Verified source',p.name)
+          dest=evidence/(target+'.csv.gz')
+          with dest.open('xb') as f: f.write(gzip.compress(restored,compresslevel=5,mtime=0))
+          assert gzip.decompress(dest.read_bytes())==restored
+          del raw,restored
+          report=candidates(root)
+          print(report)
+          assert all(not v for k,v in report.items() if k.endswith('_errors'))
+          assert set(report['candidate_ids'])==ids|{r['id'] for r in old}
+          assert set(report['missing_xg'])==set(range(2026020486,2026020499))
+          from nhl_maaliero22b_audit import audit
+          rows,errors=audit(root)
+          assert not errors
+          proposed={str(r['id']):dict(lock_sha256=r['lock_sha256'],result_sha256=r['result_sha256'],raw_inputs_verified=True) for r in rows if r['id'] in ids}
+          assert persist(root,proposed)==11
+          new,errors=approved(root)
+          assert not errors and len(new)==28 and not reached(r['id'] for r in new)
+          print('VERIFIED 17 -> 28, stop false')
+          PY
+          git config user.name "NHL Research"
+          git config user.email "research@users.noreply.github.com"
+          git add data/maaliero22b/history_evidence/2ece15feeb95ea57d7fd03d2c9d3fb1c56607b9d7ffb32bc66db42d6d97bb132.csv.gz data/maaliero22b/audit/independent_approvals.json
+          git commit -m "Verify exact restored history and 11 additional approvals"
+          git push origin HEAD:refs/heads/audit/restore-22b-499-509
