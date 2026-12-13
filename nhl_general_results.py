@@ -230,6 +230,11 @@ def main():
                         "Cached result validation failed"
                     )
 
+                    # Derive period scores from the validated payload, even on cache hits.
+                    canonical_periods = {str(period): goals for period, goals in periods.items()}
+                    if old.get("periods") != canonical_periods:
+                        print(fid, "repaired_cached_periods")
+                        old = {**old, "periods": canonical_periods}
                     records[fid] = old
                     used.add(gid)
                     print(fid, "cached_verified", x, y)
