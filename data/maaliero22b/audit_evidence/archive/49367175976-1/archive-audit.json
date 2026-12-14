@@ -1,0 +1,857 @@
+{
+  "commit": "d304fb5f9a346e5b18be67417d88234b9c107311",
+  "counts": {
+    "imports": 2,
+    "locks": 50,
+    "locks_unique_ids": 50,
+    "receipts": 50,
+    "receipts_unique_ids": 50,
+    "results": 44,
+    "results_unique_ids": 44
+  },
+  "files": {
+    "data/maaliero22b/audit/independent_approvals.json": "75eff42ddcebf4acd844bef44452761992b4b10c6e6fa2cdb40137fcf5e37184",
+    "data/maaliero22b/audit/remote-test-48048630882-1.json": "5b488ee64c117e7d498f1550f066791aebf4b250e7e6f9cb8c3c4de925a34610",
+    "data/maaliero22b/audit_evidence/2026-12-14-initial-audits.json": "c758160125e44d78b245e3a199b9dd74e6d31f8899860f184c224e590888294a",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020431.json.gz": "1175f1da9f574dcd579f713aaf6c0c51be3377ea508297492313de3b6b69bedc",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020432.json.gz": "133a4373537a40dbc2c1b289d6b730ecce0aaa9e8521885935e1206a8ff9bb8a",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020433.json.gz": "7c3209c7434e1a88b75c6bfd600412de221fc06aab6a0cf7f4d0978ba6135d82",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020434.json.gz": "008224e938911d3c8e729f93571019576aee2abba15307f7b79b443fcda4ac9f",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020435.json.gz": "46ca7fc9bbff7042f3374c7259ee1b7b55c3af5212dcc2ada83373f8eb7c7cdc",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020436.json.gz": "6dd603735d6072467c788f2e41551813323eddbf34a984fc2f589d7c00b76bf9",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020437.json.gz": "e7250336635f84b8d85246f929ca4bd008e0c42584812d0a915bf309f18de3de",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020438.json.gz": "e2c1b46171332060bd30b31aaeed79e02a48d555b652af2fb1e9da793d07ec41",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020439.json.gz": "f3c6f7348f796d16180b9163148d5601174c96cb33530f583ae7a951b697f39e",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020486.json.gz": "56aded8e911adbae62dc33cff92652659ca5a503b53d9e0e881afeff4882ebf6",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020487.json.gz": "8ee4b657793d0356ba294fa367fb5acfa0b9cfcab4a12f15cc3553a8fb25eb30",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020488.json.gz": "d7159bacc495d868d60cfacbffdc2a7f66be9e0d9248904bffcc99204d2fe488",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020489.json.gz": "6532e58b5f09869feaeea0857c416b9a578f676881d5424484577dc4954a3f23",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020490.json.gz": "1fa5fab220d04e02d51ee15d7134be2bb3e9844b07b5b4975c68878ca8b30658",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020491.json.gz": "b44d088d615cac06d78fdd11628f1ff8f4997bf64f6400203d2a29c6d74e6ca7",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020492.json.gz": "1756926000e9073886eeeb3ba5f6beab2ad2403251f6fee5627d731dc975debf",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020493.json.gz": "16434c3865d1b9a0cc7d1815c0a2925afd2858dfcfd63be53a8f4ef89d0bf63d",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020494.json.gz": "0d47eb5207a71c08c6fe8112011e0931d1cc0f01c8e0a01ec872a8e76187778a",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020495.json.gz": "cd0fba5acca04f003270ac6ce1bbde3df338f4605271c1c9a75002dc26a5f801",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020496.json.gz": "12ab5f99c44e75feddc2ebef52c78bbb1e4e5bce1ec71300fe49e7a4e9320d0c",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020497.json.gz": "c153ae8ec0a43a2736cfb2e9940a707217e1eef6ba906342d9a9f37edb9c4c9a",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020498.json.gz": "c25cd8981e397e065f45b28c6edcb7379119c3bff788be66a3d7dbbf2576f4ae",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020499.json.gz": "b1d2ea1220e071c2b118da1d383403f29b8eaefe85df38c878abbabb955ba17f",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020500.json.gz": "f960dee2030ae65ceb22238dd0fb1772ab0702998cbffa4b4475e7117c84e1d2",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020501.json.gz": "1d43927b0506b783b40669b7f4322d5e6933f62eb8a84488242fa80e52527885",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020502.json.gz": "b3deda8ca8227d7fc3450abcc38fb318fa5aa353136b4907ef84b9b2a64298bb",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020503.json.gz": "67ce36ee8fdada123e07216ecc2a831a5410e048a0415a596171ca4929265fd6",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020504.json.gz": "36ef666d0d1f3022033058435bd5b3f9a857822b8ff59dffb369e935dc843944",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020505.json.gz": "96d7dd45399bab6cbe806658d1f3652370825ec59bf6b4f5578293907c82b3ea",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020506.json.gz": "8e82cb032452b55031656c865dc23663a37c7919e2ab89e7ab6a4c03dd7b5ba7",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020507.json.gz": "ca4d7f3466cf15a19146456a12fdae5009212185cb154c665918b4eead427382",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020508.json.gz": "2073a615699a94943789a82a95cc091226648b926bcb7011ca59e98063f7949f",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020509.json.gz": "9b64d10b4890f43016c137dbd08547ec69347b9e852547743e238b9ddcfae9c4",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020510.json.gz": "f1b480a7595ee88479a33ddbe9e36e7668a022f50e2034038d5b98d704e114f0",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020511.json.gz": "242fb20972afdeebcc5b2da482c6bc17a41b41bbcf2ece9f1b678c164aa171d7",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020512.json.gz": "b7c0891b49af5bd054d2cdb75198bde8821941d03a8c10eb7b17f520c1fe50bb",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020513.json.gz": "e1b7487d85812869106994c229ede6d150e64fae904ad61d9402c3cc39f395c0",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020514.json.gz": "5124ccd05685f5f8ea2b2e0d4aea2a5223da2ea356e392ebff0f8756321a1151",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020515.json.gz": "5d23f85ce3011c20a20254752c5c6c7e51c234ea4a50e1751ab67b2a7babfeb1",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020516.json.gz": "271926ad957bf563eb5108adf655e9b86f3a33171266262d43eaccfc0dc33446",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020517.json.gz": "3bbd083864530f863c838c473362181d842f2c7976ddf7dc8428434703afb418",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020518.json.gz": "ff50dc4b316ade3f97432571a03dd08ee1d177b6a4c7b7070ae01e0e89e5d483",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020519.json.gz": "c3dc26978face6c1acecd05c4adce735d12876ae7d5b1911879c5f4ba3fa1218",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020520.json.gz": "35e955a8518932dd209e6fd503b10c03d4121e939997800f21dc62646d2f37b6",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020521.json.gz": "c4e290a2f77af6032dc21bc5ace65cd704507eb2c9ee74b2cba959e133c6f67e",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020522.json.gz": "3f46c2ed4a863bbe6c295c9113ae49805315896a76fe2b53d1d72cd6b33ff1a5",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020523.json.gz": "2e08b9829fe952a6cb3f87a420fde660cd39705dea11c6c52c3419ee8a168656",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020524.json.gz": "b4ff5112a34ce5ff7a11625548be99293031523915a860c435539eb3b3a045eb",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020525.json.gz": "eacd600236665181483c98bdf1f66d6678f7e2ea5769da9fcb1dc61c3f97dd20",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020526.json.gz": "9553a884a0431eeb4b5bc5b8ba96afbe178cd16e33c22d4c9a7698f8eb56e42b",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020527.json.gz": "c144d7eb3639717689d0e8fee7ea5d40aa65e10f8f79cd843b3e2fef8d545fb4",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020528.json.gz": "42dbed08b24c447983efce74ce8bc121bf6d8c97003a06be23f58884af63944c",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/2026020529.json.gz": "45f51e414e883bc9a6c67e74df851120258572c098a78d09342c9c0029f9d61e",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/SHA256SUMS": "9a521bb104e00a1b9ce2e2041a9ea96c280abe88bc6d4f11460bf98d4945c712",
+    "data/maaliero22b/audit_evidence/nhl/49365708830-1/report.json": "c2ad984672680f7cccf1b10744844d403f858cf71584a7fb13bc8e1da9f6df95",
+    "data/maaliero22b/history_evidence/2ece15feeb95ea57d7fd03d2c9d3fb1c56607b9d7ffb32bc66db42d6d97bb132.csv.gz": "c235e7f0b71de19d2c3a05747ec93cb298865c9328323122d43c41034935dd0f",
+    "data/maaliero22b/history_evidence/3a96cff19164cc28926f440ac8ce8bc44f816c8cd7b781c47ce44b6a760b5864.csv.gz": "23627be4e4e2fcc28595887df5718dd016b8bdc80d2c02a4949fcca9bb190326",
+    "data/maaliero22b/history_evidence/69b8d2364478cf3598e7ccd714bb77eaf86a740012caa332f77cb2f5ac6fb7b2.csv.gz": "a7849b02a449a3257fe89e5702fb962cc94c9e2724337e78a3848876833ebe95",
+    "data/maaliero22b/history_evidence/d35379dfa41e477d94a262478f444c267dceea02aa3ac09efa05ac1b5865e2ec.csv.gz": "4c9ca7f8f0fb173723720ba6a1fb96dabaff04f95796e607b830e48b9a1a810b",
+    "data/maaliero22b/history_evidence/f16facf6799fa370e9c35a11f06a13675b2e5a5ee87851ff679fc1113a56307f.csv.gz": "b247222892915a8431be953180ff2ccdf765d5d4da0df06b897e47d72a2f8b0d",
+    "data/maaliero22b/imports/Maaliero22B_lukitus_20261130.json": "cdc95e5bc891c0f4bb7b1c5db00e62745785d85cb890f9214af96531b235ca04",
+    "data/maaliero22b/imports/results_20261130.json": "0e72e1845b2386fd389bbdfa82f4ce90155c9dae138a5a26744a5ef5b1928f74",
+    "data/maaliero22b/locks/2026020486.json": "356364e0658619ba7b9ae06e05d9d979f24d2b74c6823c44ea6e4e0d0008b7d5",
+    "data/maaliero22b/locks/2026020487.json": "05793e31b1ead487d4d53d7534b568d323beaaadd1f64eae57ab6bfacae91f9b",
+    "data/maaliero22b/locks/2026020488.json": "5b6cf11c17c462cfdefdbda7d25c2a371516e57cbf0151ad5f2d725492090941",
+    "data/maaliero22b/locks/2026020489.json": "367a5bd93b145cfec02a295837674524d4086b545b1aca5786a9246d5389bb2a",
+    "data/maaliero22b/locks/2026020490.json": "2792d6644db7d1a99a730f212b3018e88611dece64bc82d78bc78188d1359b69",
+    "data/maaliero22b/locks/2026020491.json": "6467407bd3bbcc13809cfa4072cf618f61587e67921c052b4d4cf3ab339cb37f",
+    "data/maaliero22b/locks/2026020492.json": "8e5cbb452103c31d505469763d17d5db1eabdeec02f474c2b283062676ccfa28",
+    "data/maaliero22b/locks/2026020493.json": "217948c16a0a0d2f50c02ec8d453d54f58d541914b3da494db9b7a88a5ab3eec",
+    "data/maaliero22b/locks/2026020494.json": "88367a28d1fe01c8c7ebbb8f32f8861bcfd888fab973b973769701f2b322fe05",
+    "data/maaliero22b/locks/2026020495.json": "d0bf46bd5f6ea2815f985529c990981f6d64ea15f15043ad7de2955379db544f",
+    "data/maaliero22b/locks/2026020496.json": "9bc386f7a709952a30ca86bc5f43f72bf84562425196c579d3cbddea209e2055",
+    "data/maaliero22b/locks/2026020497.json": "0aa9b13f3e35057960461a0d0f14d5d7dbcc796bc4a2b4d598ffd1a072dcab33",
+    "data/maaliero22b/locks/2026020498.json": "3d21d8a13e428c691ca836a879ac3b8eece5f4b68408ec65a933f57c0ca3bbbf",
+    "data/maaliero22b/locks/2026020499.json": "04ff98d890cb9bf0f76ffdb49ebce9d2886de2fac1931eb0a7de01a1d16686ca",
+    "data/maaliero22b/locks/2026020500.json": "53f91f9dccf9328789c2d8c7d4d145b018f4af0faac3cf1b8152235731dc5397",
+    "data/maaliero22b/locks/2026020501.json": "129920c59164f2e25f2a95bc29c5f75d3a08f771d613122957ed432d3e976637",
+    "data/maaliero22b/locks/2026020502.json": "9b42ce9ba8765d55ebfea20e7050cb5035515c0c2fc858b04cfd67ce36c22e92",
+    "data/maaliero22b/locks/2026020503.json": "7dbccbcce4d595591980d98c83aa4e08087972bec4a5aa3cb084e82d22bfc542",
+    "data/maaliero22b/locks/2026020504.json": "41993c0767f7088f4eae45a2d7cfb13adcf85390d4b14859874995161fc60bfd",
+    "data/maaliero22b/locks/2026020505.json": "6fd87d0b5f25aaffc39f9a1c0c199347899a44e008662f8474dbab03402c3fda",
+    "data/maaliero22b/locks/2026020506.json": "40e50987f56532b91a237a2575788a0d217661dfc86bad167321dc29c5126195",
+    "data/maaliero22b/locks/2026020507.json": "d8d7f07d8cc0edca08af8e54837cad505c59650a35a589f24c7f962b5ad8b336",
+    "data/maaliero22b/locks/2026020508.json": "299e7964029e6b18c725aef3df54eb8ef274c618d59a90fc796449beb11ae5b2",
+    "data/maaliero22b/locks/2026020509.json": "7aa1fc5e05a6253a3a2050cf01ef0ab2121f7c9e07441a7d4d8091f909e1ab92",
+    "data/maaliero22b/locks/2026020510.json": "668c52048530062a8a93ec7b7b03d6f03b9b0f390bb3f5ca95c8bcbc008bd1fb",
+    "data/maaliero22b/locks/2026020511.json": "f6c7c01d149037a18833cdbf4d3ffb62548e7caff3aab50fcc190f6865f97afe",
+    "data/maaliero22b/locks/2026020512.json": "1cbe408bb46d9c71425f1bd9af717228f1c08a44c6831ad8eceb07b42aa52375",
+    "data/maaliero22b/locks/2026020513.json": "e6e4c88bcf409db846fd908413fbd74e4a33932d38b26afca53331709712601e",
+    "data/maaliero22b/locks/2026020514.json": "bb17d47c91a9c27ce620eab407d100b0e3caf24d97b2e398c5a17d9fa65c4ca4",
+    "data/maaliero22b/locks/2026020515.json": "f03ea59caf1331b94c60c2374231cee4870f92c7af467c18be172ebaf14d1c19",
+    "data/maaliero22b/locks/2026020516.json": "bf2cb9c4bae183a14263b22412ed532f339e9039ebbb07e214629a08b2cebe7a",
+    "data/maaliero22b/locks/2026020517.json": "488a185551db023d4f8a8e756a14829e8c2a19f5a84ac9c4e80c9f3475d284e8",
+    "data/maaliero22b/locks/2026020518.json": "0050a7e022fcc9e8e5217ffcec8cc856aae42db6b5b227c31dbbcb6714434589",
+    "data/maaliero22b/locks/2026020519.json": "9ba362bb81fe654bf4af542f801d73f21eddb1166f4266282e8bd3711452b1d9",
+    "data/maaliero22b/locks/2026020520.json": "055bad6832256f0273e3c1e2f2c2a04626be6f786c56cf61d1876a4463176a31",
+    "data/maaliero22b/locks/2026020521.json": "4574e4de3ffd5daacc8ab0b6b0f81f7a62f44c48bb09f06f5788d21d835bf288",
+    "data/maaliero22b/locks/2026020522.json": "eeb0590150d58e7997c58eae6064a6d67790ba4610edd8a5cb85758c8dd1ccf1",
+    "data/maaliero22b/locks/2026020523.json": "d2eca3260afd56db5e2b11095b6d6b2c187499c0ea08315aa73044527a849b51",
+    "data/maaliero22b/locks/2026020524.json": "94a28335e5dad63dbf358ef024564d06a7b404f0c79e8ee361f356064d8df796",
+    "data/maaliero22b/locks/2026020525.json": "145fa23d9ebb3353f0617e9b531178bd60a419c635cf2975a7598a632d42de47",
+    "data/maaliero22b/locks/2026020526.json": "c6272cd08e8f57a778342def4068d14949a11b0ab7edc68b99cc0e1c9d0fb332",
+    "data/maaliero22b/locks/2026020527.json": "814fd16aca7b691f63a4f8456ed1aaa79d7125160253517045af4fc2ee66553b",
+    "data/maaliero22b/locks/2026020528.json": "9fcfb6416eae714464aebfed7207db22416ebb420f55bdb1f9e5cd9a02664eef",
+    "data/maaliero22b/locks/2026020529.json": "58552e4f747b3ddcc0ca257fd5b566e2155c6d03a9fcbeddf09ff64ba2c77c8a",
+    "data/maaliero22b/locks/2026020530.json": "046e435dea936a698a2c3bd0a98c7e65afd43ef3dc1cad6ccad643fece2eaa2a",
+    "data/maaliero22b/locks/2026020531.json": "4a3f76bdc65f7812e900d3194f0ca094ebdc5110fb46f3974682e8ef4168fe66",
+    "data/maaliero22b/locks/2026020532.json": "0930e69e7a75363c429b1225a8306b69761ec269e833eaa6d778545b34e9c528",
+    "data/maaliero22b/locks/2026020533.json": "611e37ddfb1a91b4bbaf56b9a9c5e36640de5e73568e1a920e4d0b5b01c9563b",
+    "data/maaliero22b/locks/2026020534.json": "968d4bfcf566169df25d04ded244f2101300525c2dfbfa7ae753e0c5093686e6",
+    "data/maaliero22b/locks/2026020535.json": "408d0571ff1f3678c9da88841fd2549f536ec41c20b2183bec656512b551fdeb",
+    "data/maaliero22b/receipts/2026020486.json": "755b9d044655a949d1ab94649a98996c60319c365b9631948f7b03512499a267",
+    "data/maaliero22b/receipts/2026020487.json": "29deaed81dbd1d5c6b8b5558357682d9c36246f70918e3e45355cc59331f9a02",
+    "data/maaliero22b/receipts/2026020488.json": "65767f50a10cde377d443062e3a598a3371e2714b5a5833cf9d1bccd234c2549",
+    "data/maaliero22b/receipts/2026020489.json": "282576f3f6cf37099e63fad3bd0abad9e3bcf782956c5f0846a4fd0685d568f8",
+    "data/maaliero22b/receipts/2026020490.json": "8219831d47df723a4962d48f249b3c8e456682e25dac6aa58ff52280342fd06b",
+    "data/maaliero22b/receipts/2026020491.json": "671b3820a1d2507074e8b4f2df713e156d30ece3d2238ab5d9eced7976159303",
+    "data/maaliero22b/receipts/2026020492.json": "09790f88cfa8c51c5d6acd5d3ebde0a7a79775b415cb94537e3a21178b4c67c4",
+    "data/maaliero22b/receipts/2026020493.json": "f08098ca9c4afa122f85d60f2b0474bb94806b174daf8e3b4c9afc029667c672",
+    "data/maaliero22b/receipts/2026020494.json": "245d34b1742571a34c4cbed5830ab51589cf694e1327084bcd2cacf95abe204e",
+    "data/maaliero22b/receipts/2026020495.json": "8700928b576323b72b17229ee0d3ae0226896b2d61546205c3150ac5365c1e84",
+    "data/maaliero22b/receipts/2026020496.json": "d9f5747aebaddc6f5b3dd0f69b55c6f508e6b037220830836cd3a281c2fa82bc",
+    "data/maaliero22b/receipts/2026020497.json": "881159dbbdc864afd4fe562b29730a23b8d0454e0a2e4d141df3fe8f5523be09",
+    "data/maaliero22b/receipts/2026020498.json": "26ff819e2d57e3d8ef7aece6916ca7376796a1e062ba6c824709d7320e5190a6",
+    "data/maaliero22b/receipts/2026020499.json": "04a385226adbd41de628ffab8716034a56db83f75f1155971ffe6985acac0ae0",
+    "data/maaliero22b/receipts/2026020500.json": "fa149eb7158f845fff7cedfa86949c5ce56855a17c4a080450857079130a62b2",
+    "data/maaliero22b/receipts/2026020501.json": "f6a350b28b9605de127e82e6733fc5061a7b745b2503416d2a88f9643af28d7f",
+    "data/maaliero22b/receipts/2026020502.json": "b135b230dca80f1b147c099a33d3c1a350df8384365bd01643b9d0ed4d1a5ad7",
+    "data/maaliero22b/receipts/2026020503.json": "b2220c613ec8f5d3f8382d87296a7f02857191a4a53151a0b8f883983c97438f",
+    "data/maaliero22b/receipts/2026020504.json": "888003fe445a376c4ef8562fb10657f0e62ec26fd7470888c3f63e92b2848cde",
+    "data/maaliero22b/receipts/2026020505.json": "4331426b5c20e73fb5837478a184e03b4f5eabff6957441cec6f58fe36d01aba",
+    "data/maaliero22b/receipts/2026020506.json": "d425fb7c75ca99b1b1332b8881304fda5b6768b7edde04f349eadba81241f675",
+    "data/maaliero22b/receipts/2026020507.json": "b8464e7c94d057b446d997db1a55d530e76f940ce391685ea5b159173c304c73",
+    "data/maaliero22b/receipts/2026020508.json": "40d790c2ee77b1b40434e00fe31266e1c21279cfd8c0857822cc359717d2c3f8",
+    "data/maaliero22b/receipts/2026020509.json": "acca9506eac986494734f006fe649d43aca915dabb4898656e601ce861cdc460",
+    "data/maaliero22b/receipts/2026020510.json": "0abdf865aca203f8913997d66e53bd757e59096ce531e833121466624aeb16f7",
+    "data/maaliero22b/receipts/2026020511.json": "dd17dc2479a683214ec1ef61da73325ca1bf0280934b5152918a2792f714a811",
+    "data/maaliero22b/receipts/2026020512.json": "5235ea496f57657024414992fe85e6db2610364729e685e83902072f9d387edf",
+    "data/maaliero22b/receipts/2026020513.json": "3c28870c44e5eb57a332b3de7fae6a30f5823c3b37b825015afa523fc3ef7115",
+    "data/maaliero22b/receipts/2026020514.json": "dc66a399b6d50087cae39cffa9bc41cf83ae4d52e6ef639a2577d6db08cf43b7",
+    "data/maaliero22b/receipts/2026020515.json": "8cf1ddab58980e5b1dfdfac7fafdd4c6f1226190109e77fe9cc3113237c2c012",
+    "data/maaliero22b/receipts/2026020516.json": "d26de83c497e4eff722661e4c02e35a58e71462dcb62fa88af2e1b394b2952c9",
+    "data/maaliero22b/receipts/2026020517.json": "d4b412fc2534b1218d01053bdde3de0f4e246055b1109076a67cc88d9074c133",
+    "data/maaliero22b/receipts/2026020518.json": "68f8d51896e64e881aa308f828476faedbd6dc33e92ff96ef398e93687c965e6",
+    "data/maaliero22b/receipts/2026020519.json": "882ce815b90e05c4a94f4aa1a3ec2bf240d8385c697c371fdbdf5e185b522200",
+    "data/maaliero22b/receipts/2026020520.json": "39c66d5be0f32fd2c3b7eb9981dae21e0d565eb2b7c92066dbea8dcad49bddc6",
+    "data/maaliero22b/receipts/2026020521.json": "b30974cb4d0e23fa41d2c41b43c0b82d6e252fceb987a4faca8d4c2ecd2ba1a8",
+    "data/maaliero22b/receipts/2026020522.json": "c03431ed242b92c156088cf95e557d1bb02d5786ac1ced4b4ea87932e4250a85",
+    "data/maaliero22b/receipts/2026020523.json": "651ad7d963684dd5cd973fb84272b32b96f35917e9dc8b23a8a0213329fa3151",
+    "data/maaliero22b/receipts/2026020524.json": "ec6b913bd1b7d62a809a0d555ba3bc557ad72b49db2f40f87804167e5b780f04",
+    "data/maaliero22b/receipts/2026020525.json": "3c12031801524cead9103c72c58f872758bae67c9b5bde84dc8383b0b3a1c6cf",
+    "data/maaliero22b/receipts/2026020526.json": "cdeb01665a3824817327579ff098ceb11fa47c07f4f4bf05da73ceeeec8da77b",
+    "data/maaliero22b/receipts/2026020527.json": "40b6c8f6447848a7a5a924e5efa19e5b0814cbe3e25e94fa2d6083442f864f2f",
+    "data/maaliero22b/receipts/2026020528.json": "0dab04fc697203b5d33c7e16afff21551067d505d75bb6cc607e11671b21bce1",
+    "data/maaliero22b/receipts/2026020529.json": "7f8791a134e15025b9844207c76b861aaaaa66439be76f7075e6b45c97fcb484",
+    "data/maaliero22b/receipts/2026020530.json": "f454bb0a04eac634db28764aded90407b2f70ce55d0db0d385a15e9db41c7f1c",
+    "data/maaliero22b/receipts/2026020531.json": "546c5737f7afb829a809857e06ab11e6f9506eec7e8d26320b4eff8409a0dc0b",
+    "data/maaliero22b/receipts/2026020532.json": "a35aa117d877145977b8b62d35de3fd21db35e6acbd9cb372a872e798d4324c7",
+    "data/maaliero22b/receipts/2026020533.json": "eb641da883ecb0036190c874ea2f36c6b5631657883ea53dd7fdb3b861b2b469",
+    "data/maaliero22b/receipts/2026020534.json": "7064ec6ab753e69d92648dd475c3a95777262856a7ec32b75976c65ac3482417",
+    "data/maaliero22b/receipts/2026020535.json": "027b10ecf397d87bfbcdceb97f6a36d15395067a7618b2524f17d3fa5ca6289b",
+    "data/maaliero22b/results/2026020486.json": "5084282cfe640925cf7ee8e722dd075cf9c1654c32d995fa5d00974e85eb8fa1",
+    "data/maaliero22b/results/2026020487.json": "a6b9b1007659e1078b20b9b7ff7a7c1b7c28d84a2167ecf8e969a77d49a57efb",
+    "data/maaliero22b/results/2026020488.json": "f5a2e4c94426282adcebca99ab35e9e8bc991af2899a6180bef8b46f36f5dd67",
+    "data/maaliero22b/results/2026020489.json": "e4dddd4aaba534cf42a9f03108951279916d8090d563509be559d374216bb7c6",
+    "data/maaliero22b/results/2026020490.json": "9304bfed1678aeada7ed12595b4e7cd7cc2a7702523d231c9b7fbafb828a11b8",
+    "data/maaliero22b/results/2026020491.json": "564a57781abe1416a1ef8527ea31d93376a7cc647baee9fe4971b4c6d500d392",
+    "data/maaliero22b/results/2026020492.json": "ff80b61201aaebb6c448644bd96d54eef24307efa834a99d192d7c961139dc03",
+    "data/maaliero22b/results/2026020493.json": "62de6169da2c12c14da293b617664c23c4c2bad8480868665e7048eb7253f241",
+    "data/maaliero22b/results/2026020494.json": "6bbe5c02793f5686504068284b35840f4c985295c39cc723160ea505d79e00ac",
+    "data/maaliero22b/results/2026020495.json": "0b27a57716dea2c4f35fc102b9bbb3b667d68cbc4a10b6320d8ca5285569aeff",
+    "data/maaliero22b/results/2026020496.json": "214cbd901ef91fb659e074c240c91aaf90db0b57ad129b181a6412e50e7d25b7",
+    "data/maaliero22b/results/2026020497.json": "a2a5cfaf662c7a04415894d84fe0cffd1f25515abcc344acd937d599e049502c",
+    "data/maaliero22b/results/2026020498.json": "6f46161c1e6c11d085737ce647b22ccde59087ebdabbfbe660ed863eab40c29d",
+    "data/maaliero22b/results/2026020499.json": "b4657c75e4dc87706a1e40f9479998dac7c9cd159afae9cb5f79b8a218df7f3d",
+    "data/maaliero22b/results/2026020500.json": "5ab4163116015869ca147240d7f852b37d02d75f254d6fff203115f15e98dc90",
+    "data/maaliero22b/results/2026020501.json": "0158230de04c1bb6a7b447c7d7845152643fdcea34bb4ae44fd46df7664d612b",
+    "data/maaliero22b/results/2026020502.json": "71a08f6bc473f9d6fe906e86ce0341e51efedd6f5c468f303f3cad5ad2530402",
+    "data/maaliero22b/results/2026020503.json": "b1f72b4d1c0d274d4161b3962cc10290a6a0c5995d6a5bba0645c251b5d3f8f6",
+    "data/maaliero22b/results/2026020504.json": "e1a40111a153c6b4cb8fd9a390e55f42cdc5ba04ab1ad49f9ccc36c774b2d67e",
+    "data/maaliero22b/results/2026020505.json": "9b3d253b9b25387e46746794c367ce7e9a0a43fdcdcb96b2c056d38455820c4f",
+    "data/maaliero22b/results/2026020506.json": "a6e631b543085684016011debb08c71d216692170335f3d0c660ff44de40d3b3",
+    "data/maaliero22b/results/2026020507.json": "d66af904e190a33d7b2c1b1094f9f4fc57592cdd041bd661ed78b45e2a132239",
+    "data/maaliero22b/results/2026020508.json": "05e4413fd5b87c2a3de0fa6a3720bcd027f30f781a8aea57c6defc11a6c1b7a6",
+    "data/maaliero22b/results/2026020509.json": "ca761700d8c7ba4a75f08d90119d2b1efb9da9efb307720b3c5651f4814bbfb3",
+    "data/maaliero22b/results/2026020510.json": "cb555c9158fb002aa2886de8dee3503dfbab8dbc483ee506f79e2fd1a5a636cb",
+    "data/maaliero22b/results/2026020511.json": "67f023c29362f9d7e8b837e2ebf1ee5c5b391111e98a3e0b1411549b4159363e",
+    "data/maaliero22b/results/2026020512.json": "cbc7b0fac2a73de129e2a9cf38883437ac2010a74bde1772597d17e903e064ac",
+    "data/maaliero22b/results/2026020513.json": "32f42ff4abb7e2b148583717d230cf6d1cb81e53d079bdcce639e8a5086948f6",
+    "data/maaliero22b/results/2026020514.json": "ed6e4b5589efc4d0fdf75e84e12f92a7d1bd3feec4330cab6d23242f0a646f48",
+    "data/maaliero22b/results/2026020515.json": "c380ef5c90568e4fcaaf0672579bca6d832f26282225f16e1087bd1199269f36",
+    "data/maaliero22b/results/2026020516.json": "fb5e5144b7ceaeeca8c5dd5e267482d4f00bd8c9c26dedf92ccc1da77896a941",
+    "data/maaliero22b/results/2026020517.json": "f94a6ad58e1355d7e8d269997c8bc5d807f418025980788f06925f95beca4227",
+    "data/maaliero22b/results/2026020518.json": "c6532a9df8277f9a6f81935a01e98e1e2c3aac74a8dcb33c2fe65c541f6f9f9f",
+    "data/maaliero22b/results/2026020519.json": "6000d4415e896ea556450ca3ce6f95fd2509db2af0406741c27762a9e448a811",
+    "data/maaliero22b/results/2026020520.json": "7c0ef1ce8ecb6ffe7642a5cf9d257fd71b0aaf3a7e2b56d9d5b63ee8907f3048",
+    "data/maaliero22b/results/2026020521.json": "83af4ec7cb30f355e7699031f3c74f2b1a703c66b03365475e26f93f6969b508",
+    "data/maaliero22b/results/2026020522.json": "f3e233a58c7f9bec518742334f7cd3c279a9dbc2795f20512c024f0e44ab546a",
+    "data/maaliero22b/results/2026020523.json": "d1486a641ea7d2975e8538ede3c6939d455da3264be3a84a601df2db339201b4",
+    "data/maaliero22b/results/2026020524.json": "93f71543946d31b5cb2f8354e1b7d1e7ff607c1027d8277ead5c67735372ee13",
+    "data/maaliero22b/results/2026020525.json": "14906b20585c2b33547b262872bc8b701c42acf4eda0ee8d50cf73794d3e382b",
+    "data/maaliero22b/results/2026020526.json": "6b548cf798a6eb30c4228b2c14a9a90d1c4238a2188d65ae0faa650aba635801",
+    "data/maaliero22b/results/2026020527.json": "4c684ee124e95815e64e6aa238a75651f1371c5793da0060aec2e17e8edb72b0",
+    "data/maaliero22b/results/2026020528.json": "428b6abfe370fe55a52ec2e5bfa0391054df805f0b515d398b50babcbae7432b",
+    "data/maaliero22b/results/2026020529.json": "7e9522d72646e188cdc497fae737c77a74d50655f364281ee307060aa231304c"
+  },
+  "issues": [],
+  "missing_receipts": [],
+  "original_archive_paths": [
+    "data/maaliero22b/imports/Maaliero22B_lukitus_20261130.json"
+  ],
+  "orphan_receipts": [],
+  "orphan_results": [],
+  "pending_results": [
+    "2026020530",
+    "2026020531",
+    "2026020532",
+    "2026020533",
+    "2026020534",
+    "2026020535"
+  ],
+  "permanent_nhl_evidence_checks": [
+    {
+      "folder": "data/maaliero22b/audit_evidence/nhl/49365708830-1",
+      "manifest_files": 54,
+      "raw_responses": 53
+    }
+  ],
+  "record_hash_checks": {
+    "2026020499": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020500": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020501": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020502": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020503": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020504": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020505": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020506": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020507": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020508": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020509": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020510": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020511": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020512": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020513": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020514": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020515": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020516": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020517": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020518": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020519": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020520": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020521": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020522": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020523": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020524": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020525": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020526": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020527": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020528": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    },
+    "2026020529": {
+      "lock_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ],
+      "result_sha256": [
+        {
+          "compact": true,
+          "ensure_ascii": true,
+          "newline": false
+        },
+        {
+          "compact": true,
+          "ensure_ascii": false,
+          "newline": false
+        }
+      ]
+    }
+  },
+  "record_hash_reproduced_pairs": 31,
+  "registry_count": 31,
+  "scope": "local archive integrity only; not independent source approval",
+  "utc": "2026-12-14T19:00:57.448874+00:00"
+}
