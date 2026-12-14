@@ -1,12 +1,14 @@
 name: Maaliero22B NHL Source Audit
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '45 8 * * *'
 permissions:
   contents: read
 jobs:
   audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -25,6 +27,15 @@ jobs:
           assert len(ids) == len(set(ids)) == 9
           assert len(results) == 9 and set(ids) == {g['nhl_game_id'] for g in results}
           by_id = {g['nhl_game_id']:g for g in results}
+          production = root.parent
+          for path in sorted((production/'results').glob('*.json')):
+              result = json.loads(path.read_bytes())['record']
+              gid = result['nhl_game_id']
+              assert gid not in by_id, f'duplicate ID {gid}'
+              lock = json.loads((production/'locks'/f'{gid}.json').read_bytes())['record']
+              assert lock['nhl_game_id'] == gid
+              locks.append(lock)
+              by_id[gid] = result
           report = {'commit':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'scope':'fresh NHL source comparison only; not full research approval','games':[]}
           for g in locks:
               gid = g['nhl_game_id']
@@ -68,7 +79,7 @@ jobs:
           report['matched'] = sum(not g['issues'] for g in report['games'])
           (out/'report.json').write_text(json.dumps(report,indent=2))
           print(json.dumps(report,indent=2))
-          if report['matched'] != 9: raise SystemExit(1)
+          if report['matched'] != len(locks): raise SystemExit(1)
           PY
       - uses: actions/upload-artifact@v4
         if: always()
