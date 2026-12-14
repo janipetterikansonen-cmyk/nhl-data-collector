@@ -1,0 +1,44 @@
+name: Maaliero22B Model Audit Archive
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 9 * * *'
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run read-only model audits
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest="data/maaliero22b/audit_evidence/model/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          test ! -e "$dest"
+          mkdir -p "$dest"
+          git rev-parse HEAD > "$dest/checked_commit.txt"
+          date -u +%FT%TZ > "$dest/started_utc.txt"
+          python -m unittest -v test_maaliero22b_audit_stop 2>&1 | tee "$dest/unit_tests.txt"
+          for name in audit stop legacy_audit odds_audit xg_audit matrix_audit approve; do
+            python "nhl_maaliero22b_${name}.py" | tee "$dest/${name}.json"
+            python -m json.tool "$dest/${name}.json" >/dev/null
+          done
+          date -u +%FT%TZ > "$dest/finished_utc.txt"
+          (cd "$dest" && sha256sum *.txt *.json > SHA256SUMS && sha256sum -c SHA256SUMS)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$dest"
+          git commit -m "Archive model audit ${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 5
+          done
+          exit 1
