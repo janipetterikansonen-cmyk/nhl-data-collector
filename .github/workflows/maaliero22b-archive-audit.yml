@@ -1,0 +1,96 @@
+name: Maaliero22B Archive Audit
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 8 * * *'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Inventory and byte-level audit
+        shell: bash
+        run: |
+          python - <<'PY'
+          import pathlib, json, hashlib, subprocess, datetime, re
+          root = pathlib.Path('data/maaliero22b')
+          report = {'commit': subprocess.check_output(['git','rev-parse','HEAD'], text=True).strip(), 'utc': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'counts': {}, 'files': {}, 'issues': [], 'scope': 'local archive integrity only; not independent source approval'}
+          groups = {}
+          def digest(p):
+              return hashlib.sha256(p.read_bytes()).hexdigest()
+          for name in ('locks','receipts','results','imports'):
+              folder = root/name
+              if not folder.is_dir():
+                  report['issues'].append('missing directory: '+name)
+              paths = sorted(p for p in folder.rglob('*') if p.is_file())
+              report['counts'][name] = len(paths)
+              groups[name] = {}
+              for p in paths:
+                  report['files'][str(p)] = digest(p)
+                  if p.suffix != '.json':
+                      continue
+                  try:
+                      obj = json.loads(p.read_bytes())
+                      if name == 'imports':
+                          continue
+                      rec = obj.get('record',obj)
+                      gid = str(rec.get('nhl_game_id',p.stem))
+                      if not re.fullmatch(r'\d{10}',gid):
+                          raise ValueError('invalid NHL ID')
+                      if gid != p.stem:
+                          report['issues'].append('filename ID mismatch: '+str(p))
+                      if gid in groups[name]:
+                          report['issues'].append('duplicate '+name+' '+gid)
+                      groups[name][gid] = (p,rec)
+                  except Exception as e:
+                      report['issues'].append(str(p)+': '+str(e))
+          for name, items in groups.items():
+              if name != 'imports':
+                  report['counts'][name+'_unique_ids'] = len(items)
+          locks, receipts, results = (groups[n] for n in ('locks','receipts','results'))
+          report['missing_receipts'] = sorted(locks.keys()-receipts.keys())
+          report['pending_results'] = sorted(locks.keys()-results.keys())
+          report['orphan_receipts'] = sorted(receipts.keys()-locks.keys())
+          report['orphan_results'] = sorted(results.keys()-locks.keys())
+          for gid in locks.keys() & receipts.keys():
+              p, lock = locks[gid]
+              _, receipt = receipts[gid]
+              if digest(p) != receipt.get('file_sha256'):
+                  report['issues'].append('receipt hash mismatch '+gid)
+              try:
+                  observed = datetime.datetime.fromisoformat(receipt['server_observed_utc'].replace('Z','+00:00'))
+                  start = datetime.datetime.fromisoformat(lock['official_start_utc'].replace('Z','+00:00'))
+                  if observed >= start:
+                      report['issues'].append('late receipt '+gid)
+              except Exception as e:
+                  report['issues'].append('timestamp '+gid+': '+str(e))
+          approvals = root/'audit/independent_approvals.json'
+          try:
+              reg = json.loads(approvals.read_bytes())
+              report['registry_count'] = len(reg)
+              report['files'][str(approvals)] = digest(approvals)
+              for gid, entry in reg.items():
+                  for group, key in ((locks,'lock_sha256'),(results,'result_sha256')):
+                      if gid not in group:
+                          report['issues'].append('approval missing production file '+gid+' '+key)
+                      elif digest(group[gid][0]) != entry.get(key):
+                          report['issues'].append('approval hash mismatch '+gid+' '+key)
+          except Exception as e:
+              report['issues'].append('approval registry: '+str(e))
+          for p in sorted(root.rglob('*')):
+              if p.is_file() and str(p) not in report['files']:
+                  report['files'][str(p)] = digest(p)
+          report['original_archive_paths'] = [str(p) for p in pathlib.Path('.').rglob('Maaliero22B_lukitus_20261130.json') if p.is_file()]
+          pathlib.Path('archive-audit.json').write_text(json.dumps(report,indent=2,sort_keys=True))
+          print(json.dumps({k:v for k,v in report.items() if k!='files'},indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: maaliero22b-archive-audit
+          path: archive-audit.json
+          retention-days: 90
