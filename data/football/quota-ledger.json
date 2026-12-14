@@ -1,7 +1,13 @@
 {
   "cycle_start": "2026-11-27",
   "baseline_reserved": 24,
-  "reservations": [],
+  "reservations": [
+    {
+      "run_id": "49260453451-1",
+      "reserved": 2,
+      "reserved_at": "2026-12-14T10:01:52.458349+00:00"
+    }
+  ],
   "status": "conservative_pilot_verified",
   "baseline_audit": {
     "date": "2026-12-09",
