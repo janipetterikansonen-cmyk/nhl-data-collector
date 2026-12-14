@@ -1,0 +1,62 @@
+# Explicitly approved December 2026 slots only.
+name: Football OddsPapi December Repeat
+on:
+  schedule:
+    - cron: '2 10 18,21 12 *'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: football-oddspapi-production
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.event_name == 'schedule' && github.ref == 'refs/heads/main' && vars.FOOTBALL_SHARED_LOCK_APPROVED == 'true' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check approved date and time before checkout
+        run: |
+          python3 - <<'PY'
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          now=datetime.now(ZoneInfo('Europe/Helsinki'))
+          assert now.date().isoformat() in ('2026-12-18','2026-12-21') and now.hour == 12 and now.minute < 15, 'outside approved slot'
+          PY
+      - uses: actions/checkout@v4
+        with:
+          ref: football-oddspapi-pilot
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Configure Git
+        run: |
+          git config user.name "Football Collector"
+          git config user.email "collector@users.noreply.github.com"
+      - name: Guarded collection
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
+          PYTHONPATH: scripts
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python - <<'PY'
+          import os,uuid
+          from pathlib import Path
+          from football_production_pipeline import run_football
+          identity=(os.environ["GITHUB_RUN_ID"],os.environ["GITHUB_RUN_ATTEMPT"],os.environ["GITHUB_JOB"],uuid.uuid4().hex)
+          ok,reason=run_football(Path.cwd(),identity,approved=True,conservative_approved=True,recovery_destination=Path(os.environ["RUNNER_TEMP"])/"football-backup")
+          print("FOOTBALL_SHARED_RESULT",reason)
+          raise SystemExit(0 if ok else 1)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: failure() && !cancelled()
+        with:
+          name: football-odds-backup-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/football-backup
+            data/football/archive/${{ github.run_id }}-${{ github.run_attempt }}/
+          retention-days: 30
+          if-no-files-found: warn
