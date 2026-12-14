@@ -1,0 +1,2567 @@
+{
+  "scope": "Permanent transcription of JSON reports from GitHub Actions logs; not raw NHL response bytes or new approvals",
+  "reports": [
+    {
+      "run_id": 49359193522,
+      "job_id": 151901257355,
+      "conclusion": "success",
+      "blocks": [
+        {
+          "commit": "624352e88c02ab752e3507de0720e463a8c65b5a",
+          "utc": "2026-12-14T18:22:07.500375+00:00",
+          "counts": {
+            "locks": 50,
+            "receipts": 50,
+            "results": 44,
+            "imports": 2,
+            "locks_unique_ids": 50,
+            "receipts_unique_ids": 50,
+            "results_unique_ids": 44
+          },
+          "issues": [],
+          "scope": "local archive integrity only; not independent source approval",
+          "missing_receipts": [],
+          "pending_results": [
+            "2026020530",
+            "2026020531",
+            "2026020532",
+            "2026020533",
+            "2026020534",
+            "2026020535"
+          ],
+          "orphan_receipts": [],
+          "orphan_results": [],
+          "registry_count": 31,
+          "record_hash_checks": {
+            "2026020499": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020500": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020501": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020502": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020503": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020504": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020505": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020506": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020507": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020508": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020509": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020510": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020511": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020512": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020513": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020514": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020515": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020516": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020517": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020518": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020519": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020520": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020521": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020522": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020523": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020524": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020525": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020526": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020527": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020528": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            },
+            "2026020529": {
+              "lock_sha256": [
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ],
+              "result_sha256": [
+                {
+                  "ensure_ascii": true,
+                  "compact": true,
+                  "newline": false
+                },
+                {
+                  "ensure_ascii": false,
+                  "compact": true,
+                  "newline": false
+                }
+              ]
+            }
+          },
+          "record_hash_reproduced_pairs": 31,
+          "original_archive_paths": [
+            "data/maaliero22b/imports/Maaliero22B_lukitus_20261130.json"
+          ]
+        }
+      ],
+      "test_summary": []
+    },
+    {
+      "run_id": 49360316136,
+      "job_id": 151905313094,
+      "conclusion": "success",
+      "blocks": [
+        {
+          "commit": "cd3e4ec50b64101f5f693ea1337f803fdde276a1",
+          "utc": "2026-12-14T18:27:23.575125+00:00",
+          "scope": "fresh NHL source comparison only; not full research approval",
+          "games": [
+            {
+              "id": 2026020431,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020431/landing",
+              "issues": [],
+              "sha256": "2999618d617ad7f5227945f9bb4795706d28c0e05d9bd91bbe6f2660790e1b71",
+              "retrieved_utc": "2026-12-14T18:27:23.907535+00:00",
+              "periods": {
+                "1": [
+                  0,
+                  1
+                ],
+                "2": [
+                  0,
+                  1
+                ],
+                "3": [
+                  0,
+                  3
+                ]
+              },
+              "home_60": 0,
+              "away_60": 5
+            },
+            {
+              "id": 2026020432,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020432/landing",
+              "issues": [],
+              "sha256": "fb7c258da5cb8b7db0bf0c3a054e1b25fcc66a73be54ca1a89ba20b97a3e3da5",
+              "retrieved_utc": "2026-12-14T18:27:24.982020+00:00",
+              "periods": {
+                "1": [
+                  2,
+                  1
+                ],
+                "2": [
+                  0,
+                  1
+                ],
+                "3": [
+                  1,
+                  3
+                ]
+              },
+              "home_60": 3,
+              "away_60": 5
+            },
+            {
+              "id": 2026020433,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020433/landing",
+              "issues": [],
+              "sha256": "a1e53136f1d524179aa15e78e833d90b0110ab17e1cbca99c9d89783e4b8edc0",
+              "retrieved_utc": "2026-12-14T18:27:26.038304+00:00",
+              "periods": {
+                "1": [
+                  0,
+                  1
+                ],
+                "2": [
+                  2,
+                  0
+                ],
+                "3": [
+                  1,
+                  1
+                ]
+              },
+              "home_60": 3,
+              "away_60": 2
+            },
+            {
+              "id": 2026020434,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020434/landing",
+              "issues": [],
+              "sha256": "3c95332c6c1322ac755afbbfe1fb1c30e720e457716627a374b686163c25aa96",
+              "retrieved_utc": "2026-12-14T18:27:27.091049+00:00",
+              "periods": {
+                "1": [
+                  1,
+                  0
+                ],
+                "2": [
+                  1,
+                  2
+                ],
+                "3": [
+                  0,
+                  1
+                ]
+              },
+              "home_60": 2,
+              "away_60": 3
+            },
+            {
+              "id": 2026020435,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020435/landing",
+              "issues": [],
+              "sha256": "42448ccbb731dfe8bc68b740bb9c252d9f0d33f317c7ce40e1e775560874a558",
+              "retrieved_utc": "2026-12-14T18:27:28.147253+00:00",
+              "periods": {
+                "1": [
+                  0,
+                  0
+                ],
+                "2": [
+                  0,
+                  0
+                ],
+                "3": [
+                  0,
+                  0
+                ]
+              },
+              "home_60": 0,
+              "away_60": 0
+            },
+            {
+              "id": 2026020436,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020436/landing",
+              "issues": [],
+              "sha256": "8ff54208830c1fb2283769751af7a3997b482a04d5127938fafd3e2e184f4fc7",
+              "retrieved_utc": "2026-12-14T18:27:29.214816+00:00",
+              "periods": {
+                "1": [
+                  1,
+                  2
+                ],
+                "2": [
+                  0,
+                  0
+                ],
+                "3": [
+                  0,
+                  1
+                ]
+              },
+              "home_60": 1,
+              "away_60": 3
+            },
+            {
+              "id": 2026020438,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020438/landing",
+              "issues": [],
+              "sha256": "9f08155ff22301be14c5a66b147265f7ef4a6ebe5de6d5f4c352172089288580",
+              "retrieved_utc": "2026-12-14T18:27:30.581035+00:00",
+              "periods": {
+                "1": [
+                  1,
+                  3
+                ],
+                "2": [
+                  1,
+                  2
+                ],
+                "3": [
+                  1,
+                  1
+                ]
+              },
+              "home_60": 3,
+              "away_60": 6
+            },
+            {
+              "id": 2026020439,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020439/landing",
+              "issues": [],
+              "sha256": "2f3425681ad5dd5d9b3a568bf3fa5b14078cabcfdfeedffd681f9dfcfe5df3e4",
+              "retrieved_utc": "2026-12-14T18:27:31.644128+00:00",
+              "periods": {
+                "1": [
+                  0,
+                  0
+                ],
+                "2": [
+                  1,
+                  0
+                ],
+                "3": [
+                  2,
+                  0
+                ]
+              },
+              "home_60": 3,
+              "away_60": 0
+            },
+            {
+              "id": 2026020437,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020437/landing",
+              "issues": [],
+              "sha256": "f0ed76caf593f291fc5a8f6e4834cedfb1353c67ec3f52a6f0048dd6ac24fb50",
+              "retrieved_utc": "2026-12-14T18:27:32.695196+00:00",
+              "periods": {
+                "1": [
+                  3,
+                  1
+                ],
+                "2": [
+                  1,
+                  0
+                ],
+                "3": [
+                  1,
+                  1
+                ]
+              },
+              "home_60": 5,
+              "away_60": 2
+            },
+            {
+              "id": 2026020486,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020486/landing",
+              "issues": [],
+              "sha256": "8e5349b1af1ebacc1dfc0083d29a88d6cba2eb5944d744b9cb4adee88c32ec41",
+              "retrieved_utc": "2026-12-14T18:27:33.745996+00:00",
+              "periods": {
+                "1": [
+                  0,
+                  0
+                ],
+                "2": [
+                  2,
+                  3
+                ],
+                "3": [
+                  1,
+                  2
+                ]
+              },
+              "home_60": 3,
+              "away_60": 5
+            },
+            {
+              "id": 2026020487,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020487/landing",
+              "issues": [],
+              "sha256": "5692baf7b254a3d8983f999d9beb69f832ef9892e7e59079969174a1b15a6671",
+              "retrieved_utc": "2026-12-14T18:27:34.811924+00:00",
+              "periods": {
+                "1": [
+                  1,
+                  0
+                ],
+                "2": [
+                  2,
+                  1
+                ],
+                "3": [
+                  3,
+                  0
+                ]
+              },
+              "home_60": 6,
+              "away_60": 1
+            },
+            {
+              "id": 2026020488,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020488/landing",
+              "issues": [],
+              "sha256": "f7527f9a5ed0f0c5284e1ba049a8ab0ee839c8cef1563a8c470f7c4fc38f76db",
+              "retrieved_utc": "2026-12-14T18:27:35.877939+00:00",
+              "periods": {
+                "1": [
+                  1,
+                  1
+                ],
+                "2": [
+                  5,
+                  2
+                ],
+                "3": [
+                  1,
+                  0
+                ]
+              },
+              "home_60": 7,
+              "away_60": 3
+            },
+            {
+              "id": 2026020489,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020489/landing",
+              "issues": [],
+              "sha256": "bf0cb606ee9241168a479aabd0b572546ff27c2c303e65963f97c9738ea57519",
+              "retrieved_utc": "2026-12-14T18:27:36.937625+00:00",
+              "periods": {
+                "1": [
+                  3,
+                  0
+                ],
+                "2": [
+                  0,
+                  0
+                ],
+                "3": [
+                  2,
+                  3
+                ]
+              },
+              "home_60": 5,
+              "away_60": 3
+            },
+            {
+              "id": 2026020490,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020490/landing",
+              "issues": [],
+              "sha256": "1fc490a73fb20965495fee90538ad373f4168b1f3589b74cd5e5fd2c5c39a60a",
+              "retrieved_utc": "2026-12-14T18:27:37.995279+00:00",
+              "periods": {
+                "1": [
+                  2,
+                  0
+                ],
+                "2": [
+                  1,
+                  0
+                ],
+                "3": [
+                  3,
+                  0
+                ]
+              },
+              "home_60": 6,
+              "away_60": 0
+            },
+            {
+              "id": 2026020491,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020491/landing",
+              "issues": [],
+              "sha256": "10e959962f2438a31c8cabe7d0fac62feee01d322660ab74472ad36afcc4fd26",
+              "retrieved_utc": "2026-12-14T18:27:39.053918+00:00",
+              "periods": {
+                "1": [
+                  2,
+                  1
+                ],
+                "2": [
+                  2,
+                  1
+                ],
+                "3": [
+                  1,
+                  0
+                ]
+              },
+              "home_60": 5,
+              "away_60": 2
+            },
+            {
+              "id": 2026020492,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020492/landing",
+              "issues": [],
+              "sha256": "61ebc157d9a7c34f4991b892891c64d64398e00cd98ce098b33e34f1c5807736",
+              "retrieved_utc": "2026-12-14T18:27:40.110086+00:00",
+              "periods": {
+                "1": [
+                  2,
+                  2
+                ],
+                "2": [
+                  1,
+                  0
+                ],
+                "3": [
+                  1,
+                  1
+                ]
+              },
+              "home_60": 4,
+              "away_60": 3
+            },
+            {
+              "id": 2026020493,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020493/landing",
+              "issues": [],
+              "sha256": "842a3ac6ea4f4f0cef468e8ba5216b29e6525a5f63ceaf26ee1a4c507a60f663",
+              "retrieved_utc": "2026-12-14T18:27:41.397376+00:00",
+              "periods": {
+                "1": [
+                  3,
+                  2
+                ],
+                "2": [
+                  2,
+                  2
+                ],
+                "3": [
+                  1,
+                  1
+                ]
+              },
+              "home_60": 6,
+              "away_60": 5
+            },
+            {
+              "id": 2026020494,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020494/landing",
+              "issues": [],
+              "sha256": "d585da644dc943de65ffab42db6f99f3a2b68aed5139a74f747b578311a013ec",
+              "retrieved_utc": "2026-12-14T18:27:42.678146+00:00",
+              "periods": {
+                "1": [
+                  1,
+                  2
+                ],
+                "2": [
+                  0,
+                  2
+                ],
+                "3": [
+                  0,
+                  1
+                ]
+              },
+              "home_60": 1,
+              "away_60": 5
+            },
+            {
+              "id": 2026020495,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020495/landing",
+              "issues": [],
+              "sha256": "c4f1a79299650a157f539991ce2b7d213aad5d71162961610da8c0845651c65e",
+              "retrieved_utc": "2026-12-14T18:27:43.928364+00:00",
+              "periods": {
+                "1": [
+                  1,
+                  3
+                ],
+                "2": [
+                  0,
+                  0
+                ],
+                "3": [
+                  3,
+                  1
+                ]
+              },
+              "home_60": 4,
+              "away_60": 4
+            },
+            {
+              "id": 2026020496,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020496/landing",
+              "issues": [],
+              "sha256": "c6cff1acd41a5de78d0b9a8001ff49bd4476074d91855f792a661f42b7bcdb92",
+              "retrieved_utc": "2026-12-14T18:27:45.208192+00:00",
+              "periods": {
+                "1": [
+                  4,
+                  1
+                ],
+                "2": [
+                  2,
+                  0
+                ],
+                "3": [
+                  1,
+                  0
+                ]
+              },
+              "home_60": 7,
+              "away_60": 1
+            },
+            {
+              "id": 2026020497,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020497/landing",
+              "issues": [],
+              "sha256": "e96e7d0e99aee86eb89b6f8e95a0dde11debe7f693c45f69bf42c0e9f2fed7ce",
+              "retrieved_utc": "2026-12-14T18:27:46.488017+00:00",
+              "periods": {
+                "1": [
+                  0,
+                  0
+                ],
+                "2": [
+                  2,
+                  0
+                ],
+                "3": [
+                  1,
+                  0
+                ]
+              },
+              "home_60": 3,
+              "away_60": 0
+            },
+            {
+              "id": 2026020498,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020498/landing",
+              "issues": [],
+              "sha256": "89b0e4ce211f1e5e215c2e0c59a40956736d39f8ae647bf0d9736c274e157b93",
+              "retrieved_utc": "2026-12-14T18:27:47.893246+00:00",
+              "periods": {
+                "1": [
+                  3,
+                  1
+                ],
+                "2": [
+                  1,
+                  0
+                ],
+                "3": [
+                  2,
+                  2
+                ]
+              },
+              "home_60": 6,
+              "away_60": 3
+            },
+            {
+              "id": 2026020499,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020499/landing",
+              "issues": [],
+              "sha256": "2dd1eeadc67ab9ce39b6b02381787917cc68461e818fad8f369baf0b5bbad6ee",
+              "retrieved_utc": "2026-12-14T18:27:49.184146+00:00",
+              "periods": {
+                "1": [
+                  0,
+                  1
+                ],
+                "2": [
+                  0,
+                  1
+                ],
+                "3": [
+                  1,
+                  1
+                ]
+              },
+              "home_60": 1,
+              "away_60": 3
+            },
+            {
+              "id": 2026020500,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020500/landing",
+              "issues": [],
+              "sha256": "05e3e17123afa779a10e8f20296038d013cfc6db7a2d145ba49cca2967eca51d",
+              "retrieved_utc": "2026-12-14T18:27:50.242922+00:00",
+              "periods": {
+                "1": [
+                  1,
+                  1
+                ],
+                "2": [
+                  1,
+                  0
+                ],
+                "3": [
+                  1,
+                  2
+                ]
+              },
+              "home_60": 3,
+              "away_60": 3
+            },
+            {
+              "id": 2026020501,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020501/landing",
+              "issues": [],
+              "sha256": "8eaafec54c0623eba060a3f35c172f887b48c2a9293fd7232c300fd8883ff6e3",
+              "retrieved_utc": "2026-12-14T18:27:51.535792+00:00",
+              "periods": {
+                "1": [
+                  1,
+                  1
+                ],
+                "2": [
+                  2,
+                  1
+                ],
+                "3": [
+                  2,
+                  0
+                ]
+              },
+              "home_60": 5,
+              "away_60": 2
+            },
+            {
+              "id": 2026020502,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020502/landing",
+              "issues": [],
+              "sha256": "13adea6a4e4b62ee03d362f266d7643f54dd536c9d354fa308edf138873302dd",
+              "retrieved_utc": "2026-12-14T18:27:52.591307+00:00",
+              "periods": {
+                "1": [
+                  1,
+                  2
+                ],
+                "2": [
+                  0,
+                  1
+                ],
+                "3": [
+                  0,
+                  2
+                ]
+              },
+              "home_60": 1,
+              "away_60": 5
+            },
+            {
+              "id": 2026020503,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020503/landing",
+              "issues": [],
+              "sha256": "a53ba6a904b4f3cb4b322ba4df15629e027333d1ed61dbbdcdb62f9dee62bd88",
+              "retrieved_utc": "2026-12-14T18:27:53.645632+00:00",
+              "periods": {
+                "1": [
+                  0,
+                  0
+                ],
+                "2": [
+                  0,
+                  0
+                ],
+                "3": [
+                  2,
+                  0
+                ]
+              },
+              "home_60": 2,
+              "away_60": 0
+            },
+            {
+              "id": 2026020504,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020504/landing",
+              "issues": [],
+              "sha256": "aae634000f945ff86acbaacd431aeca6818a3cba2ca5aec9687fa4db940bf024",
+              "retrieved_utc": "2026-12-14T18:27:54.700085+00:00",
+              "periods": {
+                "1": [
+                  0,
+                  1
+                ],
+                "2": [
+                  0,
+                  1
+                ],
+                "3": [
+                  2,
+                  1
+                ]
+              },
+              "home_60": 2,
+              "away_60": 3
+            },
+            {
+              "id": 2026020505,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020505/landing",
+              "issues": [],
+              "sha256": "3b4c74c0b8948b0aa4239a117ca609bc99f9f1190991ab5d5d68c7b9f1f8bcc1",
+              "retrieved_utc": "2026-12-14T18:27:55.767879+00:00",
+              "periods": {
+                "1": [
+                  4,
+                  1
+                ],
+                "2": [
+                  1,
+                  3
+                ],
+                "3": [
+                  2,
+                  0
+                ]
+              },
+              "home_60": 7,
+              "away_60": 4
+            },
+            {
+              "id": 2026020506,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020506/landing",
+              "issues": [],
+              "sha256": "29c99fa01a1a13a932220572e6274b29bb332206efb52e99e0256979742ecbaa",
+              "retrieved_utc": "2026-12-14T18:27:56.825159+00:00",
+              "periods": {
+                "1": [
+                  0,
+                  1
+                ],
+                "2": [
+                  2,
+                  1
+                ],
+                "3": [
+                  3,
+                  0
+                ]
+              },
+              "home_60": 5,
+              "away_60": 2
+            },
+            {
+              "id": 2026020507,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020507/landing",
+              "issues": [],
+              "sha256": "e1b91889e88275324f1eac89ba9ca53339e6a6479a8c72b638862c465ed98cb0",
+              "retrieved_utc": "2026-12-14T18:27:57.878931+00:00",
+              "periods": {
+                "1": [
+                  2,
+                  1
+                ],
+                "2": [
+                  0,
+                  0
+                ],
+                "3": [
+                  1,
+                  0
+                ]
+              },
+              "home_60": 3,
+              "away_60": 1
+            },
+            {
+              "id": 2026020508,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020508/landing",
+              "issues": [],
+              "sha256": "97e82ba821eed010ef06ba0c43141d2803f2c16c28bede72de51f6e376d15bc0",
+              "retrieved_utc": "2026-12-14T18:27:58.932766+00:00",
+              "periods": {
+                "1": [
+                  0,
+                  4
+                ],
+                "2": [
+                  0,
+                  1
+                ],
+                "3": [
+                  1,
+                  0
+                ]
+              },
+              "home_60": 1,
+              "away_60": 5
+            },
+            {
+              "id": 2026020509,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020509/landing",
+              "issues": [],
+              "sha256": "1e4b80ef1e4ae138c037885a137cc916741394676582996055c0c472ba2e3439",
+              "retrieved_utc": "2026-12-14T18:27:59.995728+00:00",
+              "periods": {
+                "1": [
+                  1,
+                  1
+                ],
+                "2": [
+                  1,
+                  4
+                ],
+                "3": [
+                  1,
+                  1
+                ]
+              },
+              "home_60": 3,
+              "away_60": 6
+            },
+            {
+              "id": 2026020510,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020510/landing",
+              "issues": [],
+              "sha256": "8e465f136b5e4b950e5f87f31dfe67fd646ded2f29cb7d5d429b08b20b52ecf7",
+              "retrieved_utc": "2026-12-14T18:28:01.248606+00:00",
+              "periods": {
+                "1": [
+                  0,
+                  3
+                ],
+                "2": [
+                  3,
+                  1
+                ],
+                "3": [
+                  1,
+                  0
+                ]
+              },
+              "home_60": 4,
+              "away_60": 4
+            },
+            {
+              "id": 2026020511,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020511/landing",
+              "issues": [],
+              "sha256": "e2c5626651303e187e728733501ca0f346d4cf7f2499d9de1e6fc7ea139ea2e3",
+              "retrieved_utc": "2026-12-14T18:28:02.525138+00:00",
+              "periods": {
+                "1": [
+                  2,
+                  0
+                ],
+                "2": [
+                  1,
+                  0
+                ],
+                "3": [
+                  1,
+                  0
+                ]
+              },
+              "home_60": 4,
+              "away_60": 0
+            },
+            {
+              "id": 2026020512,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020512/landing",
+              "issues": [],
+              "sha256": "8aa7bbe222317fa240b039247b75225631a2c3319d1fee845e12e9db9948f313",
+              "retrieved_utc": "2026-12-14T18:28:03.775533+00:00",
+              "periods": {
+                "1": [
+                  1,
+                  1
+                ],
+                "2": [
+                  0,
+                  1
+                ],
+                "3": [
+                  1,
+                  0
+                ]
+              },
+              "home_60": 2,
+              "away_60": 2
+            },
+            {
+              "id": 2026020513,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020513/landing",
+              "issues": [],
+              "sha256": "a5b5871daa7316d9c43b4513e5752952857eebcda3ff8d38d3a5a9b8ce715754",
+              "retrieved_utc": "2026-12-14T18:28:05.093941+00:00",
+              "periods": {
+                "1": [
+                  1,
+                  1
+                ],
+                "2": [
+                  2,
+                  1
+                ],
+                "3": [
+                  2,
+                  0
+                ]
+              },
+              "home_60": 5,
+              "away_60": 2
+            },
+            {
+              "id": 2026020514,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020514/landing",
+              "issues": [],
+              "sha256": "36138ba5b028c5a8062a589504f782ab30eb63e5f69f264f763196a07916941e",
+              "retrieved_utc": "2026-12-14T18:28:06.154555+00:00",
+              "periods": {
+                "1": [
+                  1,
+                  2
+                ],
+                "2": [
+                  1,
+                  3
+                ],
+                "3": [
+                  1,
+                  0
+                ]
+              },
+              "home_60": 3,
+              "away_60": 5
+            },
+            {
+              "id": 2026020515,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020515/landing",
+              "issues": [],
+              "sha256": "00217b362f2e77163413b38346e46036b055aabb3819080b8cc875724063be2c",
+              "retrieved_utc": "2026-12-14T18:28:07.233568+00:00",
+              "periods": {
+                "1": [
+                  1,
+                  2
+                ],
+                "2": [
+                  0,
+                  0
+                ],
+                "3": [
+                  1,
+                  3
+                ]
+              },
+              "home_60": 2,
+              "away_60": 5
+            },
+            {
+              "id": 2026020516,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020516/landing",
+              "issues": [],
+              "sha256": "fa822bf8678e6ead76960da025ca5c852bb4a2597ab5fc5087d70b13f978b21c",
+              "retrieved_utc": "2026-12-14T18:28:08.296816+00:00",
+              "periods": {
+                "1": [
+                  0,
+                  0
+                ],
+                "2": [
+                  0,
+                  1
+                ],
+                "3": [
+                  1,
+                  0
+                ]
+              },
+              "home_60": 1,
+              "away_60": 1
+            },
+            {
+              "id": 2026020517,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020517/landing",
+              "issues": [],
+              "sha256": "04dc0d47fb6b1b6052d4e783aa15c7eb00e2fd4d40b7c144629952e7338bb633",
+              "retrieved_utc": "2026-12-14T18:28:09.365041+00:00",
+              "periods": {
+                "1": [
+                  2,
+                  1
+                ],
+                "2": [
+                  0,
+                  0
+                ],
+                "3": [
+                  1,
+                  0
+                ]
+              },
+              "home_60": 3,
+              "away_60": 1
+            },
+            {
+              "id": 2026020518,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020518/landing",
+              "issues": [],
+              "sha256": "a1e7b2c7bbf1bb8b51c2790f47ae1ca2b53897833812a9d1810c5ce3308268c1",
+              "retrieved_utc": "2026-12-14T18:28:10.424312+00:00",
+              "periods": {
+                "1": [
+                  1,
+                  1
+                ],
+                "2": [
+                  0,
+                  0
+                ],
+                "3": [
+                  1,
+                  1
+                ]
+              },
+              "home_60": 2,
+              "away_60": 2
+            },
+            {
+              "id": 2026020519,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020519/landing",
+              "issues": [],
+              "sha256": "db3b8ef246985284bf6202a452ff3472be4c41b8c55b0b376978f758d75604b2",
+              "retrieved_utc": "2026-12-14T18:28:11.495048+00:00",
+              "periods": {
+                "1": [
+                  0,
+                  0
+                ],
+                "2": [
+                  2,
+                  2
+                ],
+                "3": [
+                  1,
+                  1
+                ]
+              },
+              "home_60": 3,
+              "away_60": 3
+            },
+            {
+              "id": 2026020520,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020520/landing",
+              "issues": [],
+              "sha256": "7a69d4cfbd649eb9e0215baad37e0337bba68bd057d7b7b7e7dae17dcb12abdf",
+              "retrieved_utc": "2026-12-14T18:28:12.559046+00:00",
+              "periods": {
+                "1": [
+                  0,
+                  0
+                ],
+                "2": [
+                  0,
+                  0
+                ],
+                "3": [
+                  0,
+                  0
+                ]
+              },
+              "home_60": 0,
+              "away_60": 0
+            },
+            {
+              "id": 2026020521,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020521/landing",
+              "issues": [],
+              "sha256": "2e8fb503cc52a3fdf50706c3727d66f6ec63f2a6e55c17d26ddb2b32d97d19ca",
+              "retrieved_utc": "2026-12-14T18:28:13.617349+00:00",
+              "periods": {
+                "1": [
+                  1,
+                  1
+                ],
+                "2": [
+                  0,
+                  2
+                ],
+                "3": [
+                  3,
+                  1
+                ]
+              },
+              "home_60": 4,
+              "away_60": 4
+            },
+            {
+              "id": 2026020522,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020522/landing",
+              "issues": [],
+              "sha256": "4cecb20ba8a7a92d12b6be76fae98ae7bcd2e9038ed4fd555a3e98c88683a883",
+              "retrieved_utc": "2026-12-14T18:28:14.679486+00:00",
+              "periods": {
+                "1": [
+                  1,
+                  2
+                ],
+                "2": [
+                  0,
+                  2
+                ],
+                "3": [
+                  0,
+                  3
+                ]
+              },
+              "home_60": 1,
+              "away_60": 7
+            },
+            {
+              "id": 2026020523,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020523/landing",
+              "issues": [],
+              "sha256": "bc7f4960536d37cd24a3d8304ac40c092c96ce397f6267056a97da4c4313700d",
+              "retrieved_utc": "2026-12-14T18:28:15.739294+00:00",
+              "periods": {
+                "1": [
+                  2,
+                  1
+                ],
+                "2": [
+                  2,
+                  2
+                ],
+                "3": [
+                  4,
+                  1
+                ]
+              },
+              "home_60": 8,
+              "away_60": 4
+            },
+            {
+              "id": 2026020524,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020524/landing",
+              "issues": [],
+              "sha256": "dd7098249844961414c674759584a30e6599d096d0f2744d3660702440615b63",
+              "retrieved_utc": "2026-12-14T18:28:16.800279+00:00",
+              "periods": {
+                "1": [
+                  0,
+                  0
+                ],
+                "2": [
+                  0,
+                  1
+                ],
+                "3": [
+                  0,
+                  1
+                ]
+              },
+              "home_60": 0,
+              "away_60": 2
+            },
+            {
+              "id": 2026020525,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020525/landing",
+              "issues": [],
+              "sha256": "ee04e56fe6779876b117afa9baf0ecea390adcc16a73fcd25b147016fb84f831",
+              "retrieved_utc": "2026-12-14T18:28:17.856356+00:00",
+              "periods": {
+                "1": [
+                  0,
+                  1
+                ],
+                "2": [
+                  2,
+                  1
+                ],
+                "3": [
+                  0,
+                  1
+                ]
+              },
+              "home_60": 2,
+              "away_60": 3
+            },
+            {
+              "id": 2026020526,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020526/landing",
+              "issues": [],
+              "sha256": "20c6b95d13e86b1a258e554fa456eef33384fec2f06ad597ccbabca7dcbed24f",
+              "retrieved_utc": "2026-12-14T18:28:18.907751+00:00",
+              "periods": {
+                "1": [
+                  2,
+                  1
+                ],
+                "2": [
+                  0,
+                  0
+                ],
+                "3": [
+                  0,
+                  1
+                ]
+              },
+              "home_60": 2,
+              "away_60": 2
+            },
+            {
+              "id": 2026020527,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020527/landing",
+              "issues": [],
+              "sha256": "c199f24a714b50bfefc4162fab4b85e136addbd4b87c84e1570a36fec5dff102",
+              "retrieved_utc": "2026-12-14T18:28:19.964568+00:00",
+              "periods": {
+                "1": [
+                  1,
+                  1
+                ],
+                "2": [
+                  2,
+                  0
+                ],
+                "3": [
+                  1,
+                  0
+                ]
+              },
+              "home_60": 4,
+              "away_60": 1
+            },
+            {
+              "id": 2026020528,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020528/landing",
+              "issues": [],
+              "sha256": "a5113b516de4ce65945c51342366fd0ea2b5df2456739d6b36209f7ade80ddff",
+              "retrieved_utc": "2026-12-14T18:28:21.137041+00:00",
+              "periods": {
+                "1": [
+                  0,
+                  1
+                ],
+                "2": [
+                  1,
+                  0
+                ],
+                "3": [
+                  1,
+                  0
+                ]
+              },
+              "home_60": 2,
+              "away_60": 1
+            },
+            {
+              "id": 2026020529,
+              "source": "https://api-web.nhle.com/v1/gamecenter/2026020529/landing",
+              "issues": [],
+              "sha256": "bf5c95cfff7e60dfc089cffcc9d3fe79b57fbc6c18e0d3aef8783e90c4cb2b55",
+              "retrieved_utc": "2026-12-14T18:28:22.167070+00:00",
+              "periods": {
+                "1": [
+                  1,
+                  1
+                ],
+                "2": [
+                  0,
+                  2
+                ],
+                "3": [
+                  2,
+                  1
+                ]
+              },
+              "home_60": 3,
+              "away_60": 4
+            }
+          ],
+          "matched": 53
+        }
+      ],
+      "test_summary": []
+    },
+    {
+      "run_id": 49361044389,
+      "job_id": 151907924267,
+      "conclusion": "success",
+      "blocks": [
+        {
+          "integrity_passed": [
+            2026020486,
+            2026020487,
+            2026020488,
+            2026020490,
+            2026020492,
+            2026020489,
+            2026020491,
+            2026020493,
+            2026020494,
+            2026020495,
+            2026020496,
+            2026020497,
+            2026020498,
+            2026020499,
+            2026020500,
+            2026020501,
+            2026020502,
+            2026020503,
+            2026020504,
+            2026020505,
+            2026020506,
+            2026020507,
+            2026020508,
+            2026020509,
+            2026020510,
+            2026020511,
+            2026020512,
+            2026020513,
+            2026020514,
+            2026020515,
+            2026020516,
+            2026020517,
+            2026020518,
+            2026020519,
+            2026020520,
+            2026020521,
+            2026020522,
+            2026020523,
+            2026020524,
+            2026020525,
+            2026020526,
+            2026020527,
+            2026020528,
+            2026020529
+          ],
+          "errors": [],
+          "raw_inputs_independently_approved": false
+        },
+        {
+          "approved": 31,
+          "stop": false,
+          "errors": []
+        },
+        {
+          "legacy_integrity_passed": [
+            2026020431,
+            2026020432,
+            2026020433,
+            2026020434,
+            2026020435,
+            2026020436,
+            2026020438,
+            2026020439,
+            2026020437
+          ],
+          "raw_inputs_independently_approved": false
+        },
+        {
+          "odds_passed": [
+            2026020486,
+            2026020487,
+            2026020488,
+            2026020489,
+            2026020490,
+            2026020491,
+            2026020492,
+            2026020493,
+            2026020494,
+            2026020495,
+            2026020496,
+            2026020497,
+            2026020498,
+            2026020499,
+            2026020500,
+            2026020501,
+            2026020502,
+            2026020503,
+            2026020504,
+            2026020505,
+            2026020506,
+            2026020507,
+            2026020508,
+            2026020509,
+            2026020510,
+            2026020511,
+            2026020512,
+            2026020513,
+            2026020514,
+            2026020515,
+            2026020516,
+            2026020517,
+            2026020518,
+            2026020519,
+            2026020520,
+            2026020521,
+            2026020522,
+            2026020523,
+            2026020524,
+            2026020525,
+            2026020526,
+            2026020527,
+            2026020528,
+            2026020529,
+            2026020530,
+            2026020531,
+            2026020532,
+            2026020533,
+            2026020534,
+            2026020535
+          ],
+          "errors": []
+        },
+        {
+          "xg_passed": [
+            2026020499,
+            2026020500,
+            2026020501,
+            2026020502,
+            2026020503,
+            2026020504,
+            2026020505,
+            2026020506,
+            2026020507,
+            2026020508,
+            2026020509,
+            2026020510,
+            2026020511,
+            2026020512,
+            2026020513,
+            2026020514,
+            2026020515,
+            2026020516,
+            2026020517,
+            2026020518,
+            2026020519,
+            2026020520,
+            2026020521,
+            2026020522,
+            2026020523,
+            2026020524,
+            2026020525,
+            2026020526,
+            2026020527,
+            2026020528,
+            2026020529,
+            2026020530,
+            2026020531,
+            2026020532,
+            2026020533,
+            2026020534,
+            2026020535
+          ],
+          "missing_evidence": [
+            2026020486,
+            2026020487,
+            2026020488,
+            2026020489,
+            2026020490,
+            2026020491,
+            2026020492,
+            2026020493,
+            2026020494,
+            2026020495,
+            2026020496,
+            2026020497,
+            2026020498
+          ],
+          "errors": []
+        },
+        {
+          "matrix_passed": [
+            2026020486,
+            2026020487,
+            2026020488,
+            2026020489,
+            2026020490,
+            2026020491,
+            2026020492,
+            2026020493,
+            2026020494,
+            2026020495,
+            2026020496,
+            2026020497,
+            2026020498,
+            2026020499,
+            2026020500,
+            2026020501,
+            2026020502,
+            2026020503,
+            2026020504,
+            2026020505,
+            2026020506,
+            2026020507,
+            2026020508,
+            2026020509,
+            2026020510,
+            2026020511,
+            2026020512,
+            2026020513,
+            2026020514,
+            2026020515,
+            2026020516,
+            2026020517,
+            2026020518,
+            2026020519,
+            2026020520,
+            2026020521,
+            2026020522,
+            2026020523,
+            2026020524,
+            2026020525,
+            2026020526,
+            2026020527,
+            2026020528,
+            2026020529,
+            2026020530,
+            2026020531,
+            2026020532,
+            2026020533,
+            2026020534,
+            2026020535
+          ],
+          "errors": []
+        },
+        {
+          "candidate_ids": [
+            2026020499,
+            2026020500,
+            2026020501,
+            2026020502,
+            2026020503,
+            2026020504,
+            2026020505,
+            2026020506,
+            2026020507,
+            2026020508,
+            2026020509,
+            2026020510,
+            2026020511,
+            2026020512,
+            2026020513,
+            2026020514,
+            2026020515,
+            2026020516,
+            2026020517,
+            2026020518,
+            2026020519,
+            2026020520,
+            2026020521,
+            2026020522,
+            2026020523,
+            2026020524,
+            2026020525,
+            2026020526,
+            2026020527,
+            2026020528,
+            2026020529
+          ],
+          "integrity_errors": [],
+          "odds_errors": [],
+          "xg_errors": [],
+          "matrix_errors": [],
+          "missing_xg": [
+            2026020486,
+            2026020487,
+            2026020488,
+            2026020489,
+            2026020490,
+            2026020491,
+            2026020492,
+            2026020493,
+            2026020494,
+            2026020495,
+            2026020496,
+            2026020497,
+            2026020498
+          ],
+          "approval_written": false,
+          "proposed_approvals": {
+            "2026020499": {
+              "lock_sha256": "86398db92d38673aec15f5249a54035336f07399e7631deba0187d11807ca265",
+              "result_sha256": "6a7726ef44cdedfafdde9645b36c554afd681642513dc0fddb26b52698a9f23a",
+              "raw_inputs_verified": true
+            },
+            "2026020500": {
+              "lock_sha256": "d005d64d14ad04fbe575a5bf5ccb3d1b0f85d040bb9b93478e4497b7bff48e46",
+              "result_sha256": "e465887a58f5132470dd59a872f77b8e28365e89dd41a025e7021670db59f321",
+              "raw_inputs_verified": true
+            },
+            "2026020501": {
+              "lock_sha256": "20fd249b57fe74c92c5cdbe331f40b8e2a59b328c0b574f28ed37168d54ae3e4",
+              "result_sha256": "22e21ddf41c8eee13ed22daf4e9edff96b6760912163f712f9145714ef644c3a",
+              "raw_inputs_verified": true
+            },
+            "2026020502": {
+              "lock_sha256": "5f9d18f2be4f4f5ef5a495a92e9984614106e666719d6bf1307d8e06c34b2cb2",
+              "result_sha256": "09358ba5a526ccc222cf34342688bb2b283515f23d6eaced4f9b572dc9e9b7b3",
+              "raw_inputs_verified": true
+            },
+            "2026020503": {
+              "lock_sha256": "6c8407d8aad2cf48c7ef469e7cee79d3dbc904208ac936d4c888e9c6dd4c6be1",
+              "result_sha256": "b8c2a001eeef18089299e2c01bc3880633887f9be857f42e98b401cedd43cf89",
+              "raw_inputs_verified": true
+            },
+            "2026020504": {
+              "lock_sha256": "bdf77113779ca7d2b65a9a5983cde41fae44deb3cd351632dcd39d36e0352224",
+              "result_sha256": "d55cc08588c94863e4750b4a143e46b0417fb0120a578e540d0444c5c2c5aebd",
+              "raw_inputs_verified": true
+            },
+            "2026020505": {
+              "lock_sha256": "21b12b86531729441f3c57966746b2aea8f910eec1ca7106e2ccce9d1467daf7",
+              "result_sha256": "d682bba4277c724276162a945730b51291c76d3d539ae94aaa0e9741fb4c2fc0",
+              "raw_inputs_verified": true
+            },
+            "2026020506": {
+              "lock_sha256": "1e5d75f2386dda8c4a51e24412d85919a9d0eff44f7a7912dcae3629c319410d",
+              "result_sha256": "de6482240c6ea0ad0080e1af26a9d6bc78510cbc3255854a990b2ddad21349d6",
+              "raw_inputs_verified": true
+            },
+            "2026020507": {
+              "lock_sha256": "4e7e8aeae23415718e75ae027bc6fda15cc7d5071bfde76e521310592ebe74d6",
+              "result_sha256": "96ff8fa4f74bb0030abd2f3f25c28455dc90fffba8cb8399f1adbb9ffabfc35b",
+              "raw_inputs_verified": true
+            },
+            "2026020508": {
+              "lock_sha256": "0dfa45ae25f5aadb95190bbbd1d8b2d3cbab18cb14368033df171317c25708d0",
+              "result_sha256": "fec738b8fd66643424b37287ad3db529f7dac4c5529d8fb804d63d856b20ae06",
+              "raw_inputs_verified": true
+            },
+            "2026020509": {
+              "lock_sha256": "9edd8bdc3f6de95091aebea65a56ae9bcddf8ad35b10155c2d64f38df21abc69",
+              "result_sha256": "304e6c03f0cb597deef621485c9bc610187b67ef2a75b1278a6f52605d02fa2c",
+              "raw_inputs_verified": true
+            },
+            "2026020510": {
+              "lock_sha256": "52eca102a82bf9a85e14ceb07e0b0b143e757b91e221b175fdb4936fe3ff3b96",
+              "result_sha256": "11af2ab8505fc4106021e0d78da1ceb085475ae338e82546374166e354403547",
+              "raw_inputs_verified": true
+            },
+            "2026020511": {
+              "lock_sha256": "653811bc8219b79874f651be3c73e98d8e7aa54d189d388ab0946ce5aa6aee84",
+              "result_sha256": "6511948c77281bd1b0bee83ba368787fd4aa0124a4b41a9c8bcae4dd647e8f6d",
+              "raw_inputs_verified": true
+            },
+            "2026020512": {
+              "lock_sha256": "83c737cc240ce6318e2ff7fd57feb6e4bc43a549e228548e95a56bd51e7c0981",
+              "result_sha256": "a25eb064d20e30feff2d346a5dbb0bf887d88846e11cda770576d0782c80890c",
+              "raw_inputs_verified": true
+            },
+            "2026020513": {
+              "lock_sha256": "66fb98141aa1068365744a52e5c0b2c2b9dc4817fff01549378584e0a481d721",
+              "result_sha256": "c323269ecae0b3322d75a1dd4d04b93dd51349db502d457783bdcba56b39d486",
+              "raw_inputs_verified": true
+            },
+            "2026020514": {
+              "lock_sha256": "db34aaab26c30888307bc5b76c4d1d573ea584ee16edcd110c3a0cd117e0ae5e",
+              "result_sha256": "ababb62f4165875d68eeac13aa5315714488e14d12c53bb8a03b8b3b784bed50",
+              "raw_inputs_verified": true
+            },
+            "2026020515": {
+              "lock_sha256": "5e03611da4fcad68a3099e327ea6aea9afd2b7db342b351a06ad3e940506fa0a",
+              "result_sha256": "80057ccdf865153f7a262c070b7e5184167693c4d0d6ec163ab0d71eb4071bb9",
+              "raw_inputs_verified": true
+            },
+            "2026020516": {
+              "lock_sha256": "9322f00c48699113cfe88dfbacdb54a639fe5d72ba16d18af8a4a0a6062e3987",
+              "result_sha256": "a1e5ebb66ca772cfe828ce6c49879338cbd3a0463c80634e9f09b856f7225d7c",
+              "raw_inputs_verified": true
+            },
+            "2026020517": {
+              "lock_sha256": "8709235f46fb5d703083b7df167ee89c0137264864e4d9db1c8081f1c04afad3",
+              "result_sha256": "77305d82003ddfe5648454c786651f019bd8378ec504e5dd17de293b5dbb9ffb",
+              "raw_inputs_verified": true
+            },
+            "2026020518": {
+              "lock_sha256": "960c36fcf4d7c3d4281acf698623737355265e5e879b5b13e48220d67e0be5de",
+              "result_sha256": "406e02f733c7b4e8a510ab9aa84469f75e8cbadeaae830a2c06cc9326870a612",
+              "raw_inputs_verified": true
+            },
+            "2026020519": {
+              "lock_sha256": "a58bbb462b469ad1890f2e4525662695fc25045fb98407bf94592cb2c4d2f97a",
+              "result_sha256": "33a60a2f72c4ea01b486a4201d5cc4a7e7e3d2a97106489a2a432abff1564c1d",
+              "raw_inputs_verified": true
+            },
+            "2026020520": {
+              "lock_sha256": "161fae84eeaf0043a18960c3fe74e47fbc76380bff8bacbdc22d2f93bc1ba5fb",
+              "result_sha256": "8d16548bc901e9e3f5a6a9c13cabcf76c089c717a2f58438b086e08f3f7163c1",
+              "raw_inputs_verified": true
+            },
+            "2026020521": {
+              "lock_sha256": "f9f22f42c228888df24f0038a6fb134b73a5e8721cc4b38e878905e000b12138",
+              "result_sha256": "bc54ffca38518740e1d2255da42c9b1472d5ee5d9e34de96c07bbbbac08f6410",
+              "raw_inputs_verified": true
+            },
+            "2026020522": {
+              "lock_sha256": "62c4ba4b19d46b8c62f6e268565ca57903e53fa702e3be6a55ac8c03425d29da",
+              "result_sha256": "f8af80158ccf1b22e61ecd4ff83a13d92e1d3098decb091dddad05b4746497c7",
+              "raw_inputs_verified": true
+            },
+            "2026020523": {
+              "lock_sha256": "99764b814f30fab80bb25a44edf9c7b717acbd8a63879cae687781c66b38eb56",
+              "result_sha256": "26e140cc303fce3020c4a5ae256e785a0c6613602b286debb71759e672538d21",
+              "raw_inputs_verified": true
+            },
+            "2026020524": {
+              "lock_sha256": "a495a925c27bad301ff15fe8c5767ed86901dcf5377ea0f930120cdc92d77ce0",
+              "result_sha256": "139cba954a05f67e089dc8c47cc778e7052faf9c1d5c0660bec7bfdf3396e30c",
+              "raw_inputs_verified": true
+            },
+            "2026020525": {
+              "lock_sha256": "bfa4c06ca0e8713ffc5fa24dc4baaab74e60aca434aadd8e617ca47ea384ea4a",
+              "result_sha256": "d51940c88a50089da030ae3c524c93648913a7ff1987783a54dbe87c31bc65d8",
+              "raw_inputs_verified": true
+            },
+            "2026020526": {
+              "lock_sha256": "61d5251c1554014cbcc109b54a710fce5d1e24f447e6f58c7ce0d5db3ff9ea9f",
+              "result_sha256": "09f428c0c2fc9793c8a97ab812024b338301925be9be34c75a4521d4f9fbd4a4",
+              "raw_inputs_verified": true
+            },
+            "2026020527": {
+              "lock_sha256": "1f54821a3b1933800395f2d347377a93e21d6933d3e78c0be9633d5e22885873",
+              "result_sha256": "81c52f3771ff81722ab949fca7d1c0403bccd47aaf8ddfd12d5582ab980ea815",
+              "raw_inputs_verified": true
+            },
+            "2026020528": {
+              "lock_sha256": "9427df557bd6a0450b8552de544d6a84f864d70197ceb6dfa945d3a2f0f028a3",
+              "result_sha256": "4811b4f942884ee3e79f365d30428d3098caaf579d1bd6856abc64e0b3e53f52",
+              "raw_inputs_verified": true
+            },
+            "2026020529": {
+              "lock_sha256": "e0895b109f4c8b67a94a3a8c3196e291abc6955f03e0c5b6a578a9981cc6ed6e",
+              "result_sha256": "6851f38bc2aa6f217e9db255e6a6fa3806d8e653beb1a1078f99aabb3c8d95ec",
+              "raw_inputs_verified": true
+            }
+          }
+        },
+        {
+          "candidate_ids": [
+            2026020499,
+            2026020500,
+            2026020501,
+            2026020502,
+            2026020503,
+            2026020504,
+            2026020505,
+            2026020506,
+            2026020507,
+            2026020508,
+            2026020509,
+            2026020510,
+            2026020511,
+            2026020512,
+            2026020513,
+            2026020514,
+            2026020515,
+            2026020516,
+            2026020517,
+            2026020518,
+            2026020519,
+            2026020520,
+            2026020521,
+            2026020522,
+            2026020523,
+            2026020524,
+            2026020525,
+            2026020526,
+            2026020527,
+            2026020528,
+            2026020529
+          ],
+          "integrity_errors": [],
+          "odds_errors": [],
+          "xg_errors": [],
+          "matrix_errors": [],
+          "missing_xg": [
+            2026020486,
+            2026020487,
+            2026020488,
+            2026020489,
+            2026020490,
+            2026020491,
+            2026020492,
+            2026020493,
+            2026020494,
+            2026020495,
+            2026020496,
+            2026020497,
+            2026020498
+          ],
+          "approval_written": false,
+          "proposed_approvals": {
+            "2026020499": {
+              "lock_sha256": "86398db92d38673aec15f5249a54035336f07399e7631deba0187d11807ca265",
+              "result_sha256": "6a7726ef44cdedfafdde9645b36c554afd681642513dc0fddb26b52698a9f23a",
+              "raw_inputs_verified": true
+            },
+            "2026020500": {
+              "lock_sha256": "d005d64d14ad04fbe575a5bf5ccb3d1b0f85d040bb9b93478e4497b7bff48e46",
+              "result_sha256": "e465887a58f5132470dd59a872f77b8e28365e89dd41a025e7021670db59f321",
+              "raw_inputs_verified": true
+            },
+            "2026020501": {
+              "lock_sha256": "20fd249b57fe74c92c5cdbe331f40b8e2a59b328c0b574f28ed37168d54ae3e4",
+              "result_sha256": "22e21ddf41c8eee13ed22daf4e9edff96b6760912163f712f9145714ef644c3a",
+              "raw_inputs_verified": true
+            },
+            "2026020502": {
+              "lock_sha256": "5f9d18f2be4f4f5ef5a495a92e9984614106e666719d6bf1307d8e06c34b2cb2",
+              "result_sha256": "09358ba5a526ccc222cf34342688bb2b283515f23d6eaced4f9b572dc9e9b7b3",
+              "raw_inputs_verified": true
+            },
+            "2026020503": {
+              "lock_sha256": "6c8407d8aad2cf48c7ef469e7cee79d3dbc904208ac936d4c888e9c6dd4c6be1",
+              "result_sha256": "b8c2a001eeef18089299e2c01bc3880633887f9be857f42e98b401cedd43cf89",
+              "raw_inputs_verified": true
+            },
+            "2026020504": {
+              "lock_sha256": "bdf77113779ca7d2b65a9a5983cde41fae44deb3cd351632dcd39d36e0352224",
+              "result_sha256": "d55cc08588c94863e4750b4a143e46b0417fb0120a578e540d0444c5c2c5aebd",
+              "raw_inputs_verified": true
+            },
+            "2026020505": {
+              "lock_sha256": "21b12b86531729441f3c57966746b2aea8f910eec1ca7106e2ccce9d1467daf7",
+              "result_sha256": "d682bba4277c724276162a945730b51291c76d3d539ae94aaa0e9741fb4c2fc0",
+              "raw_inputs_verified": true
+            },
+            "2026020506": {
+              "lock_sha256": "1e5d75f2386dda8c4a51e24412d85919a9d0eff44f7a7912dcae3629c319410d",
+              "result_sha256": "de6482240c6ea0ad0080e1af26a9d6bc78510cbc3255854a990b2ddad21349d6",
+              "raw_inputs_verified": true
+            },
+            "2026020507": {
+              "lock_sha256": "4e7e8aeae23415718e75ae027bc6fda15cc7d5071bfde76e521310592ebe74d6",
+              "result_sha256": "96ff8fa4f74bb0030abd2f3f25c28455dc90fffba8cb8399f1adbb9ffabfc35b",
+              "raw_inputs_verified": true
+            },
+            "2026020508": {
+              "lock_sha256": "0dfa45ae25f5aadb95190bbbd1d8b2d3cbab18cb14368033df171317c25708d0",
+              "result_sha256": "fec738b8fd66643424b37287ad3db529f7dac4c5529d8fb804d63d856b20ae06",
+              "raw_inputs_verified": true
+            },
+            "2026020509": {
+              "lock_sha256": "9edd8bdc3f6de95091aebea65a56ae9bcddf8ad35b10155c2d64f38df21abc69",
+              "result_sha256": "304e6c03f0cb597deef621485c9bc610187b67ef2a75b1278a6f52605d02fa2c",
+              "raw_inputs_verified": true
+            },
+            "2026020510": {
+              "lock_sha256": "52eca102a82bf9a85e14ceb07e0b0b143e757b91e221b175fdb4936fe3ff3b96",
+              "result_sha256": "11af2ab8505fc4106021e0d78da1ceb085475ae338e82546374166e354403547",
+              "raw_inputs_verified": true
+            },
+            "2026020511": {
+              "lock_sha256": "653811bc8219b79874f651be3c73e98d8e7aa54d189d388ab0946ce5aa6aee84",
+              "result_sha256": "6511948c77281bd1b0bee83ba368787fd4aa0124a4b41a9c8bcae4dd647e8f6d",
+              "raw_inputs_verified": true
+            },
+            "2026020512": {
+              "lock_sha256": "83c737cc240ce6318e2ff7fd57feb6e4bc43a549e228548e95a56bd51e7c0981",
+              "result_sha256": "a25eb064d20e30feff2d346a5dbb0bf887d88846e11cda770576d0782c80890c",
+              "raw_inputs_verified": true
+            },
+            "2026020513": {
+              "lock_sha256": "66fb98141aa1068365744a52e5c0b2c2b9dc4817fff01549378584e0a481d721",
+              "result_sha256": "c323269ecae0b3322d75a1dd4d04b93dd51349db502d457783bdcba56b39d486",
+              "raw_inputs_verified": true
+            },
+            "2026020514": {
+              "lock_sha256": "db34aaab26c30888307bc5b76c4d1d573ea584ee16edcd110c3a0cd117e0ae5e",
+              "result_sha256": "ababb62f4165875d68eeac13aa5315714488e14d12c53bb8a03b8b3b784bed50",
+              "raw_inputs_verified": true
+            },
+            "2026020515": {
+              "lock_sha256": "5e03611da4fcad68a3099e327ea6aea9afd2b7db342b351a06ad3e940506fa0a",
+              "result_sha256": "80057ccdf865153f7a262c070b7e5184167693c4d0d6ec163ab0d71eb4071bb9",
+              "raw_inputs_verified": true
+            },
+            "2026020516": {
+              "lock_sha256": "9322f00c48699113cfe88dfbacdb54a639fe5d72ba16d18af8a4a0a6062e3987",
+              "result_sha256": "a1e5ebb66ca772cfe828ce6c49879338cbd3a0463c80634e9f09b856f7225d7c",
+              "raw_inputs_verified": true
+            },
+            "2026020517": {
+              "lock_sha256": "8709235f46fb5d703083b7df167ee89c0137264864e4d9db1c8081f1c04afad3",
+              "result_sha256": "77305d82003ddfe5648454c786651f019bd8378ec504e5dd17de293b5dbb9ffb",
+              "raw_inputs_verified": true
+            },
+            "2026020518": {
+              "lock_sha256": "960c36fcf4d7c3d4281acf698623737355265e5e879b5b13e48220d67e0be5de",
+              "result_sha256": "406e02f733c7b4e8a510ab9aa84469f75e8cbadeaae830a2c06cc9326870a612",
+              "raw_inputs_verified": true
+            },
+            "2026020519": {
+              "lock_sha256": "a58bbb462b469ad1890f2e4525662695fc25045fb98407bf94592cb2c4d2f97a",
+              "result_sha256": "33a60a2f72c4ea01b486a4201d5cc4a7e7e3d2a97106489a2a432abff1564c1d",
+              "raw_inputs_verified": true
+            },
+            "2026020520": {
+              "lock_sha256": "161fae84eeaf0043a18960c3fe74e47fbc76380bff8bacbdc22d2f93bc1ba5fb",
+              "result_sha256": "8d16548bc901e9e3f5a6a9c13cabcf76c089c717a2f58438b086e08f3f7163c1",
+              "raw_inputs_verified": true
+            },
+            "2026020521": {
+              "lock_sha256": "f9f22f42c228888df24f0038a6fb134b73a5e8721cc4b38e878905e000b12138",
+              "result_sha256": "bc54ffca38518740e1d2255da42c9b1472d5ee5d9e34de96c07bbbbac08f6410",
+              "raw_inputs_verified": true
+            },
+            "2026020522": {
+              "lock_sha256": "62c4ba4b19d46b8c62f6e268565ca57903e53fa702e3be6a55ac8c03425d29da",
+              "result_sha256": "f8af80158ccf1b22e61ecd4ff83a13d92e1d3098decb091dddad05b4746497c7",
+              "raw_inputs_verified": true
+            },
+            "2026020523": {
+              "lock_sha256": "99764b814f30fab80bb25a44edf9c7b717acbd8a63879cae687781c66b38eb56",
+              "result_sha256": "26e140cc303fce3020c4a5ae256e785a0c6613602b286debb71759e672538d21",
+              "raw_inputs_verified": true
+            },
+            "2026020524": {
+              "lock_sha256": "a495a925c27bad301ff15fe8c5767ed86901dcf5377ea0f930120cdc92d77ce0",
+              "result_sha256": "139cba954a05f67e089dc8c47cc778e7052faf9c1d5c0660bec7bfdf3396e30c",
+              "raw_inputs_verified": true
+            },
+            "2026020525": {
+              "lock_sha256": "bfa4c06ca0e8713ffc5fa24dc4baaab74e60aca434aadd8e617ca47ea384ea4a",
+              "result_sha256": "d51940c88a50089da030ae3c524c93648913a7ff1987783a54dbe87c31bc65d8",
+              "raw_inputs_verified": true
+            },
+            "2026020526": {
+              "lock_sha256": "61d5251c1554014cbcc109b54a710fce5d1e24f447e6f58c7ce0d5db3ff9ea9f",
+              "result_sha256": "09f428c0c2fc9793c8a97ab812024b338301925be9be34c75a4521d4f9fbd4a4",
+              "raw_inputs_verified": true
+            },
+            "2026020527": {
+              "lock_sha256": "1f54821a3b1933800395f2d347377a93e21d6933d3e78c0be9633d5e22885873",
+              "result_sha256": "81c52f3771ff81722ab949fca7d1c0403bccd47aaf8ddfd12d5582ab980ea815",
+              "raw_inputs_verified": true
+            },
+            "2026020528": {
+              "lock_sha256": "9427df557bd6a0450b8552de544d6a84f864d70197ceb6dfa945d3a2f0f028a3",
+              "result_sha256": "4811b4f942884ee3e79f365d30428d3098caaf579d1bd6856abc64e0b3e53f52",
+              "raw_inputs_verified": true
+            },
+            "2026020529": {
+              "lock_sha256": "e0895b109f4c8b67a94a3a8c3196e291abc6955f03e0c5b6a578a9981cc6ed6e",
+              "result_sha256": "6851f38bc2aa6f217e9db255e6a6fa3806d8e653beb1a1078f99aabb3c8d95ec",
+              "raw_inputs_verified": true
+            }
+          },
+          "new_approvals": 0
+        },
+        {
+          "finalized": false
+        },
+        {
+          "approved": 31,
+          "stop": false,
+          "errors": []
+        }
+      ],
+      "test_summary": [
+        "Ran 9 tests in 5.387s",
+        "OK"
+      ]
+    }
+  ]
+}
