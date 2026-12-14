@@ -8,6 +8,7 @@ from football_account_probe import parse_account
 from football_conservative_policy import eligible, START
 from football_quota_guard import ZONE
 from football_quota_ledger import validate
+from football_repeat_candidate import admit_repeat
 from football_ledger_store import LEDGER, persist_reservation
 from football_guarded_pilot import priority_check, account_continuity
 from football_oddspapi_pilot import main as collect
@@ -26,9 +27,11 @@ def execute_conservative(activate=False, archive_root=None, approved=False, lock
     if ledger.get("status") != "conservative_pilot_verified" or ledger.get("baseline_reserved") != 24:
         return False,"ledger_audit_pending"
     total,_=validate(ledger,START)
-    # First live run only; subsequent runs require a new audited baseline.
+    # Repeat admission candidate; test branch only.
     if total != 24:
-        return False,"new_account_audit_required"
+        allowed, reason = admit_repeat(datetime.now(ZONE), ledger, approved, lock_verified)
+        if not allowed:
+            return False, reason
     floor=ledger.get("account_floor",91)
     if type(floor) is not int or floor < 91:
         return False,"invalid_account_floor"
