@@ -78,10 +78,25 @@ jobs:
                   for group, key in ((locks,'lock_sha256'),(results,'result_sha256')):
                       if gid not in group:
                           report['issues'].append('approval missing production file '+gid+' '+key)
-                      elif digest(group[gid][0]) != entry.get(key):
-                          report['issues'].append('approval hash mismatch '+gid+' '+key)
+                      else:
+                          obj = json.loads(group[gid][0].read_bytes())
+                          expected = entry.get(key)
+                          if obj.get('sha256') != expected:
+                              report['issues'].append('approval embedded hash mismatch '+gid+' '+key)
+                          record = obj.get('record')
+                          matches = []
+                          for ascii_only in (True, False):
+                              for compact in (True, False):
+                                  for newline in ('', '\n'):
+                                      payload = json.dumps(record, sort_keys=True, ensure_ascii=ascii_only, separators=(',', ':') if compact else (', ', ': ')) + newline
+                                      if hashlib.sha256(payload.encode('utf-8')).hexdigest() == expected:
+                                          matches.append({'ensure_ascii': ascii_only, 'compact': compact, 'newline': bool(newline)})
+                          report.setdefault('record_hash_checks', {}).setdefault(gid, {})[key] = matches
+                          if not matches:
+                              report['issues'].append('record hash not reproduced '+gid+' '+key)
           except Exception as e:
               report['issues'].append('approval registry: '+str(e))
+          report['record_hash_reproduced_pairs'] = sum(bool(v.get('lock_sha256')) and bool(v.get('result_sha256')) for v in report.get('record_hash_checks', {}).values())
           for p in sorted(root.rglob('*')):
               if p.is_file() and str(p) not in report['files']:
                   report['files'][str(p)] = digest(p)
