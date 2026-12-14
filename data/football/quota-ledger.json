@@ -51,15 +51,22 @@
     "expires_before": "2026-12-27",
     "policy": "data/football/conservative-pilot-policy-2026-12-12.json"
   },
-  "account_floor": 93,
+  "account_floor": 98,
   "account_floor_evidence": {
-    "date": "2026-12-12",
-    "source": "user dashboard observation, corroborated by two successful NHL runs",
-    "previous_independent_count": 91,
-    "nhl_run_ids": [
-      49006293116,
-      49020377901
-    ],
+    "date": "2026-12-14",
+    "source": "user dashboard observation after successful pilot",
+    "run_id": 49260453451,
+    "previous_floor": 93,
     "independent_current_account_probe": false
+  },
+  "repeat_approval": {
+    "date": "2026-12-14",
+    "slots": [
+      "2026-12-18",
+      "2026-12-21"
+    ],
+    "max_additional_reserved": 4,
+    "expires_before": "2026-12-27",
+    "scope": "explicit user approval for bounded automatic pilot"
   }
 }
