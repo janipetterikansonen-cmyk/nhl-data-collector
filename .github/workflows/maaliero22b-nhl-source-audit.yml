@@ -1,0 +1,78 @@
+name: Maaliero22B NHL Source Audit
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Independent NHL source read
+        run: |
+          python - <<'PY'
+          import json, pathlib, hashlib, urllib.request, datetime, subprocess, time
+          root = pathlib.Path('data/maaliero22b/imports')
+          out = pathlib.Path('nhl-source-audit')
+          out.mkdir()
+          locks = json.loads((root/'Maaliero22B_lukitus_20261130.json').read_bytes())['games']
+          results = json.loads((root/'results_20261130.json').read_bytes())
+          ids = [g['nhl_game_id'] for g in locks]
+          assert len(ids) == len(set(ids)) == 9
+          assert len(results) == 9 and set(ids) == {g['nhl_game_id'] for g in results}
+          by_id = {g['nhl_game_id']:g for g in results}
+          report = {'commit':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'scope':'fresh NHL source comparison only; not full research approval','games':[]}
+          for g in locks:
+              gid = g['nhl_game_id']
+              old = by_id[gid]
+              url = f'https://api-web.nhle.com/v1/gamecenter/{gid}/landing'
+              item = {'id':gid,'source':url,'issues':[]}
+              try:
+                  req = urllib.request.Request(url,headers={'User-Agent':'Maaliero22B-source-audit/1.0','Accept':'application/json'})
+                  with urllib.request.urlopen(req,timeout=30) as response:
+                      raw = response.read()
+                  (out/f'{gid}.json').write_bytes(raw)
+                  item['sha256'] = hashlib.sha256(raw).hexdigest()
+                  item['retrieved_utc'] = datetime.datetime.now(datetime.timezone.utc).isoformat()
+                  p = json.loads(raw)
+                  def check(ok,msg):
+                      if not ok: item['issues'].append(msg)
+                  check(p['id']==gid,'NHL ID mismatch')
+                  check(p['gameState'] in ('OFF','FINAL'),'not final')
+                  check(p['homeTeam']['abbrev']==g['home'] and p['awayTeam']['abbrev']==g['away'],'team mismatch')
+                  dt = lambda s: datetime.datetime.fromisoformat(s.replace('Z','+00:00'))
+                  check(dt(p['startTimeUTC'])==dt(g['start_utc']),'start mismatch')
+                  check(dt(g['locked_utc'])<dt(p['startTimeUTC']),'late recorded lock')
+                  periods = {str(i):[0,0] for i in range(1,4)}
+                  for period in p['summary']['scoring']:
+                      n = str(period['periodDescriptor']['number'])
+                      if n not in periods: continue
+                      for goal in period['goals']:
+                          team = goal['teamAbbrev']
+                          if isinstance(team,dict): team = team['default']
+                          if team == g['home']: periods[n][0]+=1
+                          elif team == g['away']: periods[n][1]+=1
+                          else: raise ValueError('unknown scoring team')
+                  h,a = map(sum,zip(*periods.values()))
+                  item.update(periods=periods,home_60=h,away_60=a)
+                  check(periods==old['periods'],'period mismatch')
+                  check((h,a)==(old['home_60'],old['away_60']),'60 minute score mismatch')
+              except Exception as e:
+                  item['issues'].append(str(e))
+              report['games'].append(item)
+              time.sleep(1)
+          report['matched'] = sum(not g['issues'] for g in report['games'])
+          (out/'report.json').write_text(json.dumps(report,indent=2))
+          print(json.dumps(report,indent=2))
+          if report['matched'] != 9: raise SystemExit(1)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: maaliero22b-nhl-source-audit
+          path: nhl-source-audit/
+          retention-days: 90
