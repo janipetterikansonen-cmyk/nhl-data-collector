@@ -1,0 +1,16 @@
+test_analysis (test_maaliero22b_audit_stop.Tests.test_analysis) ... ok
+test_approval_persistence (test_maaliero22b_audit_stop.Tests.test_approval_persistence) ... ok
+test_evidence_budget (test_maaliero22b_audit_stop.Tests.test_evidence_budget) ... ok
+test_finalize (test_maaliero22b_audit_stop.Tests.test_finalize) ... ok
+test_hash (test_maaliero22b_audit_stop.Tests.test_hash) ... ok
+test_history_evidence (test_maaliero22b_audit_stop.Tests.test_history_evidence) ... ok
+test_late_lock (test_maaliero22b_audit_stop.Tests.test_late_lock) ... ok
+test_threshold (test_maaliero22b_audit_stop.Tests.test_threshold) ... ok
+test_xg_recalculation (test_maaliero22b_audit_stop.Tests.test_xg_recalculation) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 6.560s
+
+OK
+8e00f24497344440f2f9fd4c6d8abbb22f9cc2d4c373d56848f5dcaa981efd34 36
+8e00f24497344440f2f9fd4c6d8abbb22f9cc2d4c373d56848f5dcaa981efd34 36
