@@ -45,3 +45,46 @@ jobs:
               git push origin HEAD:${GITHUB_REF_NAME}
             fi
           fi
+  daily_audit_gate:
+    needs: results
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      run_audits: ${{ steps.claim.outputs.run_audits }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Claim one audit attempt per UTC day
+        id: claim
+        shell: bash
+        run: |
+          set -euo pipefail
+          day=$(date -u +%F)
+          dest="data/maaliero22b/audit_evidence/daily_claims/$day"
+          if [ -e "$dest" ]; then
+            echo "run_audits=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          mkdir -p "$dest"
+          printf '%s\n' "$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" > "$dest/run.txt"
+          (cd "$dest" && sha256sum run.txt > SHA256SUMS && sha256sum -c SHA256SUMS)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$dest"
+          git commit -m "Claim daily Maaliero22B audit $day"
+          git push origin HEAD:main
+          echo "run_audits=true" >> "$GITHUB_OUTPUT"
+  daily_nhl_source:
+    needs: daily_audit_gate
+    if: needs.daily_audit_gate.outputs.run_audits == 'true'
+    uses: ./.github/workflows/maaliero22b-nhl-source-audit.yml
+  daily_model:
+    needs: [daily_audit_gate, daily_nhl_source]
+    if: always() && !cancelled() && needs.daily_audit_gate.outputs.run_audits == 'true'
+    uses: ./.github/workflows/maaliero22b-model-audit-archive.yml
+  daily_archive:
+    needs: [daily_audit_gate, daily_model]
+    if: always() && !cancelled() && needs.daily_audit_gate.outputs.run_audits == 'true'
+    uses: ./.github/workflows/maaliero22b-archive-audit.yml
