@@ -1,8 +1,6 @@
 name: Maaliero22B Model Audit Archive
 on:
-  workflow_dispatch:
-  schedule:
-    - cron: '15 9 * * *'
+  workflow_call:
 permissions:
   contents: write
 jobs:
