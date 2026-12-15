@@ -1,8 +1,6 @@
 name: Maaliero22B NHL Source Audit
 on:
-  workflow_dispatch:
-  schedule:
-    - cron: '45 8 * * *'
+  workflow_call:
 permissions:
   contents: write
 jobs:
