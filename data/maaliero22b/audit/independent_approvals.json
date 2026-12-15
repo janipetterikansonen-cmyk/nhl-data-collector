@@ -153,5 +153,15 @@
     "lock_sha256": "e0895b109f4c8b67a94a3a8c3196e291abc6955f03e0c5b6a578a9981cc6ed6e",
     "raw_inputs_verified": true,
     "result_sha256": "6851f38bc2aa6f217e9db255e6a6fa3806d8e653beb1a1078f99aabb3c8d95ec"
+  },
+  "2026020530": {
+    "lock_sha256": "aedf638a4cba6512102957ca364c551be64544c09cd084c10c8aa408c79819c4",
+    "raw_inputs_verified": true,
+    "result_sha256": "54b718a698fc95ede647c144939ad5cb1f7f207732f114809f82c1b0d8b0ea6e"
+  },
+  "2026020531": {
+    "lock_sha256": "497d4e54cf4174f1770422c44b37a02380276ae299a32e04fadbc86d73d03011",
+    "raw_inputs_verified": true,
+    "result_sha256": "7531b35dd5d4ce4adab131b669178f844593ae232fb4868d756189c7099117b7"
   }
 }
