@@ -2,7 +2,7 @@ name: Maaliero22B Archive Audit
 on:
   workflow_dispatch:
   schedule:
-    - cron: '15 8 * * *'
+    - cron: '7,22,37,52 * * * *' # Temporary schedule diagnostic; restore 15 8 * * * after verification
 permissions:
   contents: write
 jobs:
