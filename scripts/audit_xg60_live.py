@@ -28,8 +28,17 @@ for g in ids:
         item["xg60"]=validate_game(rows[g],t,goals,sog);item["status"]="accepted"
     except ValueError as e:
         item["status"]="rejected";item["reason"]=str(e)
+    from collections import Counter
+    mp=Counter((r["teamCode"],int(r["period"])) for r in rows[g] if int(r["period"])<=3)
+    pbp=json.loads(b)
+    names={int(pbp[k]["id"]):pbp[k]["abbrev"] for k in ("homeTeam","awayTeam")}
+    nhl=Counter((names[int(e["details"]["eventOwnerTeamId"])],int(e["periodDescriptor"]["number"])) for e in pbp["plays"] if int(e["periodDescriptor"]["number"])<=3 and e["typeDescKey"] in ("goal","shot-on-goal","missed-shot"))
+    item["attempt_deltas"]=[{"team":team,"period":p,"mp":mp[team,p],"nhl":nhl[team,p]} for team in t for p in (1,2,3)]
+    item["diagnostic_xg"]={team:sum(float(r["xGoal"]) for r in rows[g] if int(r["period"])<=3 and r["teamCode"]==team) for team in t}
     report["games"].append(item)
     print(json.dumps(item),flush=True)
     with open("xg60-live.json","w") as f:json.dump(report,f,indent=2)
 
 print(json.dumps({"total":len(report["games"]),"accepted":sum(g["status"]=="accepted" for g in report["games"]),"source_sha256":report["source_sha256"]}),flush=True)
+
+print(json.dumps({"equal_attempt_counts":sum(all(d["mp"]==d["nhl"] for d in g["attempt_deltas"]) for g in report["games"]),"rejected_equal_attempt_counts":sum(g["status"]=="rejected" and all(d["mp"]==d["nhl"] for d in g["attempt_deltas"]) for g in report["games"])}),flush=True)
