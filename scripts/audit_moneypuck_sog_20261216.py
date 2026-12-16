@@ -1,9 +1,12 @@
 """Read-only diagnostic; no OddsPapi, no production writes."""
-import csv, io, zipfile, hashlib, json, urllib.request, collections
+import csv, io, zipfile, hashlib, json, collections
+import requests
 IDS=[2026020431,2026020432,2026020435,2026020437,2026020438,2026020439,2026020440,2026020445,2026020447,2026020449,2026020450,2026020451,2026020452,2026020458,2026020459,2026020462,2026020490,2026020491,2026020502,2026020519,2026020517,2026020529,2026020530,2026020527,2026020528,2026020533,2026020531]
 URL="https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
 def get(url):
-    with urllib.request.urlopen(url,timeout=120) as r: return r.read()
+    r=requests.get(url,timeout=(15,120))
+    r.raise_for_status()
+    return r.content
 def main():
     blob=get(URL)
     z=zipfile.ZipFile(io.BytesIO(blob))
