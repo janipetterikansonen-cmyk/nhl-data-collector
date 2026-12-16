@@ -30,11 +30,22 @@ def main():
         for t,o in (ts,ts[::-1]):
             day,a,aa=games[g,t]
             teams[t].append((day,g,a,aa,shots.get((g,t)),shots.get((g,o))))
+    audit=json.loads(Path("data/audit/xg60-validation-strata-20261216.json").read_text())
+    verified={r["id"]:r for r in audit["records"]}
     out=[]
     for t,rows in sorted(teams.items()):
         w=sorted(rows)[-30:]
         if len(w)!=30 or any(r[4] is None or r[5] is None for r in w):
             out.append({"team":t,"status":"incomplete","ids":[r[1] for r in w]});continue
         out.append({"team":t,"status":"source_comparison","ids":[r[1] for r in w],"last_date":w[-1][0],"A":[sum(r[i] for r in w)/30 for i in (2,3)],"B":[sum(r[i][0] for r in w)/30 for i in (4,5)],"C":[sum(r[i][1] for r in w)/30 for i in (4,5)]})
+    for t in out:
+        ids=t["ids"]
+        counts={"A":0,"B_new":0,"B_old":0,"C":0,"not_audited":0}
+        for g in ids:
+            r=verified.get(g)
+            k="not_audited" if r is None else ("A" if r["new"] and r["old"]=="accepted" else "B_new" if r["new"] else "B_old" if r["old"]=="accepted" else "C")
+            counts[k]+=1
+        t["audit_coverage"]=counts
+    print(json.dumps({"coverage":[{"team":t["team"],**t["audit_coverage"]} for t in out],"unique_window_games":len({g for t in out for g in t["ids"]}),"unique_audited_window_games":len({g for t in out for g in t["ids"] if g in verified})}),flush=True)
     Path("xg30-sources.json").write_text(json.dumps({"team_sha256":hashlib.sha256(raw).hexdigest(),"shot_sha256":hashes,"teams":out,"limitation":"Retrospective current source versions; no official schedule or shot completeness verification, not prospective validation."},indent=2))
 if __name__=="__main__":main()
