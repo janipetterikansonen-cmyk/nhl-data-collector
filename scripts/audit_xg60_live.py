@@ -73,6 +73,11 @@ for g in ids:
     pp=[(k,js[0]) for k,js in pc.items() if len(js)==1 and sum(js[0] in v for v in pc.values())==1]
     px=sum(float(lc[k]["xGoal"]) for k,j in pp)
     item["player_audit"]={"candidate_pairs":len(pp),"candidate_xg":px,"pairs":[{"team":k[0],"period":k[1],"second":k[2],"mp_player":k[3],"nhl_player":j[3],"xg":float(lc[k]["xGoal"])} for k,j in pp]}
+    # Shadow acceptance: all attempts uniquely identified, goals unchanged,
+    # only shot/miss classification differences allowed.
+    goal_conflicts=sum(1 for k,a in mp_groups.items() if k[3]>0 and len(a)==1 and len(nhl_groups.get(k,[]))==1 and ((a[0]["event"]=="GOAL")!=(nhl_groups[k][0]["typeDescKey"]=="goal")))
+    goal_conflicts+=sum(1 for k,j in pairs if ((left[k]["event"]=="GOAL")!=(right[j]["typeDescKey"]=="goal")))
+    item["shadow_validation"]={"complete_identity":mp_unmatched==nhl_unmatched==len(pairs),"goal_conflicts":goal_conflicts,"eligible":mp_unmatched==nhl_unmatched==len(pairs) and goal_conflicts==0 and all(d["mp"]==d["nhl"] for d in item["attempt_deltas"])}
     report["games"].append(item)
     print(json.dumps(item),flush=True)
     with open("xg60-live.json","w") as f:json.dump(report,f,indent=2)
@@ -84,3 +89,5 @@ print(json.dumps({"equal_attempt_counts":sum(all(d["mp"]==d["nhl"] for d in g["a
 print(json.dumps({"tolerance_summary":{k:sum(g["tolerance_audit"][k] for g in report["games"]) for k in ("additional_matches","recovered_xg","remaining_mp","remaining_nhl","remaining_mp_xg")}}),flush=True)
 
 print(json.dumps({"player_summary":{k:sum(g["player_audit"][k] for g in report["games"]) for k in ("candidate_pairs","candidate_xg")}}),flush=True)
+
+print(json.dumps({"shadow_summary":{"eligible":[g["id"] for g in report["games"] if g["shadow_validation"]["eligible"]],"previously_rejected_eligible":[g["id"] for g in report["games"] if g["shadow_validation"]["eligible"] and g["status"]=="rejected"],"previously_accepted_ineligible":[g["id"] for g in report["games"] if not g["shadow_validation"]["eligible"] and g["status"]=="accepted"]}}),flush=True)
