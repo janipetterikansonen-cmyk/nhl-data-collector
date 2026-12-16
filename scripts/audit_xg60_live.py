@@ -35,6 +35,29 @@ for g in ids:
     nhl=Counter((names[int(e["details"]["eventOwnerTeamId"])],int(e["periodDescriptor"]["number"])) for e in pbp["plays"] if int(e["periodDescriptor"]["number"])<=3 and e["typeDescKey"] in ("goal","shot-on-goal","missed-shot"))
     item["attempt_deltas"]=[{"team":team,"period":p,"mp":mp[team,p],"nhl":nhl[team,p]} for team in t for p in (1,2,3)]
     item["diagnostic_xg"]={team:sum(float(r["xGoal"]) for r in rows[g] if int(r["period"])<=3 and r["teamCode"]==team) for team in t}
+    # Conservative exact identity matching; ambiguous groups remain unmatched.
+    from collections import defaultdict
+    mp_groups=defaultdict(list); nhl_groups=defaultdict(list)
+    for r in rows[g]:
+        if int(r["period"])<=3:
+            key=(r["teamCode"],int(r["period"]),int(float(r["time"]))-1200*(int(r["period"])-1),int(float(r["shooterPlayerId"] or 0)))
+            mp_groups[key].append(r)
+    for e in pbp["plays"]:
+        p=int(e["periodDescriptor"]["number"]); kind=e["typeDescKey"]
+        if p>3 or kind not in ("goal","shot-on-goal","missed-shot"): continue
+        d=e["details"]; m,sec=map(int,e["timeInPeriod"].split(":"))
+        key=(names[int(d["eventOwnerTeamId"])],p,m*60+sec,int(d.get("scoringPlayerId") or d.get("shootingPlayerId") or 0))
+        nhl_groups[key].append(e)
+    matched=0; type_changes=0; changed_xg=0.; unmatched_xg=0.; mp_unmatched=0; nhl_unmatched=0
+    for key in mp_groups.keys()|nhl_groups.keys():
+        a=mp_groups[key]; b=nhl_groups[key]
+        if key[3]>0 and len(a)==len(b)==1:
+            matched+=1
+            if {"SHOT":"shot-on-goal","MISS":"missed-shot","GOAL":"goal"}[a[0]["event"]]!=b[0]["typeDescKey"]:
+                type_changes+=1;changed_xg+=float(a[0]["xGoal"])
+        else:
+            mp_unmatched+=len(a);nhl_unmatched+=len(b);unmatched_xg+=sum(float(r["xGoal"]) for r in a)
+    item["identity_audit"]={"matched":matched,"type_changes":type_changes,"changed_xg":changed_xg,"mp_unmatched":mp_unmatched,"nhl_unmatched":nhl_unmatched,"unmatched_xg":unmatched_xg}
     report["games"].append(item)
     print(json.dumps(item),flush=True)
     with open("xg60-live.json","w") as f:json.dump(report,f,indent=2)
