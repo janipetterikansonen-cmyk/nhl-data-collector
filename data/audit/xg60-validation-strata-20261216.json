@@ -1,0 +1,2449 @@
+{
+  "source_jobs": [
+    153745555499,
+    153747567941
+  ],
+  "scope": "historical diagnostic only; not production approvals",
+  "groups": {
+    "C": {
+      "n": 27,
+      "xg": 167.84168,
+      "unmatched": 1.7540000000000004,
+      "mp": 31,
+      "nhl": 27,
+      "teams": {
+        "NYR": {
+          "n": 2,
+          "xg": 5.793699999999999
+        },
+        "CAR": {
+          "n": 2,
+          "xg": 8.948789999999999
+        },
+        "PIT": {
+          "n": 2,
+          "xg": 7.512989999999999
+        },
+        "CBJ": {
+          "n": 3,
+          "xg": 7.23777
+        },
+        "UTA": {
+          "n": 3,
+          "xg": 6.64016
+        },
+        "MTL": {
+          "n": 3,
+          "xg": 9.84601
+        },
+        "NJD": {
+          "n": 4,
+          "xg": 13.9292
+        },
+        "SJS": {
+          "n": 1,
+          "xg": 3.4539
+        },
+        "NYI": {
+          "n": 2,
+          "xg": 5.002140000000001
+        },
+        "FLA": {
+          "n": 1,
+          "xg": 3.3456799999999998
+        },
+        "WSH": {
+          "n": 1,
+          "xg": 3.31587
+        },
+        "VAN": {
+          "n": 2,
+          "xg": 5.28383
+        },
+        "BOS": {
+          "n": 2,
+          "xg": 3.6378399999999997
+        },
+        "COL": {
+          "n": 2,
+          "xg": 10.18251
+        },
+        "OTT": {
+          "n": 3,
+          "xg": 7.87748
+        },
+        "DET": {
+          "n": 3,
+          "xg": 7.5921
+        },
+        "PHI": {
+          "n": 1,
+          "xg": 4.44163
+        },
+        "VGK": {
+          "n": 2,
+          "xg": 7.16976
+        },
+        "BUF": {
+          "n": 2,
+          "xg": 5.08099
+        },
+        "TOR": {
+          "n": 2,
+          "xg": 5.5914
+        },
+        "MIN": {
+          "n": 2,
+          "xg": 8.26442
+        },
+        "WPG": {
+          "n": 2,
+          "xg": 5.566459999999999
+        },
+        "ANA": {
+          "n": 2,
+          "xg": 6.690250000000001
+        },
+        "EDM": {
+          "n": 2,
+          "xg": 5.90199
+        },
+        "NSH": {
+          "n": 1,
+          "xg": 3.11768
+        },
+        "LAK": {
+          "n": 1,
+          "xg": 3.8827599999999998
+        },
+        "CHI": {
+          "n": 1,
+          "xg": 2.53437
+        }
+      }
+    },
+    "B_new": {
+      "n": 17,
+      "xg": 97.5972,
+      "unmatched": 0,
+      "mp": 0,
+      "nhl": 0,
+      "teams": {
+        "MTL": {
+          "n": 2,
+          "xg": 4.80256
+        },
+        "TBL": {
+          "n": 3,
+          "xg": 8.11113
+        },
+        "UTA": {
+          "n": 1,
+          "xg": 3.9482399999999997
+        },
+        "WPG": {
+          "n": 2,
+          "xg": 5.606999999999999
+        },
+        "NYR": {
+          "n": 3,
+          "xg": 8.339
+        },
+        "SJS": {
+          "n": 2,
+          "xg": 6.97575
+        },
+        "LAK": {
+          "n": 3,
+          "xg": 5.83552
+        },
+        "MIN": {
+          "n": 1,
+          "xg": 4.48619
+        },
+        "CBJ": {
+          "n": 4,
+          "xg": 11.388570000000001
+        },
+        "ANA": {
+          "n": 1,
+          "xg": 3.31953
+        },
+        "SEA": {
+          "n": 3,
+          "xg": 7.3873
+        },
+        "COL": {
+          "n": 1,
+          "xg": 3.96495
+        },
+        "NYI": {
+          "n": 1,
+          "xg": 4.79453
+        },
+        "CGY": {
+          "n": 1,
+          "xg": 2.1021199999999998
+        },
+        "VAN": {
+          "n": 1,
+          "xg": 2.87001
+        },
+        "NSH": {
+          "n": 2,
+          "xg": 5.34436
+        },
+        "PIT": {
+          "n": 1,
+          "xg": 3.13365
+        },
+        "CAR": {
+          "n": 1,
+          "xg": 2.54116
+        },
+        "STL": {
+          "n": 1,
+          "xg": 2.64563
+        }
+      }
+    },
+    "A": {
+      "n": 48,
+      "xg": 282.84826,
+      "unmatched": 0,
+      "mp": 0,
+      "nhl": 0,
+      "teams": {
+        "CAR": {
+          "n": 3,
+          "xg": 15.35476
+        },
+        "NYR": {
+          "n": 2,
+          "xg": 4.3854500000000005
+        },
+        "STL": {
+          "n": 4,
+          "xg": 10.5879
+        },
+        "COL": {
+          "n": 3,
+          "xg": 9.047899999999998
+        },
+        "TOR": {
+          "n": 3,
+          "xg": 8.246289999999998
+        },
+        "PHI": {
+          "n": 3,
+          "xg": 6.77503
+        },
+        "WPG": {
+          "n": 2,
+          "xg": 7.0182400000000005
+        },
+        "CHI": {
+          "n": 5,
+          "xg": 12.23301
+        },
+        "DET": {
+          "n": 2,
+          "xg": 6.71988
+        },
+        "CGY": {
+          "n": 3,
+          "xg": 11.10237
+        },
+        "SEA": {
+          "n": 5,
+          "xg": 9.55184
+        },
+        "DAL": {
+          "n": 5,
+          "xg": 16.9615
+        },
+        "LAK": {
+          "n": 2,
+          "xg": 6.222580000000001
+        },
+        "VGK": {
+          "n": 3,
+          "xg": 8.23482
+        },
+        "PIT": {
+          "n": 5,
+          "xg": 12.87271
+        },
+        "FLA": {
+          "n": 5,
+          "xg": 12.966600000000001
+        },
+        "CBJ": {
+          "n": 1,
+          "xg": 3.35872
+        },
+        "NSH": {
+          "n": 4,
+          "xg": 14.5155
+        },
+        "BUF": {
+          "n": 3,
+          "xg": 11.32814
+        },
+        "NYI": {
+          "n": 4,
+          "xg": 10.00526
+        },
+        "SJS": {
+          "n": 5,
+          "xg": 15.706050000000001
+        },
+        "BOS": {
+          "n": 2,
+          "xg": 6.24662
+        },
+        "MTL": {
+          "n": 2,
+          "xg": 11.10927
+        },
+        "OTT": {
+          "n": 3,
+          "xg": 8.79213
+        },
+        "TBL": {
+          "n": 2,
+          "xg": 4.1610700000000005
+        },
+        "MIN": {
+          "n": 2,
+          "xg": 5.4860500000000005
+        },
+        "VAN": {
+          "n": 4,
+          "xg": 9.30473
+        },
+        "WSH": {
+          "n": 2,
+          "xg": 7.12983
+        },
+        "EDM": {
+          "n": 2,
+          "xg": 5.52043
+        },
+        "ANA": {
+          "n": 1,
+          "xg": 1.86319
+        },
+        "UTA": {
+          "n": 3,
+          "xg": 8.02094
+        },
+        "NJD": {
+          "n": 1,
+          "xg": 2.01945
+        }
+      }
+    },
+    "B_old": {
+      "n": 24,
+      "xg": 158.70423000000002,
+      "unmatched": 2.38013,
+      "mp": 27,
+      "nhl": 26,
+      "teams": {
+        "TBL": {
+          "n": 2,
+          "xg": 6.995609999999999
+        },
+        "BOS": {
+          "n": 3,
+          "xg": 8.865549999999999
+        },
+        "STL": {
+          "n": 3,
+          "xg": 10.64759
+        },
+        "EDM": {
+          "n": 3,
+          "xg": 12.978360000000002
+        },
+        "BUF": {
+          "n": 3,
+          "xg": 11.19063
+        },
+        "ANA": {
+          "n": 3,
+          "xg": 6.82058
+        },
+        "MIN": {
+          "n": 2,
+          "xg": 6.35824
+        },
+        "WSH": {
+          "n": 4,
+          "xg": 13.70794
+        },
+        "CHI": {
+          "n": 1,
+          "xg": 3.76333
+        },
+        "CGY": {
+          "n": 3,
+          "xg": 9.124929999999999
+        },
+        "CAR": {
+          "n": 1,
+          "xg": 3.35885
+        },
+        "TOR": {
+          "n": 2,
+          "xg": 3.68309
+        },
+        "VGK": {
+          "n": 1,
+          "xg": 3.89408
+        },
+        "WPG": {
+          "n": 2,
+          "xg": 4.23907
+        },
+        "NYR": {
+          "n": 1,
+          "xg": 2.88142
+        },
+        "NJD": {
+          "n": 2,
+          "xg": 7.87693
+        },
+        "OTT": {
+          "n": 1,
+          "xg": 3.14512
+        },
+        "FLA": {
+          "n": 2,
+          "xg": 7.548649999999999
+        },
+        "PHI": {
+          "n": 2,
+          "xg": 9.383469999999999
+        },
+        "MTL": {
+          "n": 1,
+          "xg": 1.96178
+        },
+        "UTA": {
+          "n": 1,
+          "xg": 3.43038
+        },
+        "DET": {
+          "n": 2,
+          "xg": 8.11285
+        },
+        "COL": {
+          "n": 1,
+          "xg": 2.26858
+        },
+        "LAK": {
+          "n": 1,
+          "xg": 3.44262
+        },
+        "DAL": {
+          "n": 1,
+          "xg": 3.02458
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "id": 2026020431,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "NYR": 3.00039,
+        "CAR": 5.08278
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 3,
+        "remaining_nhl": 2,
+        "remaining_mp_xg": 0.18535000000000001,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020432,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "PIT": 4.65192,
+        "CBJ": 2.73497
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.00401,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020435,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "UTA": 2.0145,
+        "MTL": 3.20103
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.08036,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020437,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "NJD": 4.3493,
+        "SJS": 3.4539
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 2,
+        "remaining_nhl": 2,
+        "remaining_mp_xg": 0.13516,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020438,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "NYI": 2.89446,
+        "FLA": 3.3456799999999998
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020439,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "WSH": 3.31587,
+        "VAN": 1.97664
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0.01295,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020440,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "BOS": 1.86511,
+        "COL": 6.49847
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.22366,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020445,
+      "old": "rejected",
+      "new": true,
+      "xg": {
+        "MTL": 2.13395,
+        "TBL": 3.10669
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020447,
+      "old": "rejected",
+      "new": true,
+      "xg": {
+        "UTA": 3.9482399999999997,
+        "WPG": 2.89084
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020449,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "OTT": 2.4052700000000002,
+        "NJD": 3.10177
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0.00163,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020450,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "DET": 1.9973699999999999,
+        "COL": 3.68404
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 2,
+        "remaining_nhl": 2,
+        "remaining_mp_xg": 0.155,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020451,
+      "old": "rejected",
+      "new": true,
+      "xg": {
+        "NYR": 3.3351100000000002,
+        "SJS": 3.39272
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020452,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "PHI": 4.44163,
+        "NYI": 2.10768
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0.04175,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020458,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "VGK": 3.63308,
+        "UTA": 2.44603
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 2,
+        "remaining_nhl": 2,
+        "remaining_mp_xg": 0.07874,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020459,
+      "old": "rejected",
+      "new": true,
+      "xg": {
+        "LAK": 1.71611,
+        "MIN": 4.48619
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020462,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "VAN": 3.30719,
+        "BUF": 2.34974
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.02227,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020490,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "CAR": 6.80172,
+        "NYR": 1.31445
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020491,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "STL": 2.65231,
+        "COL": 3.90509
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020502,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "TBL": 4.1179499999999996,
+        "BOS": 2.69638
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020519,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "TOR": 2.89312,
+        "VGK": 3.53668
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020517,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "MIN": 4.07119,
+        "WPG": 2.26034
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 2,
+        "remaining_nhl": 2,
+        "remaining_mp_xg": 0.05535,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020529,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "TOR": 2.69828,
+        "ANA": 3.32729
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.0033,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020530,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "STL": 2.78374,
+        "TBL": 2.87766
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020527,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "CAR": 3.86601,
+        "BOS": 1.77273
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.09859,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020528,
+      "old": "rejected",
+      "new": true,
+      "xg": {
+        "NYR": 2.45533,
+        "CBJ": 2.48908
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020533,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "MTL": 2.82188,
+        "EDM": 2.34698
+      },
+      "unmatched": {
+        "additional_matches": 1,
+        "recovered_xg": 0.04836,
+        "remaining_mp": 0,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0,
+        "pairs": [
+          {
+            "team": "EDM",
+            "period": 3,
+            "mp_second": 370,
+            "nhl_second": 371,
+            "player": 8480029,
+            "xg": 0.04836
+          }
+        ]
+      }
+    },
+    {
+      "id": 2026020531,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "OTT": 2.93396,
+        "BUF": 2.7312499999999997
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 2,
+        "remaining_mp_xg": 0.05959,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020433,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "TOR": 3.09487,
+        "PHI": 2.45282
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020434,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "WPG": 3.09659,
+        "CHI": 2.26344
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020436,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "DET": 3.31678,
+        "CGY": 2.51805
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020441,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "EDM": 3.68617,
+        "BUF": 1.85064
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.06176,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020442,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "SEA": 1.96333,
+        "DAL": 4.92473
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020443,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "ANA": 2.90963,
+        "MIN": 3.09953
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.01146,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020444,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "LAK": 3.30899,
+        "VGK": 2.18027
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020446,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "STL": 2.03041,
+        "PIT": 2.42058
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020448,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "TOR": 2.66937,
+        "FLA": 2.33838
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020453,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "CAR": 5.00662,
+        "CBJ": 3.35872
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020454,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "NSH": 4.1551,
+        "CHI": 1.26443
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020455,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "CGY": 4.93149,
+        "BUF": 4.06339
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020456,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "EDM": 4.97686,
+        "WSH": 3.52378
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 3,
+        "remaining_nhl": 4,
+        "remaining_mp_xg": 0.2284,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020457,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "SEA": 1.78209,
+        "DAL": 3.33582
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020460,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "NYI": 2.35434,
+        "SJS": 3.97983
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020461,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "STL": 4.71869,
+        "CHI": 3.76333
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.17549,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020463,
+      "old": "rejected",
+      "new": true,
+      "xg": {
+        "ANA": 3.31953,
+        "SEA": 2.52623
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020464,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "BOS": 3.57348,
+        "DET": 3.4031
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020465,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "MTL": 5.39923,
+        "FLA": 2.36683
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020466,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "NSH": 3.11768,
+        "CBJ": 2.0912699999999997
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0.03401,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020467,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "PIT": 2.86107,
+        "NJD": 4.04268
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0.03974,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020468,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "CGY": 2.91621,
+        "WSH": 4.22165
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 4,
+        "remaining_nhl": 4,
+        "remaining_mp_xg": 0.49472000000000005,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020469,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "OTT": 2.65526,
+        "TBL": 1.74322
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020470,
+      "old": "rejected",
+      "new": true,
+      "xg": {
+        "NYR": 2.54856,
+        "COL": 3.96495
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020471,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "CAR": 3.35885,
+        "TOR": 2.19948
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0.00964,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020472,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "VGK": 3.89408,
+        "WPG": 1.9845
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020473,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "MIN": 3.38733,
+        "PHI": 2.38618
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020474,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "LAK": 3.8827599999999998,
+        "UTA": 2.17963
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 3,
+        "remaining_mp_xg": 0.04919,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020475,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "VAN": 1.41883,
+        "DAL": 3.62176
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020476,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "PIT": 3.06627,
+        "SJS": 2.8107
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020477,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "STL": 2.83648,
+        "NSH": 3.76852
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020478,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "MTL": 3.8231,
+        "OTT": 2.53825
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 2,
+        "remaining_nhl": 2,
+        "remaining_mp_xg": 0.16016,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020479,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "CHI": 2.53437,
+        "EDM": 3.5550100000000002
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020480,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "ANA": 3.36296,
+        "WPG": 3.30612
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.06511,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020481,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "SEA": 2.64101,
+        "BUF": 3.70487
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020482,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "NYI": 2.46231,
+        "COL": 3.09328
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020483,
+      "old": "rejected",
+      "new": true,
+      "xg": {
+        "TBL": 2.38578,
+        "CBJ": 3.5327699999999997
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020484,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "NYR": 2.88142,
+        "NJD": 4.54055
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.14582,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020485,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "VAN": 1.85079,
+        "WSH": 3.51795
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020486,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "MTL": 5.71004,
+        "VGK": 3.90928
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020487,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "OTT": 3.14512,
+        "ANA": 1.79004
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 4,
+        "remaining_nhl": 4,
+        "remaining_mp_xg": 0.1496,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020488,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "FLA": 4.72981,
+        "BOS": 2.90212
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 2,
+        "remaining_nhl": 2,
+        "remaining_mp_xg": 0.31337,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020489,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "PIT": 2.06373,
+        "CHI": 2.8705600000000002
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020492,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "WPG": 2.25457,
+        "PHI": 5.54359
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.1463,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020493,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "CGY": 3.6528300000000002,
+        "NSH": 3.30277
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020494,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "MIN": 2.09872,
+        "EDM": 3.68188
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020495,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "SJS": 3.0217,
+        "SEA": 1.81012
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020496,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "NJD": 2.43545,
+        "DET": 1.91821
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 2,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0.03356,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020497,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "DAL": 1.58849,
+        "TOR": 2.48205
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020498,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "LAK": 2.91359,
+        "SJS": 2.94686
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020499,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "BUF": 3.57329,
+        "EDM": 4.31533
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020500,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "MTL": 1.96178,
+        "ANA": 2.12091
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020501,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "OTT": 3.93546,
+        "VGK": 2.14527
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020503,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "FLA": 2.68011,
+        "PIT": 2.51896
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020504,
+      "old": "rejected",
+      "new": true,
+      "xg": {
+        "NYI": 4.79453,
+        "CGY": 2.1021199999999998
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020505,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "CBJ": 2.41153,
+        "MIN": 4.19323
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.13992,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020506,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "WPG": 3.92165,
+        "CHI": 3.35826
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020507,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "UTA": 3.43038,
+        "STL": 3.14516
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.01397,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020508,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "VAN": 2.34553,
+        "NSH": 3.28911
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020509,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "SEA": 1.3552899999999999,
+        "WSH": 3.61188
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020510,
+      "old": "rejected",
+      "new": false,
+      "xg": {
+        "DET": 3.67652,
+        "NYR": 2.79331
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.0746,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020511,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "PHI": 3.83988,
+        "CGY": 2.82877
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.09008,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020512,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "CAR": 3.54642,
+        "NYI": 2.81109
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020513,
+      "old": "rejected",
+      "new": true,
+      "xg": {
+        "SJS": 3.58303,
+        "LAK": 2.04718
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020514,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "BOS": 3.2670500000000002,
+        "NJD": 3.33638
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.24068,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020515,
+      "old": "rejected",
+      "new": true,
+      "xg": {
+        "CBJ": 3.45336,
+        "MTL": 2.66861
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020516,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "TBL": 2.41785,
+        "PIT": 2.8031699999999997
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020518,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "BUF": 3.55988,
+        "ANA": 1.86319
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020520,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "OTT": 2.20141,
+        "EDM": 1.83855
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020521,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "DET": 4.19083,
+        "FLA": 2.81884
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020522,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "CHI": 2.47632,
+        "UTA": 2.94172
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020523,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "DAL": 3.4907,
+        "STL": 3.0686999999999998
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020524,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "COL": 2.26858,
+        "WSH": 3.55296
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.01658,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020525,
+      "old": "rejected",
+      "new": true,
+      "xg": {
+        "LAK": 2.07223,
+        "VAN": 2.87001
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020526,
+      "old": "rejected",
+      "new": true,
+      "xg": {
+        "SEA": 2.61219,
+        "NSH": 2.3457
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020532,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "PHI": 1.93603,
+        "FLA": 2.91505
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020534,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "COL": 2.04953,
+        "UTA": 1.59818
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020535,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "SJS": 2.94696,
+        "VAN": 3.68958
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020536,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "BOS": 2.67314,
+        "FLA": 2.66623
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020537,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "BUF": 5.7667,
+        "CGY": 3.37995
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0.10482,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020538,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "DET": 3.92202,
+        "LAK": 3.44262
+      },
+      "unmatched": {
+        "additional_matches": 1,
+        "recovered_xg": 0.0896,
+        "remaining_mp": 0,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0,
+        "pairs": [
+          {
+            "team": "DET",
+            "period": 2,
+            "mp_second": 145,
+            "nhl_second": 146,
+            "player": 8483464,
+            "xg": 0.0896
+          }
+        ]
+      }
+    },
+    {
+      "id": 2026020539,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "NJD": 2.01945,
+        "NYR": 3.071
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020540,
+      "old": "rejected",
+      "new": true,
+      "xg": {
+        "PIT": 3.13365,
+        "TBL": 2.61866
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020541,
+      "old": "rejected",
+      "new": true,
+      "xg": {
+        "CBJ": 1.91336,
+        "CAR": 2.54116
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020542,
+      "old": "rejected",
+      "new": true,
+      "xg": {
+        "STL": 2.64563,
+        "WPG": 2.71616
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020543,
+      "old": "rejected",
+      "new": true,
+      "xg": {
+        "NSH": 2.99866,
+        "SEA": 2.24888
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020544,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "MIN": 3.25871,
+        "TOR": 1.48361
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0.07759,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020545,
+      "old": "accepted",
+      "new": true,
+      "xg": {
+        "UTA": 3.48104,
+        "NYI": 2.37752
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      }
+    },
+    {
+      "id": 2026020546,
+      "old": "accepted",
+      "new": false,
+      "xg": {
+        "DAL": 3.02458,
+        "WSH": 2.40955
+      },
+      "unmatched": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 2,
+        "remaining_nhl": 2,
+        "remaining_mp_xg": 0.09985,
+        "pairs": []
+      }
+    }
+  ]
+}
