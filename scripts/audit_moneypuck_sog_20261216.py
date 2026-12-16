@@ -1,0 +1,35 @@
+"""Read-only diagnostic; no OddsPapi, no production writes."""
+import csv, io, zipfile, hashlib, json, urllib.request, collections
+IDS=[2026020431,2026020432,2026020435,2026020437,2026020438,2026020439,2026020440,2026020445,2026020447,2026020449,2026020450,2026020451,2026020452,2026020458,2026020459,2026020462,2026020490,2026020491,2026020502,2026020519,2026020517,2026020529,2026020530,2026020527,2026020528,2026020533,2026020531]
+URL="https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+def get(url):
+    with urllib.request.urlopen(url,timeout=120) as r: return r.read()
+def main():
+    blob=get(URL)
+    z=zipfile.ZipFile(io.BytesIO(blob))
+    names=[n for n in z.namelist() if n.endswith(".csv")]
+    assert len(names)==1,names
+    groups=collections.defaultdict(collections.Counter)
+    with z.open(names[0]) as f:
+        for r in csv.DictReader(io.TextIOWrapper(f,encoding="utf-8-sig")):
+            gid=int(r["game_id"])
+            if gid<1000000000: gid+=2026000000
+            if gid in IDS:
+                groups[gid][(r["teamCode"],int(r["period"]),r["event"])]+=1
+    out=[]
+    for gid in IDS:
+        raw=get(f"https://api-web.nhle.com/v1/gamecenter/{gid}/play-by-play")
+        d=json.loads(raw)
+        assert d["id"]==gid
+        teams={d[k]["id"]:d[k]["abbrev"] for k in ("homeTeam","awayTeam")}
+        nhl=collections.Counter()
+        for p in d["plays"]:
+            t=teams.get(p.get("details",{}).get("eventOwnerTeamId"))
+            if t and p["typeDescKey"] in ("shot-on-goal","goal","missed-shot"):
+                nhl[(t,p["periodDescriptor"]["number"],p["typeDescKey"])]+=1
+        boxraw=get(f"https://api-web.nhle.com/v1/gamecenter/{gid}/boxscore")
+        box=json.loads(boxraw)
+        assert box["id"]==gid
+        out.append({"id":gid,"moneypuck_events":[[*k,v] for k,v in sorted(groups[gid].items())],"nhl_events":[[*k,v] for k,v in sorted(nhl.items())],"official_sog":{box[k]["abbrev"]:box[k]["sog"] for k in ("homeTeam","awayTeam")},"pbp_sha256":hashlib.sha256(raw).hexdigest(),"box_sha256":hashlib.sha256(boxraw).hexdigest()})
+    print(json.dumps({"source_sha256":hashlib.sha256(blob).hexdigest(),"records":out},indent=2))
+if __name__=="__main__": main()
