@@ -1,0 +1,18 @@
+name: xG60 validator tests
+on:
+  push:
+    branches: [audit/moneypuck-sog-20261216]
+    paths: ['scripts/xg60_validate.py','scripts/test_xg60_validate.py','.github/workflows/xg60-validator-test.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    if: github.ref == 'refs/heads/audit/moneypuck-sog-20261216'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: PYTHONPATH=.:scripts python -m unittest discover -s scripts -p 'test_xg60*.py' -v
