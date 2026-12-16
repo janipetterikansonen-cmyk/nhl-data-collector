@@ -1,0 +1,26 @@
+name: MoneyPuck SOG diagnostic
+on:
+  push:
+    branches: [audit/moneypuck-sog-20261216]
+    paths:
+      - '.github/workflows/moneypuck-sog-diagnostic.yml'
+      - 'scripts/audit_moneypuck_sog_20261216.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/audit/moneypuck-sog-20261216'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/audit_moneypuck_sog_20261216.py > sog-audit.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sog-audit
+          path: sog-audit.json
