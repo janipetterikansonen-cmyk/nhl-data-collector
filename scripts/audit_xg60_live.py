@@ -58,6 +58,13 @@ for g in ids:
         else:
             mp_unmatched+=len(a);nhl_unmatched+=len(b);unmatched_xg+=sum(float(r["xGoal"]) for r in a)
     item["identity_audit"]={"matched":matched,"type_changes":type_changes,"changed_xg":changed_xg,"mp_unmatched":mp_unmatched,"nhl_unmatched":nhl_unmatched,"unmatched_xg":unmatched_xg}
+    # Second pass: only mutually unique candidates within one second.
+    left={k:v[0] for k,v in mp_groups.items() if k[3]>0 and len(v)==1 and not nhl_groups.get(k)}
+    right={k:v[0] for k,v in nhl_groups.items() if k[3]>0 and len(v)==1 and not mp_groups.get(k)}
+    candidates={k:[j for j in right if k[:2]==j[:2] and k[3]==j[3] and abs(k[2]-j[2])<=1] for k in left}
+    pairs=[(k,js[0]) for k,js in candidates.items() if len(js)==1 and sum(js[0] in v for v in candidates.values())==1]
+    recovered_xg=sum(float(left[k]["xGoal"]) for k,j in pairs)
+    item["tolerance_audit"]={"additional_matches":len(pairs),"recovered_xg":recovered_xg,"remaining_mp":mp_unmatched-len(pairs),"remaining_nhl":nhl_unmatched-len(pairs),"remaining_mp_xg":unmatched_xg-recovered_xg,"pairs":[{"team":k[0],"period":k[1],"mp_second":k[2],"nhl_second":j[2],"player":k[3],"xg":float(left[k]["xGoal"])} for k,j in pairs]}
     report["games"].append(item)
     print(json.dumps(item),flush=True)
     with open("xg60-live.json","w") as f:json.dump(report,f,indent=2)
@@ -65,3 +72,5 @@ for g in ids:
 print(json.dumps({"total":len(report["games"]),"accepted":sum(g["status"]=="accepted" for g in report["games"]),"source_sha256":report["source_sha256"]}),flush=True)
 
 print(json.dumps({"equal_attempt_counts":sum(all(d["mp"]==d["nhl"] for d in g["attempt_deltas"]) for g in report["games"]),"rejected_equal_attempt_counts":sum(g["status"]=="rejected" and all(d["mp"]==d["nhl"] for d in g["attempt_deltas"]) for g in report["games"])}),flush=True)
+
+print(json.dumps({"tolerance_summary":{k:sum(g["tolerance_audit"][k] for g in report["games"]) for k in ("additional_matches","recovered_xg","remaining_mp","remaining_nhl","remaining_mp_xg")}}),flush=True)
