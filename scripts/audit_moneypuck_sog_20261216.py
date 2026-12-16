@@ -24,12 +24,14 @@ def main():
     names=[n for n in z.namelist() if n.endswith(".csv")]
     assert len(names)==1,names
     groups=collections.defaultdict(collections.Counter)
+    shots=collections.defaultdict(list)
     with z.open(names[0]) as f:
         for r in csv.DictReader(io.TextIOWrapper(f,encoding="utf-8-sig")):
             gid=int(r["game_id"])
             if gid<1000000000: gid+=2026000000
             if gid in IDS:
                 groups[gid][(r["teamCode"],int(r["period"]),r["event"])]+=1
+                shots[gid].append({k:r.get(k) for k in ("shotID","teamCode","period","event","time","xGoal","goal","shooterPlayerId")})
     out=[]
     for gid in IDS:
         raw=get(f"https://api-web.nhle.com/v1/gamecenter/{gid}/play-by-play")
@@ -37,14 +39,16 @@ def main():
         assert d["id"]==gid
         teams={d[k]["id"]:d[k]["abbrev"] for k in ("homeTeam","awayTeam")}
         nhl=collections.Counter()
+        plays=[]
         for p in d["plays"]:
             t=teams.get(p.get("details",{}).get("eventOwnerTeamId"))
             if t and p["typeDescKey"] in ("shot-on-goal","goal","missed-shot"):
                 nhl[(t,p["periodDescriptor"]["number"],p["typeDescKey"])]+=1
+                plays.append({"team":t,"period":p["periodDescriptor"]["number"],"event":p["typeDescKey"],"eventId":p.get("eventId"),"timeInPeriod":p.get("timeInPeriod"),"details":p.get("details",{})})
         boxraw=get(f"https://api-web.nhle.com/v1/gamecenter/{gid}/boxscore")
         box=json.loads(boxraw)
         assert box["id"]==gid
-        out.append({"id":gid,"moneypuck_events":[[*k,v] for k,v in sorted(groups[gid].items())],"nhl_events":[[*k,v] for k,v in sorted(nhl.items())],"official_sog":{box[k]["abbrev"]:box[k]["sog"] for k in ("homeTeam","awayTeam")},"pbp_sha256":hashlib.sha256(raw).hexdigest(),"box_sha256":hashlib.sha256(boxraw).hexdigest()})
+        out.append({"id":gid,"moneypuck_shots":shots[gid],"nhl_plays":plays,"moneypuck_events":[[*k,v] for k,v in sorted(groups[gid].items())],"nhl_events":[[*k,v] for k,v in sorted(nhl.items())],"official_sog":{box[k]["abbrev"]:box[k]["sog"] for k in ("homeTeam","awayTeam")},"pbp_sha256":hashlib.sha256(raw).hexdigest(),"box_sha256":hashlib.sha256(boxraw).hexdigest()})
         Path("sog-audit.json").write_text(json.dumps({"source_sha256":hashlib.sha256(blob).hexdigest(),"complete":len(out)==len(IDS),"records":out},indent=2))
     print(json.dumps({"source_sha256":hashlib.sha256(blob).hexdigest(),"complete":len(out)==len(IDS),"records":out},indent=2))
 if __name__=="__main__": main()
