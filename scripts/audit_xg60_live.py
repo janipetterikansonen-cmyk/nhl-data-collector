@@ -1,7 +1,7 @@
 import csv,io,zipfile,requests,time,json,hashlib
 from xg60_official import regulation_totals
 from xg60_validate import validate_game
-ids=[2026020431,2026020432,2026020433,2026020490,2026020491,2026020502,2026020529,2026020530]
+ids=[2026020431,2026020432,2026020435,2026020437,2026020438,2026020439,2026020440,2026020445,2026020447,2026020449,2026020450,2026020451,2026020452,2026020458,2026020459,2026020462,2026020490,2026020491,2026020502,2026020519,2026020517,2026020529,2026020530,2026020527,2026020528,2026020533,2026020531]
 def get(url):
     for i in range(4):
         r=requests.get(url,timeout=90,headers={"User-Agent":"Mozilla/5.0"})
@@ -22,6 +22,8 @@ for g in ids:
     b=get(f"https://api-web.nhle.com/v1/gamecenter/{g}/play-by-play")
     t,goals,sog=regulation_totals(json.loads(b),g)
     item={"id":g,"official_sha256":hashlib.sha256(b).hexdigest(),"goals":goals,"sog":sog,"rows":len(rows[g])}
+    item["mp_sog"]={team:sum(int(r["period"])<=3 and r["teamCode"]==team and r["event"] in ("SHOT","GOAL") for r in rows[g]) for team in t}
+    item["mp_goals"]={team:sum(int(r["period"])<=3 and r["teamCode"]==team and r["event"]=="GOAL" for r in rows[g]) for team in t}
     try:
         item["xg60"]=validate_game(rows[g],t,goals,sog);item["status"]="accepted"
     except ValueError as e:
@@ -29,3 +31,5 @@ for g in ids:
     report["games"].append(item)
     print(json.dumps(item),flush=True)
     with open("xg60-live.json","w") as f:json.dump(report,f,indent=2)
+
+print(json.dumps({"total":len(report["games"]),"accepted":sum(g["status"]=="accepted" for g in report["games"]),"source_sha256":report["source_sha256"]}),flush=True)
