@@ -32,6 +32,12 @@ def main():
             if gid in IDS:
                 groups[gid][(r["teamCode"],int(r["period"]),r["event"])]+=1
                 shots[gid].append({k:r.get(k) for k in ("shotID","teamCode","period","event","time","xGoal","goal","shooterPlayerId")})
+    teamraw=get("https://moneypuck.com/moneypuck/playerData/careers/gameByGame/all_teams.csv")
+    teamrows=[]
+    for r in csv.DictReader(io.StringIO(teamraw.decode("utf-8-sig"))):
+        if r["situation"]=="all" and int(r["gameId"]) in IDS:
+            teamrows.append({k:r.get(k) for k in ("gameId","team","xGoalsFor","xGoalsAgainst","iceTime","gameDate")})
+    Path("sog-audit.json").write_text(json.dumps({"complete":False,"team_rows":teamrows}))
     out=[]
     for gid in IDS:
         raw=get(f"https://api-web.nhle.com/v1/gamecenter/{gid}/play-by-play")
@@ -49,6 +55,6 @@ def main():
         box=json.loads(boxraw)
         assert box["id"]==gid
         out.append({"id":gid,"moneypuck_shots":shots[gid],"nhl_plays":plays,"moneypuck_events":[[*k,v] for k,v in sorted(groups[gid].items())],"nhl_events":[[*k,v] for k,v in sorted(nhl.items())],"official_sog":{box[k]["abbrev"]:box[k]["sog"] for k in ("homeTeam","awayTeam")},"pbp_sha256":hashlib.sha256(raw).hexdigest(),"box_sha256":hashlib.sha256(boxraw).hexdigest()})
-        Path("sog-audit.json").write_text(json.dumps({"source_sha256":hashlib.sha256(blob).hexdigest(),"complete":len(out)==len(IDS),"records":out},indent=2))
-    print(json.dumps({"source_sha256":hashlib.sha256(blob).hexdigest(),"complete":len(out)==len(IDS),"records":out},indent=2))
+        Path("sog-audit.json").write_text(json.dumps({"source_sha256":hashlib.sha256(blob).hexdigest(),"complete":len(out)==len(IDS),"records":out,"team_rows":teamrows,"team_source_sha256":hashlib.sha256(teamraw).hexdigest()},indent=2))
+    print(json.dumps({"source_sha256":hashlib.sha256(blob).hexdigest(),"complete":len(out)==len(IDS),"records":out,"team_rows":teamrows,"team_source_sha256":hashlib.sha256(teamraw).hexdigest()},indent=2))
 if __name__=="__main__": main()
