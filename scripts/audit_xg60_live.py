@@ -65,6 +65,14 @@ for g in ids:
     pairs=[(k,js[0]) for k,js in candidates.items() if len(js)==1 and sum(js[0] in v for v in candidates.values())==1]
     recovered_xg=sum(float(left[k]["xGoal"]) for k,j in pairs)
     item["tolerance_audit"]={"additional_matches":len(pairs),"recovered_xg":recovered_xg,"remaining_mp":mp_unmatched-len(pairs),"remaining_nhl":nhl_unmatched-len(pairs),"remaining_mp_xg":unmatched_xg-recovered_xg,"pairs":[{"team":k[0],"period":k[1],"mp_second":k[2],"nhl_second":j[2],"player":k[3],"xg":float(left[k]["xGoal"])} for k,j in pairs]}
+    # Diagnostic only: same team, period, second, but different player IDs.
+    used_l={k for k,j in pairs}; used_r={j for k,j in pairs}
+    lc={k:r for k,r in left.items() if k not in used_l}
+    rc={k:r for k,r in right.items() if k not in used_r}
+    pc={k:[j for j in rc if k[:3]==j[:3] and k[3]!=j[3]] for k in lc}
+    pp=[(k,js[0]) for k,js in pc.items() if len(js)==1 and sum(js[0] in v for v in pc.values())==1]
+    px=sum(float(lc[k]["xGoal"]) for k,j in pp)
+    item["player_audit"]={"candidate_pairs":len(pp),"candidate_xg":px,"pairs":[{"team":k[0],"period":k[1],"second":k[2],"mp_player":k[3],"nhl_player":j[3],"xg":float(lc[k]["xGoal"])} for k,j in pp]}
     report["games"].append(item)
     print(json.dumps(item),flush=True)
     with open("xg60-live.json","w") as f:json.dump(report,f,indent=2)
@@ -74,3 +82,5 @@ print(json.dumps({"total":len(report["games"]),"accepted":sum(g["status"]=="acce
 print(json.dumps({"equal_attempt_counts":sum(all(d["mp"]==d["nhl"] for d in g["attempt_deltas"]) for g in report["games"]),"rejected_equal_attempt_counts":sum(g["status"]=="rejected" and all(d["mp"]==d["nhl"] for d in g["attempt_deltas"]) for g in report["games"])}),flush=True)
 
 print(json.dumps({"tolerance_summary":{k:sum(g["tolerance_audit"][k] for g in report["games"]) for k in ("additional_matches","recovered_xg","remaining_mp","remaining_nhl","remaining_mp_xg")}}),flush=True)
+
+print(json.dumps({"player_summary":{k:sum(g["player_audit"][k] for g in report["games"]) for k in ("candidate_pairs","candidate_xg")}}),flush=True)
