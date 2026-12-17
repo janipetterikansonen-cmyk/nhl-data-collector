@@ -1,0 +1,7598 @@
+{
+  "run": 49986006474,
+  "plan": {
+    "batch": 4,
+    "planned": 77,
+    "missing_total": 377,
+    "ids": [
+      2026020354,
+      2026020355,
+      2026020356,
+      2026020357,
+      2026020358,
+      2026020359,
+      2026020360,
+      2026020361,
+      2026020362,
+      2026020363,
+      2026020364,
+      2026020365,
+      2026020366,
+      2026020367,
+      2026020368,
+      2026020369,
+      2026020370,
+      2026020371,
+      2026020372,
+      2026020373,
+      2026020374,
+      2026020375,
+      2026020376,
+      2026020377,
+      2026020378,
+      2026020379,
+      2026020380,
+      2026020381,
+      2026020382,
+      2026020383,
+      2026020384,
+      2026020385,
+      2026020386,
+      2026020387,
+      2026020388,
+      2026020389,
+      2026020390,
+      2026020391,
+      2026020392,
+      2026020393,
+      2026020394,
+      2026020395,
+      2026020396,
+      2026020397,
+      2026020398,
+      2026020399,
+      2026020400,
+      2026020401,
+      2026020402,
+      2026020403,
+      2026020404,
+      2026020405,
+      2026020406,
+      2026020407,
+      2026020408,
+      2026020409,
+      2026020410,
+      2026020411,
+      2026020412,
+      2026020413,
+      2026020414,
+      2026020415,
+      2026020416,
+      2026020417,
+      2026020418,
+      2026020419,
+      2026020420,
+      2026020421,
+      2026020422,
+      2026020423,
+      2026020424,
+      2026020425,
+      2026020426,
+      2026020427,
+      2026020428,
+      2026020429,
+      2026020430
+    ]
+  },
+  "summary": {
+    "total": 77,
+    "accepted": 47,
+    "source_sha256": {
+      "2026": "046e97648434e7ec4a716ea8677f409e9a4235233f6d4263ab16c72083698af1"
+    }
+  },
+  "games": [
+    {
+      "id": 2026020354,
+      "official_sha256": "90078ad65e99918cc703bc46b590c988db7717ecf4a068d576f336f1fbb17ec7",
+      "goals": {
+        "WPG": 3,
+        "NYI": 3
+      },
+      "sog": {
+        "WPG": 21,
+        "NYI": 26
+      },
+      "rows": 81,
+      "mp_sog": {
+        "WPG": 21,
+        "NYI": 25
+      },
+      "mp_goals": {
+        "WPG": 3,
+        "NYI": 3
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "WPG",
+          "period": 1,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "WPG",
+          "period": 2,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "WPG",
+          "period": 3,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "NYI",
+          "period": 1,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "NYI",
+          "period": 2,
+          "mp": 20,
+          "nhl": 19
+        },
+        {
+          "team": "NYI",
+          "period": 3,
+          "mp": 10,
+          "nhl": 10
+        }
+      ],
+      "diagnostic_xg": {
+        "WPG": 3.24102,
+        "NYI": 3.22207
+      },
+      "identity_audit": {
+        "matched": 77,
+        "type_changes": 2,
+        "changed_xg": 0.02191,
+        "mp_unmatched": 3,
+        "nhl_unmatched": 2,
+        "unmatched_xg": 0.5485800000000001
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 3,
+        "remaining_nhl": 2,
+        "remaining_mp_xg": 0.5485800000000001,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 1,
+        "candidate_xg": 0.0091,
+        "pairs": [
+          {
+            "team": "NYI",
+            "period": 3,
+            "second": 968,
+            "mp_player": 8482516,
+            "nhl_player": 8476419,
+            "xg": 0.0091
+          }
+        ]
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020355,
+      "official_sha256": "f59bceeb133fdb8ef0b3d515bd40dc0ee6ba94cc45e8621cc5e8b7bf220c6f1c",
+      "goals": {
+        "CGY": 1,
+        "MIN": 4
+      },
+      "sog": {
+        "CGY": 23,
+        "MIN": 21
+      },
+      "rows": 74,
+      "mp_sog": {
+        "CGY": 23,
+        "MIN": 22
+      },
+      "mp_goals": {
+        "CGY": 1,
+        "MIN": 4
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "CGY",
+          "period": 1,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "CGY",
+          "period": 2,
+          "mp": 22,
+          "nhl": 22
+        },
+        {
+          "team": "CGY",
+          "period": 3,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "MIN",
+          "period": 1,
+          "mp": 12,
+          "nhl": 11
+        },
+        {
+          "team": "MIN",
+          "period": 2,
+          "mp": 7,
+          "nhl": 8
+        },
+        {
+          "team": "MIN",
+          "period": 3,
+          "mp": 15,
+          "nhl": 15
+        }
+      ],
+      "diagnostic_xg": {
+        "CGY": 2.62947,
+        "MIN": 2.96552
+      },
+      "identity_audit": {
+        "matched": 73,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 1,
+        "nhl_unmatched": 1,
+        "unmatched_xg": 0.02517
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0.02517,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020356,
+      "official_sha256": "cfe50e746a5b0f31683ee15fa0dfbf562dcb32391318818d3894143e35828052",
+      "goals": {
+        "COL": 4,
+        "ANA": 0
+      },
+      "sog": {
+        "COL": 27,
+        "ANA": 27
+      },
+      "rows": 93,
+      "mp_sog": {
+        "COL": 27,
+        "ANA": 25
+      },
+      "mp_goals": {
+        "COL": 4,
+        "ANA": 0
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "COL",
+          "period": 1,
+          "mp": 19,
+          "nhl": 18
+        },
+        {
+          "team": "COL",
+          "period": 2,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "COL",
+          "period": 3,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "ANA",
+          "period": 1,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "ANA",
+          "period": 2,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "ANA",
+          "period": 3,
+          "mp": 16,
+          "nhl": 17
+        }
+      ],
+      "diagnostic_xg": {
+        "COL": 2.76365,
+        "ANA": 2.88694
+      },
+      "identity_audit": {
+        "matched": 92,
+        "type_changes": 1,
+        "changed_xg": 0.01206,
+        "mp_unmatched": 1,
+        "nhl_unmatched": 1,
+        "unmatched_xg": 0.0127
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0.0127,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020357,
+      "official_sha256": "6bba8e9de7eb54af02c433547caf60709c181d10526aa7c6f323a928f158b27c",
+      "goals": {
+        "SEA": 5,
+        "VAN": 1
+      },
+      "sog": {
+        "SEA": 44,
+        "VAN": 23
+      },
+      "rows": 108,
+      "mp_sog": {
+        "SEA": 43,
+        "VAN": 23
+      },
+      "mp_goals": {
+        "SEA": 5,
+        "VAN": 1
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "SEA",
+          "period": 1,
+          "mp": 33,
+          "nhl": 33
+        },
+        {
+          "team": "SEA",
+          "period": 2,
+          "mp": 20,
+          "nhl": 20
+        },
+        {
+          "team": "SEA",
+          "period": 3,
+          "mp": 10,
+          "nhl": 9
+        },
+        {
+          "team": "VAN",
+          "period": 1,
+          "mp": 6,
+          "nhl": 6
+        },
+        {
+          "team": "VAN",
+          "period": 2,
+          "mp": 17,
+          "nhl": 16
+        },
+        {
+          "team": "VAN",
+          "period": 3,
+          "mp": 22,
+          "nhl": 22
+        }
+      ],
+      "diagnostic_xg": {
+        "SEA": 5.89083,
+        "VAN": 2.85774
+      },
+      "identity_audit": {
+        "matched": 106,
+        "type_changes": 1,
+        "changed_xg": 0.1634,
+        "mp_unmatched": 2,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0.07873
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 2,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.07873,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020358,
+      "official_sha256": "b3d5ee4e9af289823b0c255fb81d6f06cbf7d7ce6598811dc65305b037f6e64d",
+      "goals": {
+        "VGK": 3,
+        "DAL": 3
+      },
+      "sog": {
+        "VGK": 27,
+        "DAL": 21
+      },
+      "rows": 79,
+      "mp_sog": {
+        "VGK": 27,
+        "DAL": 21
+      },
+      "mp_goals": {
+        "VGK": 3,
+        "DAL": 3
+      },
+      "xg60": {
+        "VGK": [
+          3.14809,
+          2.3010400000000004
+        ],
+        "DAL": [
+          2.3010400000000004,
+          3.14809
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "VGK",
+          "period": 1,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "VGK",
+          "period": 2,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "VGK",
+          "period": 3,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "DAL",
+          "period": 1,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "DAL",
+          "period": 2,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "DAL",
+          "period": 3,
+          "mp": 11,
+          "nhl": 11
+        }
+      ],
+      "diagnostic_xg": {
+        "VGK": 3.14809,
+        "DAL": 2.30104
+      },
+      "identity_audit": {
+        "matched": 72,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020359,
+      "official_sha256": "35c0634760ffc95fb438c9c412d6da0a3173b30f6c09ce589611749a8adfd9f8",
+      "goals": {
+        "CAR": 7,
+        "EDM": 4
+      },
+      "sog": {
+        "CAR": 36,
+        "EDM": 15
+      },
+      "rows": 78,
+      "mp_sog": {
+        "CAR": 36,
+        "EDM": 15
+      },
+      "mp_goals": {
+        "CAR": 7,
+        "EDM": 4
+      },
+      "xg60": {
+        "CAR": [
+          3.9667999999999983,
+          1.4434699999999996
+        ],
+        "EDM": [
+          1.4434699999999996,
+          3.9667999999999983
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "CAR",
+          "period": 1,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "CAR",
+          "period": 2,
+          "mp": 14,
+          "nhl": 15
+        },
+        {
+          "team": "CAR",
+          "period": 3,
+          "mp": 24,
+          "nhl": 23
+        },
+        {
+          "team": "EDM",
+          "period": 1,
+          "mp": 6,
+          "nhl": 6
+        },
+        {
+          "team": "EDM",
+          "period": 2,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "EDM",
+          "period": 3,
+          "mp": 7,
+          "nhl": 7
+        }
+      ],
+      "diagnostic_xg": {
+        "CAR": 3.9668,
+        "EDM": 1.44347
+      },
+      "identity_audit": {
+        "matched": 76,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 2,
+        "nhl_unmatched": 2,
+        "unmatched_xg": 0.09162000000000001
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 2,
+        "remaining_nhl": 2,
+        "remaining_mp_xg": 0.09162000000000001,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020360,
+      "official_sha256": "e01e0cacd5605b337fdf107ee0d7346f7abcd40bc6624db4a2fe8c641703fb48",
+      "goals": {
+        "CGY": 3,
+        "CHI": 3
+      },
+      "sog": {
+        "CGY": 36,
+        "CHI": 25
+      },
+      "rows": 90,
+      "mp_sog": {
+        "CGY": 35,
+        "CHI": 25
+      },
+      "mp_goals": {
+        "CGY": 3,
+        "CHI": 3
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "CGY",
+          "period": 1,
+          "mp": 17,
+          "nhl": 18
+        },
+        {
+          "team": "CGY",
+          "period": 2,
+          "mp": 18,
+          "nhl": 18
+        },
+        {
+          "team": "CGY",
+          "period": 3,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "CHI",
+          "period": 1,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "CHI",
+          "period": 2,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "CHI",
+          "period": 3,
+          "mp": 8,
+          "nhl": 8
+        }
+      ],
+      "diagnostic_xg": {
+        "CGY": 3.54831,
+        "CHI": 2.03748
+      },
+      "identity_audit": {
+        "matched": 82,
+        "type_changes": 1,
+        "changed_xg": 0.03431,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 1,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020361,
+      "official_sha256": "0a67da419475634a404723f5ca148c966f64e5e446e76aa0161065ab8719f5c5",
+      "goals": {
+        "FLA": 4,
+        "BUF": 3
+      },
+      "sog": {
+        "FLA": 30,
+        "BUF": 19
+      },
+      "rows": 80,
+      "mp_sog": {
+        "FLA": 30,
+        "BUF": 20
+      },
+      "mp_goals": {
+        "FLA": 4,
+        "BUF": 3
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "FLA",
+          "period": 1,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "FLA",
+          "period": 2,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "FLA",
+          "period": 3,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "BUF",
+          "period": 1,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "BUF",
+          "period": 2,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "BUF",
+          "period": 3,
+          "mp": 9,
+          "nhl": 10
+        }
+      ],
+      "diagnostic_xg": {
+        "FLA": 2.59285,
+        "BUF": 3.0297
+      },
+      "identity_audit": {
+        "matched": 80,
+        "type_changes": 1,
+        "changed_xg": 0.01619,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 1,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020362,
+      "official_sha256": "f81e87a3c738207ad63aed4e8ab03bfc5f3f1d69fce5a3a7d84fc50641957792",
+      "goals": {
+        "NSH": 4,
+        "PIT": 3
+      },
+      "sog": {
+        "NSH": 29,
+        "PIT": 27
+      },
+      "rows": 80,
+      "mp_sog": {
+        "NSH": 29,
+        "PIT": 26
+      },
+      "mp_goals": {
+        "NSH": 4,
+        "PIT": 3
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "NSH",
+          "period": 1,
+          "mp": 19,
+          "nhl": 19
+        },
+        {
+          "team": "NSH",
+          "period": 2,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "NSH",
+          "period": 3,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "PIT",
+          "period": 1,
+          "mp": 11,
+          "nhl": 12
+        },
+        {
+          "team": "PIT",
+          "period": 2,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "PIT",
+          "period": 3,
+          "mp": 14,
+          "nhl": 14
+        }
+      ],
+      "diagnostic_xg": {
+        "NSH": 3.37243,
+        "PIT": 2.07504
+      },
+      "identity_audit": {
+        "matched": 79,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 1,
+        "nhl_unmatched": 2,
+        "unmatched_xg": 0.05955
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 2,
+        "remaining_mp_xg": 0.05955,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 1,
+        "candidate_xg": 0.05955,
+        "pairs": [
+          {
+            "team": "NSH",
+            "period": 2,
+            "second": 352,
+            "mp_player": 8480246,
+            "nhl_player": 8479525,
+            "xg": 0.05955
+          }
+        ]
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020363,
+      "official_sha256": "922d587d9e77e8c43b3bbec2c6f1f33b789c2b9f5d5dfce31dc07d019c98df0a",
+      "goals": {
+        "BOS": 7,
+        "WSH": 5
+      },
+      "sog": {
+        "BOS": 23,
+        "WSH": 36
+      },
+      "rows": 94,
+      "mp_sog": {
+        "BOS": 23,
+        "WSH": 35
+      },
+      "mp_goals": {
+        "BOS": 7,
+        "WSH": 5
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "BOS",
+          "period": 1,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "BOS",
+          "period": 2,
+          "mp": 18,
+          "nhl": 18
+        },
+        {
+          "team": "BOS",
+          "period": 3,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "WSH",
+          "period": 1,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "WSH",
+          "period": 2,
+          "mp": 18,
+          "nhl": 19
+        },
+        {
+          "team": "WSH",
+          "period": 3,
+          "mp": 28,
+          "nhl": 28
+        }
+      ],
+      "diagnostic_xg": {
+        "BOS": 4.00974,
+        "WSH": 4.479
+      },
+      "identity_audit": {
+        "matched": 94,
+        "type_changes": 1,
+        "changed_xg": 0.0496,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 1,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020364,
+      "official_sha256": "4b86220b8070b34c50ea10b3e13c08e75a684ae270b0275663e4572a53231637",
+      "goals": {
+        "TOR": 3,
+        "CBJ": 4
+      },
+      "sog": {
+        "TOR": 26,
+        "CBJ": 35
+      },
+      "rows": 88,
+      "mp_sog": {
+        "TOR": 26,
+        "CBJ": 35
+      },
+      "mp_goals": {
+        "TOR": 3,
+        "CBJ": 4
+      },
+      "xg60": {
+        "TOR": [
+          2.67336,
+          2.9585300000000005
+        ],
+        "CBJ": [
+          2.9585300000000005,
+          2.67336
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "TOR",
+          "period": 1,
+          "mp": 18,
+          "nhl": 18
+        },
+        {
+          "team": "TOR",
+          "period": 2,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "TOR",
+          "period": 3,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "CBJ",
+          "period": 1,
+          "mp": 24,
+          "nhl": 23
+        },
+        {
+          "team": "CBJ",
+          "period": 2,
+          "mp": 18,
+          "nhl": 19
+        },
+        {
+          "team": "CBJ",
+          "period": 3,
+          "mp": 10,
+          "nhl": 10
+        }
+      ],
+      "diagnostic_xg": {
+        "TOR": 2.67336,
+        "CBJ": 2.95853
+      },
+      "identity_audit": {
+        "matched": 87,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 1,
+        "nhl_unmatched": 1,
+        "unmatched_xg": 0.00159
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0.00159,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020365,
+      "official_sha256": "70b92305d01e87485c3a8a98d7bbfdde952618022587d3253b968dfa0e9e0938",
+      "goals": {
+        "MTL": 3,
+        "PHI": 4
+      },
+      "sog": {
+        "MTL": 23,
+        "PHI": 20
+      },
+      "rows": 66,
+      "mp_sog": {
+        "MTL": 23,
+        "PHI": 20
+      },
+      "mp_goals": {
+        "MTL": 3,
+        "PHI": 4
+      },
+      "xg60": {
+        "MTL": [
+          2.2110399999999997,
+          2.29813
+        ],
+        "PHI": [
+          2.29813,
+          2.2110399999999997
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "MTL",
+          "period": 1,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "MTL",
+          "period": 2,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "MTL",
+          "period": 3,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "PHI",
+          "period": 1,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "PHI",
+          "period": 2,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "PHI",
+          "period": 3,
+          "mp": 8,
+          "nhl": 8
+        }
+      ],
+      "diagnostic_xg": {
+        "MTL": 2.21104,
+        "PHI": 2.29813
+      },
+      "identity_audit": {
+        "matched": 66,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020366,
+      "official_sha256": "c5b373a662fc633e181b537dfe6140da0398549c0e652b1d1c8af47d9caa6699",
+      "goals": {
+        "OTT": 4,
+        "LAK": 2
+      },
+      "sog": {
+        "OTT": 28,
+        "LAK": 21
+      },
+      "rows": 81,
+      "mp_sog": {
+        "OTT": 28,
+        "LAK": 21
+      },
+      "mp_goals": {
+        "OTT": 4,
+        "LAK": 2
+      },
+      "xg60": {
+        "OTT": [
+          2.947039999999999,
+          2.2230999999999996
+        ],
+        "LAK": [
+          2.2230999999999996,
+          2.947039999999999
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "OTT",
+          "period": 1,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "OTT",
+          "period": 2,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "OTT",
+          "period": 3,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "LAK",
+          "period": 1,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "LAK",
+          "period": 2,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "LAK",
+          "period": 3,
+          "mp": 17,
+          "nhl": 17
+        }
+      ],
+      "diagnostic_xg": {
+        "OTT": 2.94704,
+        "LAK": 2.2231
+      },
+      "identity_audit": {
+        "matched": 81,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020367,
+      "official_sha256": "6767617a1862e2010e3bc6b8c9b53f5add1b809bdfe714755edb00afd4bb9d1d",
+      "goals": {
+        "DET": 2,
+        "NYI": 3
+      },
+      "sog": {
+        "DET": 21,
+        "NYI": 22
+      },
+      "rows": 81,
+      "mp_sog": {
+        "DET": 20,
+        "NYI": 21
+      },
+      "mp_goals": {
+        "DET": 2,
+        "NYI": 3
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "DET",
+          "period": 1,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "DET",
+          "period": 2,
+          "mp": 6,
+          "nhl": 6
+        },
+        {
+          "team": "DET",
+          "period": 3,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "NYI",
+          "period": 1,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "NYI",
+          "period": 2,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "NYI",
+          "period": 3,
+          "mp": 20,
+          "nhl": 19
+        }
+      ],
+      "diagnostic_xg": {
+        "DET": 2.06595,
+        "NYI": 4.02426
+      },
+      "identity_audit": {
+        "matched": 80,
+        "type_changes": 2,
+        "changed_xg": 0.11993,
+        "mp_unmatched": 1,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0.09061
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.09061,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020368,
+      "official_sha256": "c71e81424f8fc3d590bda30d95bb8aceb0f548ff72e6001c74fc6008ca680000",
+      "goals": {
+        "STL": 9,
+        "NJD": 6
+      },
+      "sog": {
+        "STL": 23,
+        "NJD": 43
+      },
+      "rows": 98,
+      "mp_sog": {
+        "STL": 23,
+        "NJD": 43
+      },
+      "mp_goals": {
+        "STL": 9,
+        "NJD": 6
+      },
+      "xg60": {
+        "STL": [
+          2.8686900000000004,
+          4.623489999999999
+        ],
+        "NJD": [
+          4.623489999999999,
+          2.8686900000000004
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "STL",
+          "period": 1,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "STL",
+          "period": 2,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "STL",
+          "period": 3,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "NJD",
+          "period": 1,
+          "mp": 24,
+          "nhl": 24
+        },
+        {
+          "team": "NJD",
+          "period": 2,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "NJD",
+          "period": 3,
+          "mp": 29,
+          "nhl": 29
+        }
+      ],
+      "diagnostic_xg": {
+        "STL": 2.86869,
+        "NJD": 4.62349
+      },
+      "identity_audit": {
+        "matched": 98,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020369,
+      "official_sha256": "8dae6d76e43acc658d181eab9d9772604dfa8b5e493294831dae148226e2e264",
+      "goals": {
+        "WPG": 4,
+        "VGK": 4
+      },
+      "sog": {
+        "WPG": 28,
+        "VGK": 31
+      },
+      "rows": 93,
+      "mp_sog": {
+        "WPG": 28,
+        "VGK": 31
+      },
+      "mp_goals": {
+        "WPG": 4,
+        "VGK": 4
+      },
+      "xg60": {
+        "WPG": [
+          3.25523,
+          4.1380300000000005
+        ],
+        "VGK": [
+          4.1380300000000005,
+          3.25523
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "WPG",
+          "period": 1,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "WPG",
+          "period": 2,
+          "mp": 19,
+          "nhl": 19
+        },
+        {
+          "team": "WPG",
+          "period": 3,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "VGK",
+          "period": 1,
+          "mp": 23,
+          "nhl": 23
+        },
+        {
+          "team": "VGK",
+          "period": 2,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "VGK",
+          "period": 3,
+          "mp": 15,
+          "nhl": 15
+        }
+      ],
+      "diagnostic_xg": {
+        "WPG": 3.25523,
+        "VGK": 4.13803
+      },
+      "identity_audit": {
+        "matched": 88,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020370,
+      "official_sha256": "80c036053e47cc019346af85fa87b49962da50523ae5cdb88fbdaef2fc6761e3",
+      "goals": {
+        "UTA": 3,
+        "ANA": 2
+      },
+      "sog": {
+        "UTA": 12,
+        "ANA": 31
+      },
+      "rows": 72,
+      "mp_sog": {
+        "UTA": 12,
+        "ANA": 31
+      },
+      "mp_goals": {
+        "UTA": 3,
+        "ANA": 2
+      },
+      "xg60": {
+        "UTA": [
+          2.19612,
+          2.09509
+        ],
+        "ANA": [
+          2.09509,
+          2.19612
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "UTA",
+          "period": 1,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "UTA",
+          "period": 2,
+          "mp": 7,
+          "nhl": 7
+        },
+        {
+          "team": "UTA",
+          "period": 3,
+          "mp": 7,
+          "nhl": 7
+        },
+        {
+          "team": "ANA",
+          "period": 1,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "ANA",
+          "period": 2,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "ANA",
+          "period": 3,
+          "mp": 16,
+          "nhl": 16
+        }
+      ],
+      "diagnostic_xg": {
+        "UTA": 2.19612,
+        "ANA": 2.09509
+      },
+      "identity_audit": {
+        "matched": 72,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020371,
+      "official_sha256": "fd17b0f5adfc338cf96873690c45d832a70d2fc058836558fcf4dfd86e35d75f",
+      "goals": {
+        "VAN": 3,
+        "MIN": 3
+      },
+      "sog": {
+        "VAN": 23,
+        "MIN": 21
+      },
+      "rows": 74,
+      "mp_sog": {
+        "VAN": 20,
+        "MIN": 21
+      },
+      "mp_goals": {
+        "VAN": 3,
+        "MIN": 3
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "VAN",
+          "period": 1,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "VAN",
+          "period": 2,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "VAN",
+          "period": 3,
+          "mp": 14,
+          "nhl": 15
+        },
+        {
+          "team": "MIN",
+          "period": 1,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "MIN",
+          "period": 2,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "MIN",
+          "period": 3,
+          "mp": 4,
+          "nhl": 4
+        }
+      ],
+      "diagnostic_xg": {
+        "VAN": 1.42244,
+        "MIN": 2.07445
+      },
+      "identity_audit": {
+        "matched": 64,
+        "type_changes": 2,
+        "changed_xg": 0.05677,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 1,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020372,
+      "official_sha256": "8c9bf83d5398a44a483111dbf97dbb6aee6a62b04fd66b0bd9e276c894dc2aee",
+      "goals": {
+        "SJS": 4,
+        "SEA": 3
+      },
+      "sog": {
+        "SJS": 28,
+        "SEA": 30
+      },
+      "rows": 91,
+      "mp_sog": {
+        "SJS": 29,
+        "SEA": 30
+      },
+      "mp_goals": {
+        "SJS": 4,
+        "SEA": 3
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "SJS",
+          "period": 1,
+          "mp": 15,
+          "nhl": 14
+        },
+        {
+          "team": "SJS",
+          "period": 2,
+          "mp": 22,
+          "nhl": 22
+        },
+        {
+          "team": "SJS",
+          "period": 3,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "SEA",
+          "period": 1,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "SEA",
+          "period": 2,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "SEA",
+          "period": 3,
+          "mp": 12,
+          "nhl": 12
+        }
+      ],
+      "diagnostic_xg": {
+        "SJS": 2.69911,
+        "SEA": 3.43928
+      },
+      "identity_audit": {
+        "matched": 89,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 2,
+        "nhl_unmatched": 1,
+        "unmatched_xg": 0.26880000000000004
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 2,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0.26880000000000004,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 1,
+        "candidate_xg": 0.22914,
+        "pairs": [
+          {
+            "team": "SEA",
+            "period": 1,
+            "second": 357,
+            "mp_player": 8481554,
+            "nhl_player": 8482858,
+            "xg": 0.22914
+          }
+        ]
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020373,
+      "official_sha256": "9e810542ad690f4c48a244297a6dd90bf3566e574f87819251d615449fe0b803",
+      "goals": {
+        "NYR": 2,
+        "CAR": 5
+      },
+      "sog": {
+        "NYR": 27,
+        "CAR": 41
+      },
+      "rows": 97,
+      "mp_sog": {
+        "NYR": 27,
+        "CAR": 41
+      },
+      "mp_goals": {
+        "NYR": 2,
+        "CAR": 5
+      },
+      "xg60": {
+        "NYR": [
+          3.4438999999999993,
+          4.597059999999999
+        ],
+        "CAR": [
+          4.597059999999999,
+          3.4438999999999993
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "NYR",
+          "period": 1,
+          "mp": 19,
+          "nhl": 19
+        },
+        {
+          "team": "NYR",
+          "period": 2,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "NYR",
+          "period": 3,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "CAR",
+          "period": 1,
+          "mp": 19,
+          "nhl": 19
+        },
+        {
+          "team": "CAR",
+          "period": 2,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "CAR",
+          "period": 3,
+          "mp": 22,
+          "nhl": 22
+        }
+      ],
+      "diagnostic_xg": {
+        "NYR": 3.4439,
+        "CAR": 4.59706
+      },
+      "identity_audit": {
+        "matched": 97,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020374,
+      "official_sha256": "5f5f5d51f97498d3810c55efa703f0a2b072aca206f7fec990573cf92782bb93",
+      "goals": {
+        "TBL": 2,
+        "BUF": 6
+      },
+      "sog": {
+        "TBL": 31,
+        "BUF": 28
+      },
+      "rows": 89,
+      "mp_sog": {
+        "TBL": 31,
+        "BUF": 28
+      },
+      "mp_goals": {
+        "TBL": 2,
+        "BUF": 6
+      },
+      "xg60": {
+        "TBL": [
+          3.9727399999999995,
+          3.4068300000000007
+        ],
+        "BUF": [
+          3.4068300000000007,
+          3.9727399999999995
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "TBL",
+          "period": 1,
+          "mp": 19,
+          "nhl": 19
+        },
+        {
+          "team": "TBL",
+          "period": 2,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "TBL",
+          "period": 3,
+          "mp": 17,
+          "nhl": 16
+        },
+        {
+          "team": "BUF",
+          "period": 1,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "BUF",
+          "period": 2,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "BUF",
+          "period": 3,
+          "mp": 11,
+          "nhl": 11
+        }
+      ],
+      "diagnostic_xg": {
+        "TBL": 3.97274,
+        "BUF": 3.4068300000000002
+      },
+      "identity_audit": {
+        "matched": 87,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 2,
+        "nhl_unmatched": 1,
+        "unmatched_xg": 0.70581
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 2,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0.70581,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 1,
+        "candidate_xg": 0.10247,
+        "pairs": [
+          {
+            "team": "TBL",
+            "period": 3,
+            "second": 517,
+            "mp_player": 8474151,
+            "nhl_player": 8484770,
+            "xg": 0.10247
+          }
+        ]
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020375,
+      "official_sha256": "7c1794a785a2ebb92ac23ef68f0be2039a8b704bfdf60d1fcb53d4acfbbb909f",
+      "goals": {
+        "STL": 4,
+        "EDM": 4
+      },
+      "sog": {
+        "STL": 26,
+        "EDM": 28
+      },
+      "rows": 87,
+      "mp_sog": {
+        "STL": 26,
+        "EDM": 27
+      },
+      "mp_goals": {
+        "STL": 4,
+        "EDM": 4
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "STL",
+          "period": 1,
+          "mp": 5,
+          "nhl": 5
+        },
+        {
+          "team": "STL",
+          "period": 2,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "STL",
+          "period": 3,
+          "mp": 19,
+          "nhl": 19
+        },
+        {
+          "team": "EDM",
+          "period": 1,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "EDM",
+          "period": 2,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "EDM",
+          "period": 3,
+          "mp": 17,
+          "nhl": 17
+        }
+      ],
+      "diagnostic_xg": {
+        "STL": 2.57218,
+        "EDM": 3.17166
+      },
+      "identity_audit": {
+        "matched": 80,
+        "type_changes": 1,
+        "changed_xg": 0.08702,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020376,
+      "official_sha256": "3395493ee71a2e52c4e3232975a4da6770463c3d042405daa18fc203c661e0af",
+      "goals": {
+        "DAL": 1,
+        "PIT": 0
+      },
+      "sog": {
+        "DAL": 23,
+        "PIT": 33
+      },
+      "rows": 80,
+      "mp_sog": {
+        "DAL": 23,
+        "PIT": 33
+      },
+      "mp_goals": {
+        "DAL": 1,
+        "PIT": 0
+      },
+      "xg60": {
+        "DAL": [
+          2.9765,
+          3.262149999999999
+        ],
+        "PIT": [
+          3.262149999999999,
+          2.9765
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "DAL",
+          "period": 1,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "DAL",
+          "period": 2,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "DAL",
+          "period": 3,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "PIT",
+          "period": 1,
+          "mp": 18,
+          "nhl": 18
+        },
+        {
+          "team": "PIT",
+          "period": 2,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "PIT",
+          "period": 3,
+          "mp": 19,
+          "nhl": 18
+        }
+      ],
+      "diagnostic_xg": {
+        "DAL": 2.9764999999999997,
+        "PIT": 3.26215
+      },
+      "identity_audit": {
+        "matched": 79,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 1,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0.05956
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.05956,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020377,
+      "official_sha256": "162cf172570ace3c89e952437caab4432426a6130884f34be58a48e4a62d9fc5",
+      "goals": {
+        "VAN": 3,
+        "CHI": 6
+      },
+      "sog": {
+        "VAN": 25,
+        "CHI": 30
+      },
+      "rows": 88,
+      "mp_sog": {
+        "VAN": 25,
+        "CHI": 30
+      },
+      "mp_goals": {
+        "VAN": 3,
+        "CHI": 6
+      },
+      "xg60": {
+        "VAN": [
+          3.5943099999999997,
+          3.42661
+        ],
+        "CHI": [
+          3.42661,
+          3.5943099999999997
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "VAN",
+          "period": 1,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "VAN",
+          "period": 2,
+          "mp": 26,
+          "nhl": 25
+        },
+        {
+          "team": "VAN",
+          "period": 3,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "CHI",
+          "period": 1,
+          "mp": 20,
+          "nhl": 20
+        },
+        {
+          "team": "CHI",
+          "period": 2,
+          "mp": 7,
+          "nhl": 7
+        },
+        {
+          "team": "CHI",
+          "period": 3,
+          "mp": 17,
+          "nhl": 17
+        }
+      ],
+      "diagnostic_xg": {
+        "VAN": 3.59431,
+        "CHI": 3.42661
+      },
+      "identity_audit": {
+        "matched": 87,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 1,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0.00533
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.00533,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020378,
+      "official_sha256": "858e1ba3108d666a2e3fb04964a343587d6759f94c25077f26e0c47cae1a346c",
+      "goals": {
+        "NJD": 3,
+        "CBJ": 2
+      },
+      "sog": {
+        "NJD": 30,
+        "CBJ": 21
+      },
+      "rows": 72,
+      "mp_sog": {
+        "NJD": 30,
+        "CBJ": 21
+      },
+      "mp_goals": {
+        "NJD": 3,
+        "CBJ": 2
+      },
+      "xg60": {
+        "NJD": [
+          2.60051,
+          2.01846
+        ],
+        "CBJ": [
+          2.01846,
+          2.60051
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "NJD",
+          "period": 1,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "NJD",
+          "period": 2,
+          "mp": 18,
+          "nhl": 18
+        },
+        {
+          "team": "NJD",
+          "period": 3,
+          "mp": 7,
+          "nhl": 7
+        },
+        {
+          "team": "CBJ",
+          "period": 1,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "CBJ",
+          "period": 2,
+          "mp": 6,
+          "nhl": 6
+        },
+        {
+          "team": "CBJ",
+          "period": 3,
+          "mp": 11,
+          "nhl": 11
+        }
+      ],
+      "diagnostic_xg": {
+        "NJD": 2.60051,
+        "CBJ": 2.01846
+      },
+      "identity_audit": {
+        "matched": 69,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 3,
+        "nhl_unmatched": 3,
+        "unmatched_xg": 0.2708
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 3,
+        "remaining_nhl": 3,
+        "remaining_mp_xg": 0.2708,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 1,
+        "candidate_xg": 0.10878,
+        "pairs": [
+          {
+            "team": "CBJ",
+            "period": 3,
+            "second": 897,
+            "mp_player": 8478460,
+            "nhl_player": 8485469,
+            "xg": 0.10878
+          }
+        ]
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020379,
+      "official_sha256": "a34d36c4078f892a69823a5dd650f4456d00e4fae7ce163ba36a2416b5dc78b0",
+      "goals": {
+        "MTL": 1,
+        "LAK": 2
+      },
+      "sog": {
+        "MTL": 30,
+        "LAK": 22
+      },
+      "rows": 80,
+      "mp_sog": {
+        "MTL": 30,
+        "LAK": 22
+      },
+      "mp_goals": {
+        "MTL": 1,
+        "LAK": 2
+      },
+      "xg60": {
+        "MTL": [
+          2.4594699999999987,
+          1.9539100000000003
+        ],
+        "LAK": [
+          1.9539100000000003,
+          2.4594699999999987
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "MTL",
+          "period": 1,
+          "mp": 19,
+          "nhl": 19
+        },
+        {
+          "team": "MTL",
+          "period": 2,
+          "mp": 18,
+          "nhl": 18
+        },
+        {
+          "team": "MTL",
+          "period": 3,
+          "mp": 11,
+          "nhl": 12
+        },
+        {
+          "team": "LAK",
+          "period": 1,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "LAK",
+          "period": 2,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "LAK",
+          "period": 3,
+          "mp": 6,
+          "nhl": 6
+        }
+      ],
+      "diagnostic_xg": {
+        "MTL": 2.45947,
+        "LAK": 1.95391
+      },
+      "identity_audit": {
+        "matched": 80,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 1,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020380,
+      "official_sha256": "7e6c84fdc488c05fd1a688027e6153d138bc1c706766bebe856dbb8835a9b7c2",
+      "goals": {
+        "OTT": 2,
+        "CGY": 1
+      },
+      "sog": {
+        "OTT": 31,
+        "CGY": 35
+      },
+      "rows": 91,
+      "mp_sog": {
+        "OTT": 31,
+        "CGY": 36
+      },
+      "mp_goals": {
+        "OTT": 2,
+        "CGY": 1
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "OTT",
+          "period": 1,
+          "mp": 20,
+          "nhl": 21
+        },
+        {
+          "team": "OTT",
+          "period": 2,
+          "mp": 18,
+          "nhl": 18
+        },
+        {
+          "team": "OTT",
+          "period": 3,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "CGY",
+          "period": 1,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "CGY",
+          "period": 2,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "CGY",
+          "period": 3,
+          "mp": 24,
+          "nhl": 23
+        }
+      ],
+      "diagnostic_xg": {
+        "OTT": 3.90982,
+        "CGY": 2.59529
+      },
+      "identity_audit": {
+        "matched": 88,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 3,
+        "nhl_unmatched": 3,
+        "unmatched_xg": 0.23026000000000002
+      },
+      "tolerance_audit": {
+        "additional_matches": 1,
+        "recovered_xg": 0.04166,
+        "remaining_mp": 2,
+        "remaining_nhl": 2,
+        "remaining_mp_xg": 0.18860000000000002,
+        "pairs": [
+          {
+            "team": "CGY",
+            "period": 3,
+            "mp_second": 1169,
+            "nhl_second": 1170,
+            "player": 8484768,
+            "xg": 0.04166
+          }
+        ]
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020381,
+      "official_sha256": "aa814541c060729ff485a2e6738dc5916145a7d159901e2f8465602f72804c66",
+      "goals": {
+        "NYI": 2,
+        "TOR": 4
+      },
+      "sog": {
+        "NYI": 22,
+        "TOR": 32
+      },
+      "rows": 79,
+      "mp_sog": {
+        "NYI": 22,
+        "TOR": 33
+      },
+      "mp_goals": {
+        "NYI": 2,
+        "TOR": 4
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "NYI",
+          "period": 1,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "NYI",
+          "period": 2,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "NYI",
+          "period": 3,
+          "mp": 5,
+          "nhl": 4
+        },
+        {
+          "team": "TOR",
+          "period": 1,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "TOR",
+          "period": 2,
+          "mp": 19,
+          "nhl": 19
+        },
+        {
+          "team": "TOR",
+          "period": 3,
+          "mp": 16,
+          "nhl": 16
+        }
+      ],
+      "diagnostic_xg": {
+        "NYI": 1.968963,
+        "TOR": 2.88458
+      },
+      "identity_audit": {
+        "matched": 77,
+        "type_changes": 1,
+        "changed_xg": 0.03644,
+        "mp_unmatched": 2,
+        "nhl_unmatched": 1,
+        "unmatched_xg": 0.13248300000000002
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 2,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0.13248300000000002,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 1,
+        "candidate_xg": 0.06725,
+        "pairs": [
+          {
+            "team": "NYI",
+            "period": 3,
+            "second": 637,
+            "mp_player": 8477500,
+            "nhl_player": 8477407,
+            "xg": 0.06725
+          }
+        ]
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020382,
+      "official_sha256": "c07bc2f492790d0da8ae16f83d03d857b855a60a3958ee8a17cad5c1589438e3",
+      "goals": {
+        "WPG": 4,
+        "UTA": 2
+      },
+      "sog": {
+        "WPG": 15,
+        "UTA": 35
+      },
+      "rows": 75,
+      "mp_sog": {
+        "WPG": 15,
+        "UTA": 36
+      },
+      "mp_goals": {
+        "WPG": 4,
+        "UTA": 2
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "WPG",
+          "period": 1,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "WPG",
+          "period": 2,
+          "mp": 5,
+          "nhl": 5
+        },
+        {
+          "team": "WPG",
+          "period": 3,
+          "mp": 7,
+          "nhl": 7
+        },
+        {
+          "team": "UTA",
+          "period": 1,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "UTA",
+          "period": 2,
+          "mp": 20,
+          "nhl": 19
+        },
+        {
+          "team": "UTA",
+          "period": 3,
+          "mp": 14,
+          "nhl": 14
+        }
+      ],
+      "diagnostic_xg": {
+        "WPG": 2.73473,
+        "UTA": 2.55292
+      },
+      "identity_audit": {
+        "matched": 74,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 1,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0.11566
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.11566,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020383,
+      "official_sha256": "7a29076757e0b1b2b33b02073be168bd3af5844e2eaaa2431fcb675ab941f9c6",
+      "goals": {
+        "SEA": 3,
+        "ANA": 2
+      },
+      "sog": {
+        "SEA": 21,
+        "ANA": 26
+      },
+      "rows": 80,
+      "mp_sog": {
+        "SEA": 21,
+        "ANA": 26
+      },
+      "mp_goals": {
+        "SEA": 3,
+        "ANA": 2
+      },
+      "xg60": {
+        "SEA": [
+          3.61481,
+          2.565870000000001
+        ],
+        "ANA": [
+          2.565870000000001,
+          3.61481
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "SEA",
+          "period": 1,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "SEA",
+          "period": 2,
+          "mp": 7,
+          "nhl": 7
+        },
+        {
+          "team": "SEA",
+          "period": 3,
+          "mp": 18,
+          "nhl": 18
+        },
+        {
+          "team": "ANA",
+          "period": 1,
+          "mp": 7,
+          "nhl": 7
+        },
+        {
+          "team": "ANA",
+          "period": 2,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "ANA",
+          "period": 3,
+          "mp": 18,
+          "nhl": 16
+        }
+      ],
+      "diagnostic_xg": {
+        "SEA": 3.61481,
+        "ANA": 2.56587
+      },
+      "identity_audit": {
+        "matched": 78,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 2,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0.09231
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 2,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.09231,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020384,
+      "official_sha256": "c2211841b08ce5a0daa87099cda7a5c97693210820cfb26d74da9e000e03ff11",
+      "goals": {
+        "SJS": 2,
+        "MIN": 5
+      },
+      "sog": {
+        "SJS": 24,
+        "MIN": 31
+      },
+      "rows": 78,
+      "mp_sog": {
+        "SJS": 24,
+        "MIN": 30
+      },
+      "mp_goals": {
+        "SJS": 2,
+        "MIN": 5
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "SJS",
+          "period": 1,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "SJS",
+          "period": 2,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "SJS",
+          "period": 3,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "MIN",
+          "period": 1,
+          "mp": 22,
+          "nhl": 22
+        },
+        {
+          "team": "MIN",
+          "period": 2,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "MIN",
+          "period": 3,
+          "mp": 9,
+          "nhl": 9
+        }
+      ],
+      "diagnostic_xg": {
+        "SJS": 1.61127,
+        "MIN": 3.50935
+      },
+      "identity_audit": {
+        "matched": 76,
+        "type_changes": 1,
+        "changed_xg": 0.0811,
+        "mp_unmatched": 2,
+        "nhl_unmatched": 2,
+        "unmatched_xg": 0.14773
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 2,
+        "remaining_nhl": 2,
+        "remaining_mp_xg": 0.14773,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020385,
+      "official_sha256": "8a75450f06b1a23adea33cbeb8975fa706d68be653eeb387494328d8182b6a4d",
+      "goals": {
+        "EDM": 3,
+        "VGK": 5
+      },
+      "sog": {
+        "EDM": 24,
+        "VGK": 27
+      },
+      "rows": 78,
+      "mp_sog": {
+        "EDM": 24,
+        "VGK": 27
+      },
+      "mp_goals": {
+        "EDM": 3,
+        "VGK": 5
+      },
+      "xg60": {
+        "EDM": [
+          2.3215799999999995,
+          3.564450000000001
+        ],
+        "VGK": [
+          3.564450000000001,
+          2.3215799999999995
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "EDM",
+          "period": 1,
+          "mp": 5,
+          "nhl": 5
+        },
+        {
+          "team": "EDM",
+          "period": 2,
+          "mp": 18,
+          "nhl": 18
+        },
+        {
+          "team": "EDM",
+          "period": 3,
+          "mp": 17,
+          "nhl": 16
+        },
+        {
+          "team": "VGK",
+          "period": 1,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "VGK",
+          "period": 2,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "VGK",
+          "period": 3,
+          "mp": 16,
+          "nhl": 16
+        }
+      ],
+      "diagnostic_xg": {
+        "EDM": 2.32158,
+        "VGK": 3.56445
+      },
+      "identity_audit": {
+        "matched": 75,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 3,
+        "nhl_unmatched": 2,
+        "unmatched_xg": 0.26325
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 3,
+        "remaining_nhl": 2,
+        "remaining_mp_xg": 0.26325,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020386,
+      "official_sha256": "f9118eb3a707978f49c1cda326dc347dc8c0467e8d1f5a6871d74323b76b8065",
+      "goals": {
+        "BOS": 2,
+        "WPG": 4
+      },
+      "sog": {
+        "BOS": 23,
+        "WPG": 18
+      },
+      "rows": 67,
+      "mp_sog": {
+        "BOS": 23,
+        "WPG": 18
+      },
+      "mp_goals": {
+        "BOS": 2,
+        "WPG": 4
+      },
+      "xg60": {
+        "BOS": [
+          2.52436,
+          3.4354999999999998
+        ],
+        "WPG": [
+          3.4354999999999998,
+          2.52436
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "BOS",
+          "period": 1,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "BOS",
+          "period": 2,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "BOS",
+          "period": 3,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "WPG",
+          "period": 1,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "WPG",
+          "period": 2,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "WPG",
+          "period": 3,
+          "mp": 7,
+          "nhl": 7
+        }
+      ],
+      "diagnostic_xg": {
+        "BOS": 2.52436,
+        "WPG": 3.4354999999999998
+      },
+      "identity_audit": {
+        "matched": 66,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 1,
+        "nhl_unmatched": 1,
+        "unmatched_xg": 0.18152
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0.18152,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020387,
+      "official_sha256": "153b589337e64bf278d7f627fd08f84defb3fc05d715686c7fa68a599950ac40",
+      "goals": {
+        "BUF": 5,
+        "NYR": 1
+      },
+      "sog": {
+        "BUF": 30,
+        "NYR": 30
+      },
+      "rows": 83,
+      "mp_sog": {
+        "BUF": 30,
+        "NYR": 30
+      },
+      "mp_goals": {
+        "BUF": 5,
+        "NYR": 1
+      },
+      "xg60": {
+        "BUF": [
+          2.6442699999999997,
+          2.4159899999999994
+        ],
+        "NYR": [
+          2.4159899999999994,
+          2.6442699999999997
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "BUF",
+          "period": 1,
+          "mp": 19,
+          "nhl": 19
+        },
+        {
+          "team": "BUF",
+          "period": 2,
+          "mp": 18,
+          "nhl": 18
+        },
+        {
+          "team": "BUF",
+          "period": 3,
+          "mp": 4,
+          "nhl": 4
+        },
+        {
+          "team": "NYR",
+          "period": 1,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "NYR",
+          "period": 2,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "NYR",
+          "period": 3,
+          "mp": 16,
+          "nhl": 16
+        }
+      ],
+      "diagnostic_xg": {
+        "BUF": 2.64427,
+        "NYR": 2.41599
+      },
+      "identity_audit": {
+        "matched": 82,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 1,
+        "nhl_unmatched": 1,
+        "unmatched_xg": 0.0185
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0.0185,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020388,
+      "official_sha256": "2d9c5de4851105ceec2df1f522dacf5fca2421d2e58f9073d50857c5148d1a65",
+      "goals": {
+        "TBL": 1,
+        "CAR": 3
+      },
+      "sog": {
+        "TBL": 33,
+        "CAR": 30
+      },
+      "rows": 82,
+      "mp_sog": {
+        "TBL": 33,
+        "CAR": 30
+      },
+      "mp_goals": {
+        "TBL": 1,
+        "CAR": 3
+      },
+      "xg60": {
+        "TBL": [
+          2.80314,
+          3.0177500000000004
+        ],
+        "CAR": [
+          3.0177500000000004,
+          2.80314
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "TBL",
+          "period": 1,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "TBL",
+          "period": 2,
+          "mp": 21,
+          "nhl": 21
+        },
+        {
+          "team": "TBL",
+          "period": 3,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "CAR",
+          "period": 1,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "CAR",
+          "period": 2,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "CAR",
+          "period": 3,
+          "mp": 9,
+          "nhl": 9
+        }
+      ],
+      "diagnostic_xg": {
+        "TBL": 2.80314,
+        "CAR": 3.01775
+      },
+      "identity_audit": {
+        "matched": 82,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020389,
+      "official_sha256": "a6ed98f65718be1638c744964a670bb6f77e7817bb49cc67208444d784119004",
+      "goals": {
+        "FLA": 5,
+        "OTT": 3
+      },
+      "sog": {
+        "FLA": 32,
+        "OTT": 28
+      },
+      "rows": 86,
+      "mp_sog": {
+        "FLA": 32,
+        "OTT": 28
+      },
+      "mp_goals": {
+        "FLA": 5,
+        "OTT": 3
+      },
+      "xg60": {
+        "FLA": [
+          4.9926,
+          3.804170000000001
+        ],
+        "OTT": [
+          3.804170000000001,
+          4.9926
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "FLA",
+          "period": 1,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "FLA",
+          "period": 2,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "FLA",
+          "period": 3,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "OTT",
+          "period": 1,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "OTT",
+          "period": 2,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "OTT",
+          "period": 3,
+          "mp": 19,
+          "nhl": 19
+        }
+      ],
+      "diagnostic_xg": {
+        "FLA": 4.9925999999999995,
+        "OTT": 3.80417
+      },
+      "identity_audit": {
+        "matched": 86,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020390,
+      "official_sha256": "383202e5de27f027fc8ee3278302eb7c5c3b0696bec2bf73b6ddb9d6d80b8140",
+      "goals": {
+        "NYI": 2,
+        "STL": 2
+      },
+      "sog": {
+        "NYI": 25,
+        "STL": 21
+      },
+      "rows": 88,
+      "mp_sog": {
+        "NYI": 25,
+        "STL": 21
+      },
+      "mp_goals": {
+        "NYI": 2,
+        "STL": 2
+      },
+      "xg60": {
+        "NYI": [
+          3.5072699999999988,
+          1.9612400000000003
+        ],
+        "STL": [
+          1.9612400000000003,
+          3.5072699999999988
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "NYI",
+          "period": 1,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "NYI",
+          "period": 2,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "NYI",
+          "period": 3,
+          "mp": 19,
+          "nhl": 19
+        },
+        {
+          "team": "STL",
+          "period": 1,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "STL",
+          "period": 2,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "STL",
+          "period": 3,
+          "mp": 7,
+          "nhl": 7
+        }
+      ],
+      "diagnostic_xg": {
+        "NYI": 3.50727,
+        "STL": 1.96124
+      },
+      "identity_audit": {
+        "matched": 81,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020391,
+      "official_sha256": "d73151a4e6106e67fa3409aa311831df44bb016d1147792c4b3ab5381cae5aa8",
+      "goals": {
+        "PIT": 3,
+        "CGY": 6
+      },
+      "sog": {
+        "PIT": 28,
+        "CGY": 27
+      },
+      "rows": 81,
+      "mp_sog": {
+        "PIT": 28,
+        "CGY": 27
+      },
+      "mp_goals": {
+        "PIT": 3,
+        "CGY": 6
+      },
+      "xg60": {
+        "PIT": [
+          3.4215900000000006,
+          3.3385899999999995
+        ],
+        "CGY": [
+          3.3385899999999995,
+          3.4215900000000006
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "PIT",
+          "period": 1,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "PIT",
+          "period": 2,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "PIT",
+          "period": 3,
+          "mp": 15,
+          "nhl": 16
+        },
+        {
+          "team": "CGY",
+          "period": 1,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "CGY",
+          "period": 2,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "CGY",
+          "period": 3,
+          "mp": 11,
+          "nhl": 11
+        }
+      ],
+      "diagnostic_xg": {
+        "PIT": 3.42159,
+        "CGY": 3.33859
+      },
+      "identity_audit": {
+        "matched": 80,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 1,
+        "nhl_unmatched": 2,
+        "unmatched_xg": 0.2967
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 2,
+        "remaining_mp_xg": 0.2967,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020392,
+      "official_sha256": "e15a52f8c427aeabb59b1e982db9993d4a743c37c2835541d3a3c184e584838e",
+      "goals": {
+        "WSH": 7,
+        "PHI": 3
+      },
+      "sog": {
+        "WSH": 35,
+        "PHI": 21
+      },
+      "rows": 86,
+      "mp_sog": {
+        "WSH": 35,
+        "PHI": 21
+      },
+      "mp_goals": {
+        "WSH": 7,
+        "PHI": 3
+      },
+      "xg60": {
+        "WSH": [
+          3.6173400000000004,
+          2.2991300000000003
+        ],
+        "PHI": [
+          2.2991300000000003,
+          3.6173400000000004
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "WSH",
+          "period": 1,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "WSH",
+          "period": 2,
+          "mp": 23,
+          "nhl": 23
+        },
+        {
+          "team": "WSH",
+          "period": 3,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "PHI",
+          "period": 1,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "PHI",
+          "period": 2,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "PHI",
+          "period": 3,
+          "mp": 10,
+          "nhl": 10
+        }
+      ],
+      "diagnostic_xg": {
+        "WSH": 3.61734,
+        "PHI": 2.29913
+      },
+      "identity_audit": {
+        "matched": 86,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020393,
+      "official_sha256": "3f2e02dd0553b703a77cd68c0c70b3d616e510e953caab55d7550eec6f59a7b0",
+      "goals": {
+        "CBJ": 2,
+        "NJD": 2
+      },
+      "sog": {
+        "CBJ": 20,
+        "NJD": 23
+      },
+      "rows": 81,
+      "mp_sog": {
+        "CBJ": 21,
+        "NJD": 23
+      },
+      "mp_goals": {
+        "CBJ": 2,
+        "NJD": 2
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "CBJ",
+          "period": 1,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "CBJ",
+          "period": 2,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "CBJ",
+          "period": 3,
+          "mp": 10,
+          "nhl": 9
+        },
+        {
+          "team": "NJD",
+          "period": 1,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "NJD",
+          "period": 2,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "NJD",
+          "period": 3,
+          "mp": 7,
+          "nhl": 7
+        }
+      ],
+      "diagnostic_xg": {
+        "CBJ": 2.781263,
+        "NJD": 2.06713
+      },
+      "identity_audit": {
+        "matched": 71,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 1,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0.065233
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.065233,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020394,
+      "official_sha256": "7385d4ba88cde2b994cefe78f796b31d1db5bae3de53033290b3d71ed2500b21",
+      "goals": {
+        "DET": 5,
+        "VAN": 1
+      },
+      "sog": {
+        "DET": 26,
+        "VAN": 26
+      },
+      "rows": 74,
+      "mp_sog": {
+        "DET": 26,
+        "VAN": 26
+      },
+      "mp_goals": {
+        "DET": 5,
+        "VAN": 1
+      },
+      "xg60": {
+        "DET": [
+          3.0651800000000002,
+          3.417580000000001
+        ],
+        "VAN": [
+          3.417580000000001,
+          3.0651800000000002
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "DET",
+          "period": 1,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "DET",
+          "period": 2,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "DET",
+          "period": 3,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "VAN",
+          "period": 1,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "VAN",
+          "period": 2,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "VAN",
+          "period": 3,
+          "mp": 12,
+          "nhl": 12
+        }
+      ],
+      "diagnostic_xg": {
+        "DET": 3.06518,
+        "VAN": 3.41758
+      },
+      "identity_audit": {
+        "matched": 74,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020395,
+      "official_sha256": "4d2f9ef8384b61803c395f167a5ed778d55009f0716b8c73b7e30280c5f8e57a",
+      "goals": {
+        "DAL": 1,
+        "NSH": 3
+      },
+      "sog": {
+        "DAL": 21,
+        "NSH": 27
+      },
+      "rows": 75,
+      "mp_sog": {
+        "DAL": 21,
+        "NSH": 27
+      },
+      "mp_goals": {
+        "DAL": 1,
+        "NSH": 3
+      },
+      "xg60": {
+        "DAL": [
+          1.7620100000000003,
+          3.843019999999999
+        ],
+        "NSH": [
+          3.843019999999999,
+          1.7620100000000003
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "DAL",
+          "period": 1,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "DAL",
+          "period": 2,
+          "mp": 4,
+          "nhl": 4
+        },
+        {
+          "team": "DAL",
+          "period": 3,
+          "mp": 19,
+          "nhl": 19
+        },
+        {
+          "team": "NSH",
+          "period": 1,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "NSH",
+          "period": 2,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "NSH",
+          "period": 3,
+          "mp": 11,
+          "nhl": 11
+        }
+      ],
+      "diagnostic_xg": {
+        "DAL": 1.76201,
+        "NSH": 3.84302
+      },
+      "identity_audit": {
+        "matched": 75,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020396,
+      "official_sha256": "c0b9241503c688236c01a48537c5406467d71c767b15d27bb48acb07b98909d5",
+      "goals": {
+        "MIN": 3,
+        "UTA": 4
+      },
+      "sog": {
+        "MIN": 25,
+        "UTA": 21
+      },
+      "rows": 67,
+      "mp_sog": {
+        "MIN": 25,
+        "UTA": 20
+      },
+      "mp_goals": {
+        "MIN": 3,
+        "UTA": 4
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "MIN",
+          "period": 1,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "MIN",
+          "period": 2,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "MIN",
+          "period": 3,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "UTA",
+          "period": 1,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "UTA",
+          "period": 2,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "UTA",
+          "period": 3,
+          "mp": 9,
+          "nhl": 9
+        }
+      ],
+      "diagnostic_xg": {
+        "MIN": 2.19196,
+        "UTA": 1.98129
+      },
+      "identity_audit": {
+        "matched": 67,
+        "type_changes": 1,
+        "changed_xg": 0.07439,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020397,
+      "official_sha256": "25334749ec0f768043d0c2189413600e5887ca3edd1b277846f5ff617c325b24",
+      "goals": {
+        "COL": 6,
+        "MTL": 0
+      },
+      "sog": {
+        "COL": 38,
+        "MTL": 28
+      },
+      "rows": 102,
+      "mp_sog": {
+        "COL": 38,
+        "MTL": 28
+      },
+      "mp_goals": {
+        "COL": 6,
+        "MTL": 0
+      },
+      "xg60": {
+        "COL": [
+          4.1294,
+          2.3826799999999997
+        ],
+        "MTL": [
+          2.3826799999999997,
+          4.1294
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "COL",
+          "period": 1,
+          "mp": 18,
+          "nhl": 18
+        },
+        {
+          "team": "COL",
+          "period": 2,
+          "mp": 23,
+          "nhl": 23
+        },
+        {
+          "team": "COL",
+          "period": 3,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "MTL",
+          "period": 1,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "MTL",
+          "period": 2,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "MTL",
+          "period": 3,
+          "mp": 19,
+          "nhl": 19
+        }
+      ],
+      "diagnostic_xg": {
+        "COL": 4.1294,
+        "MTL": 2.38268
+      },
+      "identity_audit": {
+        "matched": 102,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020398,
+      "official_sha256": "93b0899e4550e3a3298e6da7d57985e41b3de6cc7ae7eef538e5e4cff19c6cfc",
+      "goals": {
+        "ANA": 7,
+        "SJS": 0
+      },
+      "sog": {
+        "ANA": 30,
+        "SJS": 23
+      },
+      "rows": 80,
+      "mp_sog": {
+        "ANA": 30,
+        "SJS": 23
+      },
+      "mp_goals": {
+        "ANA": 7,
+        "SJS": 0
+      },
+      "xg60": {
+        "ANA": [
+          2.280739999999999,
+          2.35172
+        ],
+        "SJS": [
+          2.35172,
+          2.280739999999999
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "ANA",
+          "period": 1,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "ANA",
+          "period": 2,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "ANA",
+          "period": 3,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "SJS",
+          "period": 1,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "SJS",
+          "period": 2,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "SJS",
+          "period": 3,
+          "mp": 15,
+          "nhl": 15
+        }
+      ],
+      "diagnostic_xg": {
+        "ANA": 2.28074,
+        "SJS": 2.35172
+      },
+      "identity_audit": {
+        "matched": 80,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020399,
+      "official_sha256": "930c5f946614ee35083b3be43b60bde8872dac7210dab4960461bad5478053f6",
+      "goals": {
+        "SEA": 1,
+        "CHI": 3
+      },
+      "sog": {
+        "SEA": 30,
+        "CHI": 19
+      },
+      "rows": 97,
+      "mp_sog": {
+        "SEA": 29,
+        "CHI": 19
+      },
+      "mp_goals": {
+        "SEA": 1,
+        "CHI": 3
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "SEA",
+          "period": 1,
+          "mp": 20,
+          "nhl": 21
+        },
+        {
+          "team": "SEA",
+          "period": 2,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "SEA",
+          "period": 3,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "CHI",
+          "period": 1,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "CHI",
+          "period": 2,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "CHI",
+          "period": 3,
+          "mp": 22,
+          "nhl": 22
+        }
+      ],
+      "diagnostic_xg": {
+        "SEA": 2.48617,
+        "CHI": 3.92952
+      },
+      "identity_audit": {
+        "matched": 97,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 1,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020400,
+      "official_sha256": "1482f8f52396eb2a6031b25906de42828aa28e4c177d2c9174d05917b4954adb",
+      "goals": {
+        "BOS": 1,
+        "TOR": 3
+      },
+      "sog": {
+        "BOS": 29,
+        "TOR": 18
+      },
+      "rows": 78,
+      "mp_sog": {
+        "BOS": 29,
+        "TOR": 18
+      },
+      "mp_goals": {
+        "BOS": 1,
+        "TOR": 3
+      },
+      "xg60": {
+        "BOS": [
+          2.5159899999999995,
+          2.87101
+        ],
+        "TOR": [
+          2.87101,
+          2.5159899999999995
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "BOS",
+          "period": 1,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "BOS",
+          "period": 2,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "BOS",
+          "period": 3,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "TOR",
+          "period": 1,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "TOR",
+          "period": 2,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "TOR",
+          "period": 3,
+          "mp": 10,
+          "nhl": 10
+        }
+      ],
+      "diagnostic_xg": {
+        "BOS": 2.51599,
+        "TOR": 2.87101
+      },
+      "identity_audit": {
+        "matched": 78,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020401,
+      "official_sha256": "7e9996ea7adc7b20d4cfff9ebd18d11df8a7e397edc899ba4ea62a9f08a5573e",
+      "goals": {
+        "NJD": 5,
+        "CGY": 3
+      },
+      "sog": {
+        "NJD": 34,
+        "CGY": 29
+      },
+      "rows": 87,
+      "mp_sog": {
+        "NJD": 34,
+        "CGY": 29
+      },
+      "mp_goals": {
+        "NJD": 5,
+        "CGY": 3
+      },
+      "xg60": {
+        "NJD": [
+          4.93469,
+          2.07417
+        ],
+        "CGY": [
+          2.07417,
+          4.93469
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "NJD",
+          "period": 1,
+          "mp": 23,
+          "nhl": 23
+        },
+        {
+          "team": "NJD",
+          "period": 2,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "NJD",
+          "period": 3,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "CGY",
+          "period": 1,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "CGY",
+          "period": 2,
+          "mp": 19,
+          "nhl": 19
+        },
+        {
+          "team": "CGY",
+          "period": 3,
+          "mp": 10,
+          "nhl": 10
+        }
+      ],
+      "diagnostic_xg": {
+        "NJD": 4.93469,
+        "CGY": 2.07417
+      },
+      "identity_audit": {
+        "matched": 87,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020402,
+      "official_sha256": "e9d8178869e605454b4878e2cad5514fe23958c2b0a03ebab9c4f6af618c3927",
+      "goals": {
+        "NSH": 5,
+        "UTA": 5
+      },
+      "sog": {
+        "NSH": 18,
+        "UTA": 32
+      },
+      "rows": 93,
+      "mp_sog": {
+        "NSH": 18,
+        "UTA": 32
+      },
+      "mp_goals": {
+        "NSH": 5,
+        "UTA": 5
+      },
+      "xg60": {
+        "NSH": [
+          2.06407,
+          4.41962
+        ],
+        "UTA": [
+          4.41962,
+          2.06407
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "NSH",
+          "period": 1,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "NSH",
+          "period": 2,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "NSH",
+          "period": 3,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "UTA",
+          "period": 1,
+          "mp": 24,
+          "nhl": 24
+        },
+        {
+          "team": "UTA",
+          "period": 2,
+          "mp": 18,
+          "nhl": 18
+        },
+        {
+          "team": "UTA",
+          "period": 3,
+          "mp": 14,
+          "nhl": 14
+        }
+      ],
+      "diagnostic_xg": {
+        "NSH": 2.06407,
+        "UTA": 4.41962
+      },
+      "identity_audit": {
+        "matched": 83,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 2,
+        "nhl_unmatched": 2,
+        "unmatched_xg": 0.16913
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 2,
+        "remaining_nhl": 2,
+        "remaining_mp_xg": 0.16913,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020403,
+      "official_sha256": "722798a9e48261bdd9c2714f64311c3a42c17d59815ef523c38fd8f4b9972169",
+      "goals": {
+        "STL": 5,
+        "DAL": 3
+      },
+      "sog": {
+        "STL": 20,
+        "DAL": 28
+      },
+      "rows": 75,
+      "mp_sog": {
+        "STL": 20,
+        "DAL": 28
+      },
+      "mp_goals": {
+        "STL": 5,
+        "DAL": 3
+      },
+      "xg60": {
+        "STL": [
+          3.497890000000001,
+          3.0689100000000016
+        ],
+        "DAL": [
+          3.0689100000000016,
+          3.497890000000001
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "STL",
+          "period": 1,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "STL",
+          "period": 2,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "STL",
+          "period": 3,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "DAL",
+          "period": 1,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "DAL",
+          "period": 2,
+          "mp": 19,
+          "nhl": 19
+        },
+        {
+          "team": "DAL",
+          "period": 3,
+          "mp": 9,
+          "nhl": 9
+        }
+      ],
+      "diagnostic_xg": {
+        "STL": 3.49789,
+        "DAL": 3.06891
+      },
+      "identity_audit": {
+        "matched": 75,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020404,
+      "official_sha256": "a5452f4d99d6faa87f451f3d1df53a83ff1b62fc14819950f29519b0e9d57f6d",
+      "goals": {
+        "TBL": 2,
+        "OTT": 6
+      },
+      "sog": {
+        "TBL": 21,
+        "OTT": 21
+      },
+      "rows": 66,
+      "mp_sog": {
+        "TBL": 20,
+        "OTT": 21
+      },
+      "mp_goals": {
+        "TBL": 2,
+        "OTT": 6
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "TBL",
+          "period": 1,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "TBL",
+          "period": 2,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "TBL",
+          "period": 3,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "OTT",
+          "period": 1,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "OTT",
+          "period": 2,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "OTT",
+          "period": 3,
+          "mp": 10,
+          "nhl": 10
+        }
+      ],
+      "diagnostic_xg": {
+        "TBL": 1.9543,
+        "OTT": 2.78334
+      },
+      "identity_audit": {
+        "matched": 66,
+        "type_changes": 1,
+        "changed_xg": 0.11232,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020405,
+      "official_sha256": "fad3637b0a2c934e99cc0908eef0785bedd4b6de321aada4cf9b2bb5112c2f95",
+      "goals": {
+        "PHI": 5,
+        "VAN": 2
+      },
+      "sog": {
+        "PHI": 29,
+        "VAN": 20
+      },
+      "rows": 76,
+      "mp_sog": {
+        "PHI": 29,
+        "VAN": 20
+      },
+      "mp_goals": {
+        "PHI": 5,
+        "VAN": 2
+      },
+      "xg60": {
+        "PHI": [
+          4.15788,
+          2.2506299999999992
+        ],
+        "VAN": [
+          2.2506299999999992,
+          4.15788
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "PHI",
+          "period": 1,
+          "mp": 19,
+          "nhl": 19
+        },
+        {
+          "team": "PHI",
+          "period": 2,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "PHI",
+          "period": 3,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "VAN",
+          "period": 1,
+          "mp": 8,
+          "nhl": 9
+        },
+        {
+          "team": "VAN",
+          "period": 2,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "VAN",
+          "period": 3,
+          "mp": 7,
+          "nhl": 7
+        }
+      ],
+      "diagnostic_xg": {
+        "PHI": 4.15788,
+        "VAN": 2.25063
+      },
+      "identity_audit": {
+        "matched": 76,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 1,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020406,
+      "official_sha256": "d1e4d446d60c40ebdd2d44a35950b329f8161f55806d7f98a5f9ad3839fd8f7b",
+      "goals": {
+        "WSH": 2,
+        "FLA": 3
+      },
+      "sog": {
+        "WSH": 26,
+        "FLA": 31
+      },
+      "rows": 79,
+      "mp_sog": {
+        "WSH": 26,
+        "FLA": 31
+      },
+      "mp_goals": {
+        "WSH": 2,
+        "FLA": 3
+      },
+      "xg60": {
+        "WSH": [
+          2.5985,
+          2.8765500000000004
+        ],
+        "FLA": [
+          2.8765500000000004,
+          2.5985
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "WSH",
+          "period": 1,
+          "mp": 19,
+          "nhl": 19
+        },
+        {
+          "team": "WSH",
+          "period": 2,
+          "mp": 7,
+          "nhl": 7
+        },
+        {
+          "team": "WSH",
+          "period": 3,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "FLA",
+          "period": 1,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "FLA",
+          "period": 2,
+          "mp": 21,
+          "nhl": 21
+        },
+        {
+          "team": "FLA",
+          "period": 3,
+          "mp": 11,
+          "nhl": 11
+        }
+      ],
+      "diagnostic_xg": {
+        "WSH": 2.5985,
+        "FLA": 2.87655
+      },
+      "identity_audit": {
+        "matched": 79,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020407,
+      "official_sha256": "4a30d62ccc59b3c218dd7fb3d643a1e7011cc13980038656e314ad0df1d8b5d0",
+      "goals": {
+        "CBJ": 0,
+        "DET": 2
+      },
+      "sog": {
+        "CBJ": 18,
+        "DET": 21
+      },
+      "rows": 73,
+      "mp_sog": {
+        "CBJ": 18,
+        "DET": 21
+      },
+      "mp_goals": {
+        "CBJ": 0,
+        "DET": 2
+      },
+      "xg60": {
+        "CBJ": [
+          3.32174,
+          2.0493699999999997
+        ],
+        "DET": [
+          2.0493699999999997,
+          3.32174
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "CBJ",
+          "period": 1,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "CBJ",
+          "period": 2,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "CBJ",
+          "period": 3,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "DET",
+          "period": 1,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "DET",
+          "period": 2,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "DET",
+          "period": 3,
+          "mp": 10,
+          "nhl": 10
+        }
+      ],
+      "diagnostic_xg": {
+        "CBJ": 3.32174,
+        "DET": 2.04937
+      },
+      "identity_audit": {
+        "matched": 73,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020408,
+      "official_sha256": "9c92d2cba8aef67d91e7add21eaa6443b9ace09ddfb80c0e337fd125c8c0d7e2",
+      "goals": {
+        "MIN": 3,
+        "COL": 3
+      },
+      "sog": {
+        "MIN": 22,
+        "COL": 27
+      },
+      "rows": 79,
+      "mp_sog": {
+        "MIN": 22,
+        "COL": 27
+      },
+      "mp_goals": {
+        "MIN": 3,
+        "COL": 3
+      },
+      "xg60": {
+        "MIN": [
+          2.6094799999999996,
+          2.6444900000000002
+        ],
+        "COL": [
+          2.6444900000000002,
+          2.6094799999999996
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "MIN",
+          "period": 1,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "MIN",
+          "period": 2,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "MIN",
+          "period": 3,
+          "mp": 4,
+          "nhl": 4
+        },
+        {
+          "team": "COL",
+          "period": 1,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "COL",
+          "period": 2,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "COL",
+          "period": 3,
+          "mp": 15,
+          "nhl": 15
+        }
+      ],
+      "diagnostic_xg": {
+        "MIN": 2.60948,
+        "COL": 2.64449
+      },
+      "identity_audit": {
+        "matched": 71,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020409,
+      "official_sha256": "56735233bbba31474c18b22757b3286fd1bfc05973efbcaeaa6a24b3186b026c",
+      "goals": {
+        "ANA": 3,
+        "LAK": 5
+      },
+      "sog": {
+        "ANA": 28,
+        "LAK": 21
+      },
+      "rows": 77,
+      "mp_sog": {
+        "ANA": 28,
+        "LAK": 21
+      },
+      "mp_goals": {
+        "ANA": 3,
+        "LAK": 5
+      },
+      "xg60": {
+        "ANA": [
+          2.4116499999999994,
+          2.9655
+        ],
+        "LAK": [
+          2.9655,
+          2.4116499999999994
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "ANA",
+          "period": 1,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "ANA",
+          "period": 2,
+          "mp": 18,
+          "nhl": 18
+        },
+        {
+          "team": "ANA",
+          "period": 3,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "LAK",
+          "period": 1,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "LAK",
+          "period": 2,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "LAK",
+          "period": 3,
+          "mp": 10,
+          "nhl": 10
+        }
+      ],
+      "diagnostic_xg": {
+        "ANA": 2.41165,
+        "LAK": 2.9655
+      },
+      "identity_audit": {
+        "matched": 77,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020410,
+      "official_sha256": "e9c89b8b4f472e6f9ef348b29d942c2a4640301263f3a748c46e058bd477e95f",
+      "goals": {
+        "SJS": 4,
+        "VGK": 1
+      },
+      "sog": {
+        "SJS": 33,
+        "VGK": 28
+      },
+      "rows": 84,
+      "mp_sog": {
+        "SJS": 33,
+        "VGK": 28
+      },
+      "mp_goals": {
+        "SJS": 4,
+        "VGK": 1
+      },
+      "xg60": {
+        "SJS": [
+          4.450150000000001,
+          2.5756999999999994
+        ],
+        "VGK": [
+          2.5756999999999994,
+          4.450150000000001
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "SJS",
+          "period": 1,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "SJS",
+          "period": 2,
+          "mp": 19,
+          "nhl": 19
+        },
+        {
+          "team": "SJS",
+          "period": 3,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "VGK",
+          "period": 1,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "VGK",
+          "period": 2,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "VGK",
+          "period": 3,
+          "mp": 9,
+          "nhl": 9
+        }
+      ],
+      "diagnostic_xg": {
+        "SJS": 4.45015,
+        "VGK": 2.5757
+      },
+      "identity_audit": {
+        "matched": 82,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 2,
+        "nhl_unmatched": 2,
+        "unmatched_xg": 0.07949
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 2,
+        "remaining_nhl": 2,
+        "remaining_mp_xg": 0.07949,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020411,
+      "official_sha256": "b35b38175d9a339764c584a17277fb51c94e9df83e6452b3e8c4670ae5f16241",
+      "goals": {
+        "CHI": 2,
+        "NYR": 1
+      },
+      "sog": {
+        "CHI": 10,
+        "NYR": 31
+      },
+      "rows": 67,
+      "mp_sog": {
+        "CHI": 10,
+        "NYR": 31
+      },
+      "mp_goals": {
+        "CHI": 2,
+        "NYR": 1
+      },
+      "xg60": {
+        "CHI": [
+          1.3513500000000003,
+          3.0129999999999986
+        ],
+        "NYR": [
+          3.0129999999999986,
+          1.3513500000000003
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "CHI",
+          "period": 1,
+          "mp": 5,
+          "nhl": 5
+        },
+        {
+          "team": "CHI",
+          "period": 2,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "CHI",
+          "period": 3,
+          "mp": 1,
+          "nhl": 1
+        },
+        {
+          "team": "NYR",
+          "period": 1,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "NYR",
+          "period": 2,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "NYR",
+          "period": 3,
+          "mp": 23,
+          "nhl": 23
+        }
+      ],
+      "diagnostic_xg": {
+        "CHI": 1.35135,
+        "NYR": 3.013
+      },
+      "identity_audit": {
+        "matched": 67,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020412,
+      "official_sha256": "62df8bab1e350412cbe70c824348ddceb8c690f2c0fb4abc49acb911f72a87ca",
+      "goals": {
+        "NYI": 1,
+        "WPG": 3
+      },
+      "sog": {
+        "NYI": 28,
+        "WPG": 37
+      },
+      "rows": 86,
+      "mp_sog": {
+        "NYI": 27,
+        "WPG": 37
+      },
+      "mp_goals": {
+        "NYI": 1,
+        "WPG": 3
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "NYI",
+          "period": 1,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "NYI",
+          "period": 2,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "NYI",
+          "period": 3,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "WPG",
+          "period": 1,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "WPG",
+          "period": 2,
+          "mp": 19,
+          "nhl": 19
+        },
+        {
+          "team": "WPG",
+          "period": 3,
+          "mp": 15,
+          "nhl": 15
+        }
+      ],
+      "diagnostic_xg": {
+        "NYI": 1.97647,
+        "WPG": 5.51751
+      },
+      "identity_audit": {
+        "matched": 86,
+        "type_changes": 1,
+        "changed_xg": 0.0975,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020413,
+      "official_sha256": "f6149637117bad3a359d8ee5882b36bd810e2ac49411170a652b7d3fc83754bf",
+      "goals": {
+        "BUF": 3,
+        "PIT": 6
+      },
+      "sog": {
+        "BUF": 23,
+        "PIT": 29
+      },
+      "rows": 69,
+      "mp_sog": {
+        "BUF": 23,
+        "PIT": 29
+      },
+      "mp_goals": {
+        "BUF": 3,
+        "PIT": 6
+      },
+      "xg60": {
+        "BUF": [
+          3.0412800000000004,
+          2.2462099999999996
+        ],
+        "PIT": [
+          2.2462099999999996,
+          3.0412800000000004
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "BUF",
+          "period": 1,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "BUF",
+          "period": 2,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "BUF",
+          "period": 3,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "PIT",
+          "period": 1,
+          "mp": 7,
+          "nhl": 7
+        },
+        {
+          "team": "PIT",
+          "period": 2,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "PIT",
+          "period": 3,
+          "mp": 11,
+          "nhl": 11
+        }
+      ],
+      "diagnostic_xg": {
+        "BUF": 3.04128,
+        "PIT": 2.24621
+      },
+      "identity_audit": {
+        "matched": 69,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020414,
+      "official_sha256": "1f00a830d47cca06f9d21158be553b2a8a63b3170fb053f796541004842b0d8e",
+      "goals": {
+        "EDM": 2,
+        "SEA": 4
+      },
+      "sog": {
+        "EDM": 27,
+        "SEA": 32
+      },
+      "rows": 90,
+      "mp_sog": {
+        "EDM": 27,
+        "SEA": 32
+      },
+      "mp_goals": {
+        "EDM": 2,
+        "SEA": 4
+      },
+      "xg60": {
+        "EDM": [
+          2.95629,
+          2.78534
+        ],
+        "SEA": [
+          2.78534,
+          2.95629
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "EDM",
+          "period": 1,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "EDM",
+          "period": 2,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "EDM",
+          "period": 3,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "SEA",
+          "period": 1,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "SEA",
+          "period": 2,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "SEA",
+          "period": 3,
+          "mp": 22,
+          "nhl": 22
+        }
+      ],
+      "diagnostic_xg": {
+        "EDM": 2.95629,
+        "SEA": 2.78534
+      },
+      "identity_audit": {
+        "matched": 90,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020415,
+      "official_sha256": "ec1dbfdcde1e0a58587167f43b504bce908c76a2deceb0be2458df9f142f41f7",
+      "goals": {
+        "VGK": 6,
+        "MTL": 2
+      },
+      "sog": {
+        "VGK": 20,
+        "MTL": 24
+      },
+      "rows": 69,
+      "mp_sog": {
+        "VGK": 20,
+        "MTL": 24
+      },
+      "mp_goals": {
+        "VGK": 6,
+        "MTL": 2
+      },
+      "xg60": {
+        "VGK": [
+          2.80419,
+          1.95612
+        ],
+        "MTL": [
+          1.95612,
+          2.80419
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "VGK",
+          "period": 1,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "VGK",
+          "period": 2,
+          "mp": 7,
+          "nhl": 7
+        },
+        {
+          "team": "VGK",
+          "period": 3,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "MTL",
+          "period": 1,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "MTL",
+          "period": 2,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "MTL",
+          "period": 3,
+          "mp": 10,
+          "nhl": 10
+        }
+      ],
+      "diagnostic_xg": {
+        "VGK": 2.80419,
+        "MTL": 1.95612
+      },
+      "identity_audit": {
+        "matched": 69,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020416,
+      "official_sha256": "a8af2f25635dcd7257d491d65e4f2f6ab810ebc95c0d9fd1e0379cbbed7b151b",
+      "goals": {
+        "FLA": 1,
+        "TBL": 2
+      },
+      "sog": {
+        "FLA": 17,
+        "TBL": 21
+      },
+      "rows": 65,
+      "mp_sog": {
+        "FLA": 17,
+        "TBL": 21
+      },
+      "mp_goals": {
+        "FLA": 1,
+        "TBL": 2
+      },
+      "xg60": {
+        "FLA": [
+          1.7304699999999995,
+          3.8779899999999996
+        ],
+        "TBL": [
+          3.8779899999999996,
+          1.7304699999999995
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "FLA",
+          "period": 1,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "FLA",
+          "period": 2,
+          "mp": 6,
+          "nhl": 6
+        },
+        {
+          "team": "FLA",
+          "period": 3,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "TBL",
+          "period": 1,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "TBL",
+          "period": 2,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "TBL",
+          "period": 3,
+          "mp": 16,
+          "nhl": 16
+        }
+      ],
+      "diagnostic_xg": {
+        "FLA": 1.73047,
+        "TBL": 3.87799
+      },
+      "identity_audit": {
+        "matched": 64,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 1,
+        "nhl_unmatched": 1,
+        "unmatched_xg": 0.12965
+      },
+      "tolerance_audit": {
+        "additional_matches": 1,
+        "recovered_xg": 0.12965,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": [
+          {
+            "team": "FLA",
+            "period": 1,
+            "mp_second": 799,
+            "nhl_second": 800,
+            "player": 8477493,
+            "xg": 0.12965
+          }
+        ]
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020417,
+      "official_sha256": "53ff5d6d614538d9d3b3dae48a9468bdb5b66523939351bda5f559efa2261631",
+      "goals": {
+        "DET": 2,
+        "NSH": 3
+      },
+      "sog": {
+        "DET": 34,
+        "NSH": 21
+      },
+      "rows": 85,
+      "mp_sog": {
+        "DET": 34,
+        "NSH": 21
+      },
+      "mp_goals": {
+        "DET": 2,
+        "NSH": 3
+      },
+      "xg60": {
+        "DET": [
+          3.4410199999999995,
+          2.60212
+        ],
+        "NSH": [
+          2.60212,
+          3.4410199999999995
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "DET",
+          "period": 1,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "DET",
+          "period": 2,
+          "mp": 18,
+          "nhl": 18
+        },
+        {
+          "team": "DET",
+          "period": 3,
+          "mp": 23,
+          "nhl": 23
+        },
+        {
+          "team": "NSH",
+          "period": 1,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "NSH",
+          "period": 2,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "NSH",
+          "period": 3,
+          "mp": 9,
+          "nhl": 9
+        }
+      ],
+      "diagnostic_xg": {
+        "DET": 3.44102,
+        "NSH": 2.60212
+      },
+      "identity_audit": {
+        "matched": 83,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 2,
+        "nhl_unmatched": 2,
+        "unmatched_xg": 0.16983
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 2,
+        "remaining_nhl": 2,
+        "remaining_mp_xg": 0.16983,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020418,
+      "official_sha256": "c09be84d23d0f96818e78fe078cb8b9a15514def57397f9aebf198c2ebef1309",
+      "goals": {
+        "NJD": 2,
+        "WPG": 1
+      },
+      "sog": {
+        "NJD": 30,
+        "WPG": 32
+      },
+      "rows": 87,
+      "mp_sog": {
+        "NJD": 30,
+        "WPG": 31
+      },
+      "mp_goals": {
+        "NJD": 2,
+        "WPG": 1
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "NJD",
+          "period": 1,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "NJD",
+          "period": 2,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "NJD",
+          "period": 3,
+          "mp": 20,
+          "nhl": 20
+        },
+        {
+          "team": "WPG",
+          "period": 1,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "WPG",
+          "period": 2,
+          "mp": 18,
+          "nhl": 18
+        },
+        {
+          "team": "WPG",
+          "period": 3,
+          "mp": 17,
+          "nhl": 17
+        }
+      ],
+      "diagnostic_xg": {
+        "NJD": 2.54341,
+        "WPG": 2.49453
+      },
+      "identity_audit": {
+        "matched": 87,
+        "type_changes": 1,
+        "changed_xg": 0.02284,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020419,
+      "official_sha256": "4f76081b626e08fe44ae11ae6cf33f6a11d3c26ffd9ac94dd7c7c1f93a4f284f",
+      "goals": {
+        "NYR": 1,
+        "CGY": 0
+      },
+      "sog": {
+        "NYR": 29,
+        "CGY": 30
+      },
+      "rows": 88,
+      "mp_sog": {
+        "NYR": 29,
+        "CGY": 30
+      },
+      "mp_goals": {
+        "NYR": 1,
+        "CGY": 0
+      },
+      "xg60": {
+        "NYR": [
+          4.460319999999999,
+          2.01065
+        ],
+        "CGY": [
+          2.01065,
+          4.460319999999999
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "NYR",
+          "period": 1,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "NYR",
+          "period": 2,
+          "mp": 19,
+          "nhl": 19
+        },
+        {
+          "team": "NYR",
+          "period": 3,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "CGY",
+          "period": 1,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "CGY",
+          "period": 2,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "CGY",
+          "period": 3,
+          "mp": 17,
+          "nhl": 17
+        }
+      ],
+      "diagnostic_xg": {
+        "NYR": 4.46032,
+        "CGY": 2.01065
+      },
+      "identity_audit": {
+        "matched": 88,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020420,
+      "official_sha256": "76e07bdadb53f63382eb98ad805f68785c3f22fa9d9132d5791abafd2f547b9c",
+      "goals": {
+        "PIT": 2,
+        "TOR": 2
+      },
+      "sog": {
+        "PIT": 37,
+        "TOR": 14
+      },
+      "rows": 86,
+      "mp_sog": {
+        "PIT": 37,
+        "TOR": 15
+      },
+      "mp_goals": {
+        "PIT": 2,
+        "TOR": 2
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "PIT",
+          "period": 1,
+          "mp": 19,
+          "nhl": 18
+        },
+        {
+          "team": "PIT",
+          "period": 2,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "PIT",
+          "period": 3,
+          "mp": 23,
+          "nhl": 22
+        },
+        {
+          "team": "TOR",
+          "period": 1,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "TOR",
+          "period": 2,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "TOR",
+          "period": 3,
+          "mp": 6,
+          "nhl": 5
+        }
+      ],
+      "diagnostic_xg": {
+        "PIT": 3.71924,
+        "TOR": 1.52123
+      },
+      "identity_audit": {
+        "matched": 76,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 3,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0.07773
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 3,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.07773,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020421,
+      "official_sha256": "a246caffff04b067d3f0ee251f26a100f2088047a6328d47bcade861507d67c0",
+      "goals": {
+        "CAR": 3,
+        "OTT": 2
+      },
+      "sog": {
+        "CAR": 38,
+        "OTT": 25
+      },
+      "rows": 92,
+      "mp_sog": {
+        "CAR": 37,
+        "OTT": 25
+      },
+      "mp_goals": {
+        "CAR": 3,
+        "OTT": 2
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "CAR",
+          "period": 1,
+          "mp": 18,
+          "nhl": 18
+        },
+        {
+          "team": "CAR",
+          "period": 2,
+          "mp": 23,
+          "nhl": 23
+        },
+        {
+          "team": "CAR",
+          "period": 3,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "OTT",
+          "period": 1,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "OTT",
+          "period": 2,
+          "mp": 7,
+          "nhl": 7
+        },
+        {
+          "team": "OTT",
+          "period": 3,
+          "mp": 18,
+          "nhl": 18
+        }
+      ],
+      "diagnostic_xg": {
+        "CAR": 4.86167,
+        "OTT": 2.93416
+      },
+      "identity_audit": {
+        "matched": 92,
+        "type_changes": 1,
+        "changed_xg": 0.06944,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020422,
+      "official_sha256": "266050208f7c2dcd8c8bb1dceb50fe19d3fdecbfc8f846b27c749868936b9ee9",
+      "goals": {
+        "STL": 1,
+        "WSH": 4
+      },
+      "sog": {
+        "STL": 16,
+        "WSH": 33
+      },
+      "rows": 83,
+      "mp_sog": {
+        "STL": 15,
+        "WSH": 33
+      },
+      "mp_goals": {
+        "STL": 1,
+        "WSH": 4
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "STL",
+          "period": 1,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "STL",
+          "period": 2,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "STL",
+          "period": 3,
+          "mp": 12,
+          "nhl": 13
+        },
+        {
+          "team": "WSH",
+          "period": 1,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "WSH",
+          "period": 2,
+          "mp": 22,
+          "nhl": 22
+        },
+        {
+          "team": "WSH",
+          "period": 3,
+          "mp": 16,
+          "nhl": 16
+        }
+      ],
+      "diagnostic_xg": {
+        "STL": 2.03944,
+        "WSH": 3.45063
+      },
+      "identity_audit": {
+        "matched": 83,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 1,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020423,
+      "official_sha256": "f4c1cb6175649ade239c9a89ef9c90682c0496aa363b0ce02f4713a85e7a4d17",
+      "goals": {
+        "PHI": 1,
+        "NYI": 2
+      },
+      "sog": {
+        "PHI": 22,
+        "NYI": 26
+      },
+      "rows": 80,
+      "mp_sog": {
+        "PHI": 22,
+        "NYI": 26
+      },
+      "mp_goals": {
+        "PHI": 1,
+        "NYI": 2
+      },
+      "xg60": {
+        "PHI": [
+          3.3376,
+          2.06491
+        ],
+        "NYI": [
+          2.06491,
+          3.3376
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "PHI",
+          "period": 1,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "PHI",
+          "period": 2,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "PHI",
+          "period": 3,
+          "mp": 18,
+          "nhl": 18
+        },
+        {
+          "team": "NYI",
+          "period": 1,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "NYI",
+          "period": 2,
+          "mp": 16,
+          "nhl": 15
+        },
+        {
+          "team": "NYI",
+          "period": 3,
+          "mp": 9,
+          "nhl": 9
+        }
+      ],
+      "diagnostic_xg": {
+        "PHI": 3.3376,
+        "NYI": 2.06491
+      },
+      "identity_audit": {
+        "matched": 79,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 1,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0.04257
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0.04257,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020424,
+      "official_sha256": "569fad2bba400d254d8dea8860347736b539375ef945b1dd61da7f36adb4477b",
+      "goals": {
+        "DAL": 7,
+        "UTA": 4
+      },
+      "sog": {
+        "DAL": 29,
+        "UTA": 39
+      },
+      "rows": 86,
+      "mp_sog": {
+        "DAL": 28,
+        "UTA": 39
+      },
+      "mp_goals": {
+        "DAL": 7,
+        "UTA": 4
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "DAL",
+          "period": 1,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "DAL",
+          "period": 2,
+          "mp": 18,
+          "nhl": 19
+        },
+        {
+          "team": "DAL",
+          "period": 3,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "UTA",
+          "period": 1,
+          "mp": 18,
+          "nhl": 18
+        },
+        {
+          "team": "UTA",
+          "period": 2,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "UTA",
+          "period": 3,
+          "mp": 22,
+          "nhl": 22
+        }
+      ],
+      "diagnostic_xg": {
+        "DAL": 3.80752,
+        "UTA": 3.62861
+      },
+      "identity_audit": {
+        "matched": 86,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 1,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    },
+    {
+      "id": 2026020425,
+      "official_sha256": "1e3f832925efaa9006124ef12f7729c0aff907c3feec5f933c08f29f129de46e",
+      "goals": {
+        "COL": 6,
+        "SJS": 3
+      },
+      "sog": {
+        "COL": 28,
+        "SJS": 30
+      },
+      "rows": 89,
+      "mp_sog": {
+        "COL": 28,
+        "SJS": 30
+      },
+      "mp_goals": {
+        "COL": 6,
+        "SJS": 3
+      },
+      "xg60": {
+        "COL": [
+          3.769780000000001,
+          2.8152199999999996
+        ],
+        "SJS": [
+          2.8152199999999996,
+          3.769780000000001
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "COL",
+          "period": 1,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "COL",
+          "period": 2,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "COL",
+          "period": 3,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "SJS",
+          "period": 1,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "SJS",
+          "period": 2,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "SJS",
+          "period": 3,
+          "mp": 22,
+          "nhl": 22
+        }
+      ],
+      "diagnostic_xg": {
+        "COL": 3.76978,
+        "SJS": 2.81522
+      },
+      "identity_audit": {
+        "matched": 89,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020426,
+      "official_sha256": "ff77253e0132c463e488d3b05e601c8c1d7eab483ff1d141fc1f54ec1b579621",
+      "goals": {
+        "LAK": 5,
+        "ANA": 4
+      },
+      "sog": {
+        "LAK": 32,
+        "ANA": 35
+      },
+      "rows": 91,
+      "mp_sog": {
+        "LAK": 32,
+        "ANA": 34
+      },
+      "mp_goals": {
+        "LAK": 5,
+        "ANA": 4
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "LAK",
+          "period": 1,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "LAK",
+          "period": 2,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "LAK",
+          "period": 3,
+          "mp": 18,
+          "nhl": 18
+        },
+        {
+          "team": "ANA",
+          "period": 1,
+          "mp": 10,
+          "nhl": 10
+        },
+        {
+          "team": "ANA",
+          "period": 2,
+          "mp": 21,
+          "nhl": 21
+        },
+        {
+          "team": "ANA",
+          "period": 3,
+          "mp": 17,
+          "nhl": 17
+        }
+      ],
+      "diagnostic_xg": {
+        "LAK": 3.58346,
+        "ANA": 2.45309
+      },
+      "identity_audit": {
+        "matched": 91,
+        "type_changes": 1,
+        "changed_xg": 0.00517,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020427,
+      "official_sha256": "9af0eaf33f91c5616be3a17960e63a049fa23c59ca4a9dc161c31ff9f98e0e6a",
+      "goals": {
+        "SEA": 2,
+        "EDM": 2
+      },
+      "sog": {
+        "SEA": 22,
+        "EDM": 27
+      },
+      "rows": 96,
+      "mp_sog": {
+        "SEA": 21,
+        "EDM": 27
+      },
+      "mp_goals": {
+        "SEA": 2,
+        "EDM": 2
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "SEA",
+          "period": 1,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "SEA",
+          "period": 2,
+          "mp": 18,
+          "nhl": 18
+        },
+        {
+          "team": "SEA",
+          "period": 3,
+          "mp": 8,
+          "nhl": 8
+        },
+        {
+          "team": "EDM",
+          "period": 1,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "EDM",
+          "period": 2,
+          "mp": 18,
+          "nhl": 18
+        },
+        {
+          "team": "EDM",
+          "period": 3,
+          "mp": 21,
+          "nhl": 21
+        }
+      ],
+      "diagnostic_xg": {
+        "SEA": 3.12287,
+        "EDM": 3.54655
+      },
+      "identity_audit": {
+        "matched": 95,
+        "type_changes": 1,
+        "changed_xg": 0.02284,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020428,
+      "official_sha256": "a9963448b7241ef555914f6dd93a62cac19e3c14692575e12baa72d75b1b334d",
+      "goals": {
+        "CHI": 3,
+        "MIN": 2
+      },
+      "sog": {
+        "CHI": 22,
+        "MIN": 23
+      },
+      "rows": 75,
+      "mp_sog": {
+        "CHI": 22,
+        "MIN": 23
+      },
+      "mp_goals": {
+        "CHI": 3,
+        "MIN": 2
+      },
+      "xg60": {
+        "CHI": [
+          2.3522299999999996,
+          2.30049
+        ],
+        "MIN": [
+          2.30049,
+          2.3522299999999996
+        ]
+      },
+      "status": "accepted",
+      "attempt_deltas": [
+        {
+          "team": "CHI",
+          "period": 1,
+          "mp": 22,
+          "nhl": 22
+        },
+        {
+          "team": "CHI",
+          "period": 2,
+          "mp": 6,
+          "nhl": 6
+        },
+        {
+          "team": "CHI",
+          "period": 3,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "MIN",
+          "period": 1,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "MIN",
+          "period": 2,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "MIN",
+          "period": 3,
+          "mp": 13,
+          "nhl": 13
+        }
+      ],
+      "diagnostic_xg": {
+        "CHI": 2.35223,
+        "MIN": 2.30049
+      },
+      "identity_audit": {
+        "matched": 75,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020429,
+      "official_sha256": "b135c25ea647ccafac3d48bd051dd4c4c39eddf21a0e35870dd2cd67f2f364d0",
+      "goals": {
+        "BOS": 3,
+        "VAN": 3
+      },
+      "sog": {
+        "BOS": 36,
+        "VAN": 23
+      },
+      "rows": 87,
+      "mp_sog": {
+        "BOS": 35,
+        "VAN": 22
+      },
+      "mp_goals": {
+        "BOS": 3,
+        "VAN": 3
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "BOS",
+          "period": 1,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "BOS",
+          "period": 2,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "BOS",
+          "period": 3,
+          "mp": 14,
+          "nhl": 14
+        },
+        {
+          "team": "VAN",
+          "period": 1,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "VAN",
+          "period": 2,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "VAN",
+          "period": 3,
+          "mp": 9,
+          "nhl": 9
+        }
+      ],
+      "diagnostic_xg": {
+        "BOS": 3.55371,
+        "VAN": 2.22904
+      },
+      "identity_audit": {
+        "matched": 82,
+        "type_changes": 2,
+        "changed_xg": 0.035570000000000004,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 0,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 0,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": true,
+        "goal_conflicts": 0,
+        "eligible": true
+      }
+    },
+    {
+      "id": 2026020430,
+      "official_sha256": "2f40f3b10d44fbf987a6a11d78b37b8f3dba521f73c9863f13e0afff8f3cbc54",
+      "goals": {
+        "NSH": 2,
+        "OTT": 3
+      },
+      "sog": {
+        "NSH": 28,
+        "OTT": 31
+      },
+      "rows": 77,
+      "mp_sog": {
+        "NSH": 28,
+        "OTT": 30
+      },
+      "mp_goals": {
+        "NSH": 2,
+        "OTT": 3
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "NSH",
+          "period": 1,
+          "mp": 16,
+          "nhl": 16
+        },
+        {
+          "team": "NSH",
+          "period": 2,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "NSH",
+          "period": 3,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "OTT",
+          "period": 1,
+          "mp": 17,
+          "nhl": 17
+        },
+        {
+          "team": "OTT",
+          "period": 2,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "OTT",
+          "period": 3,
+          "mp": 9,
+          "nhl": 9
+        }
+      ],
+      "diagnostic_xg": {
+        "NSH": 1.80903,
+        "OTT": 2.1972
+      },
+      "identity_audit": {
+        "matched": 76,
+        "type_changes": 1,
+        "changed_xg": 0.17141,
+        "mp_unmatched": 1,
+        "nhl_unmatched": 1,
+        "unmatched_xg": 0.04757
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 1,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0.04757,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      }
+    }
+  ]
+}
