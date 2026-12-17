@@ -1,0 +1,23 @@
+name: xG60 frozen window calculation
+on:
+  push:
+    branches: [audit/moneypuck-sog-20261216]
+    paths: ['.github/workflows/xg60-frozen-window.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/audit/moneypuck-sog-20261216'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/audit_xg60_frozen_window.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: xg60-frozen-window
+          path: xg60-frozen-window.json
