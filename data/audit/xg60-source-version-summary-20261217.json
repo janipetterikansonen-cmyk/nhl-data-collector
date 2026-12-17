@@ -1,0 +1,14 @@
+{
+  "run": 50039451763,
+  "job": 154257505666,
+  "summary": {
+    "total": 497,
+    "comparable": 497,
+    "changed": 0,
+    "max_abs_delta": 0,
+    "source_sha256": {
+      "2026": "05bbd342952318ced90549d6c2d5fbfaf7063b180928ba339e701c74c44bb5c0"
+    }
+  },
+  "limitation": "Aggregate comparison only; not raw shot identity validation."
+}
