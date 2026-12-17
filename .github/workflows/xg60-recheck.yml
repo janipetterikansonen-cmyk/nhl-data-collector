@@ -2,7 +2,7 @@ name: xG60 rejected cohort recheck
 on:
   push:
     branches: [audit/moneypuck-sog-20261216]
-    paths: ['scripts/audit_xg60_recheck.py','scripts/xg60_official.py','.github/workflows/xg60-recheck-audit.yml']
+    paths: ['scripts/audit_xg60_recheck.py','.github/workflows/xg60-recheck.yml']
   workflow_dispatch:
 permissions:
   contents: read
