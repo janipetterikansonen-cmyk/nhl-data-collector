@@ -1,0 +1,100 @@
+{
+  "run": 50139230580,
+  "games": 550,
+  "multi": {
+    "3": {
+      "coupons": 155,
+      "unpaired_games": 85,
+      "coverage": {
+        "16": {
+          "B_hits": 0,
+          "C_hits": 0,
+          "B_only": 0,
+          "C_only": 0,
+          "both": 0,
+          "exact_mcnemar_p": 1
+        },
+        "32": {
+          "B_hits": 1,
+          "C_hits": 0,
+          "B_only": 1,
+          "C_only": 0,
+          "both": 0,
+          "exact_mcnemar_p": 1
+        },
+        "64": {
+          "B_hits": 2,
+          "C_hits": 2,
+          "B_only": 0,
+          "C_only": 0,
+          "both": 2,
+          "exact_mcnemar_p": 1
+        }
+      },
+      "mass": {
+        "16": {
+          "B": 0.002243698623271408,
+          "C": 0.0024035659558674567
+        },
+        "32": {
+          "B": 0.004298575823135302,
+          "C": 0.004586685240168258
+        },
+        "64": {
+          "B": 0.008110670352793841,
+          "C": 0.0086214495262164
+        }
+      }
+    },
+    "4": {
+      "coupons": 106,
+      "unpaired_games": 126,
+      "coverage": {
+        "16": {
+          "B_hits": 0,
+          "C_hits": 0,
+          "B_only": 0,
+          "C_only": 0,
+          "both": 0,
+          "exact_mcnemar_p": 1
+        },
+        "32": {
+          "B_hits": 0,
+          "C_hits": 0,
+          "B_only": 0,
+          "C_only": 0,
+          "both": 0,
+          "exact_mcnemar_p": 1
+        },
+        "64": {
+          "B_hits": 0,
+          "C_hits": 0,
+          "B_only": 0,
+          "C_only": 0,
+          "both": 0,
+          "exact_mcnemar_p": 1
+        }
+      },
+      "mass": {
+        "16": {
+          "B": 0.00012238438772016976,
+          "C": 0.00013453748226995225
+        },
+        "32": {
+          "B": 0.00023755639728647142,
+          "C": 0.00026046028345348145
+        },
+        "64": {
+          "B": 0.00045736952608671814,
+          "C": 0.0004999501412190441
+        }
+      }
+    }
+  },
+  "hashes": {
+    "2025": "7863a4fc86ae226809d3272f40d1793946050759b862aa957b8459f6157b0f19",
+    "2026": "05bbd342952318ced90549d6c2d5fbfaf7063b180928ba339e701c74c44bb5c0",
+    "team": "82db8074e7f299c92d3a298973378a0d58163badf8bfc214b1a9013bd130855c"
+  },
+  "scope": "Same-day disjoint groups within each size; groups overlap across sizes; retrospective, nominal p-values only."
+}
