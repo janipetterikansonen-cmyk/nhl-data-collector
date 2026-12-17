@@ -1,0 +1,180 @@
+{
+  "run": 50141311611,
+  "individual": {
+    "n": 550,
+    "excluded": {},
+    "actual_draw": 0.22,
+    "hashes": {
+      "2025": "7863a4fc86ae226809d3272f40d1793946050759b862aa957b8459f6157b0f19",
+      "2026": "05bbd342952318ced90549d6c2d5fbfaf7063b180928ba339e701c74c44bb5c0",
+      "team": "82db8074e7f299c92d3a298973378a0d58163badf8bfc214b1a9013bd130855c"
+    },
+    "B": {
+      "logloss": 3.874826519496423,
+      "brier": 0.634330001284332,
+      "draw": 0.1637463418468217,
+      "lh": 3.170797793186689,
+      "la": 2.791686243744539,
+      "top1": 0.03636363636363636
+    },
+    "C": {
+      "logloss": 3.8785674513006994,
+      "brier": 0.6335024836561841,
+      "draw": 0.1657097164815755,
+      "lh": 3.1007582086384184,
+      "la": 2.7295746874149236,
+      "top1": 0.045454545454545456
+    },
+    "paired_logloss_C_minus_B": 0.0037409318042764816
+  },
+  "historical_moniveto": {
+    "games": 550,
+    "coupons": 256,
+    "unpaired_games": 38,
+    "top1": {
+      "B_hits": 20,
+      "C_hits": 25,
+      "B_only": 3,
+      "C_only": 8,
+      "both": 17,
+      "exact_mcnemar_p": 0.2265625
+    },
+    "coverage": {
+      "16": {
+        "B_hits": 10,
+        "C_hits": 9,
+        "B_only": 2,
+        "C_only": 1,
+        "both": 8,
+        "exact_mcnemar_p": 1
+      },
+      "32": {
+        "B_hits": 21,
+        "C_hits": 18,
+        "B_only": 3,
+        "C_only": 0,
+        "both": 18,
+        "exact_mcnemar_p": 0.25
+      },
+      "64": {
+        "B_hits": 30,
+        "C_hits": 30,
+        "B_only": 0,
+        "C_only": 0,
+        "both": 30,
+        "exact_mcnemar_p": 1
+      }
+    },
+    "hashes": {
+      "2025": "7863a4fc86ae226809d3272f40d1793946050759b862aa957b8459f6157b0f19",
+      "2026": "05bbd342952318ced90549d6c2d5fbfaf7063b180928ba339e701c74c44bb5c0",
+      "team": "82db8074e7f299c92d3a298973378a0d58163badf8bfc214b1a9013bd130855c"
+    },
+    "scope": "Retrospective same-day disjoint game pairs; nominal paired p-values assume independent pairs, not adjusted for repeated teams or multiple tests."
+  },
+  "historical_multi": {
+    "games": 550,
+    "multi": {
+      "3": {
+        "coupons": 155,
+        "unpaired_games": 85,
+        "coverage": {
+          "16": {
+            "B_hits": 0,
+            "C_hits": 0,
+            "B_only": 0,
+            "C_only": 0,
+            "both": 0,
+            "exact_mcnemar_p": 1
+          },
+          "32": {
+            "B_hits": 1,
+            "C_hits": 0,
+            "B_only": 1,
+            "C_only": 0,
+            "both": 0,
+            "exact_mcnemar_p": 1
+          },
+          "64": {
+            "B_hits": 2,
+            "C_hits": 2,
+            "B_only": 0,
+            "C_only": 0,
+            "both": 2,
+            "exact_mcnemar_p": 1
+          }
+        },
+        "mass": {
+          "16": {
+            "B": 0.002243698623271408,
+            "C": 0.0024035659558674567
+          },
+          "32": {
+            "B": 0.004298575823135302,
+            "C": 0.004586685240168258
+          },
+          "64": {
+            "B": 0.008110670352793841,
+            "C": 0.0086214495262164
+          }
+        }
+      },
+      "4": {
+        "coupons": 106,
+        "unpaired_games": 126,
+        "coverage": {
+          "16": {
+            "B_hits": 0,
+            "C_hits": 0,
+            "B_only": 0,
+            "C_only": 0,
+            "both": 0,
+            "exact_mcnemar_p": 1
+          },
+          "32": {
+            "B_hits": 0,
+            "C_hits": 0,
+            "B_only": 0,
+            "C_only": 0,
+            "both": 0,
+            "exact_mcnemar_p": 1
+          },
+          "64": {
+            "B_hits": 0,
+            "C_hits": 0,
+            "B_only": 0,
+            "C_only": 0,
+            "both": 0,
+            "exact_mcnemar_p": 1
+          }
+        },
+        "mass": {
+          "16": {
+            "B": 0.00012238438772016976,
+            "C": 0.00013453748226995225
+          },
+          "32": {
+            "B": 0.00023755639728647142,
+            "C": 0.00026046028345348145
+          },
+          "64": {
+            "B": 0.00045736952608671814,
+            "C": 0.0004999501412190441
+          }
+        }
+      }
+    },
+    "hashes": {
+      "2025": "7863a4fc86ae226809d3272f40d1793946050759b862aa957b8459f6157b0f19",
+      "2026": "05bbd342952318ced90549d6c2d5fbfaf7063b180928ba339e701c74c44bb5c0",
+      "team": "82db8074e7f299c92d3a298973378a0d58163badf8bfc214b1a9013bd130855c"
+    },
+    "scope": "Same-day disjoint groups within each size; groups overlap across sizes; retrospective, nominal p-values only."
+  },
+  "corrected_official_scores": [
+    2026020065,
+    2026020131
+  ],
+  "n": 550,
+  "scope": "Official score corrections only; xG history unchanged pending shot audit"
+}
