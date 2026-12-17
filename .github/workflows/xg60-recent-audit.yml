@@ -1,0 +1,25 @@
+name: xG60 recent missing games audit
+on:
+  push:
+    branches: [audit/moneypuck-sog-20261216]
+    paths: ['.github/workflows/xg60-recent-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/audit/moneypuck-sog-20261216'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - run: python scripts/audit_xg60_recent.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: xg60-recent-audit
+          path: xg60-live.json
