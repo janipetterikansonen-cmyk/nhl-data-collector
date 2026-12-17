@@ -1,0 +1,46 @@
+{
+  "run": 50043710697,
+  "games": 546,
+  "coupons": 254,
+  "unpaired_games": 38,
+  "top1": {
+    "B_hits": 20,
+    "C_hits": 25,
+    "B_only": 3,
+    "C_only": 8,
+    "both": 17,
+    "exact_mcnemar_p": 0.2265625
+  },
+  "coverage": {
+    "16": {
+      "B_hits": 9,
+      "C_hits": 9,
+      "B_only": 1,
+      "C_only": 1,
+      "both": 8,
+      "exact_mcnemar_p": 1
+    },
+    "32": {
+      "B_hits": 20,
+      "C_hits": 17,
+      "B_only": 3,
+      "C_only": 0,
+      "both": 17,
+      "exact_mcnemar_p": 0.25
+    },
+    "64": {
+      "B_hits": 29,
+      "C_hits": 29,
+      "B_only": 0,
+      "C_only": 0,
+      "both": 29,
+      "exact_mcnemar_p": 1
+    }
+  },
+  "hashes": {
+    "2025": "7863a4fc86ae226809d3272f40d1793946050759b862aa957b8459f6157b0f19",
+    "2026": "05bbd342952318ced90549d6c2d5fbfaf7063b180928ba339e701c74c44bb5c0",
+    "team": "cc5d7982155e2c5cf7bc4a129ca5cdd43801fea94153f1df663ebb6e1bc19237"
+  },
+  "scope": "Retrospective same-day disjoint game pairs; nominal paired p-values assume independent pairs, not adjusted for repeated teams or multiple tests."
+}
