@@ -1,0 +1,31 @@
+{
+  "run": 50043327784,
+  "summary": {
+    "n": 546,
+    "excluded": {},
+    "actual_draw": 0.21794871794871795,
+    "hashes": {
+      "2025": "7863a4fc86ae226809d3272f40d1793946050759b862aa957b8459f6157b0f19",
+      "2026": "05bbd342952318ced90549d6c2d5fbfaf7063b180928ba339e701c74c44bb5c0",
+      "team": "cc5d7982155e2c5cf7bc4a129ca5cdd43801fea94153f1df663ebb6e1bc19237"
+    },
+    "B": {
+      "logloss": 3.879208468253462,
+      "brier": 0.634789750161993,
+      "draw": 0.16377780126881747,
+      "lh": 3.1693061214313647,
+      "la": 2.7927000357373064,
+      "top1": 0.03663003663003663
+    },
+    "C": {
+      "logloss": 3.8827819694225787,
+      "brier": 0.6339596979661348,
+      "draw": 0.16574243937094807,
+      "lh": 3.0992402747895627,
+      "la": 2.7306052580914892,
+      "top1": 0.045787545787545784
+    },
+    "paired_logloss_C_minus_B": 0.0035735011691166996
+  },
+  "limitations": "Retrospective revised MoneyPuck; regulation outcomes not independently verified; raw Poisson."
+}
