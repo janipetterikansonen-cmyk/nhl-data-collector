@@ -1,0 +1,60 @@
+{
+  "status": "draft_not_activated",
+  "target": 200,
+  "models": [
+    {
+      "id": "C",
+      "history": "regulation",
+      "market": 0.9,
+      "draw": 1
+    },
+    {
+      "id": "C100",
+      "history": "regulation",
+      "market": 1,
+      "draw": 1
+    },
+    {
+      "id": "C080",
+      "history": "regulation",
+      "market": 0.9,
+      "draw": 0.8
+    },
+    {
+      "id": "C150",
+      "history": "regulation",
+      "market": 0.9,
+      "draw": 1.5
+    },
+    {
+      "id": "A",
+      "history": "original",
+      "market": 0.9,
+      "draw": 1
+    }
+  ],
+  "eligibility": [
+    "New regular season games only after approved activation",
+    "All five predictions locked before official start with source hashes and unique NHL ID",
+    "Same exact prior history IDs and verified regulation shot data for C; no missing value imputation or older-game substitution",
+    "Official OFF regulation result; independently verify lock and result hashes",
+    "Use existing authorized market collection only; no extra OddsPapi requests"
+  ],
+  "analysis": {
+    "primary": "paired exact score log loss C versus A",
+    "secondary": [
+      "multiclass Brier",
+      "draw calibration",
+      "top1 exact score",
+      "16/32/64 joint coverage for deterministic same-day disjoint groups of 2/3/4"
+    ],
+    "stop": "First 200 eligible games in chronological official start order; no parameter tuning or early efficacy stop",
+    "limitations": "No profitability claim without payout data; secondary models exploratory; report exclusions and selection bias"
+  },
+  "activation_blockers": [
+    "Resolve prospective regulation history validation and source completeness",
+    "Implement and test immutable shared lock integration and 199/200/201 stop",
+    "Explicit approval before production activation"
+  ],
+  "existing_study": "Maaliero22B unchanged; no parallel collection"
+}
