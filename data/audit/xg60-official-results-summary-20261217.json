@@ -1,0 +1,60 @@
+{
+  "run": 50140509650,
+  "n": 550,
+  "matched": 548,
+  "missing": 0,
+  "mismatches": [
+    {
+      "id": 2026020065,
+      "match": false,
+      "money": {
+        "date": "20261008",
+        "home": "VGK",
+        "away": "TOR",
+        "score": [
+          2,
+          3
+        ]
+      },
+      "official": {
+        "date": "20261008",
+        "home": "VGK",
+        "away": "TOR",
+        "score": [
+          3,
+          3
+        ],
+        "period": "SO"
+      }
+    },
+    {
+      "id": 2026020131,
+      "match": false,
+      "money": {
+        "date": "20261017",
+        "home": "NSH",
+        "away": "STL",
+        "score": [
+          4,
+          2
+        ]
+      },
+      "official": {
+        "date": "20261017",
+        "home": "NSH",
+        "away": "STL",
+        "score": [
+          5,
+          2
+        ],
+        "period": "REG"
+      }
+    }
+  ],
+  "hashes": {
+    "2025": "7863a4fc86ae226809d3272f40d1793946050759b862aa957b8459f6157b0f19",
+    "2026": "05bbd342952318ced90549d6c2d5fbfaf7063b180928ba339e701c74c44bb5c0",
+    "team": "82db8074e7f299c92d3a298973378a0d58163badf8bfc214b1a9013bd130855c"
+  },
+  "scope": "Official NHL schedule final score adjusted for OT/SO; no independent period-event audit."
+}
