@@ -16,11 +16,13 @@ source_windows()
 window=json.loads(Path("xg30-sources.json").read_text())
 prior=json.loads(Path("data/audit/xg60-validation-strata-20261216.json").read_text())
 missing=sorted({g for t in window["teams"] for g in t["ids"]}-{r["id"] for r in prior["records"]})
-batch=int(os.environ.get("XG60_BATCH","3"))
+batch=int(os.environ.get("XG60_BATCH","4"))
 assert 1<=batch<=4
 ids=missing[(batch-1)*100:batch*100]
 assert not set(ids)&set(json.loads(Path("data/audit/xg60-batch-1-20261216.json").read_text())["plan"]["ids"]), "Window shifted: overlapping batch"
 assert not set(ids)&set(json.loads(Path("data/audit/xg60-batch-2-20261216.json").read_text())["plan"]["ids"]), "Window shifted: overlapping second batch"
+assert not set(ids)&set(json.loads(Path("data/audit/xg60-batch-3-20261217.json").read_text())["plan"]["ids"]), "Window shifted: overlapping third batch"
+assert len(ids)==77 and len(missing)==377, "Window size changed; reconcile before final batch"
 rows={g:[] for g in ids}
 hashes={}
 for year in sorted({int(str(g)[:4]) for g in ids}):
