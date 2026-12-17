@@ -1,0 +1,31 @@
+{
+  "run": 50143227502,
+  "n": 64,
+  "excluded": {},
+  "hashes": {
+    "2025": "7863a4fc86ae226809d3272f40d1793946050759b862aa957b8459f6157b0f19",
+    "2026": "05bbd342952318ced90549d6c2d5fbfaf7063b180928ba339e701c74c44bb5c0",
+    "team": "82db8074e7f299c92d3a298973378a0d58163badf8bfc214b1a9013bd130855c"
+  },
+  "main_commit": "885ed1a663505512426594394d2931e5258e1fb8",
+  "actual_draw": 0.296875,
+  "A": {
+    "logloss": 3.8124660510946864,
+    "brier": 0.6322863931767662,
+    "draw": 0.21243726004177732,
+    "top1": 9
+  },
+  "B": {
+    "logloss": 3.8147286719426177,
+    "brier": 0.6322630516251138,
+    "draw": 0.21247676995467393,
+    "top1": 9
+  },
+  "C": {
+    "logloss": 3.820123040555726,
+    "brier": 0.6321692383576254,
+    "draw": 0.21280961984994562,
+    "top1": 7
+  },
+  "scope": "Retrospective B/C using revised shots and locked history IDs and odds; archived results not independently reapproved; A matrix parity checked; no production writes."
+}
