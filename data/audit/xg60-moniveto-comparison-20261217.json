@@ -1,0 +1,26 @@
+{
+  "run": 50042769597,
+  "n": 992,
+  "summary": {
+    "16": {
+      "B_mass": 0.04026896521788766,
+      "C_mass": 0.04182677095999043,
+      "overlap": 15.105846774193548
+    },
+    "32": {
+      "B_mass": 0.07362713242950727,
+      "C_mass": 0.07634834972280512,
+      "overlap": 29.072580645161292
+    },
+    "64": {
+      "B_mass": 0.1312420768432799,
+      "C_mass": 0.13604566060035916,
+      "overlap": 59.983870967741936
+    }
+  },
+  "scope": "Synthetic two-game coupons, deterministic cyclic pairing, model-implied mass not realized accuracy; overlapping coupons not independent.",
+  "hashes": {
+    "2026": "05bbd342952318ced90549d6c2d5fbfaf7063b180928ba339e701c74c44bb5c0",
+    "team": "cc5d7982155e2c5cf7bc4a129ca5cdd43801fea94153f1df663ebb6e1bc19237"
+  }
+}
