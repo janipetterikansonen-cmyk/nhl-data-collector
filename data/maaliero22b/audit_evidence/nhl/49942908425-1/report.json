@@ -1,0 +1,1618 @@
+{
+  "commit": "616391666fe2da6d665d0a6ed6830399bc18f639",
+  "utc": "2026-12-17T00:41:38.665126+00:00",
+  "scope": "fresh NHL source comparison only; not full research approval",
+  "games": [
+    {
+      "id": 2026020431,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020431/landing",
+      "issues": [],
+      "sha256": "2999618d617ad7f5227945f9bb4795706d28c0e05d9bd91bbe6f2660790e1b71",
+      "retrieved_utc": "2026-12-17T00:41:38.807367+00:00",
+      "periods": {
+        "1": [
+          0,
+          1
+        ],
+        "2": [
+          0,
+          1
+        ],
+        "3": [
+          0,
+          3
+        ]
+      },
+      "home_60": 0,
+      "away_60": 5
+    },
+    {
+      "id": 2026020432,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020432/landing",
+      "issues": [],
+      "sha256": "fb7c258da5cb8b7db0bf0c3a054e1b25fcc66a73be54ca1a89ba20b97a3e3da5",
+      "retrieved_utc": "2026-12-17T00:41:40.118365+00:00",
+      "periods": {
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          0,
+          1
+        ],
+        "3": [
+          1,
+          3
+        ]
+      },
+      "home_60": 3,
+      "away_60": 5
+    },
+    {
+      "id": 2026020433,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020433/landing",
+      "issues": [],
+      "sha256": "a1e53136f1d524179aa15e78e833d90b0110ab17e1cbca99c9d89783e4b8edc0",
+      "retrieved_utc": "2026-12-17T00:41:41.214494+00:00",
+      "periods": {
+        "1": [
+          0,
+          1
+        ],
+        "2": [
+          2,
+          0
+        ],
+        "3": [
+          1,
+          1
+        ]
+      },
+      "home_60": 3,
+      "away_60": 2
+    },
+    {
+      "id": 2026020434,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020434/landing",
+      "issues": [],
+      "sha256": "3c95332c6c1322ac755afbbfe1fb1c30e720e457716627a374b686163c25aa96",
+      "retrieved_utc": "2026-12-17T00:41:42.310453+00:00",
+      "periods": {
+        "1": [
+          1,
+          0
+        ],
+        "2": [
+          1,
+          2
+        ],
+        "3": [
+          0,
+          1
+        ]
+      },
+      "home_60": 2,
+      "away_60": 3
+    },
+    {
+      "id": 2026020435,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020435/landing",
+      "issues": [],
+      "sha256": "42448ccbb731dfe8bc68b740bb9c252d9f0d33f317c7ce40e1e775560874a558",
+      "retrieved_utc": "2026-12-17T00:41:43.407981+00:00",
+      "periods": {
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "3": [
+          0,
+          0
+        ]
+      },
+      "home_60": 0,
+      "away_60": 0
+    },
+    {
+      "id": 2026020436,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020436/landing",
+      "issues": [],
+      "sha256": "8ff54208830c1fb2283769751af7a3997b482a04d5127938fafd3e2e184f4fc7",
+      "retrieved_utc": "2026-12-17T00:41:44.508540+00:00",
+      "periods": {
+        "1": [
+          1,
+          2
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "3": [
+          0,
+          1
+        ]
+      },
+      "home_60": 1,
+      "away_60": 3
+    },
+    {
+      "id": 2026020438,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020438/landing",
+      "issues": [],
+      "sha256": "9f08155ff22301be14c5a66b147265f7ef4a6ebe5de6d5f4c352172089288580",
+      "retrieved_utc": "2026-12-17T00:41:45.604003+00:00",
+      "periods": {
+        "1": [
+          1,
+          3
+        ],
+        "2": [
+          1,
+          2
+        ],
+        "3": [
+          1,
+          1
+        ]
+      },
+      "home_60": 3,
+      "away_60": 6
+    },
+    {
+      "id": 2026020439,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020439/landing",
+      "issues": [],
+      "sha256": "2f3425681ad5dd5d9b3a568bf3fa5b14078cabcfdfeedffd681f9dfcfe5df3e4",
+      "retrieved_utc": "2026-12-17T00:41:46.698136+00:00",
+      "periods": {
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          1,
+          0
+        ],
+        "3": [
+          2,
+          0
+        ]
+      },
+      "home_60": 3,
+      "away_60": 0
+    },
+    {
+      "id": 2026020437,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020437/landing",
+      "issues": [],
+      "sha256": "f0ed76caf593f291fc5a8f6e4834cedfb1353c67ec3f52a6f0048dd6ac24fb50",
+      "retrieved_utc": "2026-12-17T00:41:47.797731+00:00",
+      "periods": {
+        "1": [
+          3,
+          1
+        ],
+        "2": [
+          1,
+          0
+        ],
+        "3": [
+          1,
+          1
+        ]
+      },
+      "home_60": 5,
+      "away_60": 2
+    },
+    {
+      "id": 2026020486,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020486/landing",
+      "issues": [],
+      "sha256": "8e5349b1af1ebacc1dfc0083d29a88d6cba2eb5944d744b9cb4adee88c32ec41",
+      "retrieved_utc": "2026-12-17T00:41:48.899260+00:00",
+      "periods": {
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          2,
+          3
+        ],
+        "3": [
+          1,
+          2
+        ]
+      },
+      "home_60": 3,
+      "away_60": 5
+    },
+    {
+      "id": 2026020487,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020487/landing",
+      "issues": [],
+      "sha256": "5692baf7b254a3d8983f999d9beb69f832ef9892e7e59079969174a1b15a6671",
+      "retrieved_utc": "2026-12-17T00:41:49.997446+00:00",
+      "periods": {
+        "1": [
+          1,
+          0
+        ],
+        "2": [
+          2,
+          1
+        ],
+        "3": [
+          3,
+          0
+        ]
+      },
+      "home_60": 6,
+      "away_60": 1
+    },
+    {
+      "id": 2026020488,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020488/landing",
+      "issues": [],
+      "sha256": "f7527f9a5ed0f0c5284e1ba049a8ab0ee839c8cef1563a8c470f7c4fc38f76db",
+      "retrieved_utc": "2026-12-17T00:41:51.337272+00:00",
+      "periods": {
+        "1": [
+          1,
+          1
+        ],
+        "2": [
+          5,
+          2
+        ],
+        "3": [
+          1,
+          0
+        ]
+      },
+      "home_60": 7,
+      "away_60": 3
+    },
+    {
+      "id": 2026020489,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020489/landing",
+      "issues": [],
+      "sha256": "bf0cb606ee9241168a479aabd0b572546ff27c2c303e65963f97c9738ea57519",
+      "retrieved_utc": "2026-12-17T00:41:52.430031+00:00",
+      "periods": {
+        "1": [
+          3,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "3": [
+          2,
+          3
+        ]
+      },
+      "home_60": 5,
+      "away_60": 3
+    },
+    {
+      "id": 2026020490,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020490/landing",
+      "issues": [],
+      "sha256": "1fc490a73fb20965495fee90538ad373f4168b1f3589b74cd5e5fd2c5c39a60a",
+      "retrieved_utc": "2026-12-17T00:41:53.742804+00:00",
+      "periods": {
+        "1": [
+          2,
+          0
+        ],
+        "2": [
+          1,
+          0
+        ],
+        "3": [
+          3,
+          0
+        ]
+      },
+      "home_60": 6,
+      "away_60": 0
+    },
+    {
+      "id": 2026020491,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020491/landing",
+      "issues": [],
+      "sha256": "10e959962f2438a31c8cabe7d0fac62feee01d322660ab74472ad36afcc4fd26",
+      "retrieved_utc": "2026-12-17T00:41:54.842721+00:00",
+      "periods": {
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          2,
+          1
+        ],
+        "3": [
+          1,
+          0
+        ]
+      },
+      "home_60": 5,
+      "away_60": 2
+    },
+    {
+      "id": 2026020492,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020492/landing",
+      "issues": [],
+      "sha256": "61ebc157d9a7c34f4991b892891c64d64398e00cd98ce098b33e34f1c5807736",
+      "retrieved_utc": "2026-12-17T00:41:56.207236+00:00",
+      "periods": {
+        "1": [
+          2,
+          2
+        ],
+        "2": [
+          1,
+          0
+        ],
+        "3": [
+          1,
+          1
+        ]
+      },
+      "home_60": 4,
+      "away_60": 3
+    },
+    {
+      "id": 2026020493,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020493/landing",
+      "issues": [],
+      "sha256": "842a3ac6ea4f4f0cef468e8ba5216b29e6525a5f63ceaf26ee1a4c507a60f663",
+      "retrieved_utc": "2026-12-17T00:41:57.301394+00:00",
+      "periods": {
+        "1": [
+          3,
+          2
+        ],
+        "2": [
+          2,
+          2
+        ],
+        "3": [
+          1,
+          1
+        ]
+      },
+      "home_60": 6,
+      "away_60": 5
+    },
+    {
+      "id": 2026020494,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020494/landing",
+      "issues": [],
+      "sha256": "d585da644dc943de65ffab42db6f99f3a2b68aed5139a74f747b578311a013ec",
+      "retrieved_utc": "2026-12-17T00:41:58.400727+00:00",
+      "periods": {
+        "1": [
+          1,
+          2
+        ],
+        "2": [
+          0,
+          2
+        ],
+        "3": [
+          0,
+          1
+        ]
+      },
+      "home_60": 1,
+      "away_60": 5
+    },
+    {
+      "id": 2026020495,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020495/landing",
+      "issues": [],
+      "sha256": "c4f1a79299650a157f539991ce2b7d213aad5d71162961610da8c0845651c65e",
+      "retrieved_utc": "2026-12-17T00:41:59.502320+00:00",
+      "periods": {
+        "1": [
+          1,
+          3
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "3": [
+          3,
+          1
+        ]
+      },
+      "home_60": 4,
+      "away_60": 4
+    },
+    {
+      "id": 2026020496,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020496/landing",
+      "issues": [],
+      "sha256": "c6cff1acd41a5de78d0b9a8001ff49bd4476074d91855f792a661f42b7bcdb92",
+      "retrieved_utc": "2026-12-17T00:42:00.783893+00:00",
+      "periods": {
+        "1": [
+          4,
+          1
+        ],
+        "2": [
+          2,
+          0
+        ],
+        "3": [
+          1,
+          0
+        ]
+      },
+      "home_60": 7,
+      "away_60": 1
+    },
+    {
+      "id": 2026020497,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020497/landing",
+      "issues": [],
+      "sha256": "e96e7d0e99aee86eb89b6f8e95a0dde11debe7f693c45f69bf42c0e9f2fed7ce",
+      "retrieved_utc": "2026-12-17T00:42:02.114591+00:00",
+      "periods": {
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          2,
+          0
+        ],
+        "3": [
+          1,
+          0
+        ]
+      },
+      "home_60": 3,
+      "away_60": 0
+    },
+    {
+      "id": 2026020498,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020498/landing",
+      "issues": [],
+      "sha256": "89b0e4ce211f1e5e215c2e0c59a40956736d39f8ae647bf0d9736c274e157b93",
+      "retrieved_utc": "2026-12-17T00:42:03.424110+00:00",
+      "periods": {
+        "1": [
+          3,
+          1
+        ],
+        "2": [
+          1,
+          0
+        ],
+        "3": [
+          2,
+          2
+        ]
+      },
+      "home_60": 6,
+      "away_60": 3
+    },
+    {
+      "id": 2026020499,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020499/landing",
+      "issues": [],
+      "sha256": "2dd1eeadc67ab9ce39b6b02381787917cc68461e818fad8f369baf0b5bbad6ee",
+      "retrieved_utc": "2026-12-17T00:42:04.525034+00:00",
+      "periods": {
+        "1": [
+          0,
+          1
+        ],
+        "2": [
+          0,
+          1
+        ],
+        "3": [
+          1,
+          1
+        ]
+      },
+      "home_60": 1,
+      "away_60": 3
+    },
+    {
+      "id": 2026020500,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020500/landing",
+      "issues": [],
+      "sha256": "05e3e17123afa779a10e8f20296038d013cfc6db7a2d145ba49cca2967eca51d",
+      "retrieved_utc": "2026-12-17T00:42:05.823350+00:00",
+      "periods": {
+        "1": [
+          1,
+          1
+        ],
+        "2": [
+          1,
+          0
+        ],
+        "3": [
+          1,
+          2
+        ]
+      },
+      "home_60": 3,
+      "away_60": 3
+    },
+    {
+      "id": 2026020501,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020501/landing",
+      "issues": [],
+      "sha256": "8eaafec54c0623eba060a3f35c172f887b48c2a9293fd7232c300fd8883ff6e3",
+      "retrieved_utc": "2026-12-17T00:42:07.139888+00:00",
+      "periods": {
+        "1": [
+          1,
+          1
+        ],
+        "2": [
+          2,
+          1
+        ],
+        "3": [
+          2,
+          0
+        ]
+      },
+      "home_60": 5,
+      "away_60": 2
+    },
+    {
+      "id": 2026020502,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020502/landing",
+      "issues": [],
+      "sha256": "13adea6a4e4b62ee03d362f266d7643f54dd536c9d354fa308edf138873302dd",
+      "retrieved_utc": "2026-12-17T00:42:08.450143+00:00",
+      "periods": {
+        "1": [
+          1,
+          2
+        ],
+        "2": [
+          0,
+          1
+        ],
+        "3": [
+          0,
+          2
+        ]
+      },
+      "home_60": 1,
+      "away_60": 5
+    },
+    {
+      "id": 2026020503,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020503/landing",
+      "issues": [],
+      "sha256": "a53ba6a904b4f3cb4b322ba4df15629e027333d1ed61dbbdcdb62f9dee62bd88",
+      "retrieved_utc": "2026-12-17T00:42:09.768648+00:00",
+      "periods": {
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "3": [
+          2,
+          0
+        ]
+      },
+      "home_60": 2,
+      "away_60": 0
+    },
+    {
+      "id": 2026020504,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020504/landing",
+      "issues": [],
+      "sha256": "aae634000f945ff86acbaacd431aeca6818a3cba2ca5aec9687fa4db940bf024",
+      "retrieved_utc": "2026-12-17T00:42:11.069143+00:00",
+      "periods": {
+        "1": [
+          0,
+          1
+        ],
+        "2": [
+          0,
+          1
+        ],
+        "3": [
+          2,
+          1
+        ]
+      },
+      "home_60": 2,
+      "away_60": 3
+    },
+    {
+      "id": 2026020505,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020505/landing",
+      "issues": [],
+      "sha256": "3b4c74c0b8948b0aa4239a117ca609bc99f9f1190991ab5d5d68c7b9f1f8bcc1",
+      "retrieved_utc": "2026-12-17T00:42:12.378421+00:00",
+      "periods": {
+        "1": [
+          4,
+          1
+        ],
+        "2": [
+          1,
+          3
+        ],
+        "3": [
+          2,
+          0
+        ]
+      },
+      "home_60": 7,
+      "away_60": 4
+    },
+    {
+      "id": 2026020506,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020506/landing",
+      "issues": [],
+      "sha256": "29c99fa01a1a13a932220572e6274b29bb332206efb52e99e0256979742ecbaa",
+      "retrieved_utc": "2026-12-17T00:42:13.694511+00:00",
+      "periods": {
+        "1": [
+          0,
+          1
+        ],
+        "2": [
+          2,
+          1
+        ],
+        "3": [
+          3,
+          0
+        ]
+      },
+      "home_60": 5,
+      "away_60": 2
+    },
+    {
+      "id": 2026020507,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020507/landing",
+      "issues": [],
+      "sha256": "e1b91889e88275324f1eac89ba9ca53339e6a6479a8c72b638862c465ed98cb0",
+      "retrieved_utc": "2026-12-17T00:42:14.994593+00:00",
+      "periods": {
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "3": [
+          1,
+          0
+        ]
+      },
+      "home_60": 3,
+      "away_60": 1
+    },
+    {
+      "id": 2026020508,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020508/landing",
+      "issues": [],
+      "sha256": "97e82ba821eed010ef06ba0c43141d2803f2c16c28bede72de51f6e376d15bc0",
+      "retrieved_utc": "2026-12-17T00:42:16.279976+00:00",
+      "periods": {
+        "1": [
+          0,
+          4
+        ],
+        "2": [
+          0,
+          1
+        ],
+        "3": [
+          1,
+          0
+        ]
+      },
+      "home_60": 1,
+      "away_60": 5
+    },
+    {
+      "id": 2026020509,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020509/landing",
+      "issues": [],
+      "sha256": "1e4b80ef1e4ae138c037885a137cc916741394676582996055c0c472ba2e3439",
+      "retrieved_utc": "2026-12-17T00:42:17.573433+00:00",
+      "periods": {
+        "1": [
+          1,
+          1
+        ],
+        "2": [
+          1,
+          4
+        ],
+        "3": [
+          1,
+          1
+        ]
+      },
+      "home_60": 3,
+      "away_60": 6
+    },
+    {
+      "id": 2026020510,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020510/landing",
+      "issues": [],
+      "sha256": "8e465f136b5e4b950e5f87f31dfe67fd646ded2f29cb7d5d429b08b20b52ecf7",
+      "retrieved_utc": "2026-12-17T00:42:18.875781+00:00",
+      "periods": {
+        "1": [
+          0,
+          3
+        ],
+        "2": [
+          3,
+          1
+        ],
+        "3": [
+          1,
+          0
+        ]
+      },
+      "home_60": 4,
+      "away_60": 4
+    },
+    {
+      "id": 2026020511,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020511/landing",
+      "issues": [],
+      "sha256": "e2c5626651303e187e728733501ca0f346d4cf7f2499d9de1e6fc7ea139ea2e3",
+      "retrieved_utc": "2026-12-17T00:42:20.154497+00:00",
+      "periods": {
+        "1": [
+          2,
+          0
+        ],
+        "2": [
+          1,
+          0
+        ],
+        "3": [
+          1,
+          0
+        ]
+      },
+      "home_60": 4,
+      "away_60": 0
+    },
+    {
+      "id": 2026020512,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020512/landing",
+      "issues": [],
+      "sha256": "8aa7bbe222317fa240b039247b75225631a2c3319d1fee845e12e9db9948f313",
+      "retrieved_utc": "2026-12-17T00:42:21.467513+00:00",
+      "periods": {
+        "1": [
+          1,
+          1
+        ],
+        "2": [
+          0,
+          1
+        ],
+        "3": [
+          1,
+          0
+        ]
+      },
+      "home_60": 2,
+      "away_60": 2
+    },
+    {
+      "id": 2026020513,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020513/landing",
+      "issues": [],
+      "sha256": "a5b5871daa7316d9c43b4513e5752952857eebcda3ff8d38d3a5a9b8ce715754",
+      "retrieved_utc": "2026-12-17T00:42:22.765743+00:00",
+      "periods": {
+        "1": [
+          1,
+          1
+        ],
+        "2": [
+          2,
+          1
+        ],
+        "3": [
+          2,
+          0
+        ]
+      },
+      "home_60": 5,
+      "away_60": 2
+    },
+    {
+      "id": 2026020514,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020514/landing",
+      "issues": [],
+      "sha256": "36138ba5b028c5a8062a589504f782ab30eb63e5f69f264f763196a07916941e",
+      "retrieved_utc": "2026-12-17T00:42:23.960309+00:00",
+      "periods": {
+        "1": [
+          1,
+          2
+        ],
+        "2": [
+          1,
+          3
+        ],
+        "3": [
+          1,
+          0
+        ]
+      },
+      "home_60": 3,
+      "away_60": 5
+    },
+    {
+      "id": 2026020515,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020515/landing",
+      "issues": [],
+      "sha256": "31ad38ffcdd1eea840d23073a3d18b8afa86c1c8cc16d67cdad225ccfc0738c3",
+      "retrieved_utc": "2026-12-17T00:42:25.149577+00:00",
+      "periods": {
+        "1": [
+          1,
+          2
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "3": [
+          1,
+          3
+        ]
+      },
+      "home_60": 2,
+      "away_60": 5
+    },
+    {
+      "id": 2026020516,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020516/landing",
+      "issues": [],
+      "sha256": "fa822bf8678e6ead76960da025ca5c852bb4a2597ab5fc5087d70b13f978b21c",
+      "retrieved_utc": "2026-12-17T00:42:26.586747+00:00",
+      "periods": {
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          1
+        ],
+        "3": [
+          1,
+          0
+        ]
+      },
+      "home_60": 1,
+      "away_60": 1
+    },
+    {
+      "id": 2026020517,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020517/landing",
+      "issues": [],
+      "sha256": "04dc0d47fb6b1b6052d4e783aa15c7eb00e2fd4d40b7c144629952e7338bb633",
+      "retrieved_utc": "2026-12-17T00:42:27.895432+00:00",
+      "periods": {
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "3": [
+          1,
+          0
+        ]
+      },
+      "home_60": 3,
+      "away_60": 1
+    },
+    {
+      "id": 2026020518,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020518/landing",
+      "issues": [],
+      "sha256": "a1e7b2c7bbf1bb8b51c2790f47ae1ca2b53897833812a9d1810c5ce3308268c1",
+      "retrieved_utc": "2026-12-17T00:42:29.247307+00:00",
+      "periods": {
+        "1": [
+          1,
+          1
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "3": [
+          1,
+          1
+        ]
+      },
+      "home_60": 2,
+      "away_60": 2
+    },
+    {
+      "id": 2026020519,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020519/landing",
+      "issues": [],
+      "sha256": "db3b8ef246985284bf6202a452ff3472be4c41b8c55b0b376978f758d75604b2",
+      "retrieved_utc": "2026-12-17T00:42:30.617722+00:00",
+      "periods": {
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          2,
+          2
+        ],
+        "3": [
+          1,
+          1
+        ]
+      },
+      "home_60": 3,
+      "away_60": 3
+    },
+    {
+      "id": 2026020520,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020520/landing",
+      "issues": [],
+      "sha256": "7a69d4cfbd649eb9e0215baad37e0337bba68bd057d7b7b7e7dae17dcb12abdf",
+      "retrieved_utc": "2026-12-17T00:42:31.940706+00:00",
+      "periods": {
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "3": [
+          0,
+          0
+        ]
+      },
+      "home_60": 0,
+      "away_60": 0
+    },
+    {
+      "id": 2026020521,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020521/landing",
+      "issues": [],
+      "sha256": "2e8fb503cc52a3fdf50706c3727d66f6ec63f2a6e55c17d26ddb2b32d97d19ca",
+      "retrieved_utc": "2026-12-17T00:42:33.244599+00:00",
+      "periods": {
+        "1": [
+          1,
+          1
+        ],
+        "2": [
+          0,
+          2
+        ],
+        "3": [
+          3,
+          1
+        ]
+      },
+      "home_60": 4,
+      "away_60": 4
+    },
+    {
+      "id": 2026020522,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020522/landing",
+      "issues": [],
+      "sha256": "4cecb20ba8a7a92d12b6be76fae98ae7bcd2e9038ed4fd555a3e98c88683a883",
+      "retrieved_utc": "2026-12-17T00:42:34.543609+00:00",
+      "periods": {
+        "1": [
+          1,
+          2
+        ],
+        "2": [
+          0,
+          2
+        ],
+        "3": [
+          0,
+          3
+        ]
+      },
+      "home_60": 1,
+      "away_60": 7
+    },
+    {
+      "id": 2026020523,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020523/landing",
+      "issues": [],
+      "sha256": "bc7f4960536d37cd24a3d8304ac40c092c96ce397f6267056a97da4c4313700d",
+      "retrieved_utc": "2026-12-17T00:42:35.639458+00:00",
+      "periods": {
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          2,
+          2
+        ],
+        "3": [
+          4,
+          1
+        ]
+      },
+      "home_60": 8,
+      "away_60": 4
+    },
+    {
+      "id": 2026020524,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020524/landing",
+      "issues": [],
+      "sha256": "dd7098249844961414c674759584a30e6599d096d0f2744d3660702440615b63",
+      "retrieved_utc": "2026-12-17T00:42:36.733687+00:00",
+      "periods": {
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          1
+        ],
+        "3": [
+          0,
+          1
+        ]
+      },
+      "home_60": 0,
+      "away_60": 2
+    },
+    {
+      "id": 2026020525,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020525/landing",
+      "issues": [],
+      "sha256": "0acd8337d231e605e78a5f215ee62865ac19f0d8d3c01e402b994a4abed1777b",
+      "retrieved_utc": "2026-12-17T00:42:37.833172+00:00",
+      "periods": {
+        "1": [
+          0,
+          1
+        ],
+        "2": [
+          2,
+          1
+        ],
+        "3": [
+          0,
+          1
+        ]
+      },
+      "home_60": 2,
+      "away_60": 3
+    },
+    {
+      "id": 2026020526,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020526/landing",
+      "issues": [],
+      "sha256": "20c6b95d13e86b1a258e554fa456eef33384fec2f06ad597ccbabca7dcbed24f",
+      "retrieved_utc": "2026-12-17T00:42:38.939296+00:00",
+      "periods": {
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "3": [
+          0,
+          1
+        ]
+      },
+      "home_60": 2,
+      "away_60": 2
+    },
+    {
+      "id": 2026020527,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020527/landing",
+      "issues": [],
+      "sha256": "c199f24a714b50bfefc4162fab4b85e136addbd4b87c84e1570a36fec5dff102",
+      "retrieved_utc": "2026-12-17T00:42:40.153281+00:00",
+      "periods": {
+        "1": [
+          1,
+          1
+        ],
+        "2": [
+          2,
+          0
+        ],
+        "3": [
+          1,
+          0
+        ]
+      },
+      "home_60": 4,
+      "away_60": 1
+    },
+    {
+      "id": 2026020528,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020528/landing",
+      "issues": [],
+      "sha256": "2bbc3fd55230520df834d6fce77d0ba6da450de66e59b17f2777ca2859346fa9",
+      "retrieved_utc": "2026-12-17T00:42:41.340796+00:00",
+      "periods": {
+        "1": [
+          0,
+          1
+        ],
+        "2": [
+          1,
+          0
+        ],
+        "3": [
+          1,
+          0
+        ]
+      },
+      "home_60": 2,
+      "away_60": 1
+    },
+    {
+      "id": 2026020529,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020529/landing",
+      "issues": [],
+      "sha256": "bf5c95cfff7e60dfc089cffcc9d3fe79b57fbc6c18e0d3aef8783e90c4cb2b55",
+      "retrieved_utc": "2026-12-17T00:42:42.715070+00:00",
+      "periods": {
+        "1": [
+          1,
+          1
+        ],
+        "2": [
+          0,
+          2
+        ],
+        "3": [
+          2,
+          1
+        ]
+      },
+      "home_60": 3,
+      "away_60": 4
+    },
+    {
+      "id": 2026020530,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020530/landing",
+      "issues": [],
+      "sha256": "758fb17ef39723e0ea6766bd9cf42ca03b044345882dcb1b5ede56a71c409430",
+      "retrieved_utc": "2026-12-17T00:42:43.818633+00:00",
+      "periods": {
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          0,
+          4
+        ],
+        "3": [
+          0,
+          2
+        ]
+      },
+      "home_60": 2,
+      "away_60": 7
+    },
+    {
+      "id": 2026020531,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020531/landing",
+      "issues": [],
+      "sha256": "ab1f6c1f309869fa103271f23993dc3d6892428a0ac10f63a48528b835d64575",
+      "retrieved_utc": "2026-12-17T00:42:44.912939+00:00",
+      "periods": {
+        "1": [
+          2,
+          0
+        ],
+        "2": [
+          1,
+          2
+        ],
+        "3": [
+          0,
+          1
+        ]
+      },
+      "home_60": 3,
+      "away_60": 3
+    },
+    {
+      "id": 2026020532,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020532/landing",
+      "issues": [],
+      "sha256": "544924ddda31261430f2c3dfbd5051104e22c19b5ff0a24b86a58b1221843b51",
+      "retrieved_utc": "2026-12-17T00:42:46.010653+00:00",
+      "periods": {
+        "1": [
+          1,
+          0
+        ],
+        "2": [
+          2,
+          1
+        ],
+        "3": [
+          0,
+          2
+        ]
+      },
+      "home_60": 3,
+      "away_60": 3
+    },
+    {
+      "id": 2026020533,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020533/landing",
+      "issues": [],
+      "sha256": "8f8f229a3e9188f660f46d1ffd69b7a5c7581749fb2acf95046054170256b012",
+      "retrieved_utc": "2026-12-17T00:42:47.107239+00:00",
+      "periods": {
+        "1": [
+          3,
+          1
+        ],
+        "2": [
+          1,
+          0
+        ],
+        "3": [
+          0,
+          0
+        ]
+      },
+      "home_60": 4,
+      "away_60": 1
+    },
+    {
+      "id": 2026020534,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020534/landing",
+      "issues": [],
+      "sha256": "e7ee99a2bc63dcb9a9d627c5d11aac49253c2b29e8bc9edb599a46af28c49a02",
+      "retrieved_utc": "2026-12-17T00:42:48.208969+00:00",
+      "periods": {
+        "1": [
+          0,
+          1
+        ],
+        "2": [
+          1,
+          1
+        ],
+        "3": [
+          1,
+          0
+        ]
+      },
+      "home_60": 2,
+      "away_60": 2
+    },
+    {
+      "id": 2026020535,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020535/landing",
+      "issues": [],
+      "sha256": "642ae8bc69edaac97974e4b2999164c7f5e85646c1a69b98cd29c529d7dddedb",
+      "retrieved_utc": "2026-12-17T00:42:49.303246+00:00",
+      "periods": {
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          1,
+          0
+        ],
+        "3": [
+          2,
+          1
+        ]
+      },
+      "home_60": 5,
+      "away_60": 2
+    },
+    {
+      "id": 2026020536,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020536/landing",
+      "issues": [],
+      "sha256": "2f735f1c7d53a5422077f7dad9e126b66a4f0c13d3b6fd6a32b64d0e90efb3db",
+      "retrieved_utc": "2026-12-17T00:42:50.400344+00:00",
+      "periods": {
+        "1": [
+          1,
+          2
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "3": [
+          2,
+          1
+        ]
+      },
+      "home_60": 3,
+      "away_60": 3
+    },
+    {
+      "id": 2026020537,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020537/landing",
+      "issues": [],
+      "sha256": "a70f2cbbcbb5aa97374347a3a8433b951c4e317a7bb3cf3063d495d968746bbb",
+      "retrieved_utc": "2026-12-17T00:42:51.496885+00:00",
+      "periods": {
+        "1": [
+          1,
+          0
+        ],
+        "2": [
+          1,
+          0
+        ],
+        "3": [
+          1,
+          3
+        ]
+      },
+      "home_60": 3,
+      "away_60": 3
+    },
+    {
+      "id": 2026020538,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020538/landing",
+      "issues": [],
+      "sha256": "c933d9e75eab86778c6dbe08747503e41213f5bafd9d8b29f1ffd1b5cfbc7339",
+      "retrieved_utc": "2026-12-17T00:42:52.592820+00:00",
+      "periods": {
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          3,
+          0
+        ],
+        "3": [
+          0,
+          0
+        ]
+      },
+      "home_60": 3,
+      "away_60": 0
+    },
+    {
+      "id": 2026020539,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020539/landing",
+      "issues": [],
+      "sha256": "c6c857e652a58d7850489337dd796d051a79b7eee043e39b538696bae2961d88",
+      "retrieved_utc": "2026-12-17T00:42:53.690137+00:00",
+      "periods": {
+        "1": [
+          2,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "3": [
+          0,
+          3
+        ]
+      },
+      "home_60": 2,
+      "away_60": 3
+    },
+    {
+      "id": 2026020540,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020540/landing",
+      "issues": [],
+      "sha256": "918d54f1da58890082f047d76a157d06fa35e7dcaad69f545436adf122f99b14",
+      "retrieved_utc": "2026-12-17T00:42:54.782973+00:00",
+      "periods": {
+        "1": [
+          2,
+          0
+        ],
+        "2": [
+          2,
+          1
+        ],
+        "3": [
+          2,
+          1
+        ]
+      },
+      "home_60": 6,
+      "away_60": 2
+    },
+    {
+      "id": 2026020541,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020541/landing",
+      "issues": [],
+      "sha256": "78d777fab0868154293b3cb327bef285f00d3205f4db57bb076e0cfdef214e19",
+      "retrieved_utc": "2026-12-17T00:42:55.881835+00:00",
+      "periods": {
+        "1": [
+          2,
+          4
+        ],
+        "2": [
+          0,
+          2
+        ],
+        "3": [
+          0,
+          2
+        ]
+      },
+      "home_60": 2,
+      "away_60": 8
+    },
+    {
+      "id": 2026020542,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020542/landing",
+      "issues": [],
+      "sha256": "6ca9e39a4e0afa56746ee17c369cf366e721c9d00248f2d46e162020c3545a6b",
+      "retrieved_utc": "2026-12-17T00:42:56.977155+00:00",
+      "periods": {
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          1,
+          1
+        ],
+        "3": [
+          0,
+          0
+        ]
+      },
+      "home_60": 1,
+      "away_60": 1
+    },
+    {
+      "id": 2026020543,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020543/landing",
+      "issues": [],
+      "sha256": "b2e86f59ea8f1ab14502fd1602d9e492209b95f8dd03c71ca25591790fe9e5d1",
+      "retrieved_utc": "2026-12-17T00:42:58.012615+00:00",
+      "periods": {
+        "1": [
+          1,
+          2
+        ],
+        "2": [
+          1,
+          2
+        ],
+        "3": [
+          0,
+          4
+        ]
+      },
+      "home_60": 2,
+      "away_60": 8
+    },
+    {
+      "id": 2026020544,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020544/landing",
+      "issues": [],
+      "sha256": "38977150e28a08581de6879e09eff49ca4c9871da14af26f288f100bfc6d396e",
+      "retrieved_utc": "2026-12-17T00:42:59.105403+00:00",
+      "periods": {
+        "1": [
+          1,
+          2
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "3": [
+          1,
+          0
+        ]
+      },
+      "home_60": 2,
+      "away_60": 2
+    },
+    {
+      "id": 2026020545,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020545/landing",
+      "issues": [],
+      "sha256": "3c9804ee46f25d32182aef6ef2ff2054a100273b19d2a90de328c61aad8ce534",
+      "retrieved_utc": "2026-12-17T00:43:00.446897+00:00",
+      "periods": {
+        "1": [
+          0,
+          1
+        ],
+        "2": [
+          2,
+          0
+        ],
+        "3": [
+          0,
+          1
+        ]
+      },
+      "home_60": 2,
+      "away_60": 2
+    },
+    {
+      "id": 2026020546,
+      "source": "https://api-web.nhle.com/v1/gamecenter/2026020546/landing",
+      "issues": [],
+      "sha256": "7c6847df30f57964a31f90d46dddcdad75ab6066c8286e9915be68d4abc55c0c",
+      "retrieved_utc": "2026-12-17T00:43:01.730767+00:00",
+      "periods": {
+        "1": [
+          1,
+          0
+        ],
+        "2": [
+          0,
+          2
+        ],
+        "3": [
+          0,
+          1
+        ]
+      },
+      "home_60": 1,
+      "away_60": 3
+    }
+  ],
+  "matched": 70
+}
