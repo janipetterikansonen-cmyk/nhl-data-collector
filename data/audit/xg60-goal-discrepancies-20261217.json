@@ -1,0 +1,413 @@
+{
+  "run": 50141976202,
+  "games": [
+    {
+      "id": 2026020065,
+      "official_sha256": "fe5666e6c870ac354e8f8c5ed1eebab22daa5de5627a91b0464a394ebcb027cc",
+      "goals": {
+        "VGK": 3,
+        "TOR": 3
+      },
+      "sog": {
+        "VGK": 39,
+        "TOR": 21
+      },
+      "rows": 99,
+      "mp_sog": {
+        "VGK": 38,
+        "TOR": 21
+      },
+      "mp_goals": {
+        "VGK": 2,
+        "TOR": 3
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "VGK",
+          "period": 1,
+          "mp": 13,
+          "nhl": 13
+        },
+        {
+          "team": "VGK",
+          "period": 2,
+          "mp": 27,
+          "nhl": 28
+        },
+        {
+          "team": "VGK",
+          "period": 3,
+          "mp": 19,
+          "nhl": 19
+        },
+        {
+          "team": "TOR",
+          "period": 1,
+          "mp": 12,
+          "nhl": 12
+        },
+        {
+          "team": "TOR",
+          "period": 2,
+          "mp": 11,
+          "nhl": 11
+        },
+        {
+          "team": "TOR",
+          "period": 3,
+          "mp": 8,
+          "nhl": 8
+        }
+      ],
+      "diagnostic_xg": {
+        "VGK": 4.0003,
+        "TOR": 1.54178
+      },
+      "identity_audit": {
+        "matched": 88,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 2,
+        "nhl_unmatched": 3,
+        "unmatched_xg": 0.06182
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 2,
+        "remaining_nhl": 3,
+        "remaining_mp_xg": 0.06182,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      },
+      "goal_events": {
+        "mp": [
+          {
+            "team": "TOR",
+            "period": 1,
+            "second": "34",
+            "player": "8478458",
+            "xg": 0.04107,
+            "event": "GOAL"
+          },
+          {
+            "team": "TOR",
+            "period": 1,
+            "second": "200",
+            "player": "8484158",
+            "xg": 0.21332,
+            "event": "GOAL"
+          },
+          {
+            "team": "TOR",
+            "period": 1,
+            "second": "517",
+            "player": "8477426",
+            "xg": 0.18879,
+            "event": "GOAL"
+          },
+          {
+            "team": "VGK",
+            "period": 1,
+            "second": "1056",
+            "player": "8475913",
+            "xg": 0.06966,
+            "event": "GOAL"
+          },
+          {
+            "team": "VGK",
+            "period": 2,
+            "second": "1272",
+            "player": "8479353",
+            "xg": 0.11484,
+            "event": "GOAL"
+          }
+        ],
+        "nhl": [
+          {
+            "team": "TOR",
+            "period": 1,
+            "time": "00:34",
+            "player": 8478458,
+            "eventId": 61
+          },
+          {
+            "team": "TOR",
+            "period": 1,
+            "time": "03:20",
+            "player": 8484158,
+            "eventId": 99
+          },
+          {
+            "team": "TOR",
+            "period": 1,
+            "time": "08:37",
+            "player": 8477426,
+            "eventId": 175
+          },
+          {
+            "team": "VGK",
+            "period": 1,
+            "time": "17:36",
+            "player": 8475913,
+            "eventId": 391
+          },
+          {
+            "team": "VGK",
+            "period": 2,
+            "time": "01:12",
+            "player": 8479353,
+            "eventId": 442
+          },
+          {
+            "team": "VGK",
+            "period": 2,
+            "time": "03:58",
+            "player": 8478403,
+            "eventId": 202
+          }
+        ]
+      },
+      "goal_candidates": [
+        {
+          "key": [
+            "VGK",
+            2,
+            238,
+            8478403
+          ],
+          "mp": [],
+          "nhl": [
+            {
+              "event": "goal",
+              "id": 202
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2026020131,
+      "official_sha256": "decb149db314175f6fcbd3e2eeed599eb51223efdbae96900c4cc7322ef81cf1",
+      "goals": {
+        "NSH": 5,
+        "STL": 2
+      },
+      "sog": {
+        "NSH": 24,
+        "STL": 26
+      },
+      "rows": 74,
+      "mp_sog": {
+        "NSH": 23,
+        "STL": 26
+      },
+      "mp_goals": {
+        "NSH": 4,
+        "STL": 2
+      },
+      "status": "rejected",
+      "reason": "Official regulation totals mismatch",
+      "attempt_deltas": [
+        {
+          "team": "NSH",
+          "period": 1,
+          "mp": 14,
+          "nhl": 15
+        },
+        {
+          "team": "NSH",
+          "period": 2,
+          "mp": 9,
+          "nhl": 9
+        },
+        {
+          "team": "NSH",
+          "period": 3,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "STL",
+          "period": 1,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "STL",
+          "period": 2,
+          "mp": 15,
+          "nhl": 15
+        },
+        {
+          "team": "STL",
+          "period": 3,
+          "mp": 6,
+          "nhl": 6
+        }
+      ],
+      "diagnostic_xg": {
+        "NSH": 2.91731,
+        "STL": 2.22585
+      },
+      "identity_audit": {
+        "matched": 74,
+        "type_changes": 0,
+        "changed_xg": 0,
+        "mp_unmatched": 0,
+        "nhl_unmatched": 1,
+        "unmatched_xg": 0
+      },
+      "tolerance_audit": {
+        "additional_matches": 0,
+        "recovered_xg": 0,
+        "remaining_mp": 0,
+        "remaining_nhl": 1,
+        "remaining_mp_xg": 0,
+        "pairs": []
+      },
+      "player_audit": {
+        "candidate_pairs": 0,
+        "candidate_xg": 0,
+        "pairs": []
+      },
+      "shadow_validation": {
+        "complete_identity": false,
+        "goal_conflicts": 0,
+        "eligible": false
+      },
+      "goal_events": {
+        "mp": [
+          {
+            "team": "STL",
+            "period": 1,
+            "second": "381",
+            "player": "8481598",
+            "xg": 0.22334,
+            "event": "GOAL"
+          },
+          {
+            "team": "NSH",
+            "period": 1,
+            "second": "742",
+            "player": "8476887",
+            "xg": 0.08936,
+            "event": "GOAL"
+          },
+          {
+            "team": "NSH",
+            "period": 2,
+            "second": "1625",
+            "player": "8481726",
+            "xg": 0.0902,
+            "event": "GOAL"
+          },
+          {
+            "team": "STL",
+            "period": 2,
+            "second": "1656",
+            "player": "8483516",
+            "xg": 0.20625,
+            "event": "GOAL"
+          },
+          {
+            "team": "NSH",
+            "period": 3,
+            "second": "2570",
+            "player": "8475158",
+            "xg": 0.75392,
+            "event": "GOAL"
+          },
+          {
+            "team": "NSH",
+            "period": 3,
+            "second": "2894",
+            "player": "8480835",
+            "xg": 0.47253,
+            "event": "GOAL"
+          }
+        ],
+        "nhl": [
+          {
+            "team": "STL",
+            "period": 1,
+            "time": "06:21",
+            "player": 8481598,
+            "eventId": 138
+          },
+          {
+            "team": "NSH",
+            "period": 1,
+            "time": "08:40",
+            "player": 8476539,
+            "eventId": 153
+          },
+          {
+            "team": "NSH",
+            "period": 1,
+            "time": "12:22",
+            "player": 8476887,
+            "eventId": 154
+          },
+          {
+            "team": "NSH",
+            "period": 2,
+            "time": "07:05",
+            "player": 8481726,
+            "eventId": 580
+          },
+          {
+            "team": "STL",
+            "period": 2,
+            "time": "07:36",
+            "player": 8483516,
+            "eventId": 588
+          },
+          {
+            "team": "NSH",
+            "period": 3,
+            "time": "02:50",
+            "player": 8475158,
+            "eventId": 842
+          },
+          {
+            "team": "NSH",
+            "period": 3,
+            "time": "08:14",
+            "player": 8480835,
+            "eventId": 907
+          }
+        ]
+      },
+      "goal_candidates": [
+        {
+          "key": [
+            "NSH",
+            1,
+            520,
+            8476539
+          ],
+          "mp": [],
+          "nhl": [
+            {
+              "event": "goal",
+              "id": 153
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Missing matching goal events; unknown xG; neither game approved"
+}
