@@ -23,6 +23,7 @@ assert not set(ids)&set(json.loads(Path("data/audit/xg60-batch-1-20261216.json")
 assert not set(ids)&set(json.loads(Path("data/audit/xg60-batch-2-20261216.json").read_text())["plan"]["ids"]), "Window shifted: overlapping second batch"
 assert not set(ids)&set(json.loads(Path("data/audit/xg60-batch-3-20261217.json").read_text())["plan"]["ids"]), "Window shifted: overlapping third batch"
 assert len(ids)==77 and len(missing)==377, "Window size changed; reconcile before final batch"
+assert not set(ids)&set(json.loads(Path("data/audit/xg60-batch-3-20261217.json").read_text())["plan"]["ids"]), "Window shifted: overlapping third batch"
 rows={g:[] for g in ids}
 hashes={}
 for year in sorted({int(str(g)[:4]) for g in ids}):
