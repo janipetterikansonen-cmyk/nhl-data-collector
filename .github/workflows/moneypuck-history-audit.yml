@@ -1,0 +1,40 @@
+name: MoneyPuck history audit
+on:
+  push:
+    branches: [test/moneypuck-shot-diagnostics]
+    paths: [.github/workflows/moneypuck-history-audit.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Audit archives
+        run: |
+          python - <<'PY' > history-audit.json
+          import json, pathlib, hashlib, collections
+          games = collections.defaultdict(list)
+          files = []
+          for p in sorted(pathlib.Path('data/moneypuck_xg').glob('*.json')):
+              raw = p.read_bytes()
+              d = json.loads(raw)
+              files.append(dict(path=str(p), sha256=hashlib.sha256(raw).hexdigest(), records=len(d['records'])))
+              for r in d['records']:
+                  games[str(r['nhl_game_id'])].append(dict(path=str(p), status=r.get('status')))
+          results = json.loads(pathlib.Path('data/general_results/latest.json').read_text())
+          teams = collections.defaultdict(set)
+          verified = {k for k,v in games.items() if any(r['status']=='verified' for r in v)}
+          for r in results.values():
+              d = r.get('official_payload') or {}
+              gid = str(d.get('id'))
+              if gid in verified and d.get('gameType') == 2:
+                  for k in ('homeTeam','awayTeam'):
+                      teams[d[k]['abbrev']].add(gid)
+          print(json.dumps(dict(files=files, unique_games=len(games), ever_verified=len(verified), observations=sum(map(len,games.values())), team_verified_counts={k:len(v) for k,v in sorted(teams.items())}, games=games),indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: history-audit
+          path: history-audit.json
