@@ -1,10 +1,12 @@
 """Read-only MoneyPuck diagnostics. Run from repository root; output to stdout."""
-import csv, io, json, hashlib, zipfile, urllib.request, collections
+import csv, io, json, hashlib, zipfile, collections
+import requests
 from pathlib import Path
 
 def fetch(url):
-    with urllib.request.urlopen(url, timeout=120) as r:
-        return r.read()
+    r = requests.get(url, timeout=(15, 120))
+    r.raise_for_status()
+    return r.content
 
 def main():
     archive = json.loads(Path("data/moneypuck_xg/20261218T113051586439Z.json").read_text())
