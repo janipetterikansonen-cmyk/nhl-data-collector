@@ -42,18 +42,23 @@ def main():
             teams = {d[k]["id"]: d[k]["abbrev"] for k in ("homeTeam","awayTeam")}
             mp, nhl = collections.Counter(), collections.Counter()
             mp_events, nhl_events = [], []
+            mp_all, nhl_all = [], []
             for r in grouped[gid]:
                 p = int(r["period"])
+                if p <= 4:
+                    mp_all.append({"period":p,"team":r["teamCode"],"id":r["shotID"],"event":r["event"],"time":r.get("time"),"xGoal":r.get("xGoal")})
                 if p <= 4 and r["event"] in ("SHOT","GOAL"):
                     mp[p,r["teamCode"]] += 1
                     mp_events.append({"period":p,"team":r["teamCode"],"id":r["shotID"],"event":r["event"],"time":r.get("time")})
             for r in d["plays"]:
                 p = r["periodDescriptor"]["number"]
+                if p <= 4:
+                    nhl_all.append({"period":p,"team":teams.get(r.get("details",{}).get("eventOwnerTeamId")),"id":r["eventId"],"event":r["typeDescKey"],"time":r["timeInPeriod"],"details":r.get("details",{})})
                 if p <= 4 and r["typeDescKey"] in ("shot-on-goal","goal"):
                     t = teams[r["details"]["eventOwnerTeamId"]]
                     nhl[p,t] += 1
                     nhl_events.append({"period":p,"team":t,"id":r["eventId"],"event":r["typeDescKey"],"time":r["timeInPeriod"]})
-            report.append({"id":gid,"nhl_sha256":hashlib.sha256(raw).hexdigest(),"money_rows":len(grouped[gid]),"counts":[{"period":p,"team":t,"mp":mp[p,t],"nhl":nhl[p,t],"delta":mp[p,t]-nhl[p,t]} for p,t in sorted(mp.keys() | nhl.keys())],"mp_events":mp_events,"nhl_events":nhl_events})
+            report.append({"id":gid,"nhl_sha256":hashlib.sha256(raw).hexdigest(),"money_rows":len(grouped[gid]),"counts":[{"period":p,"team":t,"mp":mp[p,t],"nhl":nhl[p,t],"delta":mp[p,t]-nhl[p,t]} for p,t in sorted(mp.keys() | nhl.keys())],"mp_events":mp_events,"nhl_events":nhl_events,"mp_all":mp_all,"nhl_all":nhl_all})
         except Exception as e:
             report.append({"id":gid,"error":str(e)})
             if isinstance(e, requests.HTTPError) and e.response is not None and e.response.status_code == 429:
