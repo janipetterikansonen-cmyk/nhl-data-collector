@@ -1,0 +1,25 @@
+name: fastRhockey event schema
+on:
+  push:
+    branches: [audit/moneypuck-sog-20261216]
+    paths: ['.github/workflows/fastrhockey-event-schema.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      AUDIT_PART: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+      - run: Rscript -e 'install.packages(c("fastRhockey","jsonlite","httr","digest","xgboost"))'
+      - run: Rscript scripts/audit_fastrhockey_event_schema.R
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: official-events-pilot
+          path: official-event-schema.json
