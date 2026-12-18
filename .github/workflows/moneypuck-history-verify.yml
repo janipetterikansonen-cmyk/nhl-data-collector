@@ -1,0 +1,82 @@
+name: MoneyPuck history verification
+on:
+  push:
+    branches: [test/moneypuck-shot-diagnostics]
+    paths: [.github/workflows/moneypuck-history-verify.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: history-targets
+          run-id: 50374982590
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: history-join
+          run-id: 50376002575
+          github-token: ${{ github.token }}
+      - run: python -m pip install requests
+      - name: Verify official regulation events
+        run: |
+          python - <<'PY' > history-verification.json
+          import requests,time,json,hashlib,csv,io,zipfile,collections
+          targets=json.load(open('history-targets.json'))
+          joined=json.load(open('history-join.json'))
+          assert hashlib.sha256(open('history-targets.json','rb').read()).hexdigest()==joined['targets_sha256']
+          games={str(g['id']):g for t in targets['teams'].values() for g in t['games']}
+          def fetch(url):
+              for i in range(4):
+                  time.sleep(2)
+                  r=requests.get(url,timeout=(15,90))
+                  if r.status_code!=429:
+                      r.raise_for_status(); return r.content
+                  if i<3: time.sleep(max(60*(i+1),int(r.headers.get('Retry-After','0')) if r.headers.get('Retry-After','').isdigit() else 0))
+              r.raise_for_status()
+          blob=fetch(joined['source'])
+          assert hashlib.sha256(blob).hexdigest()==joined['source_sha256'], 'MoneyPuck snapshot changed'
+          mp=collections.defaultdict(collections.Counter)
+          with zipfile.ZipFile(io.BytesIO(blob)) as z:
+              names=[n for n in z.namelist() if n.lower().endswith('.csv')]
+              assert len(names)==1
+              with z.open(names[0]) as f:
+                  for s in csv.DictReader(io.TextIOWrapper(f,encoding='utf-8-sig')):
+                      gid=int(s['game_id']); gid=str(gid if gid>=1000000000 else 2026000000+gid)
+                      p=int(s['period'])
+                      if gid in games and p in (1,2,3,4) and s['event'] in ('SHOT','MISS','GOAL'):
+                          mp[gid][p,s['teamCode'],s['event']]+=1
+          out={}
+          for gid,g in sorted(games.items()):
+              try:
+                  url=f'https://api-web.nhle.com/v1/gamecenter/{gid}/play-by-play'
+                  raw=fetch(url); d=json.loads(raw)
+                  assert str(d['id'])==gid and d['gameState']=='OFF' and d['gameType']==2
+                  assert d['homeTeam']['abbrev']==g['home'] and d['awayTeam']['abbrev']==g['away']
+                  teams={d[k]['id']:d[k]['abbrev'] for k in ('homeTeam','awayTeam')}
+                  n=collections.Counter(); mapping={'shot-on-goal':'SHOT','missed-shot':'MISS','goal':'GOAL'}
+                  for s in d['plays']:
+                      p=s['periodDescriptor']['number']; e=mapping.get(s['typeDescKey'])
+                      if p in (1,2,3,4) and e: n[p,teams[s['details']['eventOwnerTeamId']],e]+=1
+                  a=mp[gid]
+                  cells=[(p,t) for p in (1,2,3) for t in (g['home'],g['away'])]
+                  goals=all(a[p,t,'GOAL']==n[p,t,'GOAL'] for p,t in cells)
+                  sog=all(sum(a[p,t,e] for e in ('SHOT','GOAL'))==sum(n[p,t,e] for e in ('SHOT','GOAL')) for p,t in cells)
+                  unblocked=all(sum(a[p,t,e] for e in ('SHOT','MISS','GOAL'))==sum(n[p,t,e] for e in ('SHOT','MISS','GOAL')) for p,t in cells)
+                  out[gid]={'source':url,'sha256':hashlib.sha256(raw).hexdigest(),'goals_match':goals,'regulation_sog_match':sog,'regulation_unblocked_match':unblocked,'cells':[{'period':p,'team':t,'mp':{e:a[p,t,e] for e in ('SHOT','MISS','GOAL')},'nhl':{e:n[p,t,e] for e in ('SHOT','MISS','GOAL')}} for p,t in cells]}
+              except Exception as e:
+                  out[gid]={'error':str(e)}
+                  if isinstance(e,requests.HTTPError) and e.response is not None and e.response.status_code==429: break
+          print(json.dumps({'source_sha256':joined['source_sha256'],'expected':len(games),'records':out},indent=2))
+          if len(out)!=len(games) or any('error' in v for v in out.values()): raise SystemExit(1)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: history-verification
+          path: history-verification.json
