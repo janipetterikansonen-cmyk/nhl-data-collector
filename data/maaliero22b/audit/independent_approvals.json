@@ -293,5 +293,10 @@
     "lock_sha256": "82061e44660e74119022503d3eee7ff57c9ac84c23f87b42555ed95c93b62e56",
     "raw_inputs_verified": true,
     "result_sha256": "26e3306f666d42b1fafb5e55df19869aa9fe599b086c8360319d86916f0a65f0"
+  },
+  "2026020560": {
+    "lock_sha256": "02dbaaed16cc4ca65b804486f4923355505ef055eee41859d635a216581488db",
+    "raw_inputs_verified": true,
+    "result_sha256": "9e2b1443e21861cd0454f6693be27ab72f39d09dbe0a1487146fa72e41264483"
   }
 }
