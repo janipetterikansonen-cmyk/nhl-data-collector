@@ -1,12 +1,21 @@
 """Read-only MoneyPuck diagnostics. Run from repository root; output to stdout."""
 import csv, io, json, hashlib, zipfile, collections
 import requests
+import time
 from pathlib import Path
 
 def fetch(url):
-    r = requests.get(url, timeout=(15, 120))
+    for attempt in range(4):
+        if "api-web.nhle.com" in url:
+            time.sleep(2)
+        r = requests.get(url, timeout=(15, 120))
+        if r.status_code != 429:
+            r.raise_for_status()
+            return r.content
+        if attempt < 3:
+            retry = r.headers.get("Retry-After", "")
+            time.sleep(max(60 * (attempt + 1), int(retry) if retry.isdigit() else 0))
     r.raise_for_status()
-    return r.content
 
 def main():
     archive = json.loads(Path("data/moneypuck_xg/20261218T113051586439Z.json").read_text())
@@ -47,7 +56,11 @@ def main():
             report.append({"id":gid,"nhl_sha256":hashlib.sha256(raw).hexdigest(),"money_rows":len(grouped[gid]),"counts":[{"period":p,"team":t,"mp":mp[p,t],"nhl":nhl[p,t],"delta":mp[p,t]-nhl[p,t]} for p,t in sorted(mp.keys() | nhl.keys())],"mp_events":mp_events,"nhl_events":nhl_events})
         except Exception as e:
             report.append({"id":gid,"error":str(e)})
+            if isinstance(e, requests.HTTPError) and e.response is not None and e.response.status_code == 429:
+                break
     print(json.dumps({"money_sha256":hashlib.sha256(blob).hexdigest(),"original_sha256":archive["source_sha256"],"records":report},indent=2))
+    if len(report) != len(ids) or any("error" in r or not r.get("money_rows") for r in report):
+        raise SystemExit(1)
 
 if __name__ == "__main__":
     main()
