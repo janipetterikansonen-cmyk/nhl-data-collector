@@ -378,5 +378,10 @@
     "lock_sha256": "a8e083ca007fb5a6636e2672c6b4ddad8dc5f0f83b0476e121a76729f0c259d2",
     "raw_inputs_verified": true,
     "result_sha256": "0fa65fe6caaaa0001835a83757d76037fc3adc5466fd4682540b346c71f4da18"
+  },
+  "2026020577": {
+    "lock_sha256": "4761fb6232af2db0cc6a9b85996c9bbafe163996a23cb9e5eeb441d3fdc12644",
+    "raw_inputs_verified": true,
+    "result_sha256": "108682ff7b968cacfe783642730f985bf151f1ab8b781763f99b1b99f25fd11b"
   }
 }
