@@ -1,0 +1,25 @@
+name: fastRhockey duplicate event diagnostic
+on:
+  push:
+    branches: [audit/moneypuck-sog-20261216]
+    paths: ['.github/workflows/fastrhockey-duplicate-events.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      AUDIT_PART: '10'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+      - run: Rscript -e 'install.packages(c("fastRhockey","jsonlite","httr","digest","xgboost"))'
+      - run: Rscript scripts/audit_fastrhockey_duplicate_events.R
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: official-events-pilot
+          path: official-events.json
