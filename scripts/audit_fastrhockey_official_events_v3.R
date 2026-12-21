@@ -6,7 +6,7 @@ plan <- fromJSON("data/audit/fastrhockey-xg30-plan-20261218.json")
 ids <- sort(unique(plan$ids))
 stopifnot(length(ids)==494)
 part <- as.integer(Sys.getenv("AUDIT_PART","1"))
-ids <- c(2026020319,2026020487)
+ids <- ids[ceiling(seq_along(ids)/50)==part]
 match_events <- function(a,b,ia,ib) !anyNA(a)&&!anyNA(b)&&!anyNA(ia)&&!anyNA(ib)&&!anyDuplicated(ia)&&!anyDuplicated(ib)&&identical(sort(a),sort(b))
 stopifnot(match_events(c("a","a","b"),c("b","a","a"),1:3,4:6), !match_events(c("a","a","b"),c("a","b","b"),1:3,4:6), !match_events(c("a","a"),c("a","a"),c(1,1),3:4), !match_events(c("a",NA),c("a",NA),1:2,3:4), !match_events(c("a","b"),"a",1:2,3), !match_events("a","a",1,NA))
 fetch <- function(g) {
