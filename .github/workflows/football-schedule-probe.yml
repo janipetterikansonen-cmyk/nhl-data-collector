@@ -1,0 +1,49 @@
+# No-credit schedule measurement. No checkout, secrets, collector or repository writes.
+name: Football Schedule Probe (NO_CREDIT)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '47 9 22 12 *'
+    - cron: '57 9 22 12 *'
+    - cron: '2 10 22 12 *'
+permissions: {}
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      EVENT_SCHEDULE: ${{ github.event.schedule }}
+    steps:
+      - name: Measure schedule and test time-window boundaries
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import date, datetime, time, timezone
+          from zoneinfo import ZoneInfo
+          zone = ZoneInfo("Europe/Helsinki")
+          test_day = date(2026, 12, 22)
+          def permitted(dt):
+              local = dt.astimezone(zone)
+              return local.date() == test_day and time(12, 2) <= local.time() < time(12, 15)
+          for h, m, expected in [(9, 59, False), (10, 1, False), (10, 2, True), (10, 14, True), (10, 15, False), (15, 59, False)]:
+              assert permitted(datetime(2026, 12, 22, h, m, tzinfo=timezone.utc)) == expected
+          assert not permitted(datetime(2026, 12, 23, 10, 2, tzinfo=timezone.utc))
+          now = datetime.now(timezone.utc)
+          event = os.environ.get("GITHUB_EVENT_NAME", "")
+          schedule = os.environ.get("EVENT_SCHEDULE", "")
+          planned = {"47 9 22 12 *": (9, 47), "57 9 22 12 *": (9, 57), "2 10 22 12 *": (10, 2)}.get(schedule)
+          target = datetime(2026, 12, 22, *planned, tzinfo=timezone.utc) if planned and event == "schedule" else None
+          active = event == "workflow_dispatch" or (now.astimezone(zone).date() == test_day and target is not None)
+          report = {"mode": "NO_CREDIT", "event": event, "event_schedule": schedule,
+                    "test_day": str(test_day), "measurement_active": active,
+                    "observed_utc": now.isoformat(), "observed_local": now.astimezone(zone).isoformat(),
+                    "scheduled_utc": target.isoformat() if target else None,
+                    "delay_seconds": round((now-target).total_seconds()) if target and active else None,
+                    "would_fit_original_approved_window": permitted(now) if active else False,
+                    "boundary_tests": "PASS", "oddspapi_requests": 0, "production_writes": 0}
+          output = json.dumps(report, indent=2)
+          print(output)
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
+              summary.write("### NO_CREDIT timing probe\n\n```json\n"+output+"\n```\n")
+          PY
