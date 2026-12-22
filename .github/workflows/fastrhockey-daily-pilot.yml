@@ -5,7 +5,10 @@ on:
     paths: ['.github/workflows/fastrhockey-daily-pilot.yml']
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
+concurrency:
+  group: fastrhockey-research-cache
+  cancel-in-progress: false
 jobs:
   pilot:
     if: github.ref == 'refs/heads/audit/moneypuck-sog-20261216'
@@ -18,7 +21,13 @@ jobs:
           python-version: '3.12'
       - run: pip install requests
       - run: python scripts/test_fastrhockey_daily_candidate.py
-      - run: cp data/audit/fastrhockey-cache-seed-20261222.json fastrhockey-cache.json
+      - run: |
+          if test -f data/audit/fastrhockey-accepted-research.json; then
+            cp data/audit/fastrhockey-accepted-research.json fastrhockey-cache.json
+            cp fastrhockey-cache.json fastrhockey-accepted-research.json
+          else
+            cp data/audit/fastrhockey-cache-seed-20261222.json fastrhockey-cache.json
+          fi
       - run: python scripts/prepare_fastrhockey_daily_window.py
       - uses: r-lib/actions/setup-r@v2
         with:
@@ -31,6 +40,20 @@ jobs:
       - run: python scripts/build_fastrhockey_daily_candidate.py > fastrhockey-candidate-receipt.json
       - run: python scripts/publish_fastrhockey_research_candidate.py
       - run: cmp fastrhockey-candidate.json fastrhockey-accepted-research.json
+      - name: Persist verified research cache
+        run: |
+          test "$GITHUB_REF" = refs/heads/audit/moneypuck-sog-20261216
+          cp fastrhockey-accepted-research.json data/audit/fastrhockey-accepted-research.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/audit/fastrhockey-accepted-research.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update verified research xG cache"
+            git push origin HEAD:refs/heads/audit/moneypuck-sog-20261216
+          fi
+          git fetch origin audit/moneypuck-sog-20261216
+          git show FETCH_HEAD:data/audit/fastrhockey-accepted-research.json > persisted-research.json
+          cmp persisted-research.json fastrhockey-accepted-research.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
