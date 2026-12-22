@@ -1,0 +1,30 @@
+name: fastRhockey research scheduler
+on:
+  schedule:
+    - cron: '0 9,10 * * *'
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: fastrhockey-research-dispatch
+  cancel-in-progress: false
+jobs:
+  dispatch:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    steps:
+      - name: Dispatch research branch only
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          if [ "$EVENT_NAME" = schedule ]; then
+            # Use scheduled UTC hour rather than actual start minute.
+            scheduled="${{ github.event.schedule }}"
+            # Both UTC hours share one cron expression; local hour gate avoids duplicates.
+            test "$(TZ=Europe/Helsinki date +%H)" = 12 || exit 0
+          fi
+          gh workflow run fastrhockey-daily-pilot.yml --repo "$GITHUB_REPOSITORY" --ref audit/moneypuck-sog-20261216
