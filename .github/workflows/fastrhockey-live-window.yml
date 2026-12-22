@@ -1,0 +1,23 @@
+name: fastRhockey live window pilot
+on:
+  push:
+    branches: [audit/moneypuck-sog-20261216]
+    paths: ['.github/workflows/fastrhockey-live-window.yml','scripts/prepare_fastrhockey_live_window.py']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - run: python scripts/prepare_fastrhockey_live_window.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fastrhockey-live-window
+          path: fastrhockey-live-window.json
