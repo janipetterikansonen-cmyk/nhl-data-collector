@@ -1,0 +1,17 @@
+name: fastRhockey candidate tests
+on:
+  push:
+    branches: [audit/moneypuck-sog-20261216]
+    paths: ['scripts/test_fastrhockey_daily_candidate.py','scripts/build_fastrhockey_daily_candidate.py','.github/workflows/fastrhockey-candidate-tests.yml']
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/test_fastrhockey_daily_candidate.py
