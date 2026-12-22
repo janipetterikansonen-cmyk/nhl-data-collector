@@ -21,3 +21,5 @@ jobs:
         with:
           name: fastrhockey-xg30-batch1
           path: fastrhockey-xg30-batch1.json
+
+# Reproducibility rerun 2026-12-22; compare with immutable archived batch 1.
