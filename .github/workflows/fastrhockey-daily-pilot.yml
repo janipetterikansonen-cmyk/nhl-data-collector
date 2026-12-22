@@ -24,7 +24,7 @@ jobs:
         with:
           r-version: '4.6.2'
           use-public-rspm: true
-      - run: Rscript -e 'install.packages(c("fastRhockey","jsonlite","xgboost","digest"))'
+      - run: Rscript -e 'install.packages(c("fastRhockey","jsonlite","xgboost","digest"), repos="https://packagemanager.posit.co/cran/__linux__/resolute/2026-12-22"); if(as.character(packageVersion("jsonlite"))!="2.0.0") install.packages("https://cran.r-project.org/src/contrib/Archive/jsonlite/jsonlite_2.0.0.tar.gz",repos=NULL,type="source")'
       - run: Rscript scripts/audit_fastrhockey_environment.R
       - run: Rscript scripts/audit_fastrhockey_daily_new.R
       - run: python scripts/build_fastrhockey_daily_candidate.py
