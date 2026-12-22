@@ -1,0 +1,770 @@
+{
+  "protocol_version": "NHL-XG-V0-V6-200-v1",
+  "audit_mode": "independent",
+  "development_game_ids": [
+    2026020431,
+    2026020432,
+    2026020433,
+    2026020434,
+    2026020435,
+    2026020436,
+    2026020437,
+    2026020438,
+    2026020439,
+    2026020440,
+    2026020441,
+    2026020442,
+    2026020443,
+    2026020444,
+    2026020445,
+    2026020446,
+    2026020447,
+    2026020448,
+    2026020449,
+    2026020450,
+    2026020451,
+    2026020452,
+    2026020453,
+    2026020454,
+    2026020455,
+    2026020456,
+    2026020457,
+    2026020458,
+    2026020459,
+    2026020460,
+    2026020461,
+    2026020462,
+    2026020463,
+    2026020464,
+    2026020465,
+    2026020466,
+    2026020467,
+    2026020468,
+    2026020469,
+    2026020470,
+    2026020471,
+    2026020472,
+    2026020473,
+    2026020474,
+    2026020475,
+    2026020476,
+    2026020477,
+    2026020478,
+    2026020479,
+    2026020480,
+    2026020481
+  ],
+  "selected_game_ids": [
+    2026020585,
+    2026020586,
+    2026020587,
+    2026020588,
+    2026020589
+  ],
+  "target_sample_size": 200,
+  "run_id": "51118687385",
+  "run_attempt": "1",
+  "code_sha": "548693ff867cf040346bbe614c70707c45656ecc",
+  "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+  "source_sha256": "044d939208302ef2616e8edd3106a260d35dbbfe1fe7ae93cfc5f32ef80b8f97",
+  "original_source_sha256": "044d939208302ef2616e8edd3106a260d35dbbfe1fe7ae93cfc5f32ef80b8f97",
+  "games_audited": 5,
+  "records": [
+    {
+      "fixture_id": "id1500023472910020",
+      "nhl_game_id": 2026020585,
+      "home": "TOR",
+      "away": "WSH",
+      "official_sog": [
+        24,
+        34
+      ],
+      "pbp_sog": [
+        24,
+        34
+      ],
+      "moneypuck_sog": [
+        24,
+        34
+      ],
+      "pbp_sog_60": [
+        24,
+        34
+      ],
+      "moneypuck_sog_60": [
+        24,
+        34
+      ],
+      "time_mode_diagnostic": "elapsed_game",
+      "distances": {
+        "elapsed_game": 0,
+        "elapsed_period": 122
+      },
+      "only_moneypuck": [],
+      "only_nhl": [],
+      "original_status": "verified",
+      "identity_audit": {
+        "nhl_events": 91,
+        "mp_events": 91,
+        "matched": 91,
+        "only_nhl": 0,
+        "only_mp": 0,
+        "nhl_duplicates": 0,
+        "mp_duplicates": 0,
+        "nhl_errors": 0,
+        "mp_errors": 0,
+        "classification_changes": 0,
+        "other_changes": 0,
+        "identity_pass": true
+      },
+      "team_xg_60": {
+        "home": 2.7889900000000005,
+        "away": 3.1834700000000007
+      },
+      "team_xg_errors": [],
+      "unmatched_mp_xg_60": {
+        "home": 0.0,
+        "away": 0.0
+      },
+      "unmatched_mp_xg_details": [],
+      "validation_comparison": {
+        "V1": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V2": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V3": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V4": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V5_1": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V5_5": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V5_10": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V6": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        }
+      },
+      "classification_changes": [],
+      "other_changes": [],
+      "unmatched_nhl": [],
+      "unmatched_mp": [],
+      "nhl_identity_errors": [],
+      "mp_identity_errors": [],
+      "xg_differences": [],
+      "nhl_differences": []
+    },
+    {
+      "fixture_id": "id1500023472910012",
+      "nhl_game_id": 2026020586,
+      "home": "FLA",
+      "away": "STL",
+      "official_sog": [
+        39,
+        28
+      ],
+      "pbp_sog": [
+        39,
+        28
+      ],
+      "moneypuck_sog": [
+        39,
+        28
+      ],
+      "pbp_sog_60": [
+        39,
+        28
+      ],
+      "moneypuck_sog_60": [
+        39,
+        28
+      ],
+      "time_mode_diagnostic": "elapsed_game",
+      "distances": {
+        "elapsed_game": 0,
+        "elapsed_period": 146
+      },
+      "only_moneypuck": [],
+      "only_nhl": [],
+      "original_status": "verified",
+      "identity_audit": {
+        "nhl_events": 104,
+        "mp_events": 104,
+        "matched": 104,
+        "only_nhl": 0,
+        "only_mp": 0,
+        "nhl_duplicates": 0,
+        "mp_duplicates": 0,
+        "nhl_errors": 0,
+        "mp_errors": 0,
+        "classification_changes": 0,
+        "other_changes": 0,
+        "identity_pass": true
+      },
+      "team_xg_60": {
+        "home": 4.24506,
+        "away": 5.15955
+      },
+      "team_xg_errors": [],
+      "unmatched_mp_xg_60": {
+        "home": 0.0,
+        "away": 0.0
+      },
+      "unmatched_mp_xg_details": [],
+      "validation_comparison": {
+        "V1": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V2": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V3": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V4": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V5_1": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V5_5": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V5_10": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V6": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        }
+      },
+      "classification_changes": [],
+      "other_changes": [],
+      "unmatched_nhl": [],
+      "unmatched_mp": [],
+      "nhl_identity_errors": [],
+      "mp_identity_errors": [],
+      "xg_differences": [],
+      "nhl_differences": []
+    },
+    {
+      "fixture_id": "id1500023472910014",
+      "nhl_game_id": 2026020587,
+      "home": "PHI",
+      "away": "CBJ",
+      "official_sog": [
+        20,
+        29
+      ],
+      "pbp_sog": [
+        20,
+        29
+      ],
+      "moneypuck_sog": [
+        20,
+        29
+      ],
+      "pbp_sog_60": [
+        19,
+        27
+      ],
+      "moneypuck_sog_60": [
+        19,
+        27
+      ],
+      "time_mode_diagnostic": "elapsed_game",
+      "distances": {
+        "elapsed_game": 0,
+        "elapsed_period": 98
+      },
+      "only_moneypuck": [],
+      "only_nhl": [],
+      "original_status": "verified",
+      "identity_audit": {
+        "nhl_events": 65,
+        "mp_events": 65,
+        "matched": 65,
+        "only_nhl": 0,
+        "only_mp": 0,
+        "nhl_duplicates": 0,
+        "mp_duplicates": 0,
+        "nhl_errors": 0,
+        "mp_errors": 0,
+        "classification_changes": 0,
+        "other_changes": 0,
+        "identity_pass": true
+      },
+      "team_xg_60": {
+        "home": 2.27572,
+        "away": 2.2922099999999994
+      },
+      "team_xg_errors": [],
+      "unmatched_mp_xg_60": {
+        "home": 0.0,
+        "away": 0.0
+      },
+      "unmatched_mp_xg_details": [],
+      "validation_comparison": {
+        "V1": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V2": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V3": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V4": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V5_1": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V5_5": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V5_10": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V6": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        }
+      },
+      "classification_changes": [],
+      "other_changes": [],
+      "unmatched_nhl": [],
+      "unmatched_mp": [],
+      "nhl_identity_errors": [],
+      "mp_identity_errors": [],
+      "xg_differences": [],
+      "nhl_differences": []
+    },
+    {
+      "fixture_id": "id1500023472910016",
+      "nhl_game_id": 2026020588,
+      "home": "VAN",
+      "away": "UTA",
+      "official_sog": [
+        21,
+        32
+      ],
+      "pbp_sog": [
+        21,
+        32
+      ],
+      "moneypuck_sog": [
+        20,
+        32
+      ],
+      "pbp_sog_60": [
+        21,
+        32
+      ],
+      "moneypuck_sog_60": [
+        20,
+        32
+      ],
+      "time_mode_diagnostic": "elapsed_game",
+      "distances": {
+        "elapsed_game": 1,
+        "elapsed_period": 101
+      },
+      "only_moneypuck": [],
+      "only_nhl": [
+        [
+          [
+            3,
+            "VAN",
+            "SHOT",
+            1199
+          ],
+          1
+        ]
+      ],
+      "original_status": "rejected",
+      "identity_audit": {
+        "nhl_events": 77,
+        "mp_events": 76,
+        "matched": 76,
+        "only_nhl": 1,
+        "only_mp": 0,
+        "nhl_duplicates": 0,
+        "mp_duplicates": 0,
+        "nhl_errors": 0,
+        "mp_errors": 0,
+        "classification_changes": 0,
+        "other_changes": 0,
+        "identity_pass": false
+      },
+      "team_xg_60": {
+        "home": 2.61351,
+        "away": 2.9251800000000006
+      },
+      "team_xg_errors": [],
+      "unmatched_mp_xg_60": {
+        "home": 0.0,
+        "away": 0.0
+      },
+      "unmatched_mp_xg_details": [],
+      "validation_comparison": {
+        "V1": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 1,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": false
+        },
+        "V2": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 1,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": false
+        },
+        "V3": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 1,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": false
+        },
+        "V4": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 1,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": false
+        },
+        "V5_1": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 1,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": false
+        },
+        "V5_5": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 1,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": false
+        },
+        "V5_10": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 1,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": false
+        },
+        "V6": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 1,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": false
+        }
+      },
+      "classification_changes": [],
+      "other_changes": [],
+      "unmatched_nhl": [
+        [
+          3,
+          "VAN",
+          1199,
+          8481032,
+          -82.0,
+          0.0
+        ]
+      ],
+      "unmatched_mp": [],
+      "nhl_identity_errors": [],
+      "mp_identity_errors": [],
+      "xg_differences": [],
+      "nhl_differences": [
+        {
+          "event": [
+            3,
+            "VAN",
+            "SHOT",
+            1199
+          ],
+          "details": [
+            {
+              "event_id": 1151,
+              "shooter_id": 8481032,
+              "x": -82,
+              "y": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fixture_id": "id1500023472910018",
+      "nhl_game_id": 2026020589,
+      "home": "VGK",
+      "away": "CAR",
+      "official_sog": [
+        25,
+        35
+      ],
+      "pbp_sog": [
+        25,
+        35
+      ],
+      "moneypuck_sog": [
+        25,
+        35
+      ],
+      "pbp_sog_60": [
+        25,
+        35
+      ],
+      "moneypuck_sog_60": [
+        25,
+        35
+      ],
+      "time_mode_diagnostic": "elapsed_game",
+      "distances": {
+        "elapsed_game": 0,
+        "elapsed_period": 120
+      },
+      "only_moneypuck": [],
+      "only_nhl": [],
+      "original_status": "verified",
+      "identity_audit": {
+        "nhl_events": 93,
+        "mp_events": 93,
+        "matched": 93,
+        "only_nhl": 0,
+        "only_mp": 0,
+        "nhl_duplicates": 0,
+        "mp_duplicates": 0,
+        "nhl_errors": 0,
+        "mp_errors": 0,
+        "classification_changes": 0,
+        "other_changes": 0,
+        "identity_pass": true
+      },
+      "team_xg_60": {
+        "home": 4.2921,
+        "away": 3.018169999999999
+      },
+      "team_xg_errors": [],
+      "unmatched_mp_xg_60": {
+        "home": 0.0,
+        "away": 0.0
+      },
+      "unmatched_mp_xg_details": [],
+      "validation_comparison": {
+        "V1": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V2": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V3": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V4": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V5_1": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V5_5": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V5_10": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        },
+        "V6": {
+          "pairs": [],
+          "ambiguous_edges": 0,
+          "remaining_nhl": 0,
+          "remaining_mp": 0,
+          "remaining_mp_xg": {},
+          "diagnostic_pass": true
+        }
+      },
+      "classification_changes": [],
+      "other_changes": [],
+      "unmatched_nhl": [],
+      "unmatched_mp": [],
+      "nhl_identity_errors": [],
+      "mp_identity_errors": [],
+      "xg_differences": [],
+      "nhl_differences": []
+    }
+  ]
+}
