@@ -2,7 +2,13 @@ library(jsonlite)
 m <- fromJSON("data/audit/fastrhockey-environment-observed-20261222.json")
 stopifnot(as.character(getRversion()) == m$R)
 actual <- vapply(names(m$packages), function(p) as.character(packageVersion(p)), character(1))
-expected <- unlist(m$packages)
+expected <- vapply(m$packages, function(v) as.character(package_version(v)), character(1))
+stopifnot(identical(names(actual), names(expected)))
+delta <- names(actual)[actual != expected]
+if(length(delta)) {
+ print(data.frame(package=delta, expected=expected[delta], actual=actual[delta]))
+ stop("Package version mismatch")
+}
 stopifnot(identical(actual, expected))
 library(fastRhockey)
 library(xgboost)
