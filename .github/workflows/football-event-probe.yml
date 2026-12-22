@@ -1,0 +1,62 @@
+# Isolated issue-event timing test; never accesses data or credentials.
+name: Football Event Probe (NO_CREDIT)
+on:
+  issues:
+    types: [opened]
+permissions: {}
+jobs:
+  measure:
+    if: >-
+      github.event.sender.id == 355987350 &&
+      github.event.issue.user.id == 355987350 &&
+      (github.event.issue.title == 'Football event probe NO_CREDIT immediate 2026-12-22' ||
+       github.event.issue.title == 'Football event probe NO_CREDIT scheduled 2026-12-23')
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verify event and measure start time
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import date, datetime, time, timezone
+          from zoneinfo import ZoneInfo
+          zone = ZoneInfo("Europe/Helsinki")
+          with open(os.environ["GITHUB_EVENT_PATH"]) as f:
+              event = json.load(f)
+          issue = event["issue"]
+          assert os.environ["GITHUB_EVENT_NAME"] == "issues"
+          assert event["action"] == "opened"
+          assert event["sender"]["id"] == issue["user"]["id"] == 355987350
+          allowed = {
+              "Football event probe NO_CREDIT immediate 2026-12-22": None,
+              "Football event probe NO_CREDIT scheduled 2026-12-23": datetime(2026, 12, 23, 12, 2, tzinfo=zone),
+          }
+          assert issue["title"] in allowed
+          target = allowed[issue["title"]]
+          created = datetime.fromisoformat(issue["created_at"].replace("Z", "+00:00"))
+          now = datetime.now(timezone.utc)
+          queue_delay = round((now-created).total_seconds())
+          assert queue_delay >= 0
+          def fits(dt):
+              local = dt.astimezone(zone)
+              return local.date() == date(2026, 12, 23) and time(12, 2) <= local.time() < time(12, 15)
+          assert fits(datetime(2026, 12, 23, 10, 2, tzinfo=timezone.utc))
+          assert not fits(datetime(2026, 12, 23, 10, 15, tzinfo=timezone.utc))
+          assert not fits(datetime(2026, 12, 24, 10, 2, tzinfo=timezone.utc))
+          report = {
+              "mode": "NO_CREDIT", "event": "issues.opened", "issue_number": issue["number"],
+              "actor_verified": True, "created_utc": created.isoformat(),
+              "observed_utc": now.isoformat(), "observed_local": now.astimezone(zone).isoformat(),
+              "github_queue_delay_seconds": queue_delay,
+              "target_local": target.isoformat() if target else None,
+              "trigger_delay_seconds": round((created-target).total_seconds()) if target else None,
+              "total_delay_seconds": round((now-target).total_seconds()) if target else None,
+              "would_fit_approved_window": fits(now) if target else None,
+              "boundary_tests": "PASS", "oddspapi_requests": 0, "production_writes": 0
+          }
+          output = json.dumps(report, indent=2)
+          print(output)
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
+              summary.write("### NO_CREDIT event probe\n\n```json\n"+output+"\n```\n")
+          PY
