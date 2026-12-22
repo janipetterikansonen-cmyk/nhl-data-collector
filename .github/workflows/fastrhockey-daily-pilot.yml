@@ -64,3 +64,5 @@ jobs:
             fastrhockey-candidate.json
             fastrhockey-candidate-receipt.json
             fastrhockey-accepted-research.json
+
+# Recheck strict named environment and persistent cache reuse.
