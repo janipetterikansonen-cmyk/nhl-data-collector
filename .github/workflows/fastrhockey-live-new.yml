@@ -17,7 +17,7 @@ jobs:
           use-public-rspm: true
       - run: Rscript -e 'install.packages(c("fastRhockey","jsonlite","xgboost","digest"))'
       - run: Rscript scripts/audit_fastrhockey_environment.R
-      - run: Rscript -e 'stopifnot(requireNamespace("httr",quietly=TRUE))'
+      - run: Rscript -e 'stopifnot(requireNamespace("httr2",quietly=TRUE))'
       - run: Rscript scripts/audit_fastrhockey_live_new.R
       - uses: actions/upload-artifact@v4
         if: always()
