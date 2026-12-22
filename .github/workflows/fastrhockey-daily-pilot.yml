@@ -46,7 +46,12 @@ jobs:
           cp fastrhockey-accepted-research.json data/audit/fastrhockey-accepted-research.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- data/audit/fastrhockey-accepted-research.json
+          evidence="data/audit/fastrhockey-daily-runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          mkdir -p "$(dirname "$evidence")"
+          mkdir "$evidence"
+          cp fastrhockey-live-window.json fastrhockey-live-new.json fastrhockey-candidate-receipt.json environment-audit.json "$evidence/"
+          (cd "$evidence" && sha256sum *.json > SHA256SUMS)
+          git add -- data/audit/fastrhockey-accepted-research.json "$evidence"
           if ! git diff --cached --quiet; then
             git commit -m "Update verified research xG cache"
             git push origin HEAD:refs/heads/audit/moneypuck-sog-20261216
@@ -54,6 +59,9 @@ jobs:
           git fetch origin audit/moneypuck-sog-20261216
           git show FETCH_HEAD:data/audit/fastrhockey-accepted-research.json > persisted-research.json
           cmp persisted-research.json fastrhockey-accepted-research.json
+          for file in "$evidence"/*; do
+            git show "FETCH_HEAD:$file" | cmp - "$file"
+          done
       - uses: actions/upload-artifact@v4
         if: always()
         with:
