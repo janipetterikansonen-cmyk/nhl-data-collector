@@ -17,5 +17,9 @@ hashes <- vapply(files, function(f) digest::digest(file=f, algo="sha256"), chara
 names(hashes) <- substring(files, nchar(system.file(package="fastRhockey"))+2)
 ip <- installed.packages()
 report <- list(R=as.character(getRversion()), packages=as.list(setNames(ip[,"Version"],ip[,"Package"])), observed_match=TRUE, package_file_sha256=as.list(hashes), session=capture.output(sessionInfo()))
+baseline <- fromJSON("data/audit/fastrhockey-environment-audit-20261222.json")
+stopifnot(identical(sort(unlist(report$packages)), sort(unlist(baseline$packages))))
+stopifnot(identical(sort(unlist(report$package_file_sha256)), sort(unlist(baseline$package_file_sha256))))
+report$baseline_match <- TRUE
 write_json(report,"environment-audit.json",auto_unbox=TRUE,pretty=TRUE)
 cat(toJSON(report,auto_unbox=TRUE),"\n")
