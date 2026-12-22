@@ -1,6 +1,6 @@
 library(fastRhockey)
 library(jsonlite)
-library(httr)
+library(httr2)
 library(digest)
 plan <- fromJSON("data/audit/fastrhockey-live-window-20261222.json")
 stopifnot(plan$complete, length(plan$new_ids)==39)
@@ -11,9 +11,8 @@ match_events <- function(a,b,ia,ib) !anyNA(a)&&!anyNA(b)&&!anyNA(ia)&&!anyNA(ib)
 stopifnot(match_events(c("a","a","b"),c("b","a","a"),1:3,4:6), !match_events(c("a","a","b"),c("a","b","b"),1:3,4:6), !match_events(c("a","a"),c("a","a"),c(1,1),3:4), !match_events(c("a",NA),c("a",NA),1:2,3:4), !match_events(c("a","b"),"a",1:2,3), !match_events("a","a",1,NA))
 fetch <- function(g) {
  u <- sprintf("https://api-web.nhle.com/v1/gamecenter/%s/play-by-play",g)
- r <- RETRY("GET",u,times=5,pause_base=5,pause_cap=120,terminate_on=c(400,404))
- stop_for_status(r)
- raw <- content(r,as="raw")
+ r <- request(u) |> req_retry(max_tries=5) |> req_timeout(120) |> req_perform()
+ raw <- resp_body_raw(r)
  list(data=fromJSON(rawToChar(raw),simplifyVector=FALSE),sha=digest(raw,algo="sha256",serialize=FALSE))
 }
 out <- lapply(ids,function(g) {
