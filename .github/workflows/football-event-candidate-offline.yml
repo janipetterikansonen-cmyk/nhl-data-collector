@@ -1,0 +1,32 @@
+# Read-only simulation on an isolated candidate branch. No live collector runs.
+name: Football Event Candidate Offline (NO_CREDIT)
+on:
+  push:
+    branches: [football-event-candidate-20261223]
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/football-event-candidate-20261223'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test event guard, mocked integration and per-request cutoff
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python3 scripts/test_football_event_admission.py
+          python3 scripts/test_football_event_collector.py
+          python3 -m py_compile scripts/football_event_admission.py scripts/football_conservative_execute.py scripts/football_production_pipeline.py scripts/football_oddspapi_pilot.py
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          policy=json.loads(Path("data/football/event-pilot-approval.json").read_text())
+          assert policy["approved"] is False and policy["slots"] == []
+          template=Path("data/football/football-event-workflow-candidate.yml").read_text()
+          assert "false &&" in template
+          print("NO_CREDIT: policy disabled; production template inactive; no live data or ledger writes")
+          PY

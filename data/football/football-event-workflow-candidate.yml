@@ -1,0 +1,86 @@
+# INACTIVE TEMPLATE: not under .github/workflows.
+# Future activation requires a fresh explicit approval, ledger and cycle audit,
+# independent review, code deployed on the pilot branch, and removal of "false &&".
+# Never enable by copying alone. No schedule; issue event replaces cron only.
+name: Football approved event pilot
+on:
+  issues:
+    types: [opened]
+permissions: {}
+concurrency:
+  group: football-oddspapi-production
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: >-
+      false &&
+      github.event_name == 'issues' &&
+      github.ref == 'refs/heads/main' &&
+      github.event.sender.id == 355987350 &&
+      github.event.issue.user.id == 355987350 &&
+      vars.FOOTBALL_SHARED_LOCK_APPROVED == 'true' &&
+      vars.FOOTBALL_EVENT_PILOT_APPROVED == 'true' &&
+      github.run_attempt == 1
+    permissions:
+      contents: write
+      actions: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: football-oddspapi-pilot
+          fetch-depth: 0
+      - name: Preflight approval and event without OddsPapi
+        env:
+          PYTHONPATH: scripts
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime
+          from pathlib import Path
+          from football_event_admission import check_signal, POLICY_PATH
+          from football_quota_guard import ZONE
+          event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
+          context = {"event_name": os.environ["GITHUB_EVENT_NAME"], "ref": os.environ["GITHUB_REF"],
+              "run_attempt": os.environ["GITHUB_RUN_ATTEMPT"], "repository": os.environ["GITHUB_REPOSITORY"]}
+          policy = json.loads(Path(POLICY_PATH).read_text())
+          ok, reason = check_signal(datetime.now(ZONE), event, context, policy)
+          print("FOOTBALL_EVENT_PREFLIGHT", reason)
+          raise SystemExit(0 if ok else 1)
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Configure Git
+        run: |
+          git config user.name "Football Collector"
+          git config user.email "collector@users.noreply.github.com"
+      - name: Guarded event collection (disabled template)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
+          PYTHONPATH: scripts
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python - <<'PY'
+          import os, uuid
+          from pathlib import Path
+          from football_production_pipeline import run_football
+          identity=(os.environ["GITHUB_RUN_ID"],os.environ["GITHUB_RUN_ATTEMPT"],os.environ["GITHUB_JOB"],uuid.uuid4().hex)
+          ok,reason=run_football(Path.cwd(), identity, approved=True, conservative_approved=True,
+              event_mode=True,recovery_destination=Path(os.environ["RUNNER_TEMP"])/"football-backup")
+          print("FOOTBALL_EVENT_RESULT",reason)
+          raise SystemExit(0 if ok else 1)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: failure() && !cancelled()
+        with:
+          name: football-event-backup-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/football-backup
+            data/football/archive/${{ github.run_id }}-${{ github.run_attempt }}/
+          retention-days: 30
+          if-no-files-found: warn

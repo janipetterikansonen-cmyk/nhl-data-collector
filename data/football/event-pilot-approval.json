@@ -1,0 +1,11 @@
+{
+  "approved": false,
+  "cycle_start": "2026-11-27",
+  "expires_before": "2026-12-27",
+  "approved_at": null,
+  "slots": [],
+  "baseline_total": null,
+  "baseline_run_ids": [],
+  "max_additional_reserved": 0,
+  "note": "Disabled candidate. Separate explicit user approval and fresh ledger audit are required; never infer approval from an issue, a successful test or an old pilot. Never roll over to a new cycle automatically."
+}
