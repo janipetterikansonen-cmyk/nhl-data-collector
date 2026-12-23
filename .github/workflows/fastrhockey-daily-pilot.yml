@@ -1,0 +1,76 @@
+name: fastRhockey daily pipeline pilot
+on:
+  push:
+    branches: [audit/moneypuck-sog-20261216]
+    paths: ['.github/workflows/fastrhockey-daily-pilot.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fastrhockey-research-cache
+  cancel-in-progress: false
+jobs:
+  pilot:
+    if: github.ref == 'refs/heads/audit/moneypuck-sog-20261216'
+    runs-on: ubuntu-26.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - run: pip install requests==2.34.2 certifi==2026.11.20 charset_normalizer==3.5.3 idna==3.22 urllib3==2.8.1
+      - run: python scripts/test_fastrhockey_daily_candidate.py
+      - run: |
+          if test -f data/audit/fastrhockey-accepted-research.json; then
+            cp data/audit/fastrhockey-accepted-research.json fastrhockey-cache.json
+            cp fastrhockey-cache.json fastrhockey-accepted-research.json
+          else
+            cp data/audit/fastrhockey-cache-seed-20261222.json fastrhockey-cache.json
+          fi
+      - run: python scripts/prepare_fastrhockey_daily_window.py
+      - uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a
+        with:
+          r-version: '4.6.2'
+          use-public-rspm: true
+      - run: Rscript -e 'install.packages(c("fastRhockey","jsonlite","xgboost","digest"), repos="https://packagemanager.posit.co/cran/__linux__/resolute/2026-12-22"); if(as.character(packageVersion("jsonlite"))!="2.0.0") install.packages("https://cran.r-project.org/src/contrib/Archive/jsonlite/jsonlite_2.0.0.tar.gz",repos=NULL,type="source")'
+      - run: Rscript scripts/audit_fastrhockey_environment.R
+      - run: Rscript scripts/audit_fastrhockey_daily_new.R
+      - run: python scripts/test_fastrhockey_publish.py
+      - run: python scripts/build_fastrhockey_daily_candidate.py > fastrhockey-candidate-receipt.json
+      - run: python scripts/publish_fastrhockey_research_candidate.py
+      - run: cmp fastrhockey-candidate.json fastrhockey-accepted-research.json
+      - name: Persist verified research cache
+        run: |
+          test "$GITHUB_REF" = refs/heads/audit/moneypuck-sog-20261216
+          cp fastrhockey-accepted-research.json data/audit/fastrhockey-accepted-research.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          evidence="data/audit/fastrhockey-daily-runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          mkdir -p "$(dirname "$evidence")"
+          mkdir "$evidence"
+          cp fastrhockey-live-window.json fastrhockey-live-new.json fastrhockey-candidate-receipt.json environment-audit.json "$evidence/"
+          (cd "$evidence" && sha256sum *.json > SHA256SUMS)
+          git add -- data/audit/fastrhockey-accepted-research.json "$evidence"
+          if ! git diff --cached --quiet; then
+            git commit -m "Update verified research xG cache"
+            git push origin HEAD:refs/heads/audit/moneypuck-sog-20261216
+          fi
+          git fetch origin audit/moneypuck-sog-20261216
+          git show FETCH_HEAD:data/audit/fastrhockey-accepted-research.json > persisted-research.json
+          cmp persisted-research.json fastrhockey-accepted-research.json
+          for file in "$evidence"/*; do
+            git show "FETCH_HEAD:$file" | cmp - "$file"
+          done
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: daily-research-pilot
+          path: |
+            fastrhockey-live-window.json
+            fastrhockey-live-new.json
+            fastrhockey-candidate.json
+            fastrhockey-candidate-receipt.json
+            fastrhockey-accepted-research.json
+
+# Recheck strict named environment and persistent cache reuse.
