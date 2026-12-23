@@ -1,0 +1,34 @@
+name: GitHub safe contents TEST_ONLY
+on:
+  push:
+    branches: [audit/moneypuck-sog-20261216]
+    paths:
+      - scripts/github_safe_contents.py
+      - scripts/test_github_safe_contents.py
+      - scripts/test_github_safe_contents_live.py
+      - .github/workflows/github-safe-contents-test.yml
+permissions:
+  contents: read
+concurrency:
+  group: github-safe-contents-test-only
+  cancel-in-progress: false
+jobs:
+  test:
+    if: github.ref == 'refs/heads/audit/moneypuck-sog-20261216'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Offline failure and race tests
+        run: python scripts/test_github_safe_contents.py
+      - name: Real GitHub API canary (research branch only)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/test_github_safe_contents_live.py
