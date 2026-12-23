@@ -30,6 +30,7 @@ jobs:
           Rscript -e 'cat(extSoftVersion(),sep="\n"); print(sessionInfo())' > os-audit/r-system
           (cd os-audit && sha256sum * > SHA256SUMS)
           cat os-audit/runner-image os-audit/runtime.sha256 os-audit/SHA256SUMS
+          (cd os-audit && sha256sum -c ../data/audit/fastrhockey-os-baseline-20261223.sha256)
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: os-runtime-audit
