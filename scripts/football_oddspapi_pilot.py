@@ -32,7 +32,7 @@ def discover():
     print(json.dumps(report,indent=2))
     if report.get("http_status") != 200 or "error" in report: raise SystemExit(1)
 
-def main(archive_root=None):
+def main(archive_root=None, before_request=None):
     key = os.environ.get("ODDSPAPI_API_KEY")
     if not key:
         raise SystemExit("CREDENTIAL_MISSING")
@@ -45,6 +45,9 @@ def main(archive_root=None):
     for group_number, group in enumerate(groups, 1):
         item = {"bookmaker": bookmaker, "tournament_ids": group, "request_started_utc": utc()}
         try:
+            # Event-only callback is evaluated before EACH odds request. Never retry.
+            if before_request is not None and before_request() is not True:
+                raise RuntimeError("event_request_gate_closed")
             response = requests.get(
                 "https://api.oddspapi.io/v4/odds-by-tournaments",
                 params={"apiKey": key, "tournamentIds": ",".join(map(str,group)),

@@ -1,0 +1,15 @@
+{
+  "approved": true,
+  "cycle_start": "2026-11-27",
+  "expires_before": "2026-12-27",
+  "approved_at": "2026-12-23T10:33:13.955Z",
+  "slots": [
+    "2026-12-26"
+  ],
+  "baseline_total": 26,
+  "baseline_run_ids": [
+    "49260453451-1"
+  ],
+  "max_additional_reserved": 2,
+  "note": "Explicit user approval 2026-12-23: single bounded pilot 2026-12-26, 12:02–12:15 Europe/Helsinki, maximum two odds requests; all original protections required. No rollover."
+}

@@ -10,13 +10,34 @@ from football_conservative_execute import execute_conservative
 from football_git_lock_backend import GitBackend, PRODUCTION_REF
 from football_lock_transition import owner_id
 from football_recovery_bundle import bundle
+from football_event_admission import check_signal, POLICY_PATH
+from football_quota_guard import ZONE
+from datetime import datetime
+from os import environ
 
-def run_football(directory, identity, approved=False, recovery_destination=None, conservative_approved=False):
+def run_football(directory, identity, approved=False, recovery_destination=None, conservative_approved=False, event_mode=False):
     if approved is not True:
         return False,"production_disabled"
     root=Path(directory).resolve()
     if root!=Path.cwd().resolve():
         raise ValueError("wrong_working_directory")
+    event_gate = None
+    if event_mode is True:
+        if conservative_approved is not True:
+            return False, "event_requires_conservative_policy"
+        try:
+            event = json.loads(Path(environ["GITHUB_EVENT_PATH"]).read_text())
+            context = {"event_name": environ["GITHUB_EVENT_NAME"], "ref": environ["GITHUB_REF"],
+                "run_attempt": environ["GITHUB_RUN_ATTEMPT"], "repository": environ["GITHUB_REPOSITORY"]}
+            policy = json.loads((root/POLICY_PATH).read_text())
+        except (OSError, ValueError, KeyError):
+            return False, "event_context_unavailable"
+        allowed, reason = check_signal(datetime.now(ZONE), event, context, policy)
+        if not allowed:
+            return False, reason
+        event_gate = event, context, policy
+    elif environ.get("GITHUB_EVENT_NAME") == "issues":
+        return False, "event_mode_required"
     run_id=identity[0]+"-"+identity[1]
     if not all(x.isascii() and x.isdigit() for x in identity[:2]):
         raise ValueError("invalid_run_id")
@@ -41,7 +62,7 @@ def run_football(directory, identity, approved=False, recovery_destination=None,
                     return state['owner'] == owner_id(*identity)
                 if not verify_owner():
                     raise RuntimeError('shared_lock_owner_unverified')
-                return execute_conservative(**kwargs, approved=True, lock_verified=True, verify_owner=verify_owner)
+                return execute_conservative(**kwargs, approved=True, lock_verified=True, verify_owner=verify_owner, event_gate=event_gate)
             return execute(**kwargs)
         except (Exception,SystemExit):
             # Preserve partial raw files without declaring collection complete.
