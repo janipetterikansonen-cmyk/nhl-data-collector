@@ -1,0 +1,30 @@
+{
+  "type": "TEST_ONLY",
+  "result": "PASS",
+  "date": "2026-12-23",
+  "branch": "audit/moneypuck-sog-20261216",
+  "review_commit": "acf4ff48b964704484b59a42095dc20575fc66f1",
+  "source_audit": {
+    "main_commit": "f9cf4e0fa925a5b7d40686cdfd5765b6a54f51ec",
+    "research_commit": "c17e354db57ec0927f1b108e8870699fdca75c8c",
+    "main_files": 78,
+    "research_files": 179,
+    "distinct_blobs_read_and_sha_matched": 184,
+    "unprotected_raw_contents_writer_findings": 0
+  },
+  "github_run": {
+    "id": 51423264790,
+    "conclusion": "success",
+    "duration_seconds": 18,
+    "offline_tests_passed": 14,
+    "tracked_source_files_checked": 180,
+    "review_findings": 0
+  },
+  "scope": {
+    "main_unchanged_verified": true,
+    "odds_papi_calls": 0,
+    "scheduled_tasks_changed": false,
+    "advisory_static_check": true,
+    "branch_protection_enforced": false
+  }
+}
