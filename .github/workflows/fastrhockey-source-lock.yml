@@ -1,0 +1,36 @@
+name: fastRhockey source lock bootstrap
+on:
+  push:
+    branches: [audit/moneypuck-sog-20261216]
+    paths: ['.github/workflows/fastrhockey-source-lock.yml']
+permissions:
+  contents: read
+jobs:
+  lock:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - run: |
+          mkdir -p source-lock/python source-lock/r
+          pip download --only-binary=:all: --no-deps -d source-lock/python requests==2.34.2 certifi==2026.11.20 charset_normalizer==3.5.3 idna==3.22 urllib3==2.8.1
+      - uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a
+        with:
+          r-version: '4.6.2'
+      - name: Download exact R package archives
+        run: |
+          Rscript -e 'install.packages("jsonlite", repos="https://packagemanager.posit.co/cran/__linux__/resolute/2026-12-22")'
+          Rscript -e 'm <- jsonlite::fromJSON("data/audit/fastrhockey-environment-observed-20261222.json"); repo <- "https://packagemanager.posit.co/cran/__linux__/resolute/2026-12-22"; for(p in names(m$packages)) {v <- m$packages[[p]]; file <- paste0(p,"_",v,".tar.gz"); url <- if(p=="jsonlite") paste0("https://cran.r-project.org/src/contrib/Archive/jsonlite/",file) else paste0(repo,"/src/contrib/",file); download.file(url,file.path("source-lock/r",file),mode="wb",quiet=TRUE)}'
+      - name: Record archive hashes
+        run: |
+          cd source-lock
+          find python r -type f -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS
+          test "$(wc -l < SHA256SUMS)" -eq 50
+          cat SHA256SUMS
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: source-lock-bootstrap
+          path: source-lock/
