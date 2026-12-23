@@ -4,29 +4,44 @@ on:
     - cron: '17 9 * * *'
     - cron: '17 10 * * *'
   workflow_dispatch:
+  workflow_run:
+    workflows: ['NHL Maaliero22B Results Pilot']
+    branches: [main]
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/fastrhockey-research-scheduler.yml'
+      - 'scripts/fastrhockey_scheduler.py'
+      - 'scripts/test_fastrhockey_scheduler.py'
 permissions:
-  actions: write
   contents: read
 concurrency:
   group: fastrhockey-research-dispatch
   cancel-in-progress: false
 jobs:
-  dispatch:
+  offline-tests:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-26.04
     timeout-minutes: 5
     steps:
-      - name: Dispatch research branch only
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - run: python3 scripts/test_fastrhockey_scheduler.py
+  dispatch:
+    needs: offline-tests
+    if: github.ref == 'refs/heads/main' && github.event_name != 'push'
+    permissions:
+      actions: write
+      contents: read
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Dispatch research branch only, with daily deduplication
         env:
           GH_TOKEN: ${{ github.token }}
-          EVENT_NAME: ${{ github.event_name }}
-        run: |
-          set -euo pipefail
-          if [ "$EVENT_NAME" = schedule ]; then
-            # Match the scheduled UTC slot to Helsinki's current UTC offset.
-            case "$(TZ=Europe/Helsinki date +%z):${{ github.event.schedule }}" in
-              "+0300:17 9 * * *"|"+0200:17 10 * * *") ;;
-              *) exit 0 ;;
-            esac
-          fi
-          gh workflow run fastrhockey-daily-pilot.yml --repo "$GITHUB_REPOSITORY" --ref audit/moneypuck-sog-20261216
+        run: python3 scripts/fastrhockey_scheduler.py
