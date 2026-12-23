@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-23",
+  "scope": "research-only; no production model changes",
+  "os_repeatability": {
+    "result": "PASS",
+    "run_id": 51420036265,
+    "checks": 8
+  },
+  "os_drift_gate": {
+    "result": "PASS",
+    "commit": "8d70ccae844344ae8c391e2fd45f4a6c412c4ab9",
+    "standalone_run": 51424389561,
+    "offline_tests": 9,
+    "observed_matches": 8,
+    "full_daily_run": 51424389616,
+    "full_daily_conclusion": "success",
+    "package_archive_count": 51,
+    "remote_os_verification_path": "data/audit/fastrhockey-daily-runs/51424389616-1/os-verification.json",
+    "sha256": "17890378e65dfbfa84a99bdb8ca81e4f7d389401cb33ee9e0ff095c0a749205f",
+    "readback_matches_manifest": true,
+    "research_games": 544,
+    "research_teams": 32,
+    "production_approved": false,
+    "immutable_os_image": false
+  },
+  "scheduler": {
+    "implementation": "PASS",
+    "autonomous_first_run": "HOLD_PENDING_OBSERVATION",
+    "main_commit": "7793c57343d5b2766a3bb47ce35970d2455e6b4d",
+    "offline_run": 51425083141,
+    "offline_tests": 21,
+    "dispatch_skipped_for_push_test": true,
+    "primary_local_slot": "12:17 Europe/Helsinki",
+    "fallback": "successful existing scheduled NHL Maaliero22B Results Pilot completion after slot; read-only trigger only",
+    "manual_dispatch_existing_run": 51319948965,
+    "automatic_run_not_yet_verified": true
+  },
+  "followup": {
+    "existing_monitor": "Maaliero22B aineistoseuranta",
+    "verification_window": "2026-12-24 through 2026-12-26 Europe/Helsinki",
+    "schedule_unchanged": true,
+    "no_new_task": true,
+    "read_only": true
+  },
+  "odds_papi_calls": 0
+}
