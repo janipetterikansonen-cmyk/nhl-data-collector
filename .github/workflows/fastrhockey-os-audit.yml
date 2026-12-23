@@ -1,0 +1,36 @@
+name: fastRhockey OS runtime audit
+on:
+  push:
+    branches: [audit/moneypuck-sog-20261216]
+    paths: ['.github/workflows/fastrhockey-os-audit.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a
+        with:
+          r-version: '4.6.2'
+      - name: Record runtime identity and system packages
+        run: |
+          mkdir os-audit
+          cat /etc/os-release > os-audit/os-release
+          printf '%s\n' "${ImageOS:-unknown}" "${ImageVersion:-unknown}" > os-audit/runner-image
+          uname -m > os-audit/architecture
+          dpkg-query -W -f='${Package}\t${Architecture}\t${Version}\n' | LC_ALL=C sort > os-audit/dpkg.tsv
+          python --version > os-audit/python-version
+          R --version > os-audit/r-version
+          for executable in python Rscript; do sha256sum "$(readlink -f "$(command -v "$executable")")"; done > os-audit/runtime.sha256
+          Rscript -e 'cat(extSoftVersion(),sep="\n"); print(sessionInfo())' > os-audit/r-system
+          (cd os-audit && sha256sum * > SHA256SUMS)
+          cat os-audit/runner-image os-audit/runtime.sha256 os-audit/SHA256SUMS
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: os-runtime-audit
+          path: os-audit/
