@@ -67,3 +67,26 @@ create-file API and are not changed by this patch. Production models, existing
 research evidence, main branch and schedules remain unchanged. The helper does
 not modify the GitHub connector itself; each new Contents API caller must use
 the helper or the equivalent verified protocol.
+
+## Source audit and future review gate (2026-12-23)
+
+Read-only audit of all 78 source files on main at `f9cf4e0fa925a5b7d40686cdfd5765b6a54f51ec` and
+179 source files on the research branch at `c17e354db57ec0927f1b108e8870699fdca75c8c`:
+184 distinct blobs (all fetched, SHA identity checked). No unprotected raw
+Contents API writer was found. The two existing raw callers
+`nhl_maaliero22b_remote_verify.py` and
+`.github/workflows/nhl-maaliero22b-remote-test.yml` use GET for readback;
+existing collectors use Git push, beyond the scope of the HTTP 422 fix.
+
+`scripts/audit_github_contents_calls.py` checks tracked research source for
+raw API markers. The two reviewed readers and the safe writer plus two tests
+are pinned by exact Git blob identity. A changed pin or new raw marker yields
+HOLD for manual review; an ordinary import of the safe helper is allowed.
+Fourteen offline tests exercise the guard. The separate
+`github-contents-review.yml` workflow has read-only contents permission and
+runs on research-branch code changes, not data changes, with no scheduled
+trigger or OddsPapi access. It is an advisory static check: it cannot detect
+all dynamic calls, enforce branch protection, modify the hosted connector, or
+cover external repositories. Do not update the pins merely to silence HOLD;
+review changed code, test the actual writer, then explicitly approve the new
+blob IDs. No production code, existing archives or schedule changes are needed.
