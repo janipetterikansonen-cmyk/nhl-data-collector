@@ -1,0 +1,64 @@
+{
+  "type": "TEST_ONLY",
+  "result": "PASS",
+  "date": "2026-12-23",
+  "branch": "audit/moneypuck-sog-20261216",
+  "implementation_commit": "8af1e673b9e15567382edc8f757b1de189e07cc4",
+  "code_readback_files": [
+    {
+      "path": "AGENTS.md",
+      "verified": true,
+      "sha": "e5a2c4e239cbe0a0c6ef50e44b48353c40dbda38"
+    },
+    {
+      "path": "docs/github-safe-contents.md",
+      "verified": true,
+      "sha": "08b2c9d674372c0770c5726b748885baa0817346"
+    },
+    {
+      "path": "scripts/github_safe_contents.py",
+      "verified": true,
+      "sha": "c44d0a0b741d23b822744519f2f106ad280f0731"
+    },
+    {
+      "path": "scripts/test_github_safe_contents.py",
+      "verified": true,
+      "sha": "f7aa56f97d7c327a71cf00064b2678ff10bf59db"
+    },
+    {
+      "path": "scripts/test_github_safe_contents_live.py",
+      "verified": true,
+      "sha": "604efbee8f0e492f3cfee847edf25eb60597bfe5"
+    },
+    {
+      "path": ".github/workflows/github-safe-contents-test.yml",
+      "verified": true,
+      "sha": "3178410aa07404c4df92e5d3645c5db1c4fe2d5b"
+    }
+  ],
+  "os_retest": {
+    "run_id": 51420036265,
+    "result": "PASS",
+    "duration_seconds": 61,
+    "baseline_checks_passed": 8
+  },
+  "contents_test": {
+    "run_id": 51421881598,
+    "conclusion": "success",
+    "duration_seconds": 21,
+    "offline_tests_passed": 19,
+    "live_checks_passed": 10,
+    "live_race": "competing writer retained; no blind retry",
+    "canary_path": "data/audit/github-contents-TEST_ONLY/51421881598-1.json",
+    "blob_sha": "6849580b00abc6ca73000d700d0c4a02fbb4554a",
+    "sha256": "0e4c17f2e9c9ef7567aa067e5033b30dcd5a7ace6029bdb67383012d8bf28dd1",
+    "independent_connector_readback_verified": true
+  },
+  "scope": {
+    "main_modified_by_patch": false,
+    "production_data_modified_by_patch": false,
+    "odds_papi_calls": 0,
+    "scheduled_tasks_changed": false,
+    "connector_implementation_modified": false
+  }
+}
