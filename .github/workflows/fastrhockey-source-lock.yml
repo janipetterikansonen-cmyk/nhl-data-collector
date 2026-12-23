@@ -29,7 +29,12 @@ jobs:
           cd source-lock
           find python r -type f -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS
           test "$(wc -l < SHA256SUMS)" -eq 50
-          cat SHA256SUMS
+          cmp SHA256SUMS ../data/audit/fastrhockey-source-lock-20261223.sha256
+          sha256sum -c ../data/audit/fastrhockey-source-lock-20261223.sha256
+          cp SHA256SUMS tampered.sha256
+          printf x >> "$(find python -type f | head -1)"
+          if sha256sum -c tampered.sha256; then exit 1; fi
+          echo 'Tampered package correctly rejected'
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: source-lock-bootstrap
