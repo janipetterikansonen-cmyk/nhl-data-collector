@@ -1,0 +1,163 @@
+# Explicit one-time pilot approved 2026-12-23. No cron; no manual dispatch.
+# Only 2026-12-26 12:02–12:15 Europe/Helsinki, max 2 additional quota-consuming calls.
+name: Football approved event pilot 2026-12-26
+on:
+  issues:
+    types: [opened]
+permissions: {}
+concurrency:
+  group: football-oddspapi-production
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: >-
+      github.event_name == 'issues' &&
+      github.ref == 'refs/heads/main' &&
+      github.event.sender.id == 355987350 &&
+      github.event.issue.user.id == 355987350 &&
+      github.event.issue.title == 'Football approved collection 2026-12-26' &&
+      github.event.issue.body == 'Approved bounded football collection trigger.' &&
+      vars.FOOTBALL_SHARED_LOCK_APPROVED == 'true' &&
+      vars.FOOTBALL_EVENT_PILOT_APPROVED == 'true' &&
+      github.run_attempt == 1
+    permissions:
+      contents: write
+      actions: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: football-oddspapi-pilot
+          fetch-depth: 0
+      - name: Preflight approval and event without OddsPapi
+        env:
+          PYTHONPATH: scripts
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime
+          from pathlib import Path
+          from football_event_admission import check_signal, POLICY_PATH
+          from football_quota_guard import ZONE
+          event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
+          context = {"event_name": os.environ["GITHUB_EVENT_NAME"], "ref": os.environ["GITHUB_REF"],
+              "run_attempt": os.environ["GITHUB_RUN_ATTEMPT"], "repository": os.environ["GITHUB_REPOSITORY"]}
+          policy = json.loads(Path(POLICY_PATH).read_text())
+          ok, reason = check_signal(datetime.now(ZONE), event, context, policy)
+          print("FOOTBALL_EVENT_PREFLIGHT", reason)
+          raise SystemExit(0 if ok else 1)
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Configure Git
+        run: |
+          git config user.name "Football Collector"
+          git config user.email "collector@users.noreply.github.com"
+      - name: Guarded event collection
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
+          PYTHONPATH: scripts
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python - <<'PY'
+          import os, uuid
+          from pathlib import Path
+          from football_production_pipeline import run_football
+          identity=(os.environ["GITHUB_RUN_ID"],os.environ["GITHUB_RUN_ATTEMPT"],os.environ["GITHUB_JOB"],uuid.uuid4().hex)
+          ok,reason=run_football(Path.cwd(), identity, approved=True, conservative_approved=True,
+              event_mode=True,recovery_destination=Path(os.environ["RUNNER_TEMP"])/"football-backup")
+          print("FOOTBALL_EVENT_RESULT",reason)
+          raise SystemExit(0 if ok else 1)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: failure() && !cancelled()
+        with:
+          name: football-event-backup-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/football-backup
+            data/football/archive/${{ github.run_id }}-${{ github.run_attempt }}/
+          retention-days: 30
+          if-no-files-found: warn
+  readiness:
+    # Separate free, read-only readiness check. Never triggers production.
+    if: >-
+      github.event_name == 'issues' &&
+      github.ref == 'refs/heads/main' &&
+      github.event.sender.id == 355987350 &&
+      github.event.issue.user.id == 355987350 &&
+      github.event.issue.title == 'Football readiness NO_CREDIT 2026-12-23' &&
+      github.event.issue.body == 'Check approved pilot readiness without collecting odds.' &&
+      github.run_attempt == 1
+    permissions:
+      contents: read
+      actions: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 28f27b543900b8074ca52d81476ef0b676320a20
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Check switches and unmetered account readiness (no odds)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
+          SHARED_SWITCH: ${{ vars.FOOTBALL_SHARED_LOCK_APPROVED }}
+          EVENT_SWITCH: ${{ vars.FOOTBALL_EVENT_PILOT_APPROVED }}
+          PYTHONPATH: scripts
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python - <<'PY'
+          import json, os
+          from datetime import date, datetime
+          from pathlib import Path
+          import requests
+          from football_account_probe import parse_account
+          from football_conservative_policy import VALID_FROM, START, END
+          from football_quota_guard import BUFFER, LIMIT, ZONE
+          from football_nhl_state import nhl_state
+          event=json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
+          issue=event["issue"]
+          assert event["sender"]["id"] == issue["user"]["id"] == 355987350
+          assert event["action"] == "opened"
+          assert issue["title"] == "Football readiness NO_CREDIT 2026-12-23"
+          assert issue["body"] == "Check approved pilot readiness without collecting odds."
+          assert datetime.now(ZONE).date() == date(2026,12,23)
+          report={"mode":"NO_CREDIT_READINESS",
+                  "shared_switch_ready":os.environ.get("SHARED_SWITCH")=="true",
+                  "event_switch_ready":os.environ.get("EVENT_SWITCH")=="true",
+                  "account_status":"not_checked","quota_would_fit_on_26_at_current_usage":None,
+                  "odds_requests":0,"production_writes":0}
+          try:
+              busy,verified=nhl_state(os.environ["GITHUB_REPOSITORY"],os.environ.get("GH_TOKEN"))
+              if busy is not False or verified is not True:
+                  report["account_status"]="nhl_busy_or_unknown"
+              elif not os.environ.get("ODDSPAPI_API_KEY"):
+                  report["account_status"]="missing_key"
+              else:
+                  # GET /v4/account is unmetered per current official documentation.
+                  response=requests.get("https://api.oddspapi.io/v4/account",
+                      params={"apiKey":os.environ["ODDSPAPI_API_KEY"]},timeout=30,allow_redirects=False)
+                  report["account_http_status"]=response.status_code
+                  if response.status_code == 200:
+                      account=parse_account(response.json())
+                      current_cycle=(account["valid_from"]==VALID_FROM and account["valid_until"] is None
+                          and account["request_limit"]==LIMIT and account["request_count"]>=98)
+                      budget_needed=6*((END-date(2026,12,26)).days+1)+BUFFER+2
+                      report["account_status"]="verified_current_cycle" if current_cycle else "cycle_or_floor_mismatch"
+                      report["quota_would_fit_on_26_at_current_usage"]=current_cycle and LIMIT-account["request_count"]>=budget_needed
+                  else:
+                      report["account_status"]="http_failure"
+          except Exception as exc:
+              report["account_status"]="check_failed:"+type(exc).__name__
+          print(json.dumps(report,indent=2))
+          PY
