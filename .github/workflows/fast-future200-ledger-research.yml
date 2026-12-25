@@ -1,0 +1,40 @@
+name: FastRhockey future 200 persistent ledger TEST ONLY
+on:
+  push:
+    branches: [test-only/xg-replay59-20261225]
+    paths: ['.github/workflows/fast-future200-ledger-research.yml']
+permissions:
+  contents: read
+jobs:
+  ledger:
+    if: github.ref == 'refs/heads/test-only/xg-replay59-20261225'
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Run isolated test suite
+        working-directory: test-only/fast-future200
+        shell: bash
+        run: |
+          set -o pipefail
+          python --version
+          python -m unittest -v test_ledger 2>&1 | tee tests.log
+      - name: Write test-evidence manifest
+        if: always()
+        working-directory: test-only/fast-future200
+        run: |
+          sha256sum engine.py ledger.py test_ledger.py tests.log > SHA256SUMS
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: fast-future200-persistent-ledger-test-only
+          path: |
+            test-only/fast-future200/engine.py
+            test-only/fast-future200/ledger.py
+            test-only/fast-future200/test_ledger.py
+            test-only/fast-future200/tests.log
+            test-only/fast-future200/SHA256SUMS
+          if-no-files-found: error
