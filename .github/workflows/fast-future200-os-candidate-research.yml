@@ -57,7 +57,7 @@ jobs:
         env:
           GH_TEST_TOKEN: ${{ github.token }}
         run: python test-only/fast-future200-os-candidate/download_frozen.py
-      - name: Recompute frozen historical xG without NHL requests
+      - name: Recompute frozen xG with strict CHANGE-row exception (no ID imputation)
         run: Rscript test-only/fast-future200-os-candidate/frozen_replay.R
       - name: Archive source receipts and exact evidence
         if: always()
