@@ -55,6 +55,8 @@ jobs:
           mkdir -p source-snapshot-evidence
           cp -f environment-audit.json source-snapshot-evidence/ || true
           cp -f os-audit/verification.json source-snapshot-evidence/os-verification.json || true
+          if test -d os-audit; then cp -a os-audit source-snapshot-evidence/; fi
+          cp -f data/audit/fastrhockey-os-baseline-20261223.sha256 source-snapshot-evidence/os-baseline.sha256
           (cd source-snapshot-evidence && find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS)
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
