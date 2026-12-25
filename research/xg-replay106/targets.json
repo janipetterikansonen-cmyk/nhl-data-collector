@@ -1,0 +1,645 @@
+{
+  "protocol": "XG60-REPLAY106-RESEARCH-v1",
+  "source_sha256": "6c3fe43bc8174a8d6228e3e5261e28678e18813e471e406d77452897983fe3f0",
+  "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+  "source_run_id": 51740769284,
+  "source_artifact_id": 17830024838,
+  "targets": [
+    {
+      "id": 2026020131,
+      "home": "NSH",
+      "away": "STL",
+      "old_class": "goal_difference"
+    },
+    {
+      "id": 2026020094,
+      "home": "PHI",
+      "away": "SEA",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020112,
+      "home": "FLA",
+      "away": "VAN",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020119,
+      "home": "COL",
+      "away": "PIT",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020120,
+      "home": "ANA",
+      "away": "BOS",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020129,
+      "home": "CBJ",
+      "away": "NYR",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020135,
+      "home": "MIN",
+      "away": "CBJ",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020139,
+      "home": "TOR",
+      "away": "SJS",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020149,
+      "home": "SEA",
+      "away": "DET",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020150,
+      "home": "VAN",
+      "away": "CAR",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020152,
+      "home": "BUF",
+      "away": "PHI",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020153,
+      "home": "OTT",
+      "away": "FLA",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020156,
+      "home": "OTT",
+      "away": "SJS",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020157,
+      "home": "NJD",
+      "away": "ANA",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020159,
+      "home": "NYI",
+      "away": "LAK",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020162,
+      "home": "CGY",
+      "away": "MIN",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020164,
+      "home": "SEA",
+      "away": "UTA",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020170,
+      "home": "BOS",
+      "away": "SJS",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020171,
+      "home": "OTT",
+      "away": "NYR",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020178,
+      "home": "CGY",
+      "away": "DET",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020180,
+      "home": "CHI",
+      "away": "FLA",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020182,
+      "home": "WPG",
+      "away": "MTL",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020187,
+      "home": "EDM",
+      "away": "DET",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020188,
+      "home": "PHI",
+      "away": "CBJ",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020189,
+      "home": "CAR",
+      "away": "BOS",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020195,
+      "home": "UTA",
+      "away": "MIN",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020201,
+      "home": "COL",
+      "away": "NJD",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020202,
+      "home": "SEA",
+      "away": "TOR",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020203,
+      "home": "DET",
+      "away": "CHI",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020205,
+      "home": "PIT",
+      "away": "UTA",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020217,
+      "home": "BOS",
+      "away": "CHI",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020218,
+      "home": "DET",
+      "away": "STL",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020222,
+      "home": "SJS",
+      "away": "OTT",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020228,
+      "home": "WSH",
+      "away": "MIN",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020230,
+      "home": "NYR",
+      "away": "EDM",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020231,
+      "home": "ANA",
+      "away": "OTT",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020248,
+      "home": "FLA",
+      "away": "CHI",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020253,
+      "home": "TBL",
+      "away": "CHI",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020254,
+      "home": "NJD",
+      "away": "STL",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020256,
+      "home": "NYR",
+      "away": "PHI",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020258,
+      "home": "CBJ",
+      "away": "DAL",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020262,
+      "home": "BUF",
+      "away": "CBJ",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020263,
+      "home": "MIN",
+      "away": "SJS",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020269,
+      "home": "OTT",
+      "away": "UTA",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020277,
+      "home": "BOS",
+      "away": "FLA",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020278,
+      "home": "BUF",
+      "away": "VGK",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020280,
+      "home": "WPG",
+      "away": "TBL",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020283,
+      "home": "EDM",
+      "away": "NYR",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020290,
+      "home": "STL",
+      "away": "DET",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020294,
+      "home": "CGY",
+      "away": "NYR",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020310,
+      "home": "VAN",
+      "away": "NYR",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020311,
+      "home": "VGK",
+      "away": "NSH",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020313,
+      "home": "BOS",
+      "away": "MIN",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020315,
+      "home": "MTL",
+      "away": "COL",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020316,
+      "home": "TBL",
+      "away": "DET",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020318,
+      "home": "WSH",
+      "away": "NJD",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020321,
+      "home": "CAR",
+      "away": "SEA",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020330,
+      "home": "SJS",
+      "away": "NSH",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020333,
+      "home": "BOS",
+      "away": "LAK",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020334,
+      "home": "TBL",
+      "away": "WSH",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020336,
+      "home": "NYI",
+      "away": "CBJ",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020341,
+      "home": "WPG",
+      "away": "OTT",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020344,
+      "home": "DET",
+      "away": "BOS",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020345,
+      "home": "NJD",
+      "away": "MTL",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020349,
+      "home": "TBL",
+      "away": "EDM",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020351,
+      "home": "WSH",
+      "away": "BUF",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020354,
+      "home": "WPG",
+      "away": "NYI",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020355,
+      "home": "CGY",
+      "away": "MIN",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020356,
+      "home": "COL",
+      "away": "ANA",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020357,
+      "home": "SEA",
+      "away": "VAN",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020360,
+      "home": "CGY",
+      "away": "CHI",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020361,
+      "home": "FLA",
+      "away": "BUF",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020362,
+      "home": "NSH",
+      "away": "PIT",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020363,
+      "home": "BOS",
+      "away": "WSH",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020367,
+      "home": "DET",
+      "away": "NYI",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020371,
+      "home": "VAN",
+      "away": "MIN",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020372,
+      "home": "SJS",
+      "away": "SEA",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020380,
+      "home": "OTT",
+      "away": "CGY",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020381,
+      "home": "NYI",
+      "away": "TOR",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020382,
+      "home": "WPG",
+      "away": "UTA",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020393,
+      "home": "CBJ",
+      "away": "NJD",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020399,
+      "home": "SEA",
+      "away": "CHI",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020420,
+      "home": "PIT",
+      "away": "TOR",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020422,
+      "home": "STL",
+      "away": "WSH",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020424,
+      "home": "DAL",
+      "away": "UTA",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020431,
+      "home": "NYR",
+      "away": "CAR",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020432,
+      "home": "PIT",
+      "away": "CBJ",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020435,
+      "home": "UTA",
+      "away": "MTL",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020437,
+      "home": "NJD",
+      "away": "SJS",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020438,
+      "home": "NYI",
+      "away": "FLA",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020439,
+      "home": "WSH",
+      "away": "VAN",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020440,
+      "home": "BOS",
+      "away": "COL",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020452,
+      "home": "PHI",
+      "away": "NYI",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020462,
+      "home": "VAN",
+      "away": "BUF",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020502,
+      "home": "TBL",
+      "away": "BOS",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020519,
+      "home": "TOR",
+      "away": "VGK",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020527,
+      "home": "CAR",
+      "away": "BOS",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020529,
+      "home": "TOR",
+      "away": "ANA",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020530,
+      "home": "STL",
+      "away": "TBL",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020531,
+      "home": "OTT",
+      "away": "BUF",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020533,
+      "home": "MTL",
+      "away": "EDM",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020547,
+      "home": "PHI",
+      "away": "NYR",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020554,
+      "home": "PIT",
+      "away": "LAK",
+      "old_class": "unblocked_difference"
+    },
+    {
+      "id": 2026020565,
+      "home": "COL",
+      "away": "CAR",
+      "old_class": "not_in_old_window"
+    },
+    {
+      "id": 2026020572,
+      "home": "CBJ",
+      "away": "LAK",
+      "old_class": "not_in_old_window"
+    },
+    {
+      "id": 2026020588,
+      "home": "VAN",
+      "away": "UTA",
+      "old_class": "not_in_old_window"
+    }
+  ]
+}
