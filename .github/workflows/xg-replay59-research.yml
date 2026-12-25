@@ -1,0 +1,32 @@
+name: MoneyPuck 59 event identity research replay
+on:
+  push:
+    branches: [test-only/xg-replay59-20261225]
+    paths: ['.github/workflows/xg-replay59-research.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    if: github.ref == 'refs/heads/test-only/xg-replay59-20261225' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run isolated guard tests
+        working-directory: research/xg-replay59
+        run: python -m unittest -v test_replay
+      - name: Capture raw sources and audit precisely 59 fixed targets
+        run: python research/xg-replay59/replay.py --out replay59-evidence
+      - name: Upload evidence only
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xg-replay59-evidence-${{ github.run_id }}-${{ github.run_attempt }}
+          path: replay59-evidence/
+          if-no-files-found: warn
+          retention-days: 7

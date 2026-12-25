@@ -1,0 +1,361 @@
+{
+  "protocol": "XG60-REPLAY59-RESEARCH-v1",
+  "reference_source_sha256": "a2e4213195701bfa779fdadc12f851083fb1ace1e6e9af6883805f0f6d859849",
+  "source_url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+  "targets": [
+    {
+      "id": 2026020108,
+      "home": "TOR",
+      "away": "BUF",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020122,
+      "home": "WPG",
+      "away": "CAR",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020127,
+      "home": "DET",
+      "away": "SJS",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020142,
+      "home": "NJD",
+      "away": "COL",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020145,
+      "home": "CBJ",
+      "away": "TOR",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020158,
+      "home": "PIT",
+      "away": "FLA",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020160,
+      "home": "STL",
+      "away": "VGK",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020181,
+      "home": "DAL",
+      "away": "NYI",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020191,
+      "home": "STL",
+      "away": "MTL",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020192,
+      "home": "NSH",
+      "away": "NYI",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020198,
+      "home": "SJS",
+      "away": "BUF",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020207,
+      "home": "STL",
+      "away": "BOS",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020208,
+      "home": "NSH",
+      "away": "WSH",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020210,
+      "home": "MIN",
+      "away": "NYI",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020220,
+      "home": "NYI",
+      "away": "EDM",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020226,
+      "home": "COL",
+      "away": "CGY",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020249,
+      "home": "LAK",
+      "away": "SJS",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020252,
+      "home": "DET",
+      "away": "VGK",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020257,
+      "home": "PIT",
+      "away": "BOS",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020260,
+      "home": "EDM",
+      "away": "ANA",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020261,
+      "home": "COL",
+      "away": "NSH",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020265,
+      "home": "WSH",
+      "away": "FLA",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020271,
+      "home": "CAR",
+      "away": "CHI",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020272,
+      "home": "DAL",
+      "away": "SJS",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020276,
+      "home": "EDM",
+      "away": "VAN",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020285,
+      "home": "SJS",
+      "away": "NYI",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020288,
+      "home": "OTT",
+      "away": "WSH",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020289,
+      "home": "CBJ",
+      "away": "FLA",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020295,
+      "home": "EDM",
+      "away": "PHI",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020298,
+      "home": "SJS",
+      "away": "PIT",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020299,
+      "home": "BOS",
+      "away": "MTL",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020317,
+      "home": "PIT",
+      "away": "OTT",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020319,
+      "home": "CBJ",
+      "away": "PHI",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020320,
+      "home": "STL",
+      "away": "FLA",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020332,
+      "home": "UTA",
+      "away": "VAN",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020375,
+      "home": "STL",
+      "away": "EDM",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020384,
+      "home": "SJS",
+      "away": "MIN",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020396,
+      "home": "MIN",
+      "away": "UTA",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020404,
+      "home": "TBL",
+      "away": "OTT",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020412,
+      "home": "NYI",
+      "away": "WPG",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020418,
+      "home": "NJD",
+      "away": "WPG",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020421,
+      "home": "CAR",
+      "away": "OTT",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020426,
+      "home": "LAK",
+      "away": "ANA",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020427,
+      "home": "SEA",
+      "away": "EDM",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020429,
+      "home": "BOS",
+      "away": "VAN",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020430,
+      "home": "NSH",
+      "away": "OTT",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020445,
+      "home": "MTL",
+      "away": "TBL",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020447,
+      "home": "UTA",
+      "away": "WPG",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020449,
+      "home": "OTT",
+      "away": "NJD",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020450,
+      "home": "DET",
+      "away": "COL",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020451,
+      "home": "NYR",
+      "away": "SJS",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020458,
+      "home": "VGK",
+      "away": "UTA",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020459,
+      "home": "LAK",
+      "away": "MIN",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020517,
+      "home": "MIN",
+      "away": "WPG",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020528,
+      "home": "NYR",
+      "away": "CBJ",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020540,
+      "home": "PIT",
+      "away": "TBL",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020542,
+      "home": "STL",
+      "away": "WPG",
+      "old_class": "classification_candidate"
+    },
+    {
+      "id": 2026020490,
+      "home": "CAR",
+      "away": "NYR",
+      "old_class": "all_exact"
+    },
+    {
+      "id": 2026020491,
+      "home": "STL",
+      "away": "COL",
+      "old_class": "all_exact"
+    }
+  ]
+}
