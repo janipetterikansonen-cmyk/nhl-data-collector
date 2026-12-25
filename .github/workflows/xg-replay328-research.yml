@@ -1,0 +1,51 @@
+name: MoneyPuck 328 event identity research replay
+on:
+  push:
+    branches: [test-only/xg-replay59-20261225]
+    paths: ['.github/workflows/xg-replay328-research.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    if: github.ref == 'refs/heads/test-only/xg-replay59-20261225' && github.event_name == 'push'
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        shard: [0, 1]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test unchanged identity verifier
+        working-directory: research/xg-replay59
+        run: python -m unittest -v test_replay
+      - name: Test pinned source guards
+        working-directory: research/xg-replay106
+        run: python -m unittest -v test_replay106
+      - name: Test cohort partition
+        working-directory: research/xg-replay328
+        run: python -m unittest -v test_replay328
+      - name: Download exact previous research artifact (read only)
+        uses: actions/download-artifact@v4
+        with:
+          name: xg-replay59-evidence-51740769284-1
+          run-id: 51740769284
+          github-token: ${{ github.token }}
+          path: pinned-source59
+      - name: Audit fixed shard with the archived source
+        run: python research/xg-replay328/replay328.py --source-dir pinned-source59 --out replay328-evidence --shard ${{ matrix.shard }}
+      - name: Upload evidence only
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xg-replay328-evidence-${{ github.run_id }}-${{ github.run_attempt }}-shard${{ matrix.shard }}
+          path: replay328-evidence/
+          if-no-files-found: warn
+          retention-days: 7
