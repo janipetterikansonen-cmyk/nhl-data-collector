@@ -109,4 +109,6 @@ class Tests(unittest.TestCase):
         self.assertEqual(a["base"]["logloss"],0)
         self.assertEqual(a["base"]["pair_hits"],{16:100,32:100,64:100})
         self.assertEqual(a["paired_shadow_minus_base"]["mean"],0)
+# Include the real-analysis replay regression in the scheduled audit suite.
+from test_maaliero22b_final_replay import FinalReplay
 if __name__=="__main__": unittest.main()
