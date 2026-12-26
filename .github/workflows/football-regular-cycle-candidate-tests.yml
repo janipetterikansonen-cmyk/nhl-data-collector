@@ -1,0 +1,23 @@
+name: Football regular cycle candidate (NO_CREDIT)
+on:
+  push:
+    branches: [football-regular-cycle-candidate-20261227]
+permissions:
+  contents: read
+jobs:
+  offline:
+    if: github.ref == 'refs/heads/football-regular-cycle-candidate-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Candidate tests (synthetic accounts and events only; no secrets)
+        run: python -m unittest discover -s scripts -p 'test_football_regular*.py' -v
+      - name: Existing regression suite (offline)
+        run: python -m unittest discover -s scripts -p 'test_football*.py' -v

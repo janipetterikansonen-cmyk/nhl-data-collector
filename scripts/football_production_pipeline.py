@@ -15,14 +15,30 @@ from football_quota_guard import ZONE
 from datetime import datetime
 from os import environ
 
-def run_football(directory, identity, approved=False, recovery_destination=None, conservative_approved=False, event_mode=False):
+def run_football(directory, identity, approved=False, recovery_destination=None, conservative_approved=False, event_mode=False, regular_mode=False):
     if approved is not True:
         return False,"production_disabled"
     root=Path(directory).resolve()
     if root!=Path.cwd().resolve():
         raise ValueError("wrong_working_directory")
     event_gate = None
-    if event_mode is True:
+    regular_gate = None
+    if regular_mode is True:
+        if event_mode is True or conservative_approved is True:
+            return False, "conflicting_approval_modes"
+        from football_regular_admission import check_signal as regular_signal, POLICY_PATH as REGULAR_POLICY_PATH
+        try:
+            event = json.loads(Path(environ["GITHUB_EVENT_PATH"]).read_text())
+            context = {"event_name":environ["GITHUB_EVENT_NAME"], "ref":environ["GITHUB_REF"],
+                       "run_attempt":environ["GITHUB_RUN_ATTEMPT"], "repository":environ["GITHUB_REPOSITORY"]}
+            policy = json.loads((root/REGULAR_POLICY_PATH).read_text())
+        except (OSError, ValueError, KeyError):
+            return False, "regular_context_unavailable"
+        allowed, reason = regular_signal(datetime.now(ZONE), event, context, policy)
+        if not allowed:
+            return False, reason
+        regular_gate = event, context, policy
+    elif event_mode is True:
         if conservative_approved is not True:
             return False, "event_requires_conservative_policy"
         try:
@@ -55,6 +71,21 @@ def run_football(directory, identity, approved=False, recovery_destination=None,
         return persist_candidate(root,[str(p.relative_to(root)) for p in files],approved=True)
     def guarded_execute(**kwargs):
         try:
+            if regular_gate is not None:
+                from football_regular_execute import run_regular
+                from football_regular_ledger_store import read_verified_ledger, persist_regular
+                from football_conservative_execute import observe
+                from football_guarded_pilot import priority_check
+                from football_oddspapi_pilot import main as collector
+                event, context, policy = regular_gate
+                def verify_owner():
+                    _, state = GitBackend(root, PRODUCTION_REF).read()
+                    return state['owner'] == owner_id(*identity)
+                return run_regular(event=event, context=context, policy=policy, run_id=run_id,
+                    now=lambda:datetime.now(ZONE), verify_owner=verify_owner, priority_check=priority_check,
+                    read_ledger=read_verified_ledger, observe=observe,
+                    persist=lambda expected,proposal:persist_regular(expected,proposal,policy),
+                    collector=collector, **kwargs)
             if conservative_approved is True:
                 # Callback is invoked only after confirmed shared-lock acquisition.
                 def verify_owner():
@@ -81,3 +112,4 @@ def run_football(directory, identity, approved=False, recovery_destination=None,
     if recovery_destination is not None and outcome[1] in ("work_failed_lock_retained","release_unverified"):
         bundle(root,recovery_destination,run_id)
     return outcome
+
