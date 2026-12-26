@@ -40,10 +40,10 @@ class Admission(unittest.TestCase):
         self.ledger = initial_ledger(self.p)
     def signal(self, t=None, e=None, c=None, p=None):
         return check_signal(t or self.t,e or self.e,c or self.c,p or self.p)[0]
-    def test_inactive_real_policy(self):
-        real = json.loads((Path(__file__).parent.parent/POLICY_PATH).read_text())
-        self.assertFalse(policy_ok(real))
-        with self.assertRaises(ValueError): initial_ledger(real)
+    def test_inactive_policy(self):
+        disabled = {**self.p, "approved": False, "approved_at": None, "reset_evidence": None}
+        self.assertFalse(policy_ok(disabled))
+        with self.assertRaises(ValueError): initial_ledger(disabled)
     def test_reset_proof(self):
         good=self.p["reset_evidence"]
         self.assertTrue(reset_evidence_ok(good))

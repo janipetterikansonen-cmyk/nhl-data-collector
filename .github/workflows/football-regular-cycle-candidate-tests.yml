@@ -17,6 +17,13 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install requests
+      - name: Verify candidate stays disabled
+        run: |
+          python - <<'PY'
+          import json
+          p=json.load(open("data/football/regular-cycle-approval-2026-12-27.json"))
+          assert p["approved"] is False and p["reset_evidence"] is None
+          PY
       - name: Candidate tests (synthetic accounts and events only; no secrets)
         run: python -m unittest discover -s scripts -p 'test_football_regular*.py' -v
       - name: Existing regression suite (offline)
