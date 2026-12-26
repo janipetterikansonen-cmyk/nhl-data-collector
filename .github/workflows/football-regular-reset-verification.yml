@@ -1,0 +1,124 @@
+# Read-only reset observation for 2026-12-28. No production collection.
+name: Football regular reset verification (NO_CREDIT)
+on:
+  issues:
+    types: [opened]
+permissions: {}
+jobs:
+  verify_reset:
+    if: >-
+      github.event_name == 'issues' &&
+      github.ref == 'refs/heads/main' &&
+      github.event.sender.id == 355987350 &&
+      github.event.issue.user.id == 355987350 &&
+      github.event.issue.title == 'Football regular reset NO_CREDIT 2026-12-28' &&
+      github.event.issue.body == 'Read-only quota cycle verification. No odds collection or data writes.' &&
+      github.run_attempt == 1
+    permissions:
+      contents: read
+      actions: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: b80c91f2b51e0dc431882709339d705ea03fe917
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Verify new cycle without metered requests or repository writes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
+          SHARED_SWITCH: ${{ vars.FOOTBALL_SHARED_LOCK_APPROVED }}
+          REGULAR_SWITCH: ${{ vars.FOOTBALL_REGULAR_CYCLE_APPROVED }}
+          PYTHONPATH: scripts
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python - <<'PY'
+          import base64, json, os
+          from datetime import date, datetime, timezone
+          from pathlib import Path
+          import requests
+          from football_account_probe import parse_account
+          from football_nhl_state import nhl_state
+          from football_regular_admission import ZONE, REPO, OLD_LEDGER_SHA, OLD_VALID_FROM, OLD_ACCOUNT_FLOOR, START, reset_evidence_ok
+          signal=json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
+          issue=signal["issue"]
+          assert os.environ["GITHUB_EVENT_NAME"]=="issues" and os.environ["GITHUB_REF"]=="refs/heads/main"
+          assert os.environ["GITHUB_RUN_ATTEMPT"]=="1" and os.environ["GITHUB_REPOSITORY"]==REPO
+          assert signal["repository"]["full_name"]==REPO and signal["action"]=="opened"
+          assert signal["sender"]["id"]==issue["user"]["id"]==355987350 and "pull_request" not in issue
+          assert issue["title"]=="Football regular reset NO_CREDIT 2026-12-28"
+          assert issue["body"]=="Read-only quota cycle verification. No odds collection or data writes."
+          assert datetime.now(ZONE).date()==date(2026,12,28)
+          created=datetime.fromisoformat(issue["created_at"].replace("Z","+00:00"))
+          assert created.astimezone(ZONE).date()==date(2026,12,28)
+          report={"mode":"NO_CREDIT_RESET_VERIFICATION","status":"not_verified",
+                  "shared_switch_ready":os.environ.get("SHARED_SWITCH")=="true",
+                  "regular_switch_ready":os.environ.get("REGULAR_SWITCH")=="true",
+                  "odds_requests":0,"production_writes":0,"account_observations":0,
+                  "history_verified":False}
+          def get_json_file(path,ref):
+              r=requests.get("https://api.github.com/repos/"+REPO+"/contents/"+path,
+                  params={"ref":ref},headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],
+                  "Accept":"application/vnd.github+json"},timeout=15,allow_redirects=False)
+              if r.status_code!=200: raise RuntimeError("github_read_failed")
+              payload=r.json()
+              assert payload["encoding"]=="base64" and payload["type"]=="file"
+              return payload["sha"],json.loads(base64.b64decode(payload["content"]))
+          def lock():
+              sha,state=get_json_file("lock-state.json","oddspapi-lock-production")
+              assert set(state)=={"owner","generation"} and type(state["generation"]) is int and state["generation"]>=0
+              if state["owner"] is not None: raise RuntimeError("shared_lock_busy")
+              return sha,state["generation"]
+          def old_ledger():
+              sha,ledger=get_json_file("data/football/quota-ledger.json","football-oddspapi-pilot")
+              if sha!=OLD_LEDGER_SHA or ledger["baseline_reserved"]+sum(x["reserved"] for x in ledger["reservations"])!=28:
+                  raise RuntimeError("legacy_ledger_changed")
+              return sha
+          def clear_nhl():
+              busy,verified=nhl_state(REPO,os.environ.get("GH_TOKEN"))
+              if busy is not False or verified is not True: raise RuntimeError("nhl_busy_or_unknown")
+          def observe():
+              if not os.environ.get("ODDSPAPI_API_KEY"): raise RuntimeError("missing_key")
+              r=requests.get("https://api.oddspapi.io/v4/account",
+                  params={"apiKey":os.environ["ODDSPAPI_API_KEY"]},timeout=30,allow_redirects=False)
+              report["account_observations"]+=1
+              if r.status_code!=200: raise RuntimeError("account_http_failure")
+              a=parse_account(r.json())
+              return a,datetime.now(timezone.utc).isoformat()
+          try:
+              if not report["shared_switch_ready"]: raise RuntimeError("shared_switch_not_enabled")
+              before_lock=lock()
+              old_sha=old_ledger()
+              clear_nhl()
+              a,t1=observe()
+              clear_nhl()
+              if lock()!=before_lock: raise RuntimeError("lock_changed")
+              b,t2=observe()
+              clear_nhl()
+              if lock()!=before_lock or old_ledger()!=old_sha: raise RuntimeError("lock_or_ledger_changed")
+              if any(a.get(k)!=b.get(k) for k in ("valid_from","valid_until","request_count","request_limit","is_active")):
+                  raise RuntimeError("account_changed_between_observations")
+              candidate={"source":"verified_unmetered_account_observation",
+                  "previous_ledger_blob_sha":old_sha,"previous_reserved":28,
+                  "previous_account_floor":OLD_ACCOUNT_FLOOR,"old_valid_from":OLD_VALID_FROM,
+                  "new_valid_from":b["valid_from"],"observed_at":t2,
+                  "request_count":b["request_count"],"request_limit":b["request_limit"],
+                  "valid_until":b["valid_until"],"football_new_cycle_history_verified_empty":False}
+              # The separately reviewed Actions history is mandatory. This workflow
+              # cannot declare it verified, initialize a new ledger or activate.
+              hypothetical={**candidate,"football_new_cycle_history_verified_empty":True}
+              report["account_candidate"]=candidate
+              report["both_observations_match"]=True
+              report["lock_unchanged"]=True
+              report["status"]="account_reset_candidate_history_pending" if reset_evidence_ok(hypothetical) else "account_reset_not_verified"
+          except Exception as exc:
+              report["status"]="blocked"
+              # Never print exception URLs, API response bodies, keys or tokens.
+              report["reason"]=str(exc) if isinstance(exc,RuntimeError) else type(exc).__name__
+          print("FOOTBALL_RESET_REPORT "+json.dumps(report,sort_keys=True))
+          PY
