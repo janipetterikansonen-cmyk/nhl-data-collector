@@ -478,5 +478,60 @@
     "lock_sha256": "77b07650ba0e6eee25ff21ef17b9b06de3ba021e7e7d61de7b69224617a768c9",
     "raw_inputs_verified": true,
     "result_sha256": "9eac09f3c9b3179fdfcf5ceda6a7bc80b9341fb358f34850e4dd7a57d6149f5f"
+  },
+  "2026020601": {
+    "lock_sha256": "45bb5600eacc471ca044fc351dbc827079fa2c9a6813d972ccce4b5e97aa798c",
+    "raw_inputs_verified": true,
+    "result_sha256": "0f32eacb9964815c51f54b299374fe41aeab2f88ac505519e33633ba7ef803ec"
+  },
+  "2026020602": {
+    "lock_sha256": "388032a9bf3eb6a92bc0061263e18efadbcee30a05a5ea1f60b72563e8892291",
+    "raw_inputs_verified": true,
+    "result_sha256": "4cfb6e025122447a6a209019174f172b7ff43c18d4b921cfa083e72e27b5d602"
+  },
+  "2026020603": {
+    "lock_sha256": "4f8ec3267ead02b131e73746ca21578433e34f382c073a00f903bf9cad693dd4",
+    "raw_inputs_verified": true,
+    "result_sha256": "04b2fed1e84db6a1a5279edd6cec15f6259b481c9978944a336b31ec02d2aa7c"
+  },
+  "2026020604": {
+    "lock_sha256": "52ee2723562153e10afec43a8cc06404d93347edcfe9bc1ca61cd2c39019acaa",
+    "raw_inputs_verified": true,
+    "result_sha256": "b32057946dc77dc3d918437beac48bef254a7c61442a81d3786084fe500f4a07"
+  },
+  "2026020605": {
+    "lock_sha256": "4b12feafc5850fada52e10c79d64f7c83e93607a32092ea343783598251120ca",
+    "raw_inputs_verified": true,
+    "result_sha256": "83f30071f7af1a2de38714234306d56b0fe569b8b5d5f5ee5fb014085dadc3b9"
+  },
+  "2026020606": {
+    "lock_sha256": "9aa34cabe82a1a9bbec8730078a056eced731b6e19ea38dc06c2d7d034cfff46",
+    "raw_inputs_verified": true,
+    "result_sha256": "6d8f602f2dfaeb108dfacf5e0767b66756f94308f3815dfd678dfe206546231f"
+  },
+  "2026020607": {
+    "lock_sha256": "9604298adb0c0f1f07ca215392aaf4f90040bbf9c6ab85d6bf4725b86e40b968",
+    "raw_inputs_verified": true,
+    "result_sha256": "9aaf09e6e716d4069ed592f64a3139ff22cb836ec8abd9446614aec6e5f6a6c2"
+  },
+  "2026020608": {
+    "lock_sha256": "94930e9d7da238597149c7357f9c3c05434bff55a7aaf320ff31b877c313110f",
+    "raw_inputs_verified": true,
+    "result_sha256": "14c5d19f65d25c00f3a03aefe70e55307be53c6ce58a43d35a1d2949babe28a2"
+  },
+  "2026020609": {
+    "lock_sha256": "90c0e6f39098930a0a0daec11c7924c93ee5caa77a904ea9c1e57646f150e5cf",
+    "raw_inputs_verified": true,
+    "result_sha256": "c7c29f346a4c42f8a40a42711a249a65dd83813eaf2bdf41fb37c57e1485422a"
+  },
+  "2026020610": {
+    "lock_sha256": "b50988088d3d8eeeedc88c6df4be3c09af5c18ea84f0558d495152a9e713b61e",
+    "raw_inputs_verified": true,
+    "result_sha256": "7cf6bfb8a53598a84fa098e84052194d8bb1e55f7c2920f71c7dd397f5334d59"
+  },
+  "2026020611": {
+    "lock_sha256": "14cd44401904368d8c81f388a3083f216464e2e843c407c7471a99f310e4bf0d",
+    "raw_inputs_verified": true,
+    "result_sha256": "1c6fb059def2278b1ae18cd702e6af920b4b30832563d31c27d0c04ee6e14711"
   }
 }
