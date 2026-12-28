@@ -1,0 +1,958 @@
+name: FastRhockey 428 approved quarantine TEST ONLY
+on:
+  push:
+    branches: [test-only/xg-replay59-20261225]
+    paths: ['.github/workflows/fast-future200-source-quarantine-v1-research.yml']
+concurrency:
+  group: fast-future200-source-campaign-v1
+  cancel-in-progress: false
+permissions:
+  contents: read
+  actions: read
+jobs:
+  recheck:
+    if: github.ref == 'refs/heads/test-only/xg-replay59-20261225' && github.run_attempt == '1'
+    runs-on: ubuntu-26.04
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a
+        with:
+          r-version: '4.6.2'
+      - name: Verify OS/runtime and select only permitted route
+        id: route
+        run: |
+          python scripts/test_verify_fastrhockey_os.py
+          set +e
+          bash scripts/capture_fastrhockey_os.sh
+          rc=$?
+          set -e
+          test "$rc" -eq 0 || test "$rc" -eq 2
+          python test-only/fast-future200-os-candidate/route_gate.py data/audit/fastrhockey-os-baseline-20261223.sha256 test-only/fast-future200-os-candidate/aws-candidate.sha256 os-audit
+          python -c 'import json; r=json.load(open("route-receipt.json")); assert r["original_gate"]=="PASS" and r["route"]=="ORIGINAL_SOURCE19_TEST_ONLY" and r["production_approved"] is False'
+      - run: |
+          mkdir -p source-lock/python source-lock/r
+          pip download --only-binary=:all: --no-deps -d source-lock/python requests==2.34.2 certifi==2026.11.20 charset_normalizer==3.5.3 idna==3.22 urllib3==2.8.1
+      - name: Download exact R package archives
+        run: |
+          Rscript -e 'install.packages("jsonlite", repos="https://packagemanager.posit.co/cran/__linux__/resolute/2026-12-22")'
+          Rscript -e 'm <- jsonlite::fromJSON("data/audit/fastrhockey-environment-observed-20261222.json"); repo <- "https://packagemanager.posit.co/cran/__linux__/resolute/2026-12-22"; for(p in names(m$packages)) {v <- m$packages[[p]]; file <- paste0(p,"_",v,".tar.gz"); url <- if(p=="jsonlite") paste0("https://cran.r-project.org/src/contrib/Archive/jsonlite/",file) else paste0(repo,"/src/contrib/",file); download.file(url,file.path("source-lock/r",file),mode="wb",quiet=TRUE)}'
+      - name: Capture missing explicit digest dependency
+        run: |
+          curl --fail --location --retry 3 'https://packagemanager.posit.co/cran/__linux__/resolute/2026-12-22/src/contrib/digest_0.6.39.tar.gz' -o source-lock/r/digest_0.6.39.tar.gz
+          sha256sum source-lock/r/digest_0.6.39.tar.gz
+      - name: Record archive hashes
+        run: |
+          cd source-lock
+          find python r -type f -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS
+          test "$(wc -l < SHA256SUMS)" -eq 51
+          cmp SHA256SUMS ../data/audit/fastrhockey-source-lock-v2-20261223.sha256
+          sha256sum -c ../data/audit/fastrhockey-source-lock-v2-20261223.sha256
+      - name: Install verified Python wheels
+        run: pip install --no-index --no-deps source-lock/python/*.whl
+      - name: Install verified R archives
+        run: |
+          Rscript -e 'dir.create("verified-r-library",showWarnings=FALSE); files <- list.files("source-lock/r",full.names=TRUE); db <- lapply(files,function(f){d<-tempfile();dir.create(d);untar(f,exdir=d);read.dcf(list.files(d,pattern="^DESCRIPTION$",recursive=TRUE,full.names=TRUE)[1])}); names(files)<-vapply(db,function(d)d[1,"Package"],""); names(db)<-names(files); deps<-lapply(db,function(d){s<-paste(d[1,intersect(colnames(d),c("Depends","Imports","LinkingTo"))],collapse=","); intersect(trimws(gsub("\\s*\\([^)]*\\)","",strsplit(s,",")[[1]])),names(files))}); done<-character(); while(length(done)<length(files)){ready<-setdiff(names(files)[vapply(deps,function(x)all(x %in% done),TRUE)],done); stopifnot(length(ready)>0); for(p in ready){install.packages(files[[p]],repos=NULL,type="source",lib="verified-r-library"); stopifnot(p %in% rownames(installed.packages(lib.loc="verified-r-library"))); done<-c(done,p)}}'
+          R_LIBS_USER="$PWD/verified-r-library" Rscript scripts/audit_fastrhockey_environment.R
+      - run: echo "R_LIBS_USER=$PWD/verified-r-library" >> "$GITHUB_ENV"
+      - name: Verify pinned pilot and immutable campaign manifest
+        id: pilot
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_RUN_ATTEMPT" = 1
+          python -c 'import json; e=json.load(open("environment-audit.json")); o=json.load(open("os-audit/verification.json")); assert e["baseline_match"] and e["observed_match"] and e["packages"]["fastRhockey"]=="1.0.0" and len(o["checks"])==8 and all(x["match"] for x in o["checks"].values())'
+          mkdir -p campaign-evidence readbacks
+          python test-only/fast-future200-campaign/campaign.py campaign-original.json
+          curl --silent --show-error --fail --location --retry 2 -H "Authorization: Bearer $GH_TEST_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/17871732341/zip" -o frozen-source.zip
+          curl --silent --show-error --fail --location --retry 2 -H "Authorization: Bearer $GH_TEST_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/18043073989/zip" -o full-trace.zip
+          python test-only/fast-future200-campaign/preflight.py frozen-source.zip full-trace.zip campaign-evidence/pilot
+          PILOT_SOURCE="$PWD/frozen-source.zip" PILOT_FULL="$PWD/full-trace.zip" python test-only/fast-future200-campaign/test_campaign.py 2>&1 | tee campaign-evidence/pilot/tests.log
+          curl --silent --show-error --fail --location --retry 2 -H "Authorization: Bearer $GH_TEST_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/18065957739/zip" -o previous-batch01.zip
+          curl --silent --show-error --fail --location --retry 2 -H "Authorization: Bearer $GH_TEST_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/18067581422/zip" -o previous-batch02.zip
+          curl --silent --show-error --fail --location --retry 2 -H "Authorization: Bearer $GH_TEST_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/18068515770/zip" -o previous-hold.zip
+          cp test-only/fast-future200-campaign/quarantine-candidate.json campaign-evidence/pilot/
+          python test-only/fast-future200-campaign/quarantine.py prepare previous-batch01.zip previous-batch02.zip previous-hold.zip campaign-evidence/pilot/quarantine-candidate.json campaign-evidence/pilot/quarantine-plan.json campaign-expanded.json
+          echo '9dcfe7d4f54c40c12936a9d6c0bac7dfbb8b7ad04b795c8be14bb1a0a40d1316  campaign-evidence/pilot/quarantine-plan.json' | sha256sum -c
+          echo '56d391dfa76a0d72422a1827bc036bf0968d2b7a4ee15cf505cb9984ee77a976  campaign-expanded.json' | sha256sum -c
+          QUARANTINE_PLAN="$PWD/campaign-evidence/pilot/quarantine-plan.json" python test-only/fast-future200-campaign/test_quarantine.py 2>&1 | tee campaign-evidence/pilot/quarantine-tests.log
+          cp route-receipt.json environment-audit.json campaign-expanded.json campaign-evidence/pilot/
+          cp os-audit/verification.json campaign-evidence/pilot/os-verification.json
+          cp source-lock/SHA256SUMS campaign-evidence/pilot/package-sha256sums
+          python test-only/fast-future200-campaign/seal.py seal campaign-evidence/pilot
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: pilot_upload
+        with:
+          name: fast-future200-quarantine-pilot-${{ github.run_id }}-${{ github.run_attempt }}
+          path: campaign-evidence/pilot/
+          if-no-files-found: error
+      - name: Download and compare every byte of pilot
+        id: read_pilot_upload
+        if: steps.pilot_upload.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.pilot_upload.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.pilot_upload.outputs.artifact-digest }}
+        run: |
+          set -euo pipefail
+          test -n "$ART_ID" && test -n "$ART_DIGEST"
+          mkdir -p readbacks
+          curl --silent --show-error --fail --location --retry 2 --retry-all-errors --retry-delay 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o "readbacks/pilot.zip"
+          python test-only/fast-future200-campaign/seal.py readback "campaign-evidence/pilot" "readbacks/pilot.zip" "$ART_DIGEST" "readbacks/pilot.json"
+      - name: Collect and verify batch-01 sequentially
+        id: collect01
+        run: |
+          set -euo pipefail
+          test -f "campaign-evidence/pilot/pilot-preflight.json"
+          python -c 'import json; r=json.load(open("readbacks/pilot.json")); assert r["byte_exact"] is True and r["production_approved"] is False'
+          python test-only/fast-future200-campaign/quarantine.py gate 1 campaign-evidence/pilot/quarantine-plan.json campaign-expanded.json campaign-evidence readbacks
+          root="campaign-evidence/batch-01"
+          mkdir "$root"
+          cp "readbacks/pilot.json" "$root/predecessor-readback.json"
+          cp route-receipt.json environment-audit.json "$root/"
+          cp os-audit/verification.json "$root/os-verification.json"
+          cp source-lock/SHA256SUMS "$root/package-sha256sums"
+          set +e
+          Rscript test-only/fast-future200-campaign/collect_batch.R 1 "$root" test-only/fast-future200-campaign
+          rc=$?
+          if test "$rc" = 0; then
+            python test-only/fast-future200-campaign/quarantine.py finalize 1 "$root" campaign-evidence/pilot/quarantine-plan.json
+            rc=$?
+          fi
+          set -e
+          printf '{"scope":"TEST_ONLY","production_approved":false,"exit_code":%s,"batch":1}
+          ' "$rc" > "$root/batch-result-shell.json"
+          python test-only/fast-future200-campaign/seal.py seal "$root"
+          exit "$rc"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: upload01
+        if: always() && (steps.collect01.outcome == 'success' || steps.collect01.outcome == 'failure')
+        with:
+          name: fast-future200-quarantine-batch-01-${{ github.run_id }}-${{ github.run_attempt }}
+          path: campaign-evidence/batch-01/
+          if-no-files-found: error
+      - name: Download and compare every byte of batch-01
+        id: read_upload01
+        if: always() && steps.upload01.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.upload01.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.upload01.outputs.artifact-digest }}
+        run: |
+          set -euo pipefail
+          test -n "$ART_ID" && test -n "$ART_DIGEST"
+          mkdir -p readbacks
+          curl --silent --show-error --fail --location --retry 2 --retry-all-errors --retry-delay 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o "readbacks/batch-01.zip"
+          python test-only/fast-future200-campaign/seal.py readback "campaign-evidence/batch-01" "readbacks/batch-01.zip" "$ART_DIGEST" "readbacks/batch-01.json"
+      - name: Collect and verify batch-02 sequentially
+        id: collect02
+        run: |
+          set -euo pipefail
+          test -f "campaign-evidence/batch-01/batch-verified.json"
+          python -c 'import json; r=json.load(open("readbacks/batch-01.json")); assert r["byte_exact"] is True and r["production_approved"] is False'
+          python test-only/fast-future200-campaign/quarantine.py gate 2 campaign-evidence/pilot/quarantine-plan.json campaign-expanded.json campaign-evidence readbacks
+          root="campaign-evidence/batch-02"
+          mkdir "$root"
+          cp "readbacks/batch-01.json" "$root/predecessor-readback.json"
+          cp route-receipt.json environment-audit.json "$root/"
+          cp os-audit/verification.json "$root/os-verification.json"
+          cp source-lock/SHA256SUMS "$root/package-sha256sums"
+          set +e
+          Rscript test-only/fast-future200-campaign/collect_batch.R 2 "$root" test-only/fast-future200-campaign
+          rc=$?
+          if test "$rc" = 0; then
+            python test-only/fast-future200-campaign/quarantine.py finalize 2 "$root" campaign-evidence/pilot/quarantine-plan.json
+            rc=$?
+          fi
+          set -e
+          printf '{"scope":"TEST_ONLY","production_approved":false,"exit_code":%s,"batch":2}
+          ' "$rc" > "$root/batch-result-shell.json"
+          python test-only/fast-future200-campaign/seal.py seal "$root"
+          exit "$rc"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: upload02
+        if: always() && (steps.collect02.outcome == 'success' || steps.collect02.outcome == 'failure')
+        with:
+          name: fast-future200-quarantine-batch-02-${{ github.run_id }}-${{ github.run_attempt }}
+          path: campaign-evidence/batch-02/
+          if-no-files-found: error
+      - name: Download and compare every byte of batch-02
+        id: read_upload02
+        if: always() && steps.upload02.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.upload02.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.upload02.outputs.artifact-digest }}
+        run: |
+          set -euo pipefail
+          test -n "$ART_ID" && test -n "$ART_DIGEST"
+          mkdir -p readbacks
+          curl --silent --show-error --fail --location --retry 2 --retry-all-errors --retry-delay 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o "readbacks/batch-02.zip"
+          python test-only/fast-future200-campaign/seal.py readback "campaign-evidence/batch-02" "readbacks/batch-02.zip" "$ART_DIGEST" "readbacks/batch-02.json"
+      - name: Collect and verify batch-03 sequentially
+        id: collect03
+        run: |
+          set -euo pipefail
+          test -f "campaign-evidence/batch-02/batch-verified.json"
+          python -c 'import json; r=json.load(open("readbacks/batch-02.json")); assert r["byte_exact"] is True and r["production_approved"] is False'
+          python test-only/fast-future200-campaign/quarantine.py gate 3 campaign-evidence/pilot/quarantine-plan.json campaign-expanded.json campaign-evidence readbacks
+          root="campaign-evidence/batch-03"
+          mkdir "$root"
+          cp "readbacks/batch-02.json" "$root/predecessor-readback.json"
+          cp route-receipt.json environment-audit.json "$root/"
+          cp os-audit/verification.json "$root/os-verification.json"
+          cp source-lock/SHA256SUMS "$root/package-sha256sums"
+          set +e
+          Rscript test-only/fast-future200-campaign/collect_batch.R 3 "$root" test-only/fast-future200-campaign
+          rc=$?
+          if test "$rc" = 0; then
+            python test-only/fast-future200-campaign/quarantine.py finalize 3 "$root" campaign-evidence/pilot/quarantine-plan.json
+            rc=$?
+          fi
+          set -e
+          printf '{"scope":"TEST_ONLY","production_approved":false,"exit_code":%s,"batch":3}
+          ' "$rc" > "$root/batch-result-shell.json"
+          python test-only/fast-future200-campaign/seal.py seal "$root"
+          exit "$rc"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: upload03
+        if: always() && (steps.collect03.outcome == 'success' || steps.collect03.outcome == 'failure')
+        with:
+          name: fast-future200-quarantine-batch-03-${{ github.run_id }}-${{ github.run_attempt }}
+          path: campaign-evidence/batch-03/
+          if-no-files-found: error
+      - name: Download and compare every byte of batch-03
+        id: read_upload03
+        if: always() && steps.upload03.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.upload03.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.upload03.outputs.artifact-digest }}
+        run: |
+          set -euo pipefail
+          test -n "$ART_ID" && test -n "$ART_DIGEST"
+          mkdir -p readbacks
+          curl --silent --show-error --fail --location --retry 2 --retry-all-errors --retry-delay 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o "readbacks/batch-03.zip"
+          python test-only/fast-future200-campaign/seal.py readback "campaign-evidence/batch-03" "readbacks/batch-03.zip" "$ART_DIGEST" "readbacks/batch-03.json"
+      - name: Collect and verify batch-04 sequentially
+        id: collect04
+        run: |
+          set -euo pipefail
+          test -f "campaign-evidence/batch-03/batch-verified.json"
+          python -c 'import json; r=json.load(open("readbacks/batch-03.json")); assert r["byte_exact"] is True and r["production_approved"] is False'
+          python test-only/fast-future200-campaign/quarantine.py gate 4 campaign-evidence/pilot/quarantine-plan.json campaign-expanded.json campaign-evidence readbacks
+          root="campaign-evidence/batch-04"
+          mkdir "$root"
+          cp "readbacks/batch-03.json" "$root/predecessor-readback.json"
+          cp route-receipt.json environment-audit.json "$root/"
+          cp os-audit/verification.json "$root/os-verification.json"
+          cp source-lock/SHA256SUMS "$root/package-sha256sums"
+          set +e
+          Rscript test-only/fast-future200-campaign/collect_batch.R 4 "$root" test-only/fast-future200-campaign
+          rc=$?
+          if test "$rc" = 0; then
+            python test-only/fast-future200-campaign/quarantine.py finalize 4 "$root" campaign-evidence/pilot/quarantine-plan.json
+            rc=$?
+          fi
+          set -e
+          printf '{"scope":"TEST_ONLY","production_approved":false,"exit_code":%s,"batch":4}
+          ' "$rc" > "$root/batch-result-shell.json"
+          python test-only/fast-future200-campaign/seal.py seal "$root"
+          exit "$rc"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: upload04
+        if: always() && (steps.collect04.outcome == 'success' || steps.collect04.outcome == 'failure')
+        with:
+          name: fast-future200-quarantine-batch-04-${{ github.run_id }}-${{ github.run_attempt }}
+          path: campaign-evidence/batch-04/
+          if-no-files-found: error
+      - name: Download and compare every byte of batch-04
+        id: read_upload04
+        if: always() && steps.upload04.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.upload04.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.upload04.outputs.artifact-digest }}
+        run: |
+          set -euo pipefail
+          test -n "$ART_ID" && test -n "$ART_DIGEST"
+          mkdir -p readbacks
+          curl --silent --show-error --fail --location --retry 2 --retry-all-errors --retry-delay 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o "readbacks/batch-04.zip"
+          python test-only/fast-future200-campaign/seal.py readback "campaign-evidence/batch-04" "readbacks/batch-04.zip" "$ART_DIGEST" "readbacks/batch-04.json"
+      - name: Collect and verify batch-05 sequentially
+        id: collect05
+        run: |
+          set -euo pipefail
+          test -f "campaign-evidence/batch-04/batch-verified.json"
+          python -c 'import json; r=json.load(open("readbacks/batch-04.json")); assert r["byte_exact"] is True and r["production_approved"] is False'
+          python test-only/fast-future200-campaign/quarantine.py gate 5 campaign-evidence/pilot/quarantine-plan.json campaign-expanded.json campaign-evidence readbacks
+          root="campaign-evidence/batch-05"
+          mkdir "$root"
+          cp "readbacks/batch-04.json" "$root/predecessor-readback.json"
+          cp route-receipt.json environment-audit.json "$root/"
+          cp os-audit/verification.json "$root/os-verification.json"
+          cp source-lock/SHA256SUMS "$root/package-sha256sums"
+          set +e
+          Rscript test-only/fast-future200-campaign/collect_batch.R 5 "$root" test-only/fast-future200-campaign
+          rc=$?
+          if test "$rc" = 0; then
+            python test-only/fast-future200-campaign/quarantine.py finalize 5 "$root" campaign-evidence/pilot/quarantine-plan.json
+            rc=$?
+          fi
+          set -e
+          printf '{"scope":"TEST_ONLY","production_approved":false,"exit_code":%s,"batch":5}
+          ' "$rc" > "$root/batch-result-shell.json"
+          python test-only/fast-future200-campaign/seal.py seal "$root"
+          exit "$rc"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: upload05
+        if: always() && (steps.collect05.outcome == 'success' || steps.collect05.outcome == 'failure')
+        with:
+          name: fast-future200-quarantine-batch-05-${{ github.run_id }}-${{ github.run_attempt }}
+          path: campaign-evidence/batch-05/
+          if-no-files-found: error
+      - name: Download and compare every byte of batch-05
+        id: read_upload05
+        if: always() && steps.upload05.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.upload05.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.upload05.outputs.artifact-digest }}
+        run: |
+          set -euo pipefail
+          test -n "$ART_ID" && test -n "$ART_DIGEST"
+          mkdir -p readbacks
+          curl --silent --show-error --fail --location --retry 2 --retry-all-errors --retry-delay 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o "readbacks/batch-05.zip"
+          python test-only/fast-future200-campaign/seal.py readback "campaign-evidence/batch-05" "readbacks/batch-05.zip" "$ART_DIGEST" "readbacks/batch-05.json"
+      - name: Collect and verify batch-06 sequentially
+        id: collect06
+        run: |
+          set -euo pipefail
+          test -f "campaign-evidence/batch-05/batch-verified.json"
+          python -c 'import json; r=json.load(open("readbacks/batch-05.json")); assert r["byte_exact"] is True and r["production_approved"] is False'
+          python test-only/fast-future200-campaign/quarantine.py gate 6 campaign-evidence/pilot/quarantine-plan.json campaign-expanded.json campaign-evidence readbacks
+          root="campaign-evidence/batch-06"
+          mkdir "$root"
+          cp "readbacks/batch-05.json" "$root/predecessor-readback.json"
+          cp route-receipt.json environment-audit.json "$root/"
+          cp os-audit/verification.json "$root/os-verification.json"
+          cp source-lock/SHA256SUMS "$root/package-sha256sums"
+          set +e
+          Rscript test-only/fast-future200-campaign/collect_batch.R 6 "$root" test-only/fast-future200-campaign
+          rc=$?
+          if test "$rc" = 0; then
+            python test-only/fast-future200-campaign/quarantine.py finalize 6 "$root" campaign-evidence/pilot/quarantine-plan.json
+            rc=$?
+          fi
+          set -e
+          printf '{"scope":"TEST_ONLY","production_approved":false,"exit_code":%s,"batch":6}
+          ' "$rc" > "$root/batch-result-shell.json"
+          python test-only/fast-future200-campaign/seal.py seal "$root"
+          exit "$rc"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: upload06
+        if: always() && (steps.collect06.outcome == 'success' || steps.collect06.outcome == 'failure')
+        with:
+          name: fast-future200-quarantine-batch-06-${{ github.run_id }}-${{ github.run_attempt }}
+          path: campaign-evidence/batch-06/
+          if-no-files-found: error
+      - name: Download and compare every byte of batch-06
+        id: read_upload06
+        if: always() && steps.upload06.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.upload06.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.upload06.outputs.artifact-digest }}
+        run: |
+          set -euo pipefail
+          test -n "$ART_ID" && test -n "$ART_DIGEST"
+          mkdir -p readbacks
+          curl --silent --show-error --fail --location --retry 2 --retry-all-errors --retry-delay 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o "readbacks/batch-06.zip"
+          python test-only/fast-future200-campaign/seal.py readback "campaign-evidence/batch-06" "readbacks/batch-06.zip" "$ART_DIGEST" "readbacks/batch-06.json"
+      - name: Collect and verify batch-07 sequentially
+        id: collect07
+        run: |
+          set -euo pipefail
+          test -f "campaign-evidence/batch-06/batch-verified.json"
+          python -c 'import json; r=json.load(open("readbacks/batch-06.json")); assert r["byte_exact"] is True and r["production_approved"] is False'
+          python test-only/fast-future200-campaign/quarantine.py gate 7 campaign-evidence/pilot/quarantine-plan.json campaign-expanded.json campaign-evidence readbacks
+          root="campaign-evidence/batch-07"
+          mkdir "$root"
+          cp "readbacks/batch-06.json" "$root/predecessor-readback.json"
+          cp route-receipt.json environment-audit.json "$root/"
+          cp os-audit/verification.json "$root/os-verification.json"
+          cp source-lock/SHA256SUMS "$root/package-sha256sums"
+          set +e
+          Rscript test-only/fast-future200-campaign/collect_batch.R 7 "$root" test-only/fast-future200-campaign
+          rc=$?
+          if test "$rc" = 0; then
+            python test-only/fast-future200-campaign/quarantine.py finalize 7 "$root" campaign-evidence/pilot/quarantine-plan.json
+            rc=$?
+          fi
+          set -e
+          printf '{"scope":"TEST_ONLY","production_approved":false,"exit_code":%s,"batch":7}
+          ' "$rc" > "$root/batch-result-shell.json"
+          python test-only/fast-future200-campaign/seal.py seal "$root"
+          exit "$rc"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: upload07
+        if: always() && (steps.collect07.outcome == 'success' || steps.collect07.outcome == 'failure')
+        with:
+          name: fast-future200-quarantine-batch-07-${{ github.run_id }}-${{ github.run_attempt }}
+          path: campaign-evidence/batch-07/
+          if-no-files-found: error
+      - name: Download and compare every byte of batch-07
+        id: read_upload07
+        if: always() && steps.upload07.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.upload07.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.upload07.outputs.artifact-digest }}
+        run: |
+          set -euo pipefail
+          test -n "$ART_ID" && test -n "$ART_DIGEST"
+          mkdir -p readbacks
+          curl --silent --show-error --fail --location --retry 2 --retry-all-errors --retry-delay 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o "readbacks/batch-07.zip"
+          python test-only/fast-future200-campaign/seal.py readback "campaign-evidence/batch-07" "readbacks/batch-07.zip" "$ART_DIGEST" "readbacks/batch-07.json"
+      - name: Collect and verify batch-08 sequentially
+        id: collect08
+        run: |
+          set -euo pipefail
+          test -f "campaign-evidence/batch-07/batch-verified.json"
+          python -c 'import json; r=json.load(open("readbacks/batch-07.json")); assert r["byte_exact"] is True and r["production_approved"] is False'
+          python test-only/fast-future200-campaign/quarantine.py gate 8 campaign-evidence/pilot/quarantine-plan.json campaign-expanded.json campaign-evidence readbacks
+          root="campaign-evidence/batch-08"
+          mkdir "$root"
+          cp "readbacks/batch-07.json" "$root/predecessor-readback.json"
+          cp route-receipt.json environment-audit.json "$root/"
+          cp os-audit/verification.json "$root/os-verification.json"
+          cp source-lock/SHA256SUMS "$root/package-sha256sums"
+          set +e
+          Rscript test-only/fast-future200-campaign/collect_batch.R 8 "$root" test-only/fast-future200-campaign
+          rc=$?
+          if test "$rc" = 0; then
+            python test-only/fast-future200-campaign/quarantine.py finalize 8 "$root" campaign-evidence/pilot/quarantine-plan.json
+            rc=$?
+          fi
+          set -e
+          printf '{"scope":"TEST_ONLY","production_approved":false,"exit_code":%s,"batch":8}
+          ' "$rc" > "$root/batch-result-shell.json"
+          python test-only/fast-future200-campaign/seal.py seal "$root"
+          exit "$rc"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: upload08
+        if: always() && (steps.collect08.outcome == 'success' || steps.collect08.outcome == 'failure')
+        with:
+          name: fast-future200-quarantine-batch-08-${{ github.run_id }}-${{ github.run_attempt }}
+          path: campaign-evidence/batch-08/
+          if-no-files-found: error
+      - name: Download and compare every byte of batch-08
+        id: read_upload08
+        if: always() && steps.upload08.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.upload08.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.upload08.outputs.artifact-digest }}
+        run: |
+          set -euo pipefail
+          test -n "$ART_ID" && test -n "$ART_DIGEST"
+          mkdir -p readbacks
+          curl --silent --show-error --fail --location --retry 2 --retry-all-errors --retry-delay 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o "readbacks/batch-08.zip"
+          python test-only/fast-future200-campaign/seal.py readback "campaign-evidence/batch-08" "readbacks/batch-08.zip" "$ART_DIGEST" "readbacks/batch-08.json"
+      - name: Collect and verify batch-09 sequentially
+        id: collect09
+        run: |
+          set -euo pipefail
+          test -f "campaign-evidence/batch-08/batch-verified.json"
+          python -c 'import json; r=json.load(open("readbacks/batch-08.json")); assert r["byte_exact"] is True and r["production_approved"] is False'
+          python test-only/fast-future200-campaign/quarantine.py gate 9 campaign-evidence/pilot/quarantine-plan.json campaign-expanded.json campaign-evidence readbacks
+          root="campaign-evidence/batch-09"
+          mkdir "$root"
+          cp "readbacks/batch-08.json" "$root/predecessor-readback.json"
+          cp route-receipt.json environment-audit.json "$root/"
+          cp os-audit/verification.json "$root/os-verification.json"
+          cp source-lock/SHA256SUMS "$root/package-sha256sums"
+          set +e
+          Rscript test-only/fast-future200-campaign/collect_batch.R 9 "$root" test-only/fast-future200-campaign
+          rc=$?
+          if test "$rc" = 0; then
+            python test-only/fast-future200-campaign/quarantine.py finalize 9 "$root" campaign-evidence/pilot/quarantine-plan.json
+            rc=$?
+          fi
+          set -e
+          printf '{"scope":"TEST_ONLY","production_approved":false,"exit_code":%s,"batch":9}
+          ' "$rc" > "$root/batch-result-shell.json"
+          python test-only/fast-future200-campaign/seal.py seal "$root"
+          exit "$rc"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: upload09
+        if: always() && (steps.collect09.outcome == 'success' || steps.collect09.outcome == 'failure')
+        with:
+          name: fast-future200-quarantine-batch-09-${{ github.run_id }}-${{ github.run_attempt }}
+          path: campaign-evidence/batch-09/
+          if-no-files-found: error
+      - name: Download and compare every byte of batch-09
+        id: read_upload09
+        if: always() && steps.upload09.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.upload09.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.upload09.outputs.artifact-digest }}
+        run: |
+          set -euo pipefail
+          test -n "$ART_ID" && test -n "$ART_DIGEST"
+          mkdir -p readbacks
+          curl --silent --show-error --fail --location --retry 2 --retry-all-errors --retry-delay 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o "readbacks/batch-09.zip"
+          python test-only/fast-future200-campaign/seal.py readback "campaign-evidence/batch-09" "readbacks/batch-09.zip" "$ART_DIGEST" "readbacks/batch-09.json"
+      - name: Collect and verify batch-10 sequentially
+        id: collect10
+        run: |
+          set -euo pipefail
+          test -f "campaign-evidence/batch-09/batch-verified.json"
+          python -c 'import json; r=json.load(open("readbacks/batch-09.json")); assert r["byte_exact"] is True and r["production_approved"] is False'
+          python test-only/fast-future200-campaign/quarantine.py gate 10 campaign-evidence/pilot/quarantine-plan.json campaign-expanded.json campaign-evidence readbacks
+          root="campaign-evidence/batch-10"
+          mkdir "$root"
+          cp "readbacks/batch-09.json" "$root/predecessor-readback.json"
+          cp route-receipt.json environment-audit.json "$root/"
+          cp os-audit/verification.json "$root/os-verification.json"
+          cp source-lock/SHA256SUMS "$root/package-sha256sums"
+          set +e
+          Rscript test-only/fast-future200-campaign/collect_batch.R 10 "$root" test-only/fast-future200-campaign
+          rc=$?
+          if test "$rc" = 0; then
+            python test-only/fast-future200-campaign/quarantine.py finalize 10 "$root" campaign-evidence/pilot/quarantine-plan.json
+            rc=$?
+          fi
+          set -e
+          printf '{"scope":"TEST_ONLY","production_approved":false,"exit_code":%s,"batch":10}
+          ' "$rc" > "$root/batch-result-shell.json"
+          python test-only/fast-future200-campaign/seal.py seal "$root"
+          exit "$rc"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: upload10
+        if: always() && (steps.collect10.outcome == 'success' || steps.collect10.outcome == 'failure')
+        with:
+          name: fast-future200-quarantine-batch-10-${{ github.run_id }}-${{ github.run_attempt }}
+          path: campaign-evidence/batch-10/
+          if-no-files-found: error
+      - name: Download and compare every byte of batch-10
+        id: read_upload10
+        if: always() && steps.upload10.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.upload10.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.upload10.outputs.artifact-digest }}
+        run: |
+          set -euo pipefail
+          test -n "$ART_ID" && test -n "$ART_DIGEST"
+          mkdir -p readbacks
+          curl --silent --show-error --fail --location --retry 2 --retry-all-errors --retry-delay 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o "readbacks/batch-10.zip"
+          python test-only/fast-future200-campaign/seal.py readback "campaign-evidence/batch-10" "readbacks/batch-10.zip" "$ART_DIGEST" "readbacks/batch-10.json"
+      - name: Collect and verify batch-11 sequentially
+        id: collect11
+        run: |
+          set -euo pipefail
+          test -f "campaign-evidence/batch-10/batch-verified.json"
+          python -c 'import json; r=json.load(open("readbacks/batch-10.json")); assert r["byte_exact"] is True and r["production_approved"] is False'
+          python test-only/fast-future200-campaign/quarantine.py gate 11 campaign-evidence/pilot/quarantine-plan.json campaign-expanded.json campaign-evidence readbacks
+          root="campaign-evidence/batch-11"
+          mkdir "$root"
+          cp "readbacks/batch-10.json" "$root/predecessor-readback.json"
+          cp route-receipt.json environment-audit.json "$root/"
+          cp os-audit/verification.json "$root/os-verification.json"
+          cp source-lock/SHA256SUMS "$root/package-sha256sums"
+          set +e
+          Rscript test-only/fast-future200-campaign/collect_batch.R 11 "$root" test-only/fast-future200-campaign
+          rc=$?
+          if test "$rc" = 0; then
+            python test-only/fast-future200-campaign/quarantine.py finalize 11 "$root" campaign-evidence/pilot/quarantine-plan.json
+            rc=$?
+          fi
+          set -e
+          printf '{"scope":"TEST_ONLY","production_approved":false,"exit_code":%s,"batch":11}
+          ' "$rc" > "$root/batch-result-shell.json"
+          python test-only/fast-future200-campaign/seal.py seal "$root"
+          exit "$rc"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: upload11
+        if: always() && (steps.collect11.outcome == 'success' || steps.collect11.outcome == 'failure')
+        with:
+          name: fast-future200-quarantine-batch-11-${{ github.run_id }}-${{ github.run_attempt }}
+          path: campaign-evidence/batch-11/
+          if-no-files-found: error
+      - name: Download and compare every byte of batch-11
+        id: read_upload11
+        if: always() && steps.upload11.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.upload11.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.upload11.outputs.artifact-digest }}
+        run: |
+          set -euo pipefail
+          test -n "$ART_ID" && test -n "$ART_DIGEST"
+          mkdir -p readbacks
+          curl --silent --show-error --fail --location --retry 2 --retry-all-errors --retry-delay 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o "readbacks/batch-11.zip"
+          python test-only/fast-future200-campaign/seal.py readback "campaign-evidence/batch-11" "readbacks/batch-11.zip" "$ART_DIGEST" "readbacks/batch-11.json"
+      - name: Collect and verify batch-12 sequentially
+        id: collect12
+        run: |
+          set -euo pipefail
+          test -f "campaign-evidence/batch-11/batch-verified.json"
+          python -c 'import json; r=json.load(open("readbacks/batch-11.json")); assert r["byte_exact"] is True and r["production_approved"] is False'
+          python test-only/fast-future200-campaign/quarantine.py gate 12 campaign-evidence/pilot/quarantine-plan.json campaign-expanded.json campaign-evidence readbacks
+          root="campaign-evidence/batch-12"
+          mkdir "$root"
+          cp "readbacks/batch-11.json" "$root/predecessor-readback.json"
+          cp route-receipt.json environment-audit.json "$root/"
+          cp os-audit/verification.json "$root/os-verification.json"
+          cp source-lock/SHA256SUMS "$root/package-sha256sums"
+          set +e
+          Rscript test-only/fast-future200-campaign/collect_batch.R 12 "$root" test-only/fast-future200-campaign
+          rc=$?
+          if test "$rc" = 0; then
+            python test-only/fast-future200-campaign/quarantine.py finalize 12 "$root" campaign-evidence/pilot/quarantine-plan.json
+            rc=$?
+          fi
+          set -e
+          printf '{"scope":"TEST_ONLY","production_approved":false,"exit_code":%s,"batch":12}
+          ' "$rc" > "$root/batch-result-shell.json"
+          python test-only/fast-future200-campaign/seal.py seal "$root"
+          exit "$rc"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: upload12
+        if: always() && (steps.collect12.outcome == 'success' || steps.collect12.outcome == 'failure')
+        with:
+          name: fast-future200-quarantine-batch-12-${{ github.run_id }}-${{ github.run_attempt }}
+          path: campaign-evidence/batch-12/
+          if-no-files-found: error
+      - name: Download and compare every byte of batch-12
+        id: read_upload12
+        if: always() && steps.upload12.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.upload12.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.upload12.outputs.artifact-digest }}
+        run: |
+          set -euo pipefail
+          test -n "$ART_ID" && test -n "$ART_DIGEST"
+          mkdir -p readbacks
+          curl --silent --show-error --fail --location --retry 2 --retry-all-errors --retry-delay 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o "readbacks/batch-12.zip"
+          python test-only/fast-future200-campaign/seal.py readback "campaign-evidence/batch-12" "readbacks/batch-12.zip" "$ART_DIGEST" "readbacks/batch-12.json"
+      - name: Collect and verify batch-13 sequentially
+        id: collect13
+        run: |
+          set -euo pipefail
+          test -f "campaign-evidence/batch-12/batch-verified.json"
+          python -c 'import json; r=json.load(open("readbacks/batch-12.json")); assert r["byte_exact"] is True and r["production_approved"] is False'
+          python test-only/fast-future200-campaign/quarantine.py gate 13 campaign-evidence/pilot/quarantine-plan.json campaign-expanded.json campaign-evidence readbacks
+          root="campaign-evidence/batch-13"
+          mkdir "$root"
+          cp "readbacks/batch-12.json" "$root/predecessor-readback.json"
+          cp route-receipt.json environment-audit.json "$root/"
+          cp os-audit/verification.json "$root/os-verification.json"
+          cp source-lock/SHA256SUMS "$root/package-sha256sums"
+          set +e
+          Rscript test-only/fast-future200-campaign/collect_batch.R 13 "$root" test-only/fast-future200-campaign
+          rc=$?
+          if test "$rc" = 0; then
+            python test-only/fast-future200-campaign/quarantine.py finalize 13 "$root" campaign-evidence/pilot/quarantine-plan.json
+            rc=$?
+          fi
+          set -e
+          printf '{"scope":"TEST_ONLY","production_approved":false,"exit_code":%s,"batch":13}
+          ' "$rc" > "$root/batch-result-shell.json"
+          python test-only/fast-future200-campaign/seal.py seal "$root"
+          exit "$rc"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: upload13
+        if: always() && (steps.collect13.outcome == 'success' || steps.collect13.outcome == 'failure')
+        with:
+          name: fast-future200-quarantine-batch-13-${{ github.run_id }}-${{ github.run_attempt }}
+          path: campaign-evidence/batch-13/
+          if-no-files-found: error
+      - name: Download and compare every byte of batch-13
+        id: read_upload13
+        if: always() && steps.upload13.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.upload13.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.upload13.outputs.artifact-digest }}
+        run: |
+          set -euo pipefail
+          test -n "$ART_ID" && test -n "$ART_DIGEST"
+          mkdir -p readbacks
+          curl --silent --show-error --fail --location --retry 2 --retry-all-errors --retry-delay 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o "readbacks/batch-13.zip"
+          python test-only/fast-future200-campaign/seal.py readback "campaign-evidence/batch-13" "readbacks/batch-13.zip" "$ART_DIGEST" "readbacks/batch-13.json"
+      - name: Collect and verify batch-14 sequentially
+        id: collect14
+        run: |
+          set -euo pipefail
+          test -f "campaign-evidence/batch-13/batch-verified.json"
+          python -c 'import json; r=json.load(open("readbacks/batch-13.json")); assert r["byte_exact"] is True and r["production_approved"] is False'
+          python test-only/fast-future200-campaign/quarantine.py gate 14 campaign-evidence/pilot/quarantine-plan.json campaign-expanded.json campaign-evidence readbacks
+          root="campaign-evidence/batch-14"
+          mkdir "$root"
+          cp "readbacks/batch-13.json" "$root/predecessor-readback.json"
+          cp route-receipt.json environment-audit.json "$root/"
+          cp os-audit/verification.json "$root/os-verification.json"
+          cp source-lock/SHA256SUMS "$root/package-sha256sums"
+          set +e
+          Rscript test-only/fast-future200-campaign/collect_batch.R 14 "$root" test-only/fast-future200-campaign
+          rc=$?
+          if test "$rc" = 0; then
+            python test-only/fast-future200-campaign/quarantine.py finalize 14 "$root" campaign-evidence/pilot/quarantine-plan.json
+            rc=$?
+          fi
+          set -e
+          printf '{"scope":"TEST_ONLY","production_approved":false,"exit_code":%s,"batch":14}
+          ' "$rc" > "$root/batch-result-shell.json"
+          python test-only/fast-future200-campaign/seal.py seal "$root"
+          exit "$rc"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: upload14
+        if: always() && (steps.collect14.outcome == 'success' || steps.collect14.outcome == 'failure')
+        with:
+          name: fast-future200-quarantine-batch-14-${{ github.run_id }}-${{ github.run_attempt }}
+          path: campaign-evidence/batch-14/
+          if-no-files-found: error
+      - name: Download and compare every byte of batch-14
+        id: read_upload14
+        if: always() && steps.upload14.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.upload14.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.upload14.outputs.artifact-digest }}
+        run: |
+          set -euo pipefail
+          test -n "$ART_ID" && test -n "$ART_DIGEST"
+          mkdir -p readbacks
+          curl --silent --show-error --fail --location --retry 2 --retry-all-errors --retry-delay 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o "readbacks/batch-14.zip"
+          python test-only/fast-future200-campaign/seal.py readback "campaign-evidence/batch-14" "readbacks/batch-14.zip" "$ART_DIGEST" "readbacks/batch-14.json"
+      - name: Collect and verify batch-15 sequentially
+        id: collect15
+        run: |
+          set -euo pipefail
+          test -f "campaign-evidence/batch-14/batch-verified.json"
+          python -c 'import json; r=json.load(open("readbacks/batch-14.json")); assert r["byte_exact"] is True and r["production_approved"] is False'
+          python test-only/fast-future200-campaign/quarantine.py gate 15 campaign-evidence/pilot/quarantine-plan.json campaign-expanded.json campaign-evidence readbacks
+          root="campaign-evidence/batch-15"
+          mkdir "$root"
+          cp "readbacks/batch-14.json" "$root/predecessor-readback.json"
+          cp route-receipt.json environment-audit.json "$root/"
+          cp os-audit/verification.json "$root/os-verification.json"
+          cp source-lock/SHA256SUMS "$root/package-sha256sums"
+          set +e
+          Rscript test-only/fast-future200-campaign/collect_batch.R 15 "$root" test-only/fast-future200-campaign
+          rc=$?
+          if test "$rc" = 0; then
+            python test-only/fast-future200-campaign/quarantine.py finalize 15 "$root" campaign-evidence/pilot/quarantine-plan.json
+            rc=$?
+          fi
+          set -e
+          printf '{"scope":"TEST_ONLY","production_approved":false,"exit_code":%s,"batch":15}
+          ' "$rc" > "$root/batch-result-shell.json"
+          python test-only/fast-future200-campaign/seal.py seal "$root"
+          exit "$rc"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: upload15
+        if: always() && (steps.collect15.outcome == 'success' || steps.collect15.outcome == 'failure')
+        with:
+          name: fast-future200-quarantine-batch-15-${{ github.run_id }}-${{ github.run_attempt }}
+          path: campaign-evidence/batch-15/
+          if-no-files-found: error
+      - name: Download and compare every byte of batch-15
+        id: read_upload15
+        if: always() && steps.upload15.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.upload15.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.upload15.outputs.artifact-digest }}
+        run: |
+          set -euo pipefail
+          test -n "$ART_ID" && test -n "$ART_DIGEST"
+          mkdir -p readbacks
+          curl --silent --show-error --fail --location --retry 2 --retry-all-errors --retry-delay 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o "readbacks/batch-15.zip"
+          python test-only/fast-future200-campaign/seal.py readback "campaign-evidence/batch-15" "readbacks/batch-15.zip" "$ART_DIGEST" "readbacks/batch-15.json"
+      - name: Collect and verify batch-16 sequentially
+        id: collect16
+        run: |
+          set -euo pipefail
+          test -f "campaign-evidence/batch-15/batch-verified.json"
+          python -c 'import json; r=json.load(open("readbacks/batch-15.json")); assert r["byte_exact"] is True and r["production_approved"] is False'
+          python test-only/fast-future200-campaign/quarantine.py gate 16 campaign-evidence/pilot/quarantine-plan.json campaign-expanded.json campaign-evidence readbacks
+          root="campaign-evidence/batch-16"
+          mkdir "$root"
+          cp "readbacks/batch-15.json" "$root/predecessor-readback.json"
+          cp route-receipt.json environment-audit.json "$root/"
+          cp os-audit/verification.json "$root/os-verification.json"
+          cp source-lock/SHA256SUMS "$root/package-sha256sums"
+          set +e
+          Rscript test-only/fast-future200-campaign/collect_batch.R 16 "$root" test-only/fast-future200-campaign
+          rc=$?
+          if test "$rc" = 0; then
+            python test-only/fast-future200-campaign/quarantine.py finalize 16 "$root" campaign-evidence/pilot/quarantine-plan.json
+            rc=$?
+          fi
+          set -e
+          printf '{"scope":"TEST_ONLY","production_approved":false,"exit_code":%s,"batch":16}
+          ' "$rc" > "$root/batch-result-shell.json"
+          python test-only/fast-future200-campaign/seal.py seal "$root"
+          exit "$rc"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: upload16
+        if: always() && (steps.collect16.outcome == 'success' || steps.collect16.outcome == 'failure')
+        with:
+          name: fast-future200-quarantine-batch-16-${{ github.run_id }}-${{ github.run_attempt }}
+          path: campaign-evidence/batch-16/
+          if-no-files-found: error
+      - name: Download and compare every byte of batch-16
+        id: read_upload16
+        if: always() && steps.upload16.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.upload16.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.upload16.outputs.artifact-digest }}
+        run: |
+          set -euo pipefail
+          test -n "$ART_ID" && test -n "$ART_DIGEST"
+          mkdir -p readbacks
+          curl --silent --show-error --fail --location --retry 2 --retry-all-errors --retry-delay 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o "readbacks/batch-16.zip"
+          python test-only/fast-future200-campaign/seal.py readback "campaign-evidence/batch-16" "readbacks/batch-16.zip" "$ART_DIGEST" "readbacks/batch-16.json"
+      - name: Collect and verify batch-17 sequentially
+        id: collect17
+        run: |
+          set -euo pipefail
+          test -f "campaign-evidence/batch-16/batch-verified.json"
+          python -c 'import json; r=json.load(open("readbacks/batch-16.json")); assert r["byte_exact"] is True and r["production_approved"] is False'
+          python test-only/fast-future200-campaign/quarantine.py gate 17 campaign-evidence/pilot/quarantine-plan.json campaign-expanded.json campaign-evidence readbacks
+          root="campaign-evidence/batch-17"
+          mkdir "$root"
+          cp "readbacks/batch-16.json" "$root/predecessor-readback.json"
+          cp route-receipt.json environment-audit.json "$root/"
+          cp os-audit/verification.json "$root/os-verification.json"
+          cp source-lock/SHA256SUMS "$root/package-sha256sums"
+          set +e
+          Rscript test-only/fast-future200-campaign/collect_batch.R 17 "$root" test-only/fast-future200-campaign
+          rc=$?
+          if test "$rc" = 0; then
+            python test-only/fast-future200-campaign/quarantine.py finalize 17 "$root" campaign-evidence/pilot/quarantine-plan.json
+            rc=$?
+          fi
+          set -e
+          printf '{"scope":"TEST_ONLY","production_approved":false,"exit_code":%s,"batch":17}
+          ' "$rc" > "$root/batch-result-shell.json"
+          python test-only/fast-future200-campaign/seal.py seal "$root"
+          exit "$rc"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: upload17
+        if: always() && (steps.collect17.outcome == 'success' || steps.collect17.outcome == 'failure')
+        with:
+          name: fast-future200-quarantine-batch-17-${{ github.run_id }}-${{ github.run_attempt }}
+          path: campaign-evidence/batch-17/
+          if-no-files-found: error
+      - name: Download and compare every byte of batch-17
+        id: read_upload17
+        if: always() && steps.upload17.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.upload17.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.upload17.outputs.artifact-digest }}
+        run: |
+          set -euo pipefail
+          test -n "$ART_ID" && test -n "$ART_DIGEST"
+          mkdir -p readbacks
+          curl --silent --show-error --fail --location --retry 2 --retry-all-errors --retry-delay 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o "readbacks/batch-17.zip"
+          python test-only/fast-future200-campaign/seal.py readback "campaign-evidence/batch-17" "readbacks/batch-17.zip" "$ART_DIGEST" "readbacks/batch-17.json"
+      - name: Collect and verify batch-18 sequentially
+        id: collect18
+        run: |
+          set -euo pipefail
+          test -f "campaign-evidence/batch-17/batch-verified.json"
+          python -c 'import json; r=json.load(open("readbacks/batch-17.json")); assert r["byte_exact"] is True and r["production_approved"] is False'
+          python test-only/fast-future200-campaign/quarantine.py gate 18 campaign-evidence/pilot/quarantine-plan.json campaign-expanded.json campaign-evidence readbacks
+          root="campaign-evidence/batch-18"
+          mkdir "$root"
+          cp "readbacks/batch-17.json" "$root/predecessor-readback.json"
+          cp route-receipt.json environment-audit.json "$root/"
+          cp os-audit/verification.json "$root/os-verification.json"
+          cp source-lock/SHA256SUMS "$root/package-sha256sums"
+          set +e
+          Rscript test-only/fast-future200-campaign/collect_batch.R 18 "$root" test-only/fast-future200-campaign
+          rc=$?
+          if test "$rc" = 0; then
+            python test-only/fast-future200-campaign/quarantine.py finalize 18 "$root" campaign-evidence/pilot/quarantine-plan.json
+            rc=$?
+          fi
+          set -e
+          printf '{"scope":"TEST_ONLY","production_approved":false,"exit_code":%s,"batch":18}
+          ' "$rc" > "$root/batch-result-shell.json"
+          python test-only/fast-future200-campaign/seal.py seal "$root"
+          exit "$rc"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: upload18
+        if: always() && (steps.collect18.outcome == 'success' || steps.collect18.outcome == 'failure')
+        with:
+          name: fast-future200-quarantine-batch-18-${{ github.run_id }}-${{ github.run_attempt }}
+          path: campaign-evidence/batch-18/
+          if-no-files-found: error
+      - name: Download and compare every byte of batch-18
+        id: read_upload18
+        if: always() && steps.upload18.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.upload18.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.upload18.outputs.artifact-digest }}
+        run: |
+          set -euo pipefail
+          test -n "$ART_ID" && test -n "$ART_DIGEST"
+          mkdir -p readbacks
+          curl --silent --show-error --fail --location --retry 2 --retry-all-errors --retry-delay 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o "readbacks/batch-18.zip"
+          python test-only/fast-future200-campaign/seal.py readback "campaign-evidence/batch-18" "readbacks/batch-18.zip" "$ART_DIGEST" "readbacks/batch-18.json"
+      - name: Final 428 collection ledger (473 max; one HOLD remains)
+        id: final
+        run: |
+          set -euo pipefail
+          python test-only/fast-future200-campaign/quarantine.py final campaign-evidence/pilot/quarantine-plan.json campaign-evidence readbacks campaign-evidence/final
+          cp readbacks/*.json campaign-evidence/final/
+          python test-only/fast-future200-campaign/seal.py seal campaign-evidence/final
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: final_upload
+        with:
+          name: fast-future200-quarantine-final-${{ github.run_id }}-${{ github.run_attempt }}
+          path: campaign-evidence/final/
+          if-no-files-found: error
+      - name: Download and compare every byte of final
+        id: read_final_upload
+        if: steps.final_upload.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.final_upload.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.final_upload.outputs.artifact-digest }}
+        run: |
+          set -euo pipefail
+          test -n "$ART_ID" && test -n "$ART_DIGEST"
+          mkdir -p readbacks
+          curl --silent --show-error --fail --location --retry 2 --retry-all-errors --retry-delay 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o "readbacks/final.zip"
+          python test-only/fast-future200-campaign/seal.py readback "campaign-evidence/final" "readbacks/final.zip" "$ART_DIGEST" "readbacks/final.json"
+      - name: Archive failed setup/route diagnostics
+        id: diagnostic
+        if: failure() && steps.pilot_upload.outcome != 'success'
+        run: |
+          mkdir -p campaign-evidence/setup-diagnostics
+          for f in route-receipt.json environment-audit.json os-audit/verification.json source-lock/SHA256SUMS; do
+            if test -f "$f"; then cp "$f" "campaign-evidence/setup-diagnostics/$(echo "$f" | tr / _)"; fi
+          done
+          printf 'TEST_ONLY; no production authorization; check prior failed step.
+          ' > campaign-evidence/setup-diagnostics/status.txt
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: diagnostic_upload
+        if: always() && steps.diagnostic.outcome == 'success'
+        with:
+          name: fast-future200-quarantine-setup-diagnostics-${{ github.run_id }}-${{ github.run_attempt }}
+          path: campaign-evidence/setup-diagnostics/
+          if-no-files-found: error
