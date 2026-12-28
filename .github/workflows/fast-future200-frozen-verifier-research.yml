@@ -27,11 +27,17 @@ jobs:
           cat frozen-evidence/tests.log
           curl --silent --show-error --fail --location --retry 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/17871732341/zip" -o frozen-source.zip
           python frozen_audit.py frozen-source.zip frozen-evidence
+      - name: Set up original R version
+        id: rsetup
+        uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a
+        with:
+          r-version: '4.6.2'
       - name: Retrieve exact pinned package for source-lineage inspection only
         working-directory: test-only/fast-future200-source
         run: |
           set -euo pipefail
-          curl --silent --show-error --fail --location --retry 2 'https://packagemanager.posit.co/cran/__linux__/resolute/2026-12-22/src/contrib/fastRhockey_1.0.0.tar.gz' -o fastRhockey_1.0.0.tar.gz
+          Rscript -e 'download.file("https://packagemanager.posit.co/cran/__linux__/resolute/2026-12-22/src/contrib/fastRhockey_1.0.0.tar.gz","fastRhockey_1.0.0.tar.gz",mode="wb",quiet=TRUE)'
+          sha256sum fastRhockey_1.0.0.tar.gz
           echo '3ed5311ff35e1d2f762e03548514638b47c0539499043f16c5cf83e8f6afec66  fastRhockey_1.0.0.tar.gz' | sha256sum -c
           python - <<'PY'
           import tarfile,json,re,pathlib
@@ -47,14 +53,13 @@ jobs:
               pathlib.Path("frozen-evidence/source-lineage-extract.json").write_text(json.dumps({"scope":"TEST_ONLY_STATIC_INSPECTION","package_sha256":"3ed5311ff35e1d2f762e03548514638b47c0539499043f16c5cf83e8f6afec66","entries":entries},indent=2))
               print("Files containing event identity fields:",len(entries))
           PY
-      - uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a
-        with:
-          r-version: '4.6.2'
       - name: R receipt null round-trip using exact jsonlite archive
+        if: always() && steps.rsetup.outcome == 'success'
         working-directory: test-only/fast-future200-source
         run: |
           set -euo pipefail
-          curl --silent --show-error --fail --location --retry 2 'https://cran.r-project.org/src/contrib/Archive/jsonlite/jsonlite_2.0.0.tar.gz' -o jsonlite_2.0.0.tar.gz
+          Rscript -e 'download.file("https://cran.r-project.org/src/contrib/Archive/jsonlite/jsonlite_2.0.0.tar.gz","jsonlite_2.0.0.tar.gz",mode="wb",quiet=TRUE)'
+          sha256sum jsonlite_2.0.0.tar.gz
           echo '75eb910c82b350ec33f094779da0f87bff154c232e4ae39c9896a9b89f3ac82d  jsonlite_2.0.0.tar.gz' | sha256sum -c
           R CMD INSTALL jsonlite_2.0.0.tar.gz
           Rscript - <<'RS'
