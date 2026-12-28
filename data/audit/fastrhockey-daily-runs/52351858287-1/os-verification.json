@@ -1,0 +1,47 @@
+{
+  "baseline_sha256": "59360f65de976e2e253b81935302c09d9140bb24a8cf13143465829fb9481be9",
+  "checks": {
+    "architecture": {
+      "expected": "aaf631698ae5160ceb04a97681a14887fdcab47cd6e0f163c87485b3b1340b62",
+      "match": true,
+      "observed": "aaf631698ae5160ceb04a97681a14887fdcab47cd6e0f163c87485b3b1340b62"
+    },
+    "dpkg.tsv": {
+      "expected": "c795c48951af403bc76ff41ebc7fc777ba6ad681749e10f893fa7ad1b99e0919",
+      "match": true,
+      "observed": "c795c48951af403bc76ff41ebc7fc777ba6ad681749e10f893fa7ad1b99e0919"
+    },
+    "os-release": {
+      "expected": "cf72627ff81aef345d0a9f3807eb80f1035e0f80fe2932d12d94efc02fd68104",
+      "match": true,
+      "observed": "cf72627ff81aef345d0a9f3807eb80f1035e0f80fe2932d12d94efc02fd68104"
+    },
+    "python-version": {
+      "expected": "9d0ae83e540febd225949f3df4aba97c7a9f79fcf745d6c835780f52a57b50cf",
+      "match": true,
+      "observed": "9d0ae83e540febd225949f3df4aba97c7a9f79fcf745d6c835780f52a57b50cf"
+    },
+    "r-system": {
+      "expected": "642777f0f013f6e33a9a5d008c48580f86c0e0599a07cef23a3798ad252036cb",
+      "match": true,
+      "observed": "642777f0f013f6e33a9a5d008c48580f86c0e0599a07cef23a3798ad252036cb"
+    },
+    "r-version": {
+      "expected": "4c3f1ca5b23356cbae46a1f2522a7da5249565d432716a931e76ffcb448a769e",
+      "match": true,
+      "observed": "4c3f1ca5b23356cbae46a1f2522a7da5249565d432716a931e76ffcb448a769e"
+    },
+    "runner-image": {
+      "expected": "f6e151edcd07ccf65b448fc2d2c0f27fa43a368b9d9d70ad26cfbff9e73fd92e",
+      "match": true,
+      "observed": "f6e151edcd07ccf65b448fc2d2c0f27fa43a368b9d9d70ad26cfbff9e73fd92e"
+    },
+    "runtime.sha256": {
+      "expected": "282671d57ee1cd2c54876818830ef737f53ee9d256636e186d413c2012acc5c6",
+      "match": true,
+      "observed": "282671d57ee1cd2c54876818830ef737f53ee9d256636e186d413c2012acc5c6"
+    }
+  },
+  "errors": [],
+  "status": "PASS"
+}

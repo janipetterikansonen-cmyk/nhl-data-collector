@@ -1,0 +1,203 @@
+{
+  "tests_passed": 6,
+  "part": 1,
+  "version": "1.0.0",
+  "games": [
+    {
+      "id": 2026020612,
+      "teams": [
+        {
+          "team": "CHI",
+          "xg": 3.2007,
+          "goals": 3,
+          "attempts": 43
+        },
+        {
+          "team": "PHI",
+          "xg": 1.8991,
+          "goals": 1,
+          "attempts": 36
+        }
+      ],
+      "recovered": 2,
+      "official_sha256": "f278b91b58fe0391892484970a360154aa55b3153049d7983cd8c9d3f3e617c8",
+      "fast_attempts": 79,
+      "official_attempts": 79,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020613,
+      "teams": [
+        {
+          "team": "CBJ",
+          "xg": 2.0422,
+          "goals": 3,
+          "attempts": 40
+        },
+        {
+          "team": "EDM",
+          "xg": 2.3391,
+          "goals": 3,
+          "attempts": 43
+        }
+      ],
+      "recovered": 0,
+      "official_sha256": "d0253cacbbd1c24d8b8f1c0b848ac2287ac3cd9a97b92d18e52538dc5ed82b53",
+      "fast_attempts": 83,
+      "official_attempts": 83,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020614,
+      "teams": [
+        {
+          "team": "NYR",
+          "xg": 3.075,
+          "goals": 4,
+          "attempts": 34
+        },
+        {
+          "team": "STL",
+          "xg": 3.2213,
+          "goals": 2,
+          "attempts": 47
+        }
+      ],
+      "recovered": 1,
+      "official_sha256": "4b5f878db275692c54db3ec7b67e1244010990ebd1bef320ec9ba89ed9caa854",
+      "fast_attempts": 81,
+      "official_attempts": 81,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020615,
+      "teams": [
+        {
+          "team": "DAL",
+          "xg": 2.7859,
+          "goals": 2,
+          "attempts": 30
+        },
+        {
+          "team": "MTL",
+          "xg": 2.7743,
+          "goals": 2,
+          "attempts": 44
+        }
+      ],
+      "recovered": 1,
+      "official_sha256": "520a0879f0166b868a6b15a4ef930cf74753b395670dc760254c9dcf325194ce",
+      "fast_attempts": 74,
+      "official_attempts": 74,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020616,
+      "teams": [
+        {
+          "team": "BOS",
+          "xg": 1.8933,
+          "goals": 4,
+          "attempts": 25
+        },
+        {
+          "team": "NJD",
+          "xg": 3.2457,
+          "goals": 1,
+          "attempts": 54
+        }
+      ],
+      "recovered": 4,
+      "official_sha256": "c6bcff8ea0bf09babbbbcb8bba42978d11891736dfe94e751ac6d8e0dd2e04e2",
+      "fast_attempts": 79,
+      "official_attempts": 79,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020617,
+      "teams": [
+        {
+          "team": "NYI",
+          "xg": 3.245,
+          "goals": 2,
+          "attempts": 40
+        },
+        {
+          "team": "OTT",
+          "xg": 3.5128,
+          "goals": 1,
+          "attempts": 43
+        }
+      ],
+      "recovered": 1,
+      "official_sha256": "c6d5f20f2b677b3586c601df434b719ce331085d13c60020e5774e9f438ec625",
+      "fast_attempts": 83,
+      "official_attempts": 83,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020618,
+      "teams": [
+        {
+          "team": "ANA",
+          "xg": 2.128,
+          "goals": 4,
+          "attempts": 34
+        },
+        {
+          "team": "COL",
+          "xg": 3.7014,
+          "goals": 3,
+          "attempts": 55
+        }
+      ],
+      "recovered": 5,
+      "official_sha256": "e9707afc0317f114903485193dc44b9a4341c8975ddc1e3e1ecea99134b0164f",
+      "fast_attempts": 89,
+      "official_attempts": 89,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    }
+  ]
+}
