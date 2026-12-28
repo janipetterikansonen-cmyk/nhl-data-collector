@@ -1,0 +1,81 @@
+name: FastRhockey frozen receipt and event-order verifier TEST ONLY
+on:
+  push:
+    branches: [test-only/xg-replay59-20261225]
+    paths: ['.github/workflows/fast-future200-frozen-verifier-research.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  frozen:
+    if: github.ref == 'refs/heads/test-only/xg-replay59-20261225'
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Python verifier tests and byte-pinned replay
+        working-directory: test-only/fast-future200-source
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p frozen-evidence
+          python -m unittest -v test_snapshot test_collision > frozen-evidence/tests.log 2>&1
+          cat frozen-evidence/tests.log
+          curl --silent --show-error --fail --location --retry 2 -H "Authorization: Bearer $GH_TEST_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/17871732341/zip" -o frozen-source.zip
+          python frozen_audit.py frozen-source.zip frozen-evidence
+      - name: Retrieve exact pinned package for source-lineage inspection only
+        working-directory: test-only/fast-future200-source
+        run: |
+          set -euo pipefail
+          curl --silent --show-error --fail --location --retry 2 'https://packagemanager.posit.co/cran/__linux__/resolute/2026-12-22/src/contrib/fastRhockey_1.0.0.tar.gz' -o fastRhockey_1.0.0.tar.gz
+          echo '3ed5311ff35e1d2f762e03548514638b47c0539499043f16c5cf83e8f6afec66  fastRhockey_1.0.0.tar.gz' | sha256sum -c
+          python - <<'PY'
+          import tarfile,json,re,pathlib
+          with tarfile.open("fastRhockey_1.0.0.tar.gz","r:gz") as t:
+              entries=[]
+              for m in t.getmembers():
+                  if m.isfile() and re.search(r"/R/[^/]+\.[rR]$",m.name):
+                      s=t.extractfile(m).read().decode("utf-8",errors="replace").splitlines()
+                      hits=[i for i,l in enumerate(s) if re.search(r"event_idx|eventId|sortOrder|event_id|nhl_game_pbp",l)]
+                      if hits:
+                          lines=sorted({j for i in hits for j in range(max(0,i-3),min(len(s),i+4))})
+                          entries.append({"file":m.name,"lines":[{"number":j+1,"text":s[j]} for j in lines]})
+              pathlib.Path("frozen-evidence/source-lineage-extract.json").write_text(json.dumps({"scope":"TEST_ONLY_STATIC_INSPECTION","package_sha256":"3ed5311ff35e1d2f762e03548514638b47c0539499043f16c5cf83e8f6afec66","entries":entries},indent=2))
+              print("Files containing event identity fields:",len(entries))
+          PY
+      - uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a
+        with:
+          r-version: '4.6.2'
+      - name: R receipt null round-trip using exact jsonlite archive
+        working-directory: test-only/fast-future200-source
+        run: |
+          set -euo pipefail
+          curl --silent --show-error --fail --location --retry 2 'https://cran.r-project.org/src/contrib/Archive/jsonlite/jsonlite_2.0.0.tar.gz' -o jsonlite_2.0.0.tar.gz
+          echo '75eb910c82b350ec33f094779da0f87bff154c232e4ae39c9896a9b89f3ac82d  jsonlite_2.0.0.tar.gz' | sha256sum -c
+          R CMD INSTALL jsonlite_2.0.0.tar.gz
+          Rscript - <<'RS'
+          src <- readLines("source_snapshot.R")
+          a <- grep("^header_scalar <- function", src); b <- grep("^fetch <- function",src)
+          stopifnot(length(a)==1,length(b)==1,a<b)
+          eval(parse(text=src[a:(b-1)]))
+          resp_header <- function(r,n) r[[n]]
+          stopifnot(is.na(header_scalar(list(),"age")),identical(header_scalar(list(age="0"),"age"),"0"))
+          jsonlite::write_json(list(receipt_schema="FAST_SOURCE_RECEIPT_V2",http_age=header_scalar(list(),"age"),http_date=header_scalar(list(date="Fri, 25 Dec 2026 10:00:00 GMT"),"date")), "frozen-evidence/r-receipt.json",auto_unbox=TRUE,na="null",null="null")
+          RS
+          python -c 'import json; d=json.load(open("frozen-evidence/r-receipt.json")); assert d["receipt_schema"]=="FAST_SOURCE_RECEIPT_V2" and d["http_age"] is None and d["http_date"]=="Fri, 25 Dec 2026 10:00:00 GMT"'
+      - name: Archive audit results
+        if: always()
+        working-directory: test-only/fast-future200-source
+        run: |
+          test -d frozen-evidence
+          (cd frozen-evidence && find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS)
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: fast-future200-frozen-verifier-research
+          path: test-only/fast-future200-source/frozen-evidence/
+          if-no-files-found: error

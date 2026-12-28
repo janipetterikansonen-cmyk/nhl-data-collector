@@ -5,12 +5,18 @@ targets <- fromJSON("test-only/fast-future200-source/targets.json",simplifyVecto
 stopifnot(identical(targets$scope,"TEST_ONLY"),identical(targets$production_approved,FALSE),length(targets$fixtures)==19)
 stamp <- function() format(Sys.time(), "%Y-%m-%dT%H:%M:%OS6Z", tz="UTC")
 h <- function(path) digest(file=path,algo="sha256")
+header_scalar <- function(r,name) {
+ v <- resp_header(r,name)
+ if(is.null(v)||length(v)==0L) return(NA_character_)
+ stopifnot(is.character(v),length(v)==1L)
+ v
+}
 fetch <- function(g,dir,label) {
  url <- sprintf("https://api-web.nhle.com/v1/gamecenter/%s/play-by-play",g)
  started <- stamp()
  r <- request(url) |> req_headers("Cache-Control"="no-cache","User-Agent"="FastFuture200-ResearchAudit/1") |> req_timeout(45) |> req_retry(max_tries=2) |> req_perform()
  b <- resp_body_raw(r);t <- stamp(); path <- file.path(dir,paste0(label,".json"));writeBin(b,path)
- list(data=fromJSON(rawToChar(b),simplifyVector=FALSE),receipt=list(url=url,status=resp_status(r),started_at=started,fetched_at=t,http_date=resp_header(r,"date"),http_age=resp_header(r,"age"),bytes=length(b),sha256=h(path)))
+ list(data=fromJSON(rawToChar(b),simplifyVector=FALSE),receipt=list(url=url,status=resp_status(r),started_at=started,fetched_at=t,http_date=header_scalar(r,"date"),http_age=header_scalar(r,"age"),bytes=length(b),sha256=h(path)))
 }
 value <- function(x) if(is.null(x)) NA else x
 official <- function(p,f){
@@ -26,8 +32,8 @@ one <- function(f){
  b1 <- fetch(g,dr,"official-before");Sys.sleep(1)
  fast_start<-stamp(); d<-nhl_game_pbp(g); fast_end<-stamp(); write_json(d,file.path(dr,"fast-raw.json"),auto_unbox=TRUE,na="null",digits=NA);Sys.sleep(1)
  b2<-fetch(g,dr,"official-after")
- receipt<-list(scope="TEST_ONLY",id=g,target=f,before=b1$receipt,after=b2$receipt,fast_started_at=fast_start,fast_finished_at=fast_end,fast_raw_sha256=h(file.path(dr,"fast-raw.json")),run_id=Sys.getenv("GITHUB_RUN_ID"),run_attempt=Sys.getenv("GITHUB_RUN_ATTEMPT"),head_sha=Sys.getenv("GITHUB_SHA"),package_version=as.character(packageVersion("fastRhockey")),production_approved=FALSE)
- write_json(receipt,file.path(dr,"receipt.json"),auto_unbox=TRUE,pretty=TRUE,na="null")
+ receipt<-list(receipt_schema="FAST_SOURCE_RECEIPT_V2",scope="TEST_ONLY",id=g,target=f,before=b1$receipt,after=b2$receipt,fast_started_at=fast_start,fast_finished_at=fast_end,fast_raw_sha256=h(file.path(dr,"fast-raw.json")),run_id=Sys.getenv("GITHUB_RUN_ID"),run_attempt=Sys.getenv("GITHUB_RUN_ATTEMPT"),head_sha=Sys.getenv("GITHUB_SHA"),package_version=as.character(packageVersion("fastRhockey")),production_approved=FALSE)
+ write_json(receipt,file.path(dr,"receipt.json"),auto_unbox=TRUE,pretty=TRUE,na="null",null="null")
  aa<-d[d$period %in% 1:3 & d$event_type %in% c("SHOT","MISSED_SHOT","GOAL"),]
  a<-aa[,c("event_id","period","event_type","event_team_abbr","period_time","event_player_1_id","x","y")]
  names(a)<-c("event_id","period","event_type","team","time","player","x","y")
