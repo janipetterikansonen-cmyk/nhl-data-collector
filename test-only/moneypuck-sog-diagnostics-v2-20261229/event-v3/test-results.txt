@@ -1,0 +1,27 @@
+test_ambiguous (__main__.Tests.test_ambiguous) ... ok
+test_block (__main__.Tests.test_block) ... ok
+test_class (__main__.Tests.test_class) ... ok
+test_class_not_time_equivalent (__main__.Tests.test_class_not_time_equivalent) ... ok
+test_competing_full_population (__main__.Tests.test_competing_full_population) ... ok
+test_coordinate (__main__.Tests.test_coordinate) ... ok
+test_distant (__main__.Tests.test_distant) ... ok
+test_duplicate (__main__.Tests.test_duplicate) ... ok
+test_duplicate_order (__main__.Tests.test_duplicate_order) ... ok
+test_equal_counts_hide_missing (__main__.Tests.test_equal_counts_hide_missing) ... ok
+test_exact (__main__.Tests.test_exact) ... ok
+test_goal_not_fuzzy (__main__.Tests.test_goal_not_fuzzy) ... ok
+test_no_anchor (__main__.Tests.test_no_anchor) ... ok
+test_no_double_count (__main__.Tests.test_no_double_count) ... ok
+test_order_cross (__main__.Tests.test_order_cross) ... ok
+test_period (__main__.Tests.test_period) ... ok
+test_prior_class (__main__.Tests.test_prior_class) ... ok
+test_shooter (__main__.Tests.test_shooter) ... ok
+test_team (__main__.Tests.test_team) ... ok
+test_time_one (__main__.Tests.test_time_one) ... ok
+test_time_seven (__main__.Tests.test_time_seven) ... ok
+test_two_fields (__main__.Tests.test_two_fields) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.002s
+
+OK

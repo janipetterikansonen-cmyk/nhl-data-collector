@@ -1,0 +1,4136 @@
+[
+  {
+    "exact_pairs": 98,
+    "same_class": 98,
+    "class_conflicts": [],
+    "mp_only": [
+      {
+        "uid": "35936",
+        "order": 310,
+        "period": 3,
+        "time": 3012,
+        "team": "NYR",
+        "player": 8482877,
+        "jersey": 49,
+        "x": -66,
+        "y": -21,
+        "event": "SHOT",
+        "xg": "0.05429",
+        "shot_type": "WRIST",
+        "empty_net": "0"
+      }
+    ],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [
+      {
+        "rule": "BLOCK",
+        "mp": {
+          "uid": "35936",
+          "order": 310,
+          "period": 3,
+          "time": 3012,
+          "team": "NYR",
+          "player": 8482877,
+          "jersey": 49,
+          "x": -66,
+          "y": -21,
+          "event": "SHOT",
+          "xg": "0.05429",
+          "shot_type": "WRIST",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 1074,
+          "order": 718,
+          "period": 3,
+          "time": 3012,
+          "team": "NYR",
+          "player": 8482877,
+          "jersey": 49,
+          "x": -83,
+          "y": -5,
+          "event": "BLOCK",
+          "shot_type": null,
+          "owner": "NYR"
+        },
+        "reciprocal_unique_full_population": true,
+        "mp_competitors": 1,
+        "nhl_competitors": 1,
+        "seconds": 0,
+        "context": {
+          "mp_bracketing_links": [
+            {
+              "mp_shot_id": "35935",
+              "nhl_event_id": 1053
+            },
+            {
+              "mp_shot_id": "35937",
+              "nhl_event_id": 1083
+            }
+          ],
+          "nhl_bracketing_links": [
+            {
+              "mp_shot_id": "35935",
+              "nhl_event_id": 1053
+            },
+            {
+              "mp_shot_id": "35937",
+              "nhl_event_id": 1083
+            }
+          ],
+          "same_bracket": true,
+          "two_sided": true
+        },
+        "prior": "PRIOR_UNMATCHED_SIGNATURE_RECORDED",
+        "status": "HOLD_BLOCK_CLASSIFICATION",
+        "accepted": false,
+        "xg_correction": null
+      }
+    ],
+    "original_mp_risk_xg": "0.05429",
+    "candidate_mp_xg_mass": "0.05429",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "CAR": 35,
+        "NYR": 30
+      },
+      "reg_nhl_pbp": {
+        "CAR": 35,
+        "NYR": 29
+      },
+      "exact_class_delta": {
+        "CAR": 0,
+        "NYR": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "CAR": 35,
+        "NYR": 30
+      },
+      "residual": {
+        "CAR": 0,
+        "NYR": -1
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020431,
+    "cohort": "original_rejected",
+    "teams": [
+      "NYR",
+      "CAR"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 35,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 86,
+    "same_class": 85,
+    "class_conflicts": [
+      {
+        "mp": {
+          "uid": "35984",
+          "order": 143,
+          "period": 2,
+          "time": 1601,
+          "team": "CBJ",
+          "player": 8481161,
+          "jersey": 2,
+          "x": 85,
+          "y": 29,
+          "event": "MISS",
+          "xg": "0.02491",
+          "shot_type": "WRIST",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 663,
+          "order": 355,
+          "period": 2,
+          "time": 1601,
+          "team": "CBJ",
+          "player": 8481161,
+          "jersey": 2,
+          "x": 85,
+          "y": 29,
+          "event": "SHOT",
+          "shot_type": "wrist",
+          "owner": "CBJ"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      }
+    ],
+    "mp_only": [
+      {
+        "uid": "35982",
+        "order": 126,
+        "period": 2,
+        "time": 1371,
+        "team": "PIT",
+        "player": 8479398,
+        "jersey": 49,
+        "x": -26,
+        "y": -38,
+        "event": "MISS",
+        "xg": "0.00401",
+        "shot_type": "WRIST",
+        "empty_net": "0"
+      }
+    ],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0.02892",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 1,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "CBJ": 30,
+        "PIT": 25
+      },
+      "reg_nhl_pbp": {
+        "CBJ": 31,
+        "PIT": 25
+      },
+      "exact_class_delta": {
+        "CBJ": 1,
+        "PIT": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "CBJ": 31,
+        "PIT": 25
+      },
+      "residual": {
+        "CBJ": 0,
+        "PIT": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": true
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020432,
+    "cohort": "original_rejected",
+    "teams": [
+      "PIT",
+      "CBJ"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 27,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 80,
+    "same_class": 79,
+    "class_conflicts": [
+      {
+        "mp": {
+          "uid": "36202",
+          "order": 63,
+          "period": 1,
+          "time": 623,
+          "team": "MTL",
+          "player": 8483424,
+          "jersey": 62,
+          "x": -82,
+          "y": 5,
+          "event": "MISS",
+          "xg": "0.3325",
+          "shot_type": "DEFL",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 303,
+          "order": 159,
+          "period": 1,
+          "time": 623,
+          "team": "MTL",
+          "player": 8483424,
+          "jersey": 62,
+          "x": -82,
+          "y": 5,
+          "event": "SHOT",
+          "shot_type": "deflected",
+          "owner": "MTL"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      }
+    ],
+    "mp_only": [
+      {
+        "uid": "36221",
+        "order": 140,
+        "period": 2,
+        "time": 1599,
+        "team": "MTL",
+        "player": 8481618,
+        "jersey": 15,
+        "x": 65,
+        "y": 0,
+        "event": "MISS",
+        "xg": "0.08036",
+        "shot_type": "TIP",
+        "empty_net": "0"
+      }
+    ],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [
+      {
+        "rule": "BLOCK",
+        "mp": {
+          "uid": "36221",
+          "order": 140,
+          "period": 2,
+          "time": 1599,
+          "team": "MTL",
+          "player": 8481618,
+          "jersey": 15,
+          "x": 65,
+          "y": 0,
+          "event": "MISS",
+          "xg": "0.08036",
+          "shot_type": "TIP",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 620,
+          "order": 367,
+          "period": 2,
+          "time": 1599,
+          "team": "MTL",
+          "player": 8481618,
+          "jersey": 15,
+          "x": 73,
+          "y": -1,
+          "event": "BLOCK",
+          "shot_type": null,
+          "owner": "MTL"
+        },
+        "reciprocal_unique_full_population": true,
+        "mp_competitors": 1,
+        "nhl_competitors": 1,
+        "seconds": 0,
+        "context": {
+          "mp_bracketing_links": [
+            {
+              "mp_shot_id": "36220",
+              "nhl_event_id": 495
+            },
+            {
+              "mp_shot_id": "36222",
+              "nhl_event_id": 621
+            }
+          ],
+          "nhl_bracketing_links": [
+            {
+              "mp_shot_id": "36220",
+              "nhl_event_id": 495
+            },
+            {
+              "mp_shot_id": "36222",
+              "nhl_event_id": 621
+            }
+          ],
+          "same_bracket": true,
+          "two_sided": true
+        },
+        "prior": "PRIOR_UNMATCHED_SIGNATURE_RECORDED",
+        "status": "HOLD_BLOCK_CLASSIFICATION",
+        "accepted": false,
+        "xg_correction": null
+      }
+    ],
+    "original_mp_risk_xg": "0.41286",
+    "candidate_mp_xg_mass": "0.08036",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "MTL": 29,
+        "UTA": 17
+      },
+      "reg_nhl_pbp": {
+        "MTL": 30,
+        "UTA": 17
+      },
+      "exact_class_delta": {
+        "MTL": 1,
+        "UTA": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "MTL": 30,
+        "UTA": 17
+      },
+      "residual": {
+        "MTL": 0,
+        "UTA": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": true
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020435,
+    "cohort": "original_rejected",
+    "teams": [
+      "UTA",
+      "MTL"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 27,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 82,
+    "same_class": 81,
+    "class_conflicts": [
+      {
+        "mp": {
+          "uid": "36518",
+          "order": 95,
+          "period": 1,
+          "time": 943,
+          "team": "NJD",
+          "player": 8481721,
+          "jersey": 81,
+          "x": 71,
+          "y": -1,
+          "event": "SHOT",
+          "xg": "0.11352",
+          "shot_type": "TIP",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 329,
+          "order": 217,
+          "period": 1,
+          "time": 943,
+          "team": "NJD",
+          "player": 8481721,
+          "jersey": 81,
+          "x": 71,
+          "y": -1,
+          "event": "MISS",
+          "shot_type": "tip-in",
+          "owner": "NJD"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      }
+    ],
+    "mp_only": [
+      {
+        "uid": "36499",
+        "order": 27,
+        "period": 1,
+        "time": 243,
+        "team": "SJS",
+        "player": 8486103,
+        "jersey": 41,
+        "x": -43,
+        "y": -22,
+        "event": "MISS",
+        "xg": "0.00145",
+        "shot_type": "SLAP",
+        "empty_net": "0"
+      },
+      {
+        "uid": "36556",
+        "order": 232,
+        "period": 3,
+        "time": 2578,
+        "team": "SJS",
+        "player": 8477505,
+        "jersey": 21,
+        "x": -83,
+        "y": -5,
+        "event": "MISS",
+        "xg": "0.13371",
+        "shot_type": "DEFL",
+        "empty_net": "0"
+      }
+    ],
+    "nhl_only": [
+      {
+        "uid": 159,
+        "order": 61,
+        "period": 1,
+        "time": 243,
+        "team": "SJS",
+        "player": 8475200,
+        "jersey": 9,
+        "x": -43,
+        "y": -22,
+        "event": "MISS",
+        "shot_type": "slap",
+        "owner": "SJS"
+      },
+      {
+        "uid": 1141,
+        "order": 467,
+        "period": 2,
+        "time": 2169,
+        "team": "SJS",
+        "player": 8484152,
+        "jersey": 42,
+        "x": 86,
+        "y": -9,
+        "event": "SHOT",
+        "shot_type": "wrist",
+        "owner": "SJS"
+      }
+    ],
+    "ambiguous_groups": 0,
+    "candidates": [
+      {
+        "rule": "SHOOTER",
+        "mp": {
+          "uid": "36499",
+          "order": 27,
+          "period": 1,
+          "time": 243,
+          "team": "SJS",
+          "player": 8486103,
+          "jersey": 41,
+          "x": -43,
+          "y": -22,
+          "event": "MISS",
+          "xg": "0.00145",
+          "shot_type": "SLAP",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 159,
+          "order": 61,
+          "period": 1,
+          "time": 243,
+          "team": "SJS",
+          "player": 8475200,
+          "jersey": 9,
+          "x": -43,
+          "y": -22,
+          "event": "MISS",
+          "shot_type": "slap",
+          "owner": "SJS"
+        },
+        "reciprocal_unique_full_population": true,
+        "mp_competitors": 1,
+        "nhl_competitors": 1,
+        "seconds": 0,
+        "context": {
+          "mp_bracketing_links": [
+            {
+              "mp_shot_id": "36498",
+              "nhl_event_id": 152
+            },
+            {
+              "mp_shot_id": "36500",
+              "nhl_event_id": 169
+            }
+          ],
+          "nhl_bracketing_links": [
+            {
+              "mp_shot_id": "36498",
+              "nhl_event_id": 152
+            },
+            {
+              "mp_shot_id": "36500",
+              "nhl_event_id": 169
+            }
+          ],
+          "same_bracket": true,
+          "two_sided": true
+        },
+        "prior": "PRIOR_UNMATCHED_SIGNATURE_RECORDED",
+        "status": "HOLD_SHOOTER_IDENTITY",
+        "accepted": false,
+        "xg_correction": null
+      }
+    ],
+    "original_mp_risk_xg": "0.24868",
+    "candidate_mp_xg_mass": "0.00145",
+    "unpaired_mp_without_candidate": 1,
+    "unpaired_nhl_without_candidate": 1,
+    "sog_accounting": {
+      "reg_mp": {
+        "NJD": 34,
+        "SJS": 22
+      },
+      "reg_nhl_pbp": {
+        "NJD": 33,
+        "SJS": 23
+      },
+      "exact_class_delta": {
+        "NJD": -1,
+        "SJS": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "NJD": 33,
+        "SJS": 22
+      },
+      "residual": {
+        "NJD": 0,
+        "SJS": 1
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020437,
+    "cohort": "original_rejected",
+    "teams": [
+      "NJD",
+      "SJS"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 28,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 93,
+    "same_class": 91,
+    "class_conflicts": [
+      {
+        "mp": {
+          "uid": "36395",
+          "order": 197,
+          "period": 2,
+          "time": 2189,
+          "team": "FLA",
+          "player": 8477409,
+          "jersey": 23,
+          "x": 87,
+          "y": 4,
+          "event": "MISS",
+          "xg": "0.12321",
+          "shot_type": "WRIST",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 253,
+          "order": 476,
+          "period": 2,
+          "time": 2189,
+          "team": "FLA",
+          "player": 8477409,
+          "jersey": 23,
+          "x": 87,
+          "y": 4,
+          "event": "SHOT",
+          "shot_type": "wrist",
+          "owner": "FLA"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      },
+      {
+        "mp": {
+          "uid": "36402",
+          "order": 212,
+          "period": 2,
+          "time": 2266,
+          "team": "FLA",
+          "player": 8477933,
+          "jersey": 13,
+          "x": 29,
+          "y": 3,
+          "event": "MISS",
+          "xg": "0.03075",
+          "shot_type": "WRIST",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 715,
+          "order": 502,
+          "period": 2,
+          "time": 2266,
+          "team": "FLA",
+          "player": 8477933,
+          "jersey": 13,
+          "x": 29,
+          "y": 3,
+          "event": "SHOT",
+          "shot_type": "wrist",
+          "owner": "FLA"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      }
+    ],
+    "mp_only": [],
+    "nhl_only": [
+      {
+        "uid": 861,
+        "order": 643,
+        "period": 3,
+        "time": 2940,
+        "team": "NYI",
+        "player": 8485366,
+        "jersey": 48,
+        "x": 44,
+        "y": 18,
+        "event": "SHOT",
+        "shot_type": "snap",
+        "owner": "NYI"
+      }
+    ],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0.15396",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 1,
+    "sog_accounting": {
+      "reg_mp": {
+        "FLA": 29,
+        "NYI": 24
+      },
+      "reg_nhl_pbp": {
+        "FLA": 31,
+        "NYI": 25
+      },
+      "exact_class_delta": {
+        "FLA": 2,
+        "NYI": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "FLA": 31,
+        "NYI": 24
+      },
+      "residual": {
+        "FLA": 0,
+        "NYI": 1
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020438,
+    "cohort": "original_rejected",
+    "teams": [
+      "NYI",
+      "FLA"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 28,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 59,
+    "same_class": 59,
+    "class_conflicts": [],
+    "mp_only": [
+      {
+        "uid": "36439",
+        "order": 21,
+        "period": 1,
+        "time": 171,
+        "team": "VAN",
+        "player": 8474568,
+        "jersey": 2,
+        "x": 53,
+        "y": 35,
+        "event": "SHOT",
+        "xg": "0.01295",
+        "shot_type": "SNAP",
+        "empty_net": "0"
+      }
+    ],
+    "nhl_only": [
+      {
+        "uid": 868,
+        "order": 604,
+        "period": 3,
+        "time": 2805,
+        "team": "WSH",
+        "player": 8479400,
+        "jersey": 80,
+        "x": -83,
+        "y": 3,
+        "event": "MISS",
+        "shot_type": "backhand",
+        "owner": "WSH"
+      }
+    ],
+    "ambiguous_groups": 0,
+    "candidates": [
+      {
+        "rule": "BLOCK",
+        "mp": {
+          "uid": "36439",
+          "order": 21,
+          "period": 1,
+          "time": 171,
+          "team": "VAN",
+          "player": 8474568,
+          "jersey": 2,
+          "x": 53,
+          "y": 35,
+          "event": "SHOT",
+          "xg": "0.01295",
+          "shot_type": "SNAP",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 97,
+          "order": 54,
+          "period": 1,
+          "time": 171,
+          "team": "VAN",
+          "player": 8474568,
+          "jersey": 2,
+          "x": 61,
+          "y": 25,
+          "event": "BLOCK",
+          "shot_type": null,
+          "owner": "VAN"
+        },
+        "reciprocal_unique_full_population": true,
+        "mp_competitors": 1,
+        "nhl_competitors": 1,
+        "seconds": 0,
+        "context": {
+          "mp_bracketing_links": [
+            {
+              "mp_shot_id": "36438",
+              "nhl_event_id": 96
+            },
+            {
+              "mp_shot_id": "36440",
+              "nhl_event_id": 159
+            }
+          ],
+          "nhl_bracketing_links": [
+            {
+              "mp_shot_id": "36438",
+              "nhl_event_id": 96
+            },
+            {
+              "mp_shot_id": "36440",
+              "nhl_event_id": 159
+            }
+          ],
+          "same_bracket": true,
+          "two_sided": true
+        },
+        "prior": "PRIOR_UNMATCHED_SIGNATURE_RECORDED",
+        "status": "HOLD_BLOCK_CLASSIFICATION",
+        "accepted": false,
+        "xg_correction": null
+      }
+    ],
+    "original_mp_risk_xg": "0.01295",
+    "candidate_mp_xg_mass": "0.01295",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 1,
+    "sog_accounting": {
+      "reg_mp": {
+        "VAN": 23,
+        "WSH": 21
+      },
+      "reg_nhl_pbp": {
+        "VAN": 22,
+        "WSH": 21
+      },
+      "exact_class_delta": {
+        "VAN": 0,
+        "WSH": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "VAN": 23,
+        "WSH": 21
+      },
+      "residual": {
+        "VAN": -1,
+        "WSH": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020439,
+    "cohort": "original_rejected",
+    "teams": [
+      "WSH",
+      "VAN"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 25,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 94,
+    "same_class": 93,
+    "class_conflicts": [
+      {
+        "mp": {
+          "uid": "36632",
+          "order": 194,
+          "period": 2,
+          "time": 2030,
+          "team": "BOS",
+          "player": 8476374,
+          "jersey": 52,
+          "x": -59,
+          "y": 22,
+          "event": "MISS",
+          "xg": "0.04077",
+          "shot_type": "WRIST",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 737,
+          "order": 477,
+          "period": 2,
+          "time": 2030,
+          "team": "BOS",
+          "player": 8476374,
+          "jersey": 52,
+          "x": -59,
+          "y": 22,
+          "event": "SHOT",
+          "shot_type": "wrist",
+          "owner": "BOS"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      }
+    ],
+    "mp_only": [
+      {
+        "uid": "36672",
+        "order": 330,
+        "period": 3,
+        "time": 3578,
+        "team": "COL",
+        "player": 8475754,
+        "jersey": 11,
+        "x": -83,
+        "y": -38,
+        "event": "MISS",
+        "xg": "0.22366",
+        "shot_type": "WRIST",
+        "empty_net": "1"
+      }
+    ],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [
+      {
+        "rule": "BLOCK",
+        "mp": {
+          "uid": "36672",
+          "order": 330,
+          "period": 3,
+          "time": 3578,
+          "team": "COL",
+          "player": 8475754,
+          "jersey": 11,
+          "x": -83,
+          "y": -38,
+          "event": "MISS",
+          "xg": "0.22366",
+          "shot_type": "WRIST",
+          "empty_net": "1"
+        },
+        "nhl": {
+          "uid": 1134,
+          "order": 820,
+          "period": 3,
+          "time": 3578,
+          "team": "COL",
+          "player": 8475754,
+          "jersey": 11,
+          "x": -84,
+          "y": -29,
+          "event": "BLOCK",
+          "shot_type": null,
+          "owner": "COL"
+        },
+        "reciprocal_unique_full_population": true,
+        "mp_competitors": 1,
+        "nhl_competitors": 1,
+        "seconds": 0,
+        "context": {
+          "mp_bracketing_links": [
+            {
+              "mp_shot_id": "36671",
+              "nhl_event_id": 1133
+            },
+            {
+              "mp_shot_id": "36673",
+              "nhl_event_id": 1135
+            }
+          ],
+          "nhl_bracketing_links": [
+            {
+              "mp_shot_id": "36671",
+              "nhl_event_id": 1133
+            },
+            {
+              "mp_shot_id": "36673",
+              "nhl_event_id": 1135
+            }
+          ],
+          "same_bracket": true,
+          "two_sided": true
+        },
+        "prior": "PRIOR_UNMATCHED_SIGNATURE_RECORDED",
+        "status": "HOLD_BLOCK_CLASSIFICATION",
+        "accepted": false,
+        "xg_correction": null
+      }
+    ],
+    "original_mp_risk_xg": "0.26443",
+    "candidate_mp_xg_mass": "0.22366",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "BOS": 23,
+        "COL": 40
+      },
+      "reg_nhl_pbp": {
+        "BOS": 24,
+        "COL": 40
+      },
+      "exact_class_delta": {
+        "BOS": 1,
+        "COL": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "BOS": 24,
+        "COL": 40
+      },
+      "residual": {
+        "BOS": 0,
+        "COL": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": true
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020440,
+    "cohort": "original_rejected",
+    "teams": [
+      "BOS",
+      "COL"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 43,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 70,
+    "same_class": 69,
+    "class_conflicts": [
+      {
+        "mp": {
+          "uid": "37009",
+          "order": 25,
+          "period": 1,
+          "time": 189,
+          "team": "MTL",
+          "player": 8483457,
+          "jersey": 48,
+          "x": -77,
+          "y": 18,
+          "event": "SHOT",
+          "xg": "0.07454",
+          "shot_type": "WRIST",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 102,
+          "order": 56,
+          "period": 1,
+          "time": 189,
+          "team": "MTL",
+          "player": 8483457,
+          "jersey": 48,
+          "x": -77,
+          "y": 18,
+          "event": "MISS",
+          "shot_type": "wrist",
+          "owner": "MTL"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      }
+    ],
+    "mp_only": [],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0.07454",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "MTL": 23,
+        "TBL": 19
+      },
+      "reg_nhl_pbp": {
+        "MTL": 22,
+        "TBL": 19
+      },
+      "exact_class_delta": {
+        "MTL": -1,
+        "TBL": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "MTL": 22,
+        "TBL": 19
+      },
+      "residual": {
+        "MTL": 0,
+        "TBL": 0
+      },
+      "class_only_explains_all_event_differences": true,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020445,
+    "cohort": "original_rejected",
+    "teams": [
+      "MTL",
+      "TBL"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 26,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 88,
+    "same_class": 86,
+    "class_conflicts": [
+      {
+        "mp": {
+          "uid": "37212",
+          "order": 213,
+          "period": 2,
+          "time": 2334,
+          "team": "WPG",
+          "player": 8481043,
+          "jersey": 45,
+          "x": 62,
+          "y": -25,
+          "event": "MISS",
+          "xg": "0.04178",
+          "shot_type": "SNAP",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 785,
+          "order": 512,
+          "period": 2,
+          "time": 2334,
+          "team": "WPG",
+          "player": 8481043,
+          "jersey": 45,
+          "x": 62,
+          "y": -25,
+          "event": "SHOT",
+          "shot_type": "snap",
+          "owner": "WPG"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      },
+      {
+        "mp": {
+          "uid": "37230",
+          "order": 293,
+          "period": 3,
+          "time": 3130,
+          "team": "UTA",
+          "player": 8475314,
+          "jersey": 72,
+          "x": 87,
+          "y": -8,
+          "event": "MISS",
+          "xg": "0.00942",
+          "shot_type": "BACK",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 984,
+          "order": 704,
+          "period": 3,
+          "time": 3130,
+          "team": "UTA",
+          "player": 8475314,
+          "jersey": 72,
+          "x": 87,
+          "y": -8,
+          "event": "SHOT",
+          "shot_type": "backhand",
+          "owner": "UTA"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      }
+    ],
+    "mp_only": [],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0.05120",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "UTA": 33,
+        "WPG": 26
+      },
+      "reg_nhl_pbp": {
+        "UTA": 34,
+        "WPG": 27
+      },
+      "exact_class_delta": {
+        "UTA": 1,
+        "WPG": 1
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "UTA": 34,
+        "WPG": 27
+      },
+      "residual": {
+        "UTA": 0,
+        "WPG": 0
+      },
+      "class_only_explains_all_event_differences": true,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020447,
+    "cohort": "original_rejected",
+    "teams": [
+      "UTA",
+      "WPG"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 32,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 74,
+    "same_class": 73,
+    "class_conflicts": [
+      {
+        "mp": {
+          "uid": "37388",
+          "order": 184,
+          "period": 2,
+          "time": 2203,
+          "team": "NJD",
+          "player": 8479996,
+          "jersey": 12,
+          "x": 77,
+          "y": -5,
+          "event": "MISS",
+          "xg": "0.19549",
+          "shot_type": "WRIST",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 687,
+          "order": 474,
+          "period": 2,
+          "time": 2203,
+          "team": "NJD",
+          "player": 8479996,
+          "jersey": 12,
+          "x": 77,
+          "y": -5,
+          "event": "SHOT",
+          "shot_type": "wrist",
+          "owner": "NJD"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      }
+    ],
+    "mp_only": [
+      {
+        "uid": "37359",
+        "order": 89,
+        "period": 1,
+        "time": 1060,
+        "team": "OTT",
+        "player": 8482095,
+        "jersey": 43,
+        "x": 52,
+        "y": 40,
+        "event": "SHOT",
+        "xg": "0.00163",
+        "shot_type": "WRIST",
+        "empty_net": "0"
+      }
+    ],
+    "nhl_only": [
+      {
+        "uid": 341,
+        "order": 238,
+        "period": 1,
+        "time": 1060,
+        "team": "OTT",
+        "player": 8476393,
+        "jersey": 21,
+        "x": 82,
+        "y": 5,
+        "event": "SHOT",
+        "shot_type": "tip-in",
+        "owner": "OTT"
+      }
+    ],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0.19712",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 1,
+    "unpaired_nhl_without_candidate": 1,
+    "sog_accounting": {
+      "reg_mp": {
+        "NJD": 21,
+        "OTT": 26
+      },
+      "reg_nhl_pbp": {
+        "NJD": 22,
+        "OTT": 26
+      },
+      "exact_class_delta": {
+        "NJD": 1,
+        "OTT": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "NJD": 22,
+        "OTT": 26
+      },
+      "residual": {
+        "NJD": 0,
+        "OTT": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": true
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020449,
+    "cohort": "original_rejected",
+    "teams": [
+      "OTT",
+      "NJD"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 29,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 85,
+    "same_class": 83,
+    "class_conflicts": [
+      {
+        "mp": {
+          "uid": "37425",
+          "order": 57,
+          "period": 1,
+          "time": 556,
+          "team": "DET",
+          "player": 8481542,
+          "jersey": 53,
+          "x": -34,
+          "y": 37,
+          "event": "MISS",
+          "xg": "0.00498",
+          "shot_type": "SLAP",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 153,
+          "order": 137,
+          "period": 1,
+          "time": 556,
+          "team": "DET",
+          "player": 8481542,
+          "jersey": 53,
+          "x": -34,
+          "y": 37,
+          "event": "SHOT",
+          "shot_type": "slap",
+          "owner": "DET"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      },
+      {
+        "mp": {
+          "uid": "37483",
+          "order": 250,
+          "period": 3,
+          "time": 3152,
+          "team": "COL",
+          "player": 8480069,
+          "jersey": 8,
+          "x": 69,
+          "y": -10,
+          "event": "MISS",
+          "xg": "0.15471",
+          "shot_type": "SNAP",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 921,
+          "order": 661,
+          "period": 3,
+          "time": 3152,
+          "team": "COL",
+          "player": 8480069,
+          "jersey": 8,
+          "x": 69,
+          "y": -10,
+          "event": "SHOT",
+          "shot_type": "snap",
+          "owner": "COL"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      }
+    ],
+    "mp_only": [],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0.15969",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "COL": 25,
+        "DET": 31
+      },
+      "reg_nhl_pbp": {
+        "COL": 26,
+        "DET": 32
+      },
+      "exact_class_delta": {
+        "COL": 1,
+        "DET": 1
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "COL": 26,
+        "DET": 32
+      },
+      "residual": {
+        "COL": 0,
+        "DET": 0
+      },
+      "class_only_explains_all_event_differences": true,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020450,
+    "cohort": "original_rejected",
+    "teams": [
+      "DET",
+      "COL"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 18,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 81,
+    "same_class": 78,
+    "class_conflicts": [
+      {
+        "mp": {
+          "uid": "37518",
+          "order": 109,
+          "period": 1,
+          "time": 1138,
+          "team": "NYR",
+          "player": 8482073,
+          "jersey": 4,
+          "x": -60,
+          "y": 22,
+          "event": "MISS",
+          "xg": "0.04273",
+          "shot_type": "WRIST",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 407,
+          "order": 259,
+          "period": 1,
+          "time": 1138,
+          "team": "NYR",
+          "player": 8482073,
+          "jersey": 4,
+          "x": -60,
+          "y": 22,
+          "event": "SHOT",
+          "shot_type": "wrist",
+          "owner": "NYR"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      },
+      {
+        "mp": {
+          "uid": "37535",
+          "order": 175,
+          "period": 2,
+          "time": 1811,
+          "team": "NYR",
+          "player": 8481789,
+          "jersey": 24,
+          "x": 41,
+          "y": -12,
+          "event": "MISS",
+          "xg": "0.03192",
+          "shot_type": "WRIST",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 618,
+          "order": 412,
+          "period": 2,
+          "time": 1811,
+          "team": "NYR",
+          "player": 8481789,
+          "jersey": 24,
+          "x": 41,
+          "y": -12,
+          "event": "SHOT",
+          "shot_type": "wrist",
+          "owner": "NYR"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      },
+      {
+        "mp": {
+          "uid": "37557",
+          "order": 257,
+          "period": 3,
+          "time": 2708,
+          "team": "SJS",
+          "player": 8482700,
+          "jersey": 5,
+          "x": 43,
+          "y": 24,
+          "event": "MISS",
+          "xg": "0.0222",
+          "shot_type": "SNAP",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 872,
+          "order": 613,
+          "period": 3,
+          "time": 2708,
+          "team": "SJS",
+          "player": 8482700,
+          "jersey": 5,
+          "x": 43,
+          "y": 24,
+          "event": "SHOT",
+          "shot_type": "snap",
+          "owner": "SJS"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      }
+    ],
+    "mp_only": [],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0.09685",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "NYR": 28,
+        "SJS": 24
+      },
+      "reg_nhl_pbp": {
+        "NYR": 30,
+        "SJS": 25
+      },
+      "exact_class_delta": {
+        "NYR": 2,
+        "SJS": 1
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "NYR": 30,
+        "SJS": 25
+      },
+      "residual": {
+        "NYR": 0,
+        "SJS": 0
+      },
+      "class_only_explains_all_event_differences": true,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020451,
+    "cohort": "original_rejected",
+    "teams": [
+      "NYR",
+      "SJS"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 32,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 79,
+    "same_class": 79,
+    "class_conflicts": [],
+    "mp_only": [
+      {
+        "uid": "37686",
+        "order": 63,
+        "period": 1,
+        "time": 744,
+        "team": "PHI",
+        "player": 8481533,
+        "jersey": 46,
+        "x": -77,
+        "y": 11,
+        "event": "MISS",
+        "xg": "0.04175",
+        "shot_type": "DEFL",
+        "empty_net": "0"
+      }
+    ],
+    "nhl_only": [
+      {
+        "uid": 1141,
+        "order": 507,
+        "period": 2,
+        "time": 2252,
+        "team": "NYI",
+        "player": 8476917,
+        "jersey": 3,
+        "x": -27,
+        "y": -40,
+        "event": "SHOT",
+        "shot_type": "wrist",
+        "owner": "NYI"
+      }
+    ],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0.04175",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 1,
+    "unpaired_nhl_without_candidate": 1,
+    "sog_accounting": {
+      "reg_mp": {
+        "NYI": 21,
+        "PHI": 36
+      },
+      "reg_nhl_pbp": {
+        "NYI": 22,
+        "PHI": 36
+      },
+      "exact_class_delta": {
+        "NYI": 0,
+        "PHI": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "NYI": 21,
+        "PHI": 36
+      },
+      "residual": {
+        "NYI": 1,
+        "PHI": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020452,
+    "cohort": "original_rejected",
+    "teams": [
+      "PHI",
+      "NYI"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 19,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 92,
+    "same_class": 91,
+    "class_conflicts": [
+      {
+        "mp": {
+          "uid": "38109",
+          "order": 129,
+          "period": 2,
+          "time": 1566,
+          "team": "VGK",
+          "player": 8476881,
+          "jersey": 48,
+          "x": 4,
+          "y": 15,
+          "event": "SHOT",
+          "xg": "0.00774",
+          "shot_type": "SLAP",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 539,
+          "order": 325,
+          "period": 2,
+          "time": 1566,
+          "team": "VGK",
+          "player": 8476881,
+          "jersey": 48,
+          "x": 4,
+          "y": 15,
+          "event": "MISS",
+          "shot_type": "slap",
+          "owner": "VGK"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      }
+    ],
+    "mp_only": [],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0.00774",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "UTA": 23,
+        "VGK": 34
+      },
+      "reg_nhl_pbp": {
+        "UTA": 23,
+        "VGK": 33
+      },
+      "exact_class_delta": {
+        "UTA": 0,
+        "VGK": -1
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "UTA": 23,
+        "VGK": 33
+      },
+      "residual": {
+        "UTA": 0,
+        "VGK": 0
+      },
+      "class_only_explains_all_event_differences": true,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020458,
+    "cohort": "original_rejected",
+    "teams": [
+      "VGK",
+      "UTA"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 23,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 82,
+    "same_class": 81,
+    "class_conflicts": [
+      {
+        "mp": {
+          "uid": "38212",
+          "order": 211,
+          "period": 2,
+          "time": 2061,
+          "team": "MIN",
+          "player": 8485702,
+          "jersey": 49,
+          "x": -75,
+          "y": -34,
+          "event": "SHOT",
+          "xg": "0.00941",
+          "shot_type": "WRIST",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 722,
+          "order": 471,
+          "period": 2,
+          "time": 2061,
+          "team": "MIN",
+          "player": 8485702,
+          "jersey": 49,
+          "x": -75,
+          "y": -34,
+          "event": "MISS",
+          "shot_type": "wrist",
+          "owner": "MIN"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      }
+    ],
+    "mp_only": [],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0.00941",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "LAK": 23,
+        "MIN": 30
+      },
+      "reg_nhl_pbp": {
+        "LAK": 23,
+        "MIN": 29
+      },
+      "exact_class_delta": {
+        "LAK": 0,
+        "MIN": -1
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "LAK": 23,
+        "MIN": 29
+      },
+      "residual": {
+        "LAK": 0,
+        "MIN": 0
+      },
+      "class_only_explains_all_event_differences": true,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020459,
+    "cohort": "original_rejected",
+    "teams": [
+      "LAK",
+      "MIN"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 42,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 69,
+    "same_class": 68,
+    "class_conflicts": [
+      {
+        "mp": {
+          "uid": "38469",
+          "order": 166,
+          "period": 2,
+          "time": 1851,
+          "team": "VAN",
+          "player": 8476467,
+          "jersey": 4,
+          "x": 33,
+          "y": -32,
+          "event": "MISS",
+          "xg": "0.01491",
+          "shot_type": "SNAP",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 653,
+          "order": 404,
+          "period": 2,
+          "time": 1851,
+          "team": "VAN",
+          "player": 8476467,
+          "jersey": 4,
+          "x": 33,
+          "y": -32,
+          "event": "SHOT",
+          "shot_type": "snap",
+          "owner": "VAN"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      }
+    ],
+    "mp_only": [
+      {
+        "uid": "38436",
+        "order": 23,
+        "period": 1,
+        "time": 332,
+        "team": "BUF",
+        "player": 8483468,
+        "jersey": 20,
+        "x": 33,
+        "y": 23,
+        "event": "MISS",
+        "xg": "0.02227",
+        "shot_type": "WRIST",
+        "empty_net": "0"
+      }
+    ],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0.03718",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 1,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "BUF": 19,
+        "VAN": 25
+      },
+      "reg_nhl_pbp": {
+        "BUF": 19,
+        "VAN": 26
+      },
+      "exact_class_delta": {
+        "BUF": 0,
+        "VAN": 1
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "BUF": 19,
+        "VAN": 26
+      },
+      "residual": {
+        "BUF": 0,
+        "VAN": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": true
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020462,
+    "cohort": "original_rejected",
+    "teams": [
+      "VAN",
+      "BUF"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 21,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 91,
+    "same_class": 91,
+    "class_conflicts": [],
+    "mp_only": [],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "CAR": 43,
+        "NYR": 14
+      },
+      "reg_nhl_pbp": {
+        "CAR": 43,
+        "NYR": 14
+      },
+      "exact_class_delta": {
+        "CAR": 0,
+        "NYR": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "CAR": 43,
+        "NYR": 14
+      },
+      "residual": {
+        "CAR": 0,
+        "NYR": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020490,
+    "cohort": "original_rejected",
+    "teams": [
+      "CAR",
+      "NYR"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 23,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": true
+  },
+  {
+    "exact_pairs": 94,
+    "same_class": 94,
+    "class_conflicts": [],
+    "mp_only": [],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "COL": 45,
+        "STL": 17
+      },
+      "reg_nhl_pbp": {
+        "COL": 45,
+        "STL": 17
+      },
+      "exact_class_delta": {
+        "COL": 0,
+        "STL": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "COL": 45,
+        "STL": 17
+      },
+      "residual": {
+        "COL": 0,
+        "STL": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020491,
+    "cohort": "original_rejected",
+    "teams": [
+      "STL",
+      "COL"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 34,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": true
+  },
+  {
+    "exact_pairs": 76,
+    "same_class": 76,
+    "class_conflicts": [],
+    "mp_only": [],
+    "nhl_only": [
+      {
+        "uid": 157,
+        "order": 301,
+        "period": 1,
+        "time": 1199,
+        "team": "TBL",
+        "player": 8478010,
+        "jersey": 21,
+        "x": 51,
+        "y": -11,
+        "event": "MISS",
+        "shot_type": "wrist",
+        "owner": "TBL"
+      }
+    ],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 1,
+    "sog_accounting": {
+      "reg_mp": {
+        "BOS": 31,
+        "TBL": 35
+      },
+      "reg_nhl_pbp": {
+        "BOS": 31,
+        "TBL": 35
+      },
+      "exact_class_delta": {
+        "BOS": 0,
+        "TBL": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "BOS": 31,
+        "TBL": 35
+      },
+      "residual": {
+        "BOS": 0,
+        "TBL": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": true
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020502,
+    "cohort": "original_rejected",
+    "teams": [
+      "TBL",
+      "BOS"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 33,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": true
+  },
+  {
+    "exact_pairs": 91,
+    "same_class": 90,
+    "class_conflicts": [
+      {
+        "mp": {
+          "uid": "43028",
+          "order": 313,
+          "period": 3,
+          "time": 3557,
+          "team": "WPG",
+          "player": 8480289,
+          "jersey": 36,
+          "x": 80,
+          "y": 6,
+          "event": "SHOT",
+          "xg": "0.09277",
+          "shot_type": "TIP",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 1079,
+          "order": 772,
+          "period": 3,
+          "time": 3557,
+          "team": "WPG",
+          "player": 8480289,
+          "jersey": 36,
+          "x": 80,
+          "y": 6,
+          "event": "MISS",
+          "shot_type": "tip-in",
+          "owner": "WPG"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      }
+    ],
+    "mp_only": [
+      {
+        "uid": "43018",
+        "order": 284,
+        "period": 3,
+        "time": 3235,
+        "team": "WPG",
+        "player": 8478398,
+        "jersey": 81,
+        "x": 39,
+        "y": -2,
+        "event": "MISS",
+        "xg": "0.03991",
+        "shot_type": "SNAP",
+        "empty_net": "0"
+      }
+    ],
+    "nhl_only": [
+      {
+        "uid": 1002,
+        "order": 710,
+        "period": 3,
+        "time": 3242,
+        "team": "WPG",
+        "player": 8478398,
+        "jersey": 81,
+        "x": 39,
+        "y": -2,
+        "event": "MISS",
+        "shot_type": "slap",
+        "owner": "WPG"
+      }
+    ],
+    "ambiguous_groups": 0,
+    "candidates": [
+      {
+        "rule": "TIME",
+        "mp": {
+          "uid": "43018",
+          "order": 284,
+          "period": 3,
+          "time": 3235,
+          "team": "WPG",
+          "player": 8478398,
+          "jersey": 81,
+          "x": 39,
+          "y": -2,
+          "event": "MISS",
+          "xg": "0.03991",
+          "shot_type": "SNAP",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 1002,
+          "order": 710,
+          "period": 3,
+          "time": 3242,
+          "team": "WPG",
+          "player": 8478398,
+          "jersey": 81,
+          "x": 39,
+          "y": -2,
+          "event": "MISS",
+          "shot_type": "slap",
+          "owner": "WPG"
+        },
+        "reciprocal_unique_full_population": true,
+        "mp_competitors": 1,
+        "nhl_competitors": 1,
+        "seconds": 7,
+        "context": {
+          "mp_bracketing_links": [
+            {
+              "mp_shot_id": "43017",
+              "nhl_event_id": 961
+            },
+            {
+              "mp_shot_id": "43019",
+              "nhl_event_id": 962
+            }
+          ],
+          "nhl_bracketing_links": [
+            {
+              "mp_shot_id": "43019",
+              "nhl_event_id": 962
+            },
+            {
+              "mp_shot_id": "43020",
+              "nhl_event_id": 972
+            }
+          ],
+          "same_bracket": false,
+          "two_sided": false
+        },
+        "prior": "PRIOR_AMBIGUOUS_KEY",
+        "status": "HOLD_UNCONFIRMED_CONTEXT",
+        "accepted": false,
+        "xg_correction": null
+      }
+    ],
+    "original_mp_risk_xg": "0.13268",
+    "candidate_mp_xg_mass": "0.03991",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "MIN": 36,
+        "WPG": 22
+      },
+      "reg_nhl_pbp": {
+        "MIN": 36,
+        "WPG": 21
+      },
+      "exact_class_delta": {
+        "MIN": 0,
+        "WPG": -1
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "MIN": 36,
+        "WPG": 21
+      },
+      "residual": {
+        "MIN": 0,
+        "WPG": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": true
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020517,
+    "cohort": "original_rejected",
+    "teams": [
+      "MIN",
+      "WPG"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 33,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 71,
+    "same_class": 71,
+    "class_conflicts": [],
+    "mp_only": [],
+    "nhl_only": [
+      {
+        "uid": 758,
+        "order": 374,
+        "period": 2,
+        "time": 1763,
+        "team": "VGK",
+        "player": 8478403,
+        "jersey": 9,
+        "x": -69,
+        "y": 15,
+        "event": "SHOT",
+        "shot_type": "wrist",
+        "owner": "VGK"
+      }
+    ],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 1,
+    "sog_accounting": {
+      "reg_mp": {
+        "TOR": 21,
+        "VGK": 30
+      },
+      "reg_nhl_pbp": {
+        "TOR": 21,
+        "VGK": 31
+      },
+      "exact_class_delta": {
+        "TOR": 0,
+        "VGK": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "TOR": 21,
+        "VGK": 30
+      },
+      "residual": {
+        "TOR": 0,
+        "VGK": 1
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020519,
+    "cohort": "original_rejected",
+    "teams": [
+      "TOR",
+      "VGK"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 33,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 82,
+    "same_class": 82,
+    "class_conflicts": [],
+    "mp_only": [
+      {
+        "uid": "43845",
+        "order": 28,
+        "period": 1,
+        "time": 324,
+        "team": "BOS",
+        "player": 8482177,
+        "jersey": 92,
+        "x": 84,
+        "y": -6,
+        "event": "SHOT",
+        "xg": "0.09859",
+        "shot_type": "BACK",
+        "empty_net": "0"
+      }
+    ],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0.09859",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 1,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "BOS": 17,
+        "CAR": 36
+      },
+      "reg_nhl_pbp": {
+        "BOS": 16,
+        "CAR": 36
+      },
+      "exact_class_delta": {
+        "BOS": 0,
+        "CAR": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "BOS": 17,
+        "CAR": 36
+      },
+      "residual": {
+        "BOS": -1,
+        "CAR": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020527,
+    "cohort": "original_rejected",
+    "teams": [
+      "CAR",
+      "BOS"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 23,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 83,
+    "same_class": 82,
+    "class_conflicts": [
+      {
+        "mp": {
+          "uid": "43972",
+          "order": 221,
+          "period": 3,
+          "time": 2463,
+          "team": "CBJ",
+          "player": 8483485,
+          "jersey": 5,
+          "x": 87,
+          "y": -6,
+          "event": "MISS",
+          "xg": "0.04326",
+          "shot_type": "SNAP",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 811,
+          "order": 538,
+          "period": 3,
+          "time": 2463,
+          "team": "CBJ",
+          "player": 8483485,
+          "jersey": 5,
+          "x": 87,
+          "y": -6,
+          "event": "SHOT",
+          "shot_type": "snap",
+          "owner": "CBJ"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      }
+    ],
+    "mp_only": [],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0.04326",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "CBJ": 22,
+        "NYR": 32
+      },
+      "reg_nhl_pbp": {
+        "CBJ": 23,
+        "NYR": 32
+      },
+      "exact_class_delta": {
+        "CBJ": 1,
+        "NYR": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "CBJ": 23,
+        "NYR": 32
+      },
+      "residual": {
+        "CBJ": 0,
+        "NYR": 0
+      },
+      "class_only_explains_all_event_differences": true,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020528,
+    "cohort": "original_rejected",
+    "teams": [
+      "NYR",
+      "CBJ"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 21,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 91,
+    "same_class": 89,
+    "class_conflicts": [
+      {
+        "mp": {
+          "uid": "44026",
+          "order": 102,
+          "period": 1,
+          "time": 1067,
+          "team": "TOR",
+          "player": 8480893,
+          "jersey": 86,
+          "x": -64,
+          "y": 18,
+          "event": "MISS",
+          "xg": "0.04979",
+          "shot_type": "WRIST",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 354,
+          "order": 257,
+          "period": 1,
+          "time": 1067,
+          "team": "TOR",
+          "player": 8480893,
+          "jersey": 86,
+          "x": -64,
+          "y": 18,
+          "event": "SHOT",
+          "shot_type": "wrist",
+          "owner": "TOR"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      },
+      {
+        "mp": {
+          "uid": "44079",
+          "order": 265,
+          "period": 3,
+          "time": 2891,
+          "team": "TOR",
+          "player": 8476931,
+          "jersey": 22,
+          "x": -61,
+          "y": -30,
+          "event": "MISS",
+          "xg": "0.01467",
+          "shot_type": "WRIST",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 892,
+          "order": 642,
+          "period": 3,
+          "time": 2891,
+          "team": "TOR",
+          "player": 8476931,
+          "jersey": 22,
+          "x": -61,
+          "y": -30,
+          "event": "SHOT",
+          "shot_type": "wrist",
+          "owner": "TOR"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      }
+    ],
+    "mp_only": [
+      {
+        "uid": "44033",
+        "order": 123,
+        "period": 2,
+        "time": 1253,
+        "team": "ANA",
+        "player": 8473986,
+        "jersey": 17,
+        "x": -30,
+        "y": -30,
+        "event": "MISS",
+        "xg": "0.0033",
+        "shot_type": "WRIST",
+        "empty_net": "0"
+      }
+    ],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0.06776",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 1,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "ANA": 34,
+        "TOR": 23
+      },
+      "reg_nhl_pbp": {
+        "ANA": 34,
+        "TOR": 25
+      },
+      "exact_class_delta": {
+        "ANA": 0,
+        "TOR": 2
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "ANA": 34,
+        "TOR": 25
+      },
+      "residual": {
+        "ANA": 0,
+        "TOR": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": true
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020529,
+    "cohort": "original_rejected",
+    "teams": [
+      "TOR",
+      "ANA"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 23,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": true
+  },
+  {
+    "exact_pairs": 79,
+    "same_class": 79,
+    "class_conflicts": [],
+    "mp_only": [],
+    "nhl_only": [
+      {
+        "uid": 1341,
+        "order": 735,
+        "period": 3,
+        "time": 3110,
+        "team": "TBL",
+        "player": 8474590,
+        "jersey": 74,
+        "x": -47,
+        "y": 29,
+        "event": "MISS",
+        "shot_type": "snap",
+        "owner": "TBL"
+      }
+    ],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 1,
+    "sog_accounting": {
+      "reg_mp": {
+        "STL": 18,
+        "TBL": 32
+      },
+      "reg_nhl_pbp": {
+        "STL": 18,
+        "TBL": 32
+      },
+      "exact_class_delta": {
+        "STL": 0,
+        "TBL": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "STL": 18,
+        "TBL": 32
+      },
+      "residual": {
+        "STL": 0,
+        "TBL": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": true
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020530,
+    "cohort": "original_rejected",
+    "teams": [
+      "STL",
+      "TBL"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 27,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": true
+  },
+  {
+    "exact_pairs": 70,
+    "same_class": 69,
+    "class_conflicts": [
+      {
+        "mp": {
+          "uid": "44189",
+          "order": 51,
+          "period": 1,
+          "time": 759,
+          "team": "OTT",
+          "player": 8482105,
+          "jersey": 85,
+          "x": 53,
+          "y": 12,
+          "event": "MISS",
+          "xg": "0.06219",
+          "shot_type": "WRIST",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 280,
+          "order": 177,
+          "period": 1,
+          "time": 759,
+          "team": "OTT",
+          "player": 8482105,
+          "jersey": 85,
+          "x": 53,
+          "y": 12,
+          "event": "SHOT",
+          "shot_type": "wrist",
+          "owner": "OTT"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      }
+    ],
+    "mp_only": [
+      {
+        "uid": "44201",
+        "order": 90,
+        "period": 1,
+        "time": 1196,
+        "team": "BUF",
+        "player": 8482659,
+        "jersey": 91,
+        "x": -86,
+        "y": -19,
+        "event": "MISS",
+        "xg": "0.05959",
+        "shot_type": "WRIST",
+        "empty_net": "0"
+      }
+    ],
+    "nhl_only": [
+      {
+        "uid": 152,
+        "order": 444,
+        "period": 2,
+        "time": 2020,
+        "team": "OTT",
+        "player": 8482116,
+        "jersey": 18,
+        "x": -58,
+        "y": 21,
+        "event": "SHOT",
+        "shot_type": "slap",
+        "owner": "OTT"
+      },
+      {
+        "uid": 942,
+        "order": 674,
+        "period": 3,
+        "time": 3021,
+        "team": "BUF",
+        "player": 8484797,
+        "jersey": 94,
+        "x": -36,
+        "y": 3,
+        "event": "SHOT",
+        "shot_type": "wrist",
+        "owner": "BUF"
+      }
+    ],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0.12178",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 1,
+    "unpaired_nhl_without_candidate": 2,
+    "sog_accounting": {
+      "reg_mp": {
+        "BUF": 18,
+        "OTT": 21
+      },
+      "reg_nhl_pbp": {
+        "BUF": 19,
+        "OTT": 23
+      },
+      "exact_class_delta": {
+        "BUF": 0,
+        "OTT": 1
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "BUF": 18,
+        "OTT": 22
+      },
+      "residual": {
+        "BUF": 1,
+        "OTT": 1
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020531,
+    "cohort": "original_rejected",
+    "teams": [
+      "OTT",
+      "BUF"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 18,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 70,
+    "same_class": 70,
+    "class_conflicts": [],
+    "mp_only": [
+      {
+        "uid": "44387",
+        "order": 252,
+        "period": 3,
+        "time": 2770,
+        "team": "EDM",
+        "player": 8480029,
+        "jersey": 26,
+        "x": 86,
+        "y": 6,
+        "event": "MISS",
+        "xg": "0.04836",
+        "shot_type": "TIP",
+        "empty_net": "0"
+      }
+    ],
+    "nhl_only": [
+      {
+        "uid": 822,
+        "order": 611,
+        "period": 3,
+        "time": 2771,
+        "team": "EDM",
+        "player": 8480029,
+        "jersey": 26,
+        "x": 86,
+        "y": 6,
+        "event": "MISS",
+        "shot_type": "tip-in",
+        "owner": "EDM"
+      },
+      {
+        "uid": 156,
+        "order": 612,
+        "period": 3,
+        "time": 2772,
+        "team": "EDM",
+        "player": 8480029,
+        "jersey": 26,
+        "x": 83,
+        "y": 5,
+        "event": "SHOT",
+        "shot_type": "deflected",
+        "owner": "EDM"
+      }
+    ],
+    "ambiguous_groups": 0,
+    "candidates": [
+      {
+        "rule": "TIME",
+        "mp": {
+          "uid": "44387",
+          "order": 252,
+          "period": 3,
+          "time": 2770,
+          "team": "EDM",
+          "player": 8480029,
+          "jersey": 26,
+          "x": 86,
+          "y": 6,
+          "event": "MISS",
+          "xg": "0.04836",
+          "shot_type": "TIP",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 822,
+          "order": 611,
+          "period": 3,
+          "time": 2771,
+          "team": "EDM",
+          "player": 8480029,
+          "jersey": 26,
+          "x": 86,
+          "y": 6,
+          "event": "MISS",
+          "shot_type": "tip-in",
+          "owner": "EDM"
+        },
+        "reciprocal_unique_full_population": true,
+        "mp_competitors": 1,
+        "nhl_competitors": 1,
+        "seconds": 1,
+        "context": {
+          "mp_bracketing_links": [
+            {
+              "mp_shot_id": "44386",
+              "nhl_event_id": 817
+            },
+            {
+              "mp_shot_id": "44388",
+              "nhl_event_id": 157
+            }
+          ],
+          "nhl_bracketing_links": [
+            {
+              "mp_shot_id": "44386",
+              "nhl_event_id": 817
+            },
+            {
+              "mp_shot_id": "44388",
+              "nhl_event_id": 157
+            }
+          ],
+          "same_bracket": true,
+          "two_sided": true
+        },
+        "prior": "PRIOR_UNMATCHED_SIGNATURE_RECORDED",
+        "status": "HOLD_CONTEXT_CANDIDATE",
+        "accepted": false,
+        "xg_correction": null
+      }
+    ],
+    "original_mp_risk_xg": "0.04836",
+    "candidate_mp_xg_mass": "0.04836",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 1,
+    "sog_accounting": {
+      "reg_mp": {
+        "EDM": 20,
+        "MTL": 20
+      },
+      "reg_nhl_pbp": {
+        "EDM": 21,
+        "MTL": 20
+      },
+      "exact_class_delta": {
+        "EDM": 0,
+        "MTL": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "EDM": 20,
+        "MTL": 20
+      },
+      "residual": {
+        "EDM": 1,
+        "MTL": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020533,
+    "cohort": "original_rejected",
+    "teams": [
+      "MTL",
+      "EDM"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 37,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 72,
+    "same_class": 71,
+    "class_conflicts": [
+      {
+        "mp": {
+          "uid": "44833",
+          "order": 133,
+          "period": 2,
+          "time": 1381,
+          "team": "PIT",
+          "player": 8471724,
+          "jersey": 58,
+          "x": -62,
+          "y": 6,
+          "event": "MISS",
+          "xg": "0.14118",
+          "shot_type": "WRIST",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 572,
+          "order": 325,
+          "period": 2,
+          "time": 1381,
+          "team": "PIT",
+          "player": 8471724,
+          "jersey": 58,
+          "x": -62,
+          "y": 6,
+          "event": "SHOT",
+          "shot_type": "wrist",
+          "owner": "PIT"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      }
+    ],
+    "mp_only": [],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0.14118",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "PIT": 23,
+        "TBL": 23
+      },
+      "reg_nhl_pbp": {
+        "PIT": 24,
+        "TBL": 23
+      },
+      "exact_class_delta": {
+        "PIT": 1,
+        "TBL": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "PIT": 24,
+        "TBL": 23
+      },
+      "residual": {
+        "PIT": 0,
+        "TBL": 0
+      },
+      "class_only_explains_all_event_differences": true,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020540,
+    "cohort": "original_rejected",
+    "teams": [
+      "PIT",
+      "TBL"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 34,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 89,
+    "same_class": 88,
+    "class_conflicts": [
+      {
+        "mp": {
+          "uid": "45084",
+          "order": 153,
+          "period": 2,
+          "time": 1901,
+          "team": "WPG",
+          "player": 8476480,
+          "jersey": 7,
+          "x": 61,
+          "y": 40,
+          "event": "MISS",
+          "xg": "0.00637",
+          "shot_type": "SNAP",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 681,
+          "order": 424,
+          "period": 2,
+          "time": 1901,
+          "team": "WPG",
+          "player": 8476480,
+          "jersey": 7,
+          "x": 61,
+          "y": 40,
+          "event": "SHOT",
+          "shot_type": "snap",
+          "owner": "WPG"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      }
+    ],
+    "mp_only": [],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0.00637",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "STL": 31,
+        "WPG": 30
+      },
+      "reg_nhl_pbp": {
+        "STL": 31,
+        "WPG": 31
+      },
+      "exact_class_delta": {
+        "STL": 0,
+        "WPG": 1
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "STL": 31,
+        "WPG": 31
+      },
+      "residual": {
+        "STL": 0,
+        "WPG": 0
+      },
+      "class_only_explains_all_event_differences": true,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020542,
+    "cohort": "original_rejected",
+    "teams": [
+      "STL",
+      "WPG"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 24,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 83,
+    "same_class": 83,
+    "class_conflicts": [],
+    "mp_only": [],
+    "nhl_only": [
+      {
+        "uid": 1099,
+        "order": 808,
+        "period": 3,
+        "time": 3445,
+        "team": "NYR",
+        "player": 8476468,
+        "jersey": 10,
+        "x": 46,
+        "y": 34,
+        "event": "SHOT",
+        "shot_type": "slap",
+        "owner": "NYR"
+      }
+    ],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 1,
+    "sog_accounting": {
+      "reg_mp": {
+        "NYR": 26,
+        "PHI": 30
+      },
+      "reg_nhl_pbp": {
+        "NYR": 27,
+        "PHI": 30
+      },
+      "exact_class_delta": {
+        "NYR": 0,
+        "PHI": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "NYR": 26,
+        "PHI": 30
+      },
+      "residual": {
+        "NYR": 1,
+        "PHI": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020547,
+    "cohort": "original_rejected",
+    "teams": [
+      "PHI",
+      "NYR"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 31,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 84,
+    "same_class": 82,
+    "class_conflicts": [
+      {
+        "mp": {
+          "uid": "46048",
+          "order": 265,
+          "period": 3,
+          "time": 2822,
+          "team": "LAK",
+          "player": 8475287,
+          "jersey": 56,
+          "x": -82,
+          "y": 0,
+          "event": "SHOT",
+          "xg": "0.13172",
+          "shot_type": "TIP",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 257,
+          "order": 632,
+          "period": 3,
+          "time": 2822,
+          "team": "LAK",
+          "player": 8475287,
+          "jersey": 56,
+          "x": -82,
+          "y": 0,
+          "event": "MISS",
+          "shot_type": "deflected",
+          "owner": "LAK"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      },
+      {
+        "mp": {
+          "uid": "46059",
+          "order": 302,
+          "period": 3,
+          "time": 3357,
+          "team": "LAK",
+          "player": 8475287,
+          "jersey": 56,
+          "x": -85,
+          "y": -21,
+          "event": "MISS",
+          "xg": "0.02235",
+          "shot_type": "WRIST",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 1032,
+          "order": 744,
+          "period": 3,
+          "time": 3357,
+          "team": "LAK",
+          "player": 8475287,
+          "jersey": 56,
+          "x": -85,
+          "y": -21,
+          "event": "SHOT",
+          "shot_type": "wrist",
+          "owner": "LAK"
+        },
+        "prior": "PRIOR_CLASS_CONFLICT_RECORDED",
+        "status": "EXACT_IDENTITY_CLASS_CONFLICT_HOLD"
+      }
+    ],
+    "mp_only": [
+      {
+        "uid": "46002",
+        "order": 113,
+        "period": 1,
+        "time": 1056,
+        "team": "LAK",
+        "player": 8476979,
+        "jersey": 64,
+        "x": 21,
+        "y": 7,
+        "event": "SHOT",
+        "xg": "0.01106",
+        "shot_type": "WRIST",
+        "empty_net": "0"
+      },
+      {
+        "uid": "46049",
+        "order": 266,
+        "period": 3,
+        "time": 2822,
+        "team": "LAK",
+        "player": 8476469,
+        "jersey": 40,
+        "x": -93,
+        "y": -6,
+        "event": "SHOT",
+        "xg": "0.01053",
+        "shot_type": "BACK",
+        "empty_net": "0"
+      }
+    ],
+    "nhl_only": [
+      {
+        "uid": 111,
+        "order": 633,
+        "period": 3,
+        "time": 2823,
+        "team": "LAK",
+        "player": 8476469,
+        "jersey": 40,
+        "x": -93,
+        "y": -6,
+        "event": "SHOT",
+        "shot_type": "backhand",
+        "owner": "LAK"
+      },
+      {
+        "uid": 959,
+        "order": 676,
+        "period": 3,
+        "time": 2998,
+        "team": "PIT",
+        "player": 8482148,
+        "jersey": 22,
+        "x": 64,
+        "y": -16,
+        "event": "MISS",
+        "shot_type": "wrist",
+        "owner": "PIT"
+      },
+      {
+        "uid": 982,
+        "order": 700,
+        "period": 3,
+        "time": 3140,
+        "team": "LAK",
+        "player": 8475287,
+        "jersey": 56,
+        "x": -61,
+        "y": -21,
+        "event": "SHOT",
+        "shot_type": "slap",
+        "owner": "LAK"
+      }
+    ],
+    "ambiguous_groups": 0,
+    "candidates": [
+      {
+        "rule": "TIME",
+        "mp": {
+          "uid": "46049",
+          "order": 266,
+          "period": 3,
+          "time": 2822,
+          "team": "LAK",
+          "player": 8476469,
+          "jersey": 40,
+          "x": -93,
+          "y": -6,
+          "event": "SHOT",
+          "xg": "0.01053",
+          "shot_type": "BACK",
+          "empty_net": "0"
+        },
+        "nhl": {
+          "uid": 111,
+          "order": 633,
+          "period": 3,
+          "time": 2823,
+          "team": "LAK",
+          "player": 8476469,
+          "jersey": 40,
+          "x": -93,
+          "y": -6,
+          "event": "SHOT",
+          "shot_type": "backhand",
+          "owner": "LAK"
+        },
+        "reciprocal_unique_full_population": true,
+        "mp_competitors": 1,
+        "nhl_competitors": 1,
+        "seconds": 1,
+        "context": {
+          "mp_bracketing_links": [
+            {
+              "mp_shot_id": "46047",
+              "nhl_event_id": 909
+            },
+            {
+              "mp_shot_id": "46050",
+              "nhl_event_id": 917
+            }
+          ],
+          "nhl_bracketing_links": [
+            {
+              "mp_shot_id": "46047",
+              "nhl_event_id": 909
+            },
+            {
+              "mp_shot_id": "46050",
+              "nhl_event_id": 917
+            }
+          ],
+          "same_bracket": true,
+          "two_sided": true
+        },
+        "prior": "PRIOR_UNMATCHED_SIGNATURE_RECORDED",
+        "status": "HOLD_CONTEXT_CANDIDATE",
+        "accepted": false,
+        "xg_correction": null
+      }
+    ],
+    "original_mp_risk_xg": "0.17566",
+    "candidate_mp_xg_mass": "0.01053",
+    "unpaired_mp_without_candidate": 1,
+    "unpaired_nhl_without_candidate": 2,
+    "sog_accounting": {
+      "reg_mp": {
+        "LAK": 44,
+        "PIT": 11
+      },
+      "reg_nhl_pbp": {
+        "LAK": 44,
+        "PIT": 11
+      },
+      "exact_class_delta": {
+        "LAK": 0,
+        "PIT": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "LAK": 44,
+        "PIT": 11
+      },
+      "residual": {
+        "LAK": 0,
+        "PIT": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": true
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020554,
+    "cohort": "original_rejected",
+    "teams": [
+      "PIT",
+      "LAK"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 27,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 90,
+    "same_class": 90,
+    "class_conflicts": [],
+    "mp_only": [
+      {
+        "uid": "46996",
+        "order": 231,
+        "period": 2,
+        "time": 2358,
+        "team": "COL",
+        "player": 8484258,
+        "jersey": 70,
+        "x": 41,
+        "y": -37,
+        "event": "MISS",
+        "xg": "0.00224",
+        "shot_type": "WRIST",
+        "empty_net": "0"
+      }
+    ],
+    "nhl_only": [
+      {
+        "uid": 152,
+        "order": 175,
+        "period": 1,
+        "time": 717,
+        "team": "COL",
+        "player": 8486171,
+        "jersey": 13,
+        "x": -72,
+        "y": 0,
+        "event": "SHOT",
+        "shot_type": "wrist",
+        "owner": "COL"
+      }
+    ],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0.00224",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 1,
+    "unpaired_nhl_without_candidate": 1,
+    "sog_accounting": {
+      "reg_mp": {
+        "CAR": 31,
+        "COL": 33
+      },
+      "reg_nhl_pbp": {
+        "CAR": 31,
+        "COL": 34
+      },
+      "exact_class_delta": {
+        "CAR": 0,
+        "COL": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "CAR": 31,
+        "COL": 33
+      },
+      "residual": {
+        "CAR": 0,
+        "COL": 1
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020565,
+    "cohort": "original_rejected",
+    "teams": [
+      "COL",
+      "CAR"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 36,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 94,
+    "same_class": 94,
+    "class_conflicts": [],
+    "mp_only": [],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "CBJ": 30,
+        "LAK": 33
+      },
+      "reg_nhl_pbp": {
+        "CBJ": 30,
+        "LAK": 33
+      },
+      "exact_class_delta": {
+        "CBJ": 0,
+        "LAK": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "CBJ": 30,
+        "LAK": 33
+      },
+      "residual": {
+        "CBJ": 0,
+        "LAK": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020572,
+    "cohort": "original_rejected",
+    "teams": [
+      "CBJ",
+      "LAK"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 26,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": true
+  },
+  {
+    "exact_pairs": 76,
+    "same_class": 76,
+    "class_conflicts": [],
+    "mp_only": [],
+    "nhl_only": [
+      {
+        "uid": 1151,
+        "order": 821,
+        "period": 3,
+        "time": 3599,
+        "team": "VAN",
+        "player": 8481032,
+        "jersey": 47,
+        "x": -82,
+        "y": 0,
+        "event": "SHOT",
+        "shot_type": "backhand",
+        "owner": "VAN"
+      }
+    ],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 1,
+    "sog_accounting": {
+      "reg_mp": {
+        "UTA": 32,
+        "VAN": 20
+      },
+      "reg_nhl_pbp": {
+        "UTA": 32,
+        "VAN": 21
+      },
+      "exact_class_delta": {
+        "UTA": 0,
+        "VAN": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "UTA": 32,
+        "VAN": 20
+      },
+      "residual": {
+        "UTA": 0,
+        "VAN": 1
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020588,
+    "cohort": "original_rejected",
+    "teams": [
+      "VAN",
+      "UTA"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 21,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 79,
+    "same_class": 79,
+    "class_conflicts": [],
+    "mp_only": [],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "CHI": 28,
+        "PHI": 21
+      },
+      "reg_nhl_pbp": {
+        "CHI": 28,
+        "PHI": 21
+      },
+      "exact_class_delta": {
+        "CHI": 0,
+        "PHI": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "CHI": 28,
+        "PHI": 21
+      },
+      "residual": {
+        "CHI": 0,
+        "PHI": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020612,
+    "cohort": "recent_verified_control",
+    "teams": [
+      "CHI",
+      "PHI"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 23,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 83,
+    "same_class": 83,
+    "class_conflicts": [],
+    "mp_only": [],
+    "nhl_only": [
+      {
+        "uid": 1141,
+        "order": 241,
+        "period": 1,
+        "time": 1080,
+        "team": "CBJ",
+        "player": 8483432,
+        "jersey": 93,
+        "x": 75,
+        "y": -9,
+        "event": "SHOT",
+        "shot_type": "wrist",
+        "owner": "CBJ"
+      }
+    ],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 1,
+    "sog_accounting": {
+      "reg_mp": {
+        "CBJ": 27,
+        "EDM": 25
+      },
+      "reg_nhl_pbp": {
+        "CBJ": 28,
+        "EDM": 25
+      },
+      "exact_class_delta": {
+        "CBJ": 0,
+        "EDM": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "CBJ": 27,
+        "EDM": 25
+      },
+      "residual": {
+        "CBJ": 1,
+        "EDM": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020613,
+    "cohort": "recent_verified_control",
+    "teams": [
+      "CBJ",
+      "EDM"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 28,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 80,
+    "same_class": 80,
+    "class_conflicts": [],
+    "mp_only": [
+      {
+        "uid": "51135",
+        "order": 304,
+        "period": 3,
+        "time": 3491,
+        "team": "STL",
+        "player": 8480023,
+        "jersey": 18,
+        "x": 84,
+        "y": 9,
+        "event": "MISS",
+        "xg": "0.0782",
+        "shot_type": "TIP",
+        "empty_net": "0"
+      }
+    ],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0.0782",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 1,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "NYR": 19,
+        "STL": 29
+      },
+      "reg_nhl_pbp": {
+        "NYR": 19,
+        "STL": 29
+      },
+      "exact_class_delta": {
+        "NYR": 0,
+        "STL": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "NYR": 19,
+        "STL": 29
+      },
+      "residual": {
+        "NYR": 0,
+        "STL": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": true
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020614,
+    "cohort": "recent_verified_control",
+    "teams": [
+      "STL",
+      "NYR"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 33,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 74,
+    "same_class": 74,
+    "class_conflicts": [],
+    "mp_only": [],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "DAL": 17,
+        "MTL": 28
+      },
+      "reg_nhl_pbp": {
+        "DAL": 17,
+        "MTL": 28
+      },
+      "exact_class_delta": {
+        "DAL": 0,
+        "MTL": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "DAL": 17,
+        "MTL": 28
+      },
+      "residual": {
+        "DAL": 0,
+        "MTL": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020615,
+    "cohort": "recent_verified_control",
+    "teams": [
+      "MTL",
+      "DAL"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 24,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 79,
+    "same_class": 79,
+    "class_conflicts": [],
+    "mp_only": [],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "BOS": 16,
+        "NJD": 34
+      },
+      "reg_nhl_pbp": {
+        "BOS": 16,
+        "NJD": 34
+      },
+      "exact_class_delta": {
+        "BOS": 0,
+        "NJD": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "BOS": 16,
+        "NJD": 34
+      },
+      "residual": {
+        "BOS": 0,
+        "NJD": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020616,
+    "cohort": "recent_verified_control",
+    "teams": [
+      "NJD",
+      "BOS"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 29,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 83,
+    "same_class": 83,
+    "class_conflicts": [],
+    "mp_only": [],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "NYI": 28,
+        "OTT": 31
+      },
+      "reg_nhl_pbp": {
+        "NYI": 28,
+        "OTT": 31
+      },
+      "exact_class_delta": {
+        "NYI": 0,
+        "OTT": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "NYI": 28,
+        "OTT": 31
+      },
+      "residual": {
+        "NYI": 0,
+        "OTT": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020617,
+    "cohort": "recent_verified_control",
+    "teams": [
+      "NYI",
+      "OTT"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 34,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  },
+  {
+    "exact_pairs": 89,
+    "same_class": 89,
+    "class_conflicts": [],
+    "mp_only": [],
+    "nhl_only": [],
+    "ambiguous_groups": 0,
+    "candidates": [],
+    "original_mp_risk_xg": "0",
+    "candidate_mp_xg_mass": "0",
+    "unpaired_mp_without_candidate": 0,
+    "unpaired_nhl_without_candidate": 0,
+    "sog_accounting": {
+      "reg_mp": {
+        "ANA": 25,
+        "COL": 38
+      },
+      "reg_nhl_pbp": {
+        "ANA": 25,
+        "COL": 38
+      },
+      "exact_class_delta": {
+        "ANA": 0,
+        "COL": 0
+      },
+      "hypothetical_reg_mp_after_class_only": {
+        "ANA": 25,
+        "COL": 38
+      },
+      "residual": {
+        "ANA": 0,
+        "COL": 0
+      },
+      "class_only_explains_all_event_differences": false,
+      "count_equal_not_event_proof": false
+    },
+    "production_approved": false,
+    "xg_correction": null,
+    "nhl_only_xg": null,
+    "game": 2026020618,
+    "cohort": "recent_verified_control",
+    "teams": [
+      "ANA",
+      "COL"
+    ],
+    "block_coverage": {
+      "reg_block_rows": 35,
+      "unusable_block_rows": 0
+    },
+    "nhl_summary_difference": false
+  }
+]

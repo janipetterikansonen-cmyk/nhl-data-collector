@@ -1,0 +1,349 @@
+{
+  "scope": "SIMULATION_ONLY",
+  "n": 30,
+  "known_diagnostic_found": 30,
+  "other_candidate_total": 0,
+  "auto_approvals": 0,
+  "rows": [
+    {
+      "game": 2026020612,
+      "mode": "TIME_1",
+      "mp_uid": "51020",
+      "nhl_uid": 636,
+      "known_diagnostic_found": true,
+      "candidate_status": [
+        "HOLD_CONTEXT_CANDIDATE"
+      ],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020612,
+      "mode": "TIME_7",
+      "mp_uid": "51020",
+      "nhl_uid": 636,
+      "known_diagnostic_found": true,
+      "candidate_status": [
+        "HOLD_EXTENDED_TIME_SENSITIVITY"
+      ],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020612,
+      "mode": "CLASS",
+      "mp_uid": "51020",
+      "nhl_uid": 636,
+      "known_diagnostic_found": true,
+      "candidate_status": [],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020612,
+      "mode": "PLAYER",
+      "mp_uid": "51020",
+      "nhl_uid": 636,
+      "known_diagnostic_found": true,
+      "candidate_status": [
+        "HOLD_SHOOTER_IDENTITY"
+      ],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020612,
+      "mode": "COORDINATE",
+      "mp_uid": "51020",
+      "nhl_uid": 636,
+      "known_diagnostic_found": true,
+      "candidate_status": [
+        "HOLD_COORDINATE_CHANGE"
+      ],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020612,
+      "mode": "NHL_MISSING",
+      "mp_uid": "51020",
+      "nhl_uid": 636,
+      "known_diagnostic_found": true,
+      "candidate_status": [],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020615,
+      "mode": "TIME_1",
+      "mp_uid": "51268",
+      "nhl_uid": 528,
+      "known_diagnostic_found": true,
+      "candidate_status": [
+        "HOLD_CONTEXT_CANDIDATE"
+      ],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020615,
+      "mode": "TIME_7",
+      "mp_uid": "51268",
+      "nhl_uid": 528,
+      "known_diagnostic_found": true,
+      "candidate_status": [
+        "HOLD_EXTENDED_TIME_SENSITIVITY"
+      ],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020615,
+      "mode": "CLASS",
+      "mp_uid": "51268",
+      "nhl_uid": 528,
+      "known_diagnostic_found": true,
+      "candidate_status": [],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020615,
+      "mode": "PLAYER",
+      "mp_uid": "51268",
+      "nhl_uid": 528,
+      "known_diagnostic_found": true,
+      "candidate_status": [
+        "HOLD_SHOOTER_IDENTITY"
+      ],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020615,
+      "mode": "COORDINATE",
+      "mp_uid": "51268",
+      "nhl_uid": 528,
+      "known_diagnostic_found": true,
+      "candidate_status": [
+        "HOLD_COORDINATE_CHANGE"
+      ],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020615,
+      "mode": "NHL_MISSING",
+      "mp_uid": "51268",
+      "nhl_uid": 528,
+      "known_diagnostic_found": true,
+      "candidate_status": [],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020616,
+      "mode": "TIME_1",
+      "mp_uid": "51353",
+      "nhl_uid": 625,
+      "known_diagnostic_found": true,
+      "candidate_status": [
+        "HOLD_CONTEXT_CANDIDATE"
+      ],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020616,
+      "mode": "TIME_7",
+      "mp_uid": "51353",
+      "nhl_uid": 625,
+      "known_diagnostic_found": true,
+      "candidate_status": [
+        "HOLD_EXTENDED_TIME_SENSITIVITY"
+      ],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020616,
+      "mode": "CLASS",
+      "mp_uid": "51353",
+      "nhl_uid": 625,
+      "known_diagnostic_found": true,
+      "candidate_status": [],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020616,
+      "mode": "PLAYER",
+      "mp_uid": "51353",
+      "nhl_uid": 625,
+      "known_diagnostic_found": true,
+      "candidate_status": [
+        "HOLD_SHOOTER_IDENTITY"
+      ],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020616,
+      "mode": "COORDINATE",
+      "mp_uid": "51353",
+      "nhl_uid": 625,
+      "known_diagnostic_found": true,
+      "candidate_status": [
+        "HOLD_COORDINATE_CHANGE"
+      ],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020616,
+      "mode": "NHL_MISSING",
+      "mp_uid": "51353",
+      "nhl_uid": 625,
+      "known_diagnostic_found": true,
+      "candidate_status": [],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020617,
+      "mode": "TIME_1",
+      "mp_uid": "51435",
+      "nhl_uid": 714,
+      "known_diagnostic_found": true,
+      "candidate_status": [
+        "HOLD_CONTEXT_CANDIDATE"
+      ],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020617,
+      "mode": "TIME_7",
+      "mp_uid": "51435",
+      "nhl_uid": 714,
+      "known_diagnostic_found": true,
+      "candidate_status": [
+        "HOLD_EXTENDED_TIME_SENSITIVITY"
+      ],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020617,
+      "mode": "CLASS",
+      "mp_uid": "51435",
+      "nhl_uid": 714,
+      "known_diagnostic_found": true,
+      "candidate_status": [],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020617,
+      "mode": "PLAYER",
+      "mp_uid": "51435",
+      "nhl_uid": 714,
+      "known_diagnostic_found": true,
+      "candidate_status": [
+        "HOLD_SHOOTER_IDENTITY"
+      ],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020617,
+      "mode": "COORDINATE",
+      "mp_uid": "51435",
+      "nhl_uid": 714,
+      "known_diagnostic_found": true,
+      "candidate_status": [
+        "HOLD_COORDINATE_CHANGE"
+      ],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020617,
+      "mode": "NHL_MISSING",
+      "mp_uid": "51435",
+      "nhl_uid": 714,
+      "known_diagnostic_found": true,
+      "candidate_status": [],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020618,
+      "mode": "TIME_1",
+      "mp_uid": "51519",
+      "nhl_uid": 597,
+      "known_diagnostic_found": true,
+      "candidate_status": [
+        "HOLD_CONTEXT_CANDIDATE"
+      ],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020618,
+      "mode": "TIME_7",
+      "mp_uid": "51519",
+      "nhl_uid": 597,
+      "known_diagnostic_found": true,
+      "candidate_status": [
+        "HOLD_EXTENDED_TIME_SENSITIVITY"
+      ],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020618,
+      "mode": "CLASS",
+      "mp_uid": "51519",
+      "nhl_uid": 597,
+      "known_diagnostic_found": true,
+      "candidate_status": [],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020618,
+      "mode": "PLAYER",
+      "mp_uid": "51519",
+      "nhl_uid": 597,
+      "known_diagnostic_found": true,
+      "candidate_status": [
+        "HOLD_SHOOTER_IDENTITY"
+      ],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020618,
+      "mode": "COORDINATE",
+      "mp_uid": "51519",
+      "nhl_uid": 597,
+      "known_diagnostic_found": true,
+      "candidate_status": [
+        "HOLD_COORDINATE_CHANGE"
+      ],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    },
+    {
+      "game": 2026020618,
+      "mode": "NHL_MISSING",
+      "mp_uid": "51519",
+      "nhl_uid": 597,
+      "known_diagnostic_found": true,
+      "candidate_status": [],
+      "other_candidates": 0,
+      "source_mutation_only": true
+    }
+  ]
+}
