@@ -1,0 +1,149 @@
+{
+  "archive_sha256": "465a29a7cd95c4063f96650b47ee90a4b5fc24f2321be346a2e1808b8e10300c",
+  "expected_xg_events": {
+    "2026020120": 87,
+    "2026020124": 90,
+    "2026020151": 87
+  },
+  "guardrails": [
+    "separate explicit approval",
+    "exact gameId/teamId/jersey/playerId/raw HTML heading and full PBP/shift/raw/lineage/HTML pins",
+    "only the four exact observed headings; no fuzzy matching or all-game alias",
+    "strict parser and original raw gate remain HOLD, no source modification",
+    "whole-game shift order/clock replay and xG/features/lineage exact or HOLD",
+    "zero new NHL GET, no OddsPapi, no production approval"
+  ],
+  "original_gate_unchanged": true,
+  "production_approved": false,
+  "rows": [
+    {
+      "archived_shift_names": [
+        "William Borgen"
+      ],
+      "gameId": 2026020120,
+      "html_heading": "17 BORGEN, WILLIAM",
+      "html_sha256": "73701c485f778b05534cbcb8513f66be7a5f2d679300669a649d8acfd5881757",
+      "input_pins": {
+        "away.raw": "73701c485f778b05534cbcb8513f66be7a5f2d679300669a649d8acfd5881757",
+        "direct-lineage.json": "389c386d4f86f1dacd51a82172c72ea537d9fd4896836058b3a03f8946b70acf",
+        "fast-events.json": "1a1fc1b984b17585aec9acb2dc7a3d953a9b16f60f5fb7c2a20e57b5485a9126",
+        "fast-raw.json": "99c40f1e136e5392a4c33df3c9e5ef3b0b275d651655a6112b8947ff21cce591",
+        "fast-shift-source.json": "8c735cc756f2a33f8dd36893360b03c9ae0abca9f4ca2eb89c2f8cf5b2c83804",
+        "home.raw": "f251a5a308bc21925acc8280585880cd9da42f2666f5268bb27e46733592fe26",
+        "pbp.json": "cd745c8f3812f2ae42e6ec424b6f6e709154f10f8743f4ab28c8ec9e362997b7"
+      },
+      "jersey": 17,
+      "match": "BOS@ANA",
+      "playerId": 8478840,
+      "proposed_only": true,
+      "roster_first": {
+        "cs": "William",
+        "de": "William",
+        "default": "Will",
+        "es": "William",
+        "fi": "William",
+        "sk": "William",
+        "sv": "William"
+      },
+      "roster_last": {
+        "default": "Borgen"
+      },
+      "shift_rows": 25,
+      "side": "away",
+      "teamId": 6
+    },
+    {
+      "archived_shift_names": [
+        "Freddy Gaudreau"
+      ],
+      "gameId": 2026020124,
+      "html_heading": "89 GAUDREAU, FREDDY",
+      "html_sha256": "70727a952040849bb71cdb883ba09eec2435b5b9fafc697f2061b56662c77c02",
+      "input_pins": {
+        "away.raw": "70727a952040849bb71cdb883ba09eec2435b5b9fafc697f2061b56662c77c02",
+        "direct-lineage.json": "abc4ad0eab019f95bbf8b6df4688128fde4c8cc2add18a7cd7a28d619852b401",
+        "fast-events.json": "e160d8caa46f966270bbb404693cb53bf74661659c363922b5071543516b5221",
+        "fast-raw.json": "acbab57dedf47ca612c043e9c7ed47d46e05f656b34e7b2a226454965f4ee50e",
+        "fast-shift-source.json": "32462f8bf5ec5c0848b284d6c82ab047fdf17a4c8fa7a3348e463a76ae0e97b4",
+        "home.raw": "86543c7cee2c317d577cb741cbf3e6d874274c4622a5e7e49b8285bd8dec83de",
+        "pbp.json": "465ace08a756a50e85e7e19eac384ea819843af3a60424a3536f6503336aa680"
+      },
+      "jersey": 89,
+      "match": "SEA@FLA",
+      "playerId": 8477919,
+      "proposed_only": true,
+      "roster_first": {
+        "default": "Frederick"
+      },
+      "roster_last": {
+        "default": "Gaudreau"
+      },
+      "shift_rows": 20,
+      "side": "away",
+      "teamId": 55
+    },
+    {
+      "archived_shift_names": [
+        "Jeff Viel"
+      ],
+      "gameId": 2026020151,
+      "html_heading": "25 VIEL, JEFF",
+      "html_sha256": "3365e4abb0b39d12eee170b34ec087e201be2a7af98feeb52537c17500e3dede",
+      "input_pins": {
+        "away.raw": "3365e4abb0b39d12eee170b34ec087e201be2a7af98feeb52537c17500e3dede",
+        "direct-lineage.json": "68f8362d19a92b9e3691ed52ce7cdf4d69b4e1781762c4759345f5cb6e03851c",
+        "fast-events.json": "394c21160114a0b5e59336e706d194c002dfb3c31e09da3cbc38ca61957e8f59",
+        "fast-raw.json": "68aae52ddb09d403f046758644f157c190139d329e2d78db9ecc90dae48a3912",
+        "fast-shift-source.json": "5cec7a2eb5553e017d795de38f943cdb148522cc386d495cae01dbff20c5340d",
+        "home.raw": "8b6e842063c5893d22c8b00d5033551d8effbdcf774fe9de7a4ea420507235dc",
+        "pbp.json": "a29a59493fae671fed0eef7cb1e91ba2add1ccf6d7b437d7c77e1ca5ed2d2000"
+      },
+      "jersey": 25,
+      "match": "TBL@VGK",
+      "playerId": 8479705,
+      "proposed_only": true,
+      "roster_first": {
+        "default": "Jeffrey"
+      },
+      "roster_last": {
+        "default": "Viel"
+      },
+      "shift_rows": 18,
+      "side": "away",
+      "teamId": 14
+    },
+    {
+      "additional_html_only": true,
+      "archived_shift_names": [
+        "A.J. Greer"
+      ],
+      "gameId": 2026020120,
+      "html_heading": "18 GREER, ANTHONY-JOHN (AJ)",
+      "html_sha256": "f251a5a308bc21925acc8280585880cd9da42f2666f5268bb27e46733592fe26",
+      "input_pins": {
+        "away.raw": "73701c485f778b05534cbcb8513f66be7a5f2d679300669a649d8acfd5881757",
+        "direct-lineage.json": "389c386d4f86f1dacd51a82172c72ea537d9fd4896836058b3a03f8946b70acf",
+        "fast-events.json": "1a1fc1b984b17585aec9acb2dc7a3d953a9b16f60f5fb7c2a20e57b5485a9126",
+        "fast-raw.json": "99c40f1e136e5392a4c33df3c9e5ef3b0b275d651655a6112b8947ff21cce591",
+        "fast-shift-source.json": "8c735cc756f2a33f8dd36893360b03c9ae0abca9f4ca2eb89c2f8cf5b2c83804",
+        "home.raw": "f251a5a308bc21925acc8280585880cd9da42f2666f5268bb27e46733592fe26",
+        "pbp.json": "cd745c8f3812f2ae42e6ec424b6f6e709154f10f8743f4ab28c8ec9e362997b7"
+      },
+      "jersey": 18,
+      "match": "BOS@ANA",
+      "playerId": 8478421,
+      "proposed_only": true,
+      "roster_first": {
+        "default": "A.J."
+      },
+      "roster_last": {
+        "default": "Greer"
+      },
+      "shift_rows": 15,
+      "side": "home",
+      "teamId": 24
+    }
+  ],
+  "scope": "TEST_ONLY_PROPOSED_NOT_AUTHORIZED",
+  "source_requests": 0
+}
