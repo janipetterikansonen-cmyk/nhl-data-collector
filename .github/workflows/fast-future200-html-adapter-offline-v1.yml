@@ -83,6 +83,7 @@ jobs:
         if: always()
         run: |
           mkdir -p adapter-evidence
+          python -c 'import json,os; json.dump({"scope":"TEST_ONLY","production_approved":False,"run_id":os.environ["GITHUB_RUN_ID"],"run_attempt":os.environ["GITHUB_RUN_ATTEMPT"],"head_sha":os.environ["GITHUB_SHA"],"no_new_nhl_calls":True},open("adapter-evidence/attempt-receipt.json","w"),sort_keys=True)'
           for f in route-receipt.json environment-audit.json; do if test -f "$f"; then cp "$f" adapter-evidence/; fi; done
           if test -f os-audit/verification.json; then cp os-audit/verification.json adapter-evidence/os-verification.json; fi
           if test -f source-lock/SHA256SUMS; then cp source-lock/SHA256SUMS adapter-evidence/package-sha256sums; fi
