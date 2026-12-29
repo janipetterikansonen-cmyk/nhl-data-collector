@@ -71,9 +71,9 @@ jobs:
           curl --silent --show-error --fail --location --retry 2 -H "Authorization: Bearer $GH_TEST_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/18067581422/zip" -o prior-batch02.zip
           python test-only/fast-future200-campaign/fehervary_html_controls.py preflight prior-batch01.zip prior-batch02.zip expansion-evidence
           EXPANSION_ROOT="$PWD/expansion-evidence" python test-only/fast-future200-campaign/test_fehervary_controls.py 2>&1 | tee expansion-evidence/source-tests.log
-          curl --silent --show-error --fail --location --retry 2 -H "Authorization: Bearer $GH_TEST_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/18142046423/zip" -o prior-stage13.zip
-          echo "a6ab11f338ef2cdd21954a333cf2e8dd9350348777cbef13ae9be6ba061eaf54  prior-stage13.zip" | sha256sum -c
-          STAGE13_RUN="$PWD/prior-stage13.zip" python test-only/fast-future200-campaign/test_fehervary_comparison.py 2>&1 | tee expansion-evidence/comparison-tests.log
+          curl --silent --show-error --fail --location --retry 2 -H "Authorization: Bearer $GH_TEST_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/18142046423/zip" -o stage13-run.zip
+          echo "a6ab11f338ef2cdd21954a333cf2e8dd9350348777cbef13ae9be6ba061eaf54  stage13-run.zip" | sha256sum -c
+          STAGE13_RUN="$PWD/stage13-run.zip" python test-only/fast-future200-campaign/test_fehervary_comparison.py 2>&1 | tee expansion-evidence/comparison-tests.log
       - name: One fixed max-six-request Fehervary HTML diagnostic
         run: python test-only/fast-future200-campaign/fehervary_html_controls.py collect expansion-evidence
       - name: Strict offline structure and original shift multiset comparison
@@ -99,7 +99,7 @@ jobs:
         if: always()
         run: |
           mkdir -p expansion-evidence
-          python -c 'import json,os; json.dump({"scope":"TEST_ONLY","production_approved":False,"run_id":os.environ["GITHUB_RUN_ID"],"run_attempt":os.environ["GITHUB_RUN_ATTEMPT"],"head_sha":os.environ["GITHUB_SHA"],"prior_os_hold_run":52534085613},open("expansion-evidence/attempt-receipt.json","w"),sort_keys=True)'
+          python -c 'import json,os; json.dump({"scope":"TEST_ONLY","production_approved":False,"run_id":os.environ["GITHUB_RUN_ID"],"run_attempt":os.environ["GITHUB_RUN_ATTEMPT"],"head_sha":os.environ["GITHUB_SHA"],"prior_os_hold_run":52534085613,"prior_preflight_hold_run":52534382486},open("expansion-evidence/attempt-receipt.json","w"),sort_keys=True)'
           for f in route-receipt.json environment-audit.json; do if test -f "$f"; then cp "$f" expansion-evidence/; fi; done
           if test -f os-audit/verification.json; then cp os-audit/verification.json expansion-evidence/os-verification.json; fi
           if test -f source-lock/SHA256SUMS; then cp source-lock/SHA256SUMS expansion-evidence/package-sha256sums; fi
