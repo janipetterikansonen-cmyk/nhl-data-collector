@@ -1,0 +1,120 @@
+name: FastRhockey fixed 4-control HTML expansion TEST ONLY
+on:
+  push:
+    branches: [test-only/xg-replay59-20261225]
+    paths: ['.github/workflows/fast-future200-html-control-expansion-v1.yml']
+concurrency:
+  group: fast-future200-source-campaign-v1
+  cancel-in-progress: false
+permissions:
+  contents: read
+  actions: read
+jobs:
+  recheck:
+    if: github.ref == 'refs/heads/test-only/xg-replay59-20261225' && github.run_attempt == '1'
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a
+        with:
+          r-version: '4.6.2'
+      - name: Verify OS/runtime and select only permitted route
+        id: route
+        run: |
+          python scripts/test_verify_fastrhockey_os.py
+          set +e
+          bash scripts/capture_fastrhockey_os.sh
+          rc=$?
+          set -e
+          test "$rc" -eq 0 || test "$rc" -eq 2
+          python test-only/fast-future200-os-candidate/route_gate.py data/audit/fastrhockey-os-baseline-20261223.sha256 test-only/fast-future200-os-candidate/aws-candidate.sha256 os-audit
+          python -c 'import json; r=json.load(open("route-receipt.json")); assert r["original_gate"]=="PASS" and r["route"]=="ORIGINAL_SOURCE19_TEST_ONLY" and r["production_approved"] is False'
+      - run: |
+          mkdir -p source-lock/python source-lock/r
+          pip download --only-binary=:all: --no-deps -d source-lock/python requests==2.34.2 certifi==2026.11.20 charset_normalizer==3.5.3 idna==3.22 urllib3==2.8.1
+      - name: Download exact R package archives
+        run: |
+          Rscript -e 'install.packages("jsonlite", repos="https://packagemanager.posit.co/cran/__linux__/resolute/2026-12-22")'
+          Rscript -e 'm <- jsonlite::fromJSON("data/audit/fastrhockey-environment-observed-20261222.json"); repo <- "https://packagemanager.posit.co/cran/__linux__/resolute/2026-12-22"; for(p in names(m$packages)) {v <- m$packages[[p]]; file <- paste0(p,"_",v,".tar.gz"); url <- if(p=="jsonlite") paste0("https://cran.r-project.org/src/contrib/Archive/jsonlite/",file) else paste0(repo,"/src/contrib/",file); download.file(url,file.path("source-lock/r",file),mode="wb",quiet=TRUE)}'
+      - name: Capture missing explicit digest dependency
+        run: |
+          curl --fail --location --retry 3 'https://packagemanager.posit.co/cran/__linux__/resolute/2026-12-22/src/contrib/digest_0.6.39.tar.gz' -o source-lock/r/digest_0.6.39.tar.gz
+          sha256sum source-lock/r/digest_0.6.39.tar.gz
+      - name: Record archive hashes
+        run: |
+          cd source-lock
+          find python r -type f -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS
+          test "$(wc -l < SHA256SUMS)" -eq 51
+          cmp SHA256SUMS ../data/audit/fastrhockey-source-lock-v2-20261223.sha256
+          sha256sum -c ../data/audit/fastrhockey-source-lock-v2-20261223.sha256
+      - name: Install verified Python wheels
+        run: pip install --no-index --no-deps source-lock/python/*.whl
+      - name: Install verified R archives
+        run: |
+          Rscript -e 'dir.create("verified-r-library",showWarnings=FALSE); files <- list.files("source-lock/r",full.names=TRUE); db <- lapply(files,function(f){d<-tempfile();dir.create(d);untar(f,exdir=d);read.dcf(list.files(d,pattern="^DESCRIPTION$",recursive=TRUE,full.names=TRUE)[1])}); names(files)<-vapply(db,function(d)d[1,"Package"],""); names(db)<-names(files); deps<-lapply(db,function(d){s<-paste(d[1,intersect(colnames(d),c("Depends","Imports","LinkingTo"))],collapse=","); intersect(trimws(gsub("\\s*\\([^)]*\\)","",strsplit(s,",")[[1]])),names(files))}); done<-character(); while(length(done)<length(files)){ready<-setdiff(names(files)[vapply(deps,function(x)all(x %in% done),TRUE)],done); stopifnot(length(ready)>0); for(p in ready){install.packages(files[[p]],repos=NULL,type="source",lib="verified-r-library"); stopifnot(p %in% rownames(installed.packages(lib.loc="verified-r-library"))); done<-c(done,p)}}'
+          R_LIBS_USER="$PWD/verified-r-library" Rscript scripts/audit_fastrhockey_environment.R
+      - run: echo "R_LIBS_USER=$PWD/verified-r-library" >> "$GITHUB_ENV"
+
+
+      - name: Verify fixed control archives and prior encoding tests
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_RUN_ATTEMPT" = 1
+          python -c 'import json; e=json.load(open("environment-audit.json")); o=json.load(open("os-audit/verification.json")); assert e["baseline_match"] and e["observed_match"] and e["packages"]["fastRhockey"]=="1.0.0" and len(o["checks"])==8 and all(x["match"] for x in o["checks"].values())'
+          curl --silent --show-error --fail --location --retry 2 -H "Authorization: Bearer $GH_TEST_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/18065957739/zip" -o prior-batch01.zip
+          curl --silent --show-error --fail --location --retry 2 -H "Authorization: Bearer $GH_TEST_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/18122685926/zip" -o prior-adapter.zip
+          python test-only/fast-future200-campaign/expand_html_controls.py preflight prior-batch01.zip prior-adapter.zip expansion-evidence
+          EXPANSION_ROOT="$PWD/expansion-evidence" python test-only/fast-future200-campaign/test_expand.py 2>&1 | tee expansion-evidence/source-tests.log
+          PRIOR_ROOT="$PWD/expansion-evidence/prior" python test-only/fast-future200-campaign/test_encoding_gate.py 2>&1 | tee expansion-evidence/encoding-tests.log
+          python test-only/fast-future200-campaign/encoding_gate.py expansion-evidence/prior 2026020152 2026020153 > expansion-evidence/prior-control-encoding.json
+      - name: One fixed max-eight-request control HTML diagnostic
+        run: python test-only/fast-future200-campaign/expand_html_controls.py collect expansion-evidence
+      - name: Strict offline structure and original shift multiset comparison
+        if: always()
+        run: |
+          test -f expansion-evidence/request-summary.json
+          python test-only/fast-future200-campaign/expand_html_controls.py analyse expansion-evidence
+      - name: Offline xG replay for structural controls only
+        if: always()
+        run: |
+          test -f expansion-evidence/expanded-adapter-report.json
+          export http_proxy=http://127.0.0.1:9 https_proxy=http://127.0.0.1:9 HTTP_PROXY=http://127.0.0.1:9 HTTPS_PROXY=http://127.0.0.1:9 ALL_PROXY=http://127.0.0.1:9 NO_PROXY="" no_proxy=""
+          Rscript test-only/fast-future200-campaign/expanded_html_replay.R expansion-evidence
+      - name: Compare original raw and exact identity-bound encoding candidate
+        if: always()
+        run: |
+          test -f expansion-evidence/expanded-adapter-report.json
+          python test-only/fast-future200-campaign/encoding_gate.py expansion-evidence 2026020086 2026020106 2026020113 2026020128 > expansion-evidence/expanded-encoding-report.json
+          cat expansion-evidence/expanded-encoding-report.json
+          python -c 'import json; r=json.load(open("expansion-evidence/expanded-encoding-report.json")); assert len(r["games"])==4 and all(g["original_raw_gate"]=="PASS" for g in r["games"])'
+      - name: Seal evidence even on any HOLD
+        if: always()
+        run: |
+          mkdir -p expansion-evidence
+          python -c 'import json,os; json.dump({"scope":"TEST_ONLY","production_approved":False,"run_id":os.environ["GITHUB_RUN_ID"],"run_attempt":os.environ["GITHUB_RUN_ATTEMPT"],"head_sha":os.environ["GITHUB_SHA"]},open("expansion-evidence/attempt-receipt.json","w"),sort_keys=True)'
+          for f in route-receipt.json environment-audit.json; do if test -f "$f"; then cp "$f" expansion-evidence/; fi; done
+          if test -f os-audit/verification.json; then cp os-audit/verification.json expansion-evidence/os-verification.json; fi
+          if test -f source-lock/SHA256SUMS; then cp source-lock/SHA256SUMS expansion-evidence/package-sha256sums; fi
+          python test-only/fast-future200-campaign/seal.py seal expansion-evidence
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        id: evidence_upload
+        with:
+          name: fast-future200-html-expansion-${{ github.run_id }}-${{ github.run_attempt }}
+          path: expansion-evidence/
+          if-no-files-found: error
+      - name: Byte-exact uploaded evidence
+        if: always() && steps.evidence_upload.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.evidence_upload.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.evidence_upload.outputs.artifact-digest }}
+        run: |
+          curl --silent --show-error --fail --location --retry 2 -H "Authorization: Bearer $GH_TEST_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o expansion-readback.zip
+          python test-only/fast-future200-campaign/seal.py readback expansion-evidence expansion-readback.zip "$ART_DIGEST" expansion-readback.json

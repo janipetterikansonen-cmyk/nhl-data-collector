@@ -1,0 +1,32 @@
+import os,pathlib,json,tempfile,unittest,shutil
+import expand_html_controls as e
+from unittest.mock import patch
+ROOT=pathlib.Path(os.getenv('EXPANSION_ROOT','fast_future200_stage13/local-preflight'))
+class Test(unittest.TestCase):
+ def test_sample(self):
+  self.assertEqual(len(e.SAMPLE),4)
+  self.assertEqual(len({e.url(g,s) for g in e.SAMPLE for s in ('home','away')}),8)
+  self.assertTrue(all('www.nhl.com/scores/htmlreports/20262027/T' in e.url(g,s) for g in e.SAMPLE for s in ('home','away')))
+ def test_prior_pin(self):
+  p=json.loads((ROOT/'sample-plan.json').read_bytes());self.assertEqual(p['max_nhl_requests'],8)
+  for g,(label,pin) in e.SAMPLE.items():self.assertEqual(e.sha((ROOT/str(g)/'pbp.json').read_bytes()),pin)
+ def test_no_alt_os_source(self):
+  with tempfile.TemporaryDirectory() as t:
+   path=pathlib.Path(t);(path/'route-receipt.json').write_text(json.dumps({'route':'AWS_FROZEN_ONLY','original_gate':'HOLD','production_approved':False}))
+   with patch.object(e,'P',lambda _:path/'route-receipt.json'),patch.object(e,'fetch') as f:
+    self.assertRaises(ValueError,e.collect,ROOT);f.assert_not_called()
+ def test_stop_after_transport(self):
+  with tempfile.TemporaryDirectory() as t:
+   path=pathlib.Path(t);(path/'route-receipt.json').write_text(json.dumps({'route':'ORIGINAL_SOURCE19_TEST_ONLY','original_gate':'PASS','production_approved':False}))
+   for g in e.SAMPLE:(path/str(g)).mkdir()
+   with patch.object(e,'P',lambda _:path/'route-receipt.json'),patch.dict(os.environ,{'GITHUB_REF':'refs/heads/test-only/xg-replay59-20261225','GITHUB_RUN_ATTEMPT':'1'}),patch.object(e,'fetch') as f,patch.object(e,'verify',return_value=({},b'', ['transport/status/url'])):
+    self.assertRaises(ValueError,e.collect,path);self.assertEqual(f.call_count,1)
+    r=json.loads((path/'request-summary.json').read_bytes());self.assertEqual(r['requests'],1)
+ def test_already_attempted(self):
+  with tempfile.TemporaryDirectory() as t:
+   path=pathlib.Path(t);(path/'route-receipt.json').write_text(json.dumps({'route':'ORIGINAL_SOURCE19_TEST_ONLY','original_gate':'PASS','production_approved':False}))
+   for g in e.SAMPLE:(path/str(g)).mkdir()
+   (path/str(next(iter(e.SAMPLE)))/'home.raw').write_text('prior')
+   with patch.object(e,'P',lambda _:path/'route-receipt.json'),patch.dict(os.environ,{'GITHUB_REF':'refs/heads/test-only/xg-replay59-20261225','GITHUB_RUN_ATTEMPT':'1'}),patch.object(e,'fetch') as f:
+    self.assertRaises(ValueError,e.collect,path);f.assert_not_called()
+if __name__=='__main__':unittest.main(verbosity=2)
