@@ -1,0 +1,2722 @@
+[
+  {
+    "id": 2026020431,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020431,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "NYR": 29,
+        "CAR": 35
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "NYR": 30,
+        "CAR": 35
+      },
+      "mp_reg_sog": {
+        "NYR": 30,
+        "CAR": 35
+      },
+      "nhl_pbp_full_sog": {
+        "NYR": 29,
+        "CAR": 35
+      },
+      "nhl_landing_full_sog": {
+        "NYR": 29,
+        "CAR": 35
+      },
+      "sog_delta_vs_official": {
+        "NYR": 1,
+        "CAR": 0
+      },
+      "raw_mp_xg60_diagnostic": {
+        "NYR": 3.00039,
+        "CAR": 5.08278
+      },
+      "mp_risk_xg": {
+        "NYR": 0.05429,
+        "CAR": 0.0
+      },
+      "class_diff_count": 0,
+      "mp_only_count": 1,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "BLOCK_CANDIDATE",
+        "MP_ONLY",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020432,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020432,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "PIT": 25,
+        "CBJ": 31
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "PIT": 25,
+        "CBJ": 30
+      },
+      "mp_reg_sog": {
+        "PIT": 25,
+        "CBJ": 30
+      },
+      "nhl_pbp_full_sog": {
+        "PIT": 25,
+        "CBJ": 31
+      },
+      "nhl_landing_full_sog": {
+        "PIT": 25,
+        "CBJ": 31
+      },
+      "sog_delta_vs_official": {
+        "PIT": 0,
+        "CBJ": -1
+      },
+      "raw_mp_xg60_diagnostic": {
+        "PIT": 4.65192,
+        "CBJ": 2.73497
+      },
+      "mp_risk_xg": {
+        "PIT": 0.00401,
+        "CBJ": 0.02491
+      },
+      "class_diff_count": 1,
+      "mp_only_count": 1,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "EVENT_CLASS_MISMATCH",
+        "MP_ONLY",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020435,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020435,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "UTA": 21,
+        "MTL": 32
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "UTA": 21,
+        "MTL": 31
+      },
+      "mp_reg_sog": {
+        "UTA": 17,
+        "MTL": 29
+      },
+      "nhl_pbp_full_sog": {
+        "UTA": 21,
+        "MTL": 32
+      },
+      "nhl_landing_full_sog": {
+        "UTA": 21,
+        "MTL": 32
+      },
+      "sog_delta_vs_official": {
+        "UTA": 0,
+        "MTL": -1
+      },
+      "raw_mp_xg60_diagnostic": {
+        "UTA": 2.0145,
+        "MTL": 3.20103
+      },
+      "mp_risk_xg": {
+        "UTA": 0.0,
+        "MTL": 0.41286
+      },
+      "class_diff_count": 1,
+      "mp_only_count": 1,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "BLOCK_CANDIDATE",
+        "EVENT_CLASS_MISMATCH",
+        "MP_ONLY",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020437,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020437,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "NJD": 33,
+        "SJS": 23
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "NJD": 34,
+        "SJS": 22
+      },
+      "mp_reg_sog": {
+        "NJD": 34,
+        "SJS": 22
+      },
+      "nhl_pbp_full_sog": {
+        "NJD": 33,
+        "SJS": 23
+      },
+      "nhl_landing_full_sog": {
+        "NJD": 33,
+        "SJS": 23
+      },
+      "sog_delta_vs_official": {
+        "NJD": 1,
+        "SJS": -1
+      },
+      "raw_mp_xg60_diagnostic": {
+        "NJD": 4.3493,
+        "SJS": 3.4539
+      },
+      "mp_risk_xg": {
+        "NJD": 0.11352,
+        "SJS": 0.13516
+      },
+      "class_diff_count": 1,
+      "mp_only_count": 2,
+      "nhl_only_count": 2,
+      "reason_codes": [
+        "EVENT_CLASS_MISMATCH",
+        "MP_ONLY",
+        "NHL_ONLY",
+        "OFFICIAL_SOG_MISMATCH",
+        "SHOOTER_CANDIDATE",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020438,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020438,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "NYI": 25,
+        "FLA": 31
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "NYI": 24,
+        "FLA": 29
+      },
+      "mp_reg_sog": {
+        "NYI": 24,
+        "FLA": 29
+      },
+      "nhl_pbp_full_sog": {
+        "NYI": 25,
+        "FLA": 31
+      },
+      "nhl_landing_full_sog": {
+        "NYI": 25,
+        "FLA": 31
+      },
+      "sog_delta_vs_official": {
+        "NYI": -1,
+        "FLA": -2
+      },
+      "raw_mp_xg60_diagnostic": {
+        "NYI": 2.89446,
+        "FLA": 3.34568
+      },
+      "mp_risk_xg": {
+        "NYI": 0.0,
+        "FLA": 0.15396
+      },
+      "class_diff_count": 2,
+      "mp_only_count": 0,
+      "nhl_only_count": 1,
+      "reason_codes": [
+        "EVENT_CLASS_MISMATCH",
+        "NHL_ONLY",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020439,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020439,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "WSH": 21,
+        "VAN": 22
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "WSH": 21,
+        "VAN": 23
+      },
+      "mp_reg_sog": {
+        "WSH": 21,
+        "VAN": 23
+      },
+      "nhl_pbp_full_sog": {
+        "WSH": 21,
+        "VAN": 22
+      },
+      "nhl_landing_full_sog": {
+        "WSH": 21,
+        "VAN": 22
+      },
+      "sog_delta_vs_official": {
+        "WSH": 0,
+        "VAN": 1
+      },
+      "raw_mp_xg60_diagnostic": {
+        "WSH": 3.31587,
+        "VAN": 1.97664
+      },
+      "mp_risk_xg": {
+        "WSH": 0.0,
+        "VAN": 0.01295
+      },
+      "class_diff_count": 0,
+      "mp_only_count": 1,
+      "nhl_only_count": 1,
+      "reason_codes": [
+        "BLOCK_CANDIDATE",
+        "MP_ONLY",
+        "NHL_ONLY",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020440,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020440,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "BOS": 24,
+        "COL": 40
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "BOS": 23,
+        "COL": 40
+      },
+      "mp_reg_sog": {
+        "BOS": 23,
+        "COL": 40
+      },
+      "nhl_pbp_full_sog": {
+        "BOS": 24,
+        "COL": 40
+      },
+      "nhl_landing_full_sog": {
+        "BOS": 24,
+        "COL": 40
+      },
+      "sog_delta_vs_official": {
+        "BOS": -1,
+        "COL": 0
+      },
+      "raw_mp_xg60_diagnostic": {
+        "BOS": 1.86511,
+        "COL": 6.49847
+      },
+      "mp_risk_xg": {
+        "BOS": 0.04077,
+        "COL": 0.22366
+      },
+      "class_diff_count": 1,
+      "mp_only_count": 1,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "BLOCK_CANDIDATE",
+        "EVENT_CLASS_MISMATCH",
+        "MP_ONLY",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020445,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020445,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "MTL": 22,
+        "TBL": 19
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "MTL": 23,
+        "TBL": 19
+      },
+      "mp_reg_sog": {
+        "MTL": 23,
+        "TBL": 19
+      },
+      "nhl_pbp_full_sog": {
+        "MTL": 22,
+        "TBL": 19
+      },
+      "nhl_landing_full_sog": {
+        "MTL": 22,
+        "TBL": 19
+      },
+      "sog_delta_vs_official": {
+        "MTL": 1,
+        "TBL": 0
+      },
+      "raw_mp_xg60_diagnostic": {
+        "MTL": 2.13395,
+        "TBL": 3.10669
+      },
+      "mp_risk_xg": {
+        "MTL": 0.07454,
+        "TBL": 0.0
+      },
+      "class_diff_count": 1,
+      "mp_only_count": 0,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "EVENT_CLASS_MISMATCH",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020447,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020447,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "UTA": 39,
+        "WPG": 32
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "UTA": 38,
+        "WPG": 30
+      },
+      "mp_reg_sog": {
+        "UTA": 33,
+        "WPG": 26
+      },
+      "nhl_pbp_full_sog": {
+        "UTA": 39,
+        "WPG": 32
+      },
+      "nhl_landing_full_sog": {
+        "UTA": 39,
+        "WPG": 32
+      },
+      "sog_delta_vs_official": {
+        "UTA": -1,
+        "WPG": -2
+      },
+      "raw_mp_xg60_diagnostic": {
+        "UTA": 3.94824,
+        "WPG": 2.89084
+      },
+      "mp_risk_xg": {
+        "UTA": 0.00942,
+        "WPG": 0.04178
+      },
+      "class_diff_count": 2,
+      "mp_only_count": 0,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "EVENT_CLASS_MISMATCH",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020449,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020449,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "OTT": 26,
+        "NJD": 22
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "OTT": 26,
+        "NJD": 21
+      },
+      "mp_reg_sog": {
+        "OTT": 26,
+        "NJD": 21
+      },
+      "nhl_pbp_full_sog": {
+        "OTT": 26,
+        "NJD": 22
+      },
+      "nhl_landing_full_sog": {
+        "OTT": 26,
+        "NJD": 22
+      },
+      "sog_delta_vs_official": {
+        "OTT": 0,
+        "NJD": -1
+      },
+      "raw_mp_xg60_diagnostic": {
+        "OTT": 2.40527,
+        "NJD": 3.10177
+      },
+      "mp_risk_xg": {
+        "OTT": 0.00163,
+        "NJD": 0.19549
+      },
+      "class_diff_count": 1,
+      "mp_only_count": 1,
+      "nhl_only_count": 1,
+      "reason_codes": [
+        "EVENT_CLASS_MISMATCH",
+        "MP_ONLY",
+        "NHL_ONLY",
+        "OFFICIAL_SOG_MISMATCH",
+        "SHOOTER_CANDIDATE",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020450,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020450,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "DET": 32,
+        "COL": 26
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "DET": 31,
+        "COL": 25
+      },
+      "mp_reg_sog": {
+        "DET": 31,
+        "COL": 25
+      },
+      "nhl_pbp_full_sog": {
+        "DET": 32,
+        "COL": 26
+      },
+      "nhl_landing_full_sog": {
+        "DET": 32,
+        "COL": 26
+      },
+      "sog_delta_vs_official": {
+        "DET": -1,
+        "COL": -1
+      },
+      "raw_mp_xg60_diagnostic": {
+        "DET": 1.99737,
+        "COL": 3.68404
+      },
+      "mp_risk_xg": {
+        "DET": 0.00498,
+        "COL": 0.15471
+      },
+      "class_diff_count": 2,
+      "mp_only_count": 0,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "EVENT_CLASS_MISMATCH",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020451,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020451,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "NYR": 30,
+        "SJS": 25
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "NYR": 28,
+        "SJS": 24
+      },
+      "mp_reg_sog": {
+        "NYR": 28,
+        "SJS": 24
+      },
+      "nhl_pbp_full_sog": {
+        "NYR": 30,
+        "SJS": 25
+      },
+      "nhl_landing_full_sog": {
+        "NYR": 30,
+        "SJS": 25
+      },
+      "sog_delta_vs_official": {
+        "NYR": -2,
+        "SJS": -1
+      },
+      "raw_mp_xg60_diagnostic": {
+        "NYR": 3.33511,
+        "SJS": 3.39272
+      },
+      "mp_risk_xg": {
+        "NYR": 0.07465,
+        "SJS": 0.0222
+      },
+      "class_diff_count": 3,
+      "mp_only_count": 0,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "EVENT_CLASS_MISMATCH",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020452,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020452,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "PHI": 36,
+        "NYI": 22
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "PHI": 36,
+        "NYI": 21
+      },
+      "mp_reg_sog": {
+        "PHI": 36,
+        "NYI": 21
+      },
+      "nhl_pbp_full_sog": {
+        "PHI": 36,
+        "NYI": 22
+      },
+      "nhl_landing_full_sog": {
+        "PHI": 36,
+        "NYI": 22
+      },
+      "sog_delta_vs_official": {
+        "PHI": 0,
+        "NYI": -1
+      },
+      "raw_mp_xg60_diagnostic": {
+        "PHI": 4.44163,
+        "NYI": 2.10768
+      },
+      "mp_risk_xg": {
+        "PHI": 0.04175,
+        "NYI": 0.0
+      },
+      "class_diff_count": 0,
+      "mp_only_count": 1,
+      "nhl_only_count": 1,
+      "reason_codes": [
+        "MP_ONLY",
+        "NHL_ONLY",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020458,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020458,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "VGK": 33,
+        "UTA": 23
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "VGK": 34,
+        "UTA": 23
+      },
+      "mp_reg_sog": {
+        "VGK": 34,
+        "UTA": 23
+      },
+      "nhl_pbp_full_sog": {
+        "VGK": 33,
+        "UTA": 23
+      },
+      "nhl_landing_full_sog": {
+        "VGK": 33,
+        "UTA": 23
+      },
+      "sog_delta_vs_official": {
+        "VGK": 1,
+        "UTA": 0
+      },
+      "raw_mp_xg60_diagnostic": {
+        "VGK": 3.63308,
+        "UTA": 2.44603
+      },
+      "mp_risk_xg": {
+        "VGK": 0.00774,
+        "UTA": 0.0
+      },
+      "class_diff_count": 1,
+      "mp_only_count": 0,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "EVENT_CLASS_MISMATCH",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020459,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020459,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "LAK": 23,
+        "MIN": 29
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "LAK": 23,
+        "MIN": 30
+      },
+      "mp_reg_sog": {
+        "LAK": 23,
+        "MIN": 30
+      },
+      "nhl_pbp_full_sog": {
+        "LAK": 23,
+        "MIN": 29
+      },
+      "nhl_landing_full_sog": {
+        "LAK": 23,
+        "MIN": 29
+      },
+      "sog_delta_vs_official": {
+        "LAK": 0,
+        "MIN": 1
+      },
+      "raw_mp_xg60_diagnostic": {
+        "LAK": 1.71611,
+        "MIN": 4.48619
+      },
+      "mp_risk_xg": {
+        "LAK": 0.0,
+        "MIN": 0.00941
+      },
+      "class_diff_count": 1,
+      "mp_only_count": 0,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "EVENT_CLASS_MISMATCH",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020462,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020462,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "VAN": 26,
+        "BUF": 19
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "VAN": 25,
+        "BUF": 19
+      },
+      "mp_reg_sog": {
+        "VAN": 25,
+        "BUF": 19
+      },
+      "nhl_pbp_full_sog": {
+        "VAN": 26,
+        "BUF": 19
+      },
+      "nhl_landing_full_sog": {
+        "VAN": 26,
+        "BUF": 19
+      },
+      "sog_delta_vs_official": {
+        "VAN": -1,
+        "BUF": 0
+      },
+      "raw_mp_xg60_diagnostic": {
+        "VAN": 3.30719,
+        "BUF": 2.34974
+      },
+      "mp_risk_xg": {
+        "VAN": 0.01491,
+        "BUF": 0.02227
+      },
+      "class_diff_count": 1,
+      "mp_only_count": 1,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "EVENT_CLASS_MISMATCH",
+        "MP_ONLY",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020490,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020490,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "CAR": 42,
+        "NYR": 14
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "CAR": 43,
+        "NYR": 14
+      },
+      "mp_reg_sog": {
+        "CAR": 43,
+        "NYR": 14
+      },
+      "nhl_pbp_full_sog": {
+        "CAR": 43,
+        "NYR": 14
+      },
+      "nhl_landing_full_sog": {
+        "CAR": 42,
+        "NYR": 14
+      },
+      "sog_delta_vs_official": {
+        "CAR": 1,
+        "NYR": 0
+      },
+      "raw_mp_xg60_diagnostic": {
+        "CAR": 6.80172,
+        "NYR": 1.31445
+      },
+      "mp_risk_xg": {
+        "CAR": 0.0,
+        "NYR": 0.0
+      },
+      "class_diff_count": 0,
+      "mp_only_count": 0,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "NHL_SUMMARY_DIVERGENCE",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020491,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020491,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "STL": 16,
+        "COL": 45
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "STL": 17,
+        "COL": 45
+      },
+      "mp_reg_sog": {
+        "STL": 17,
+        "COL": 45
+      },
+      "nhl_pbp_full_sog": {
+        "STL": 17,
+        "COL": 45
+      },
+      "nhl_landing_full_sog": {
+        "STL": 16,
+        "COL": 45
+      },
+      "sog_delta_vs_official": {
+        "STL": 1,
+        "COL": 0
+      },
+      "raw_mp_xg60_diagnostic": {
+        "STL": 2.65231,
+        "COL": 3.90509
+      },
+      "mp_risk_xg": {
+        "STL": 0.0,
+        "COL": 0.0
+      },
+      "class_diff_count": 0,
+      "mp_only_count": 0,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "NHL_SUMMARY_DIVERGENCE",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020502,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020502,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "TBL": 35,
+        "BOS": 30
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "TBL": 35,
+        "BOS": 31
+      },
+      "mp_reg_sog": {
+        "TBL": 35,
+        "BOS": 31
+      },
+      "nhl_pbp_full_sog": {
+        "TBL": 35,
+        "BOS": 31
+      },
+      "nhl_landing_full_sog": {
+        "TBL": 35,
+        "BOS": 30
+      },
+      "sog_delta_vs_official": {
+        "TBL": 0,
+        "BOS": 1
+      },
+      "raw_mp_xg60_diagnostic": {
+        "TBL": 4.11795,
+        "BOS": 2.69638
+      },
+      "mp_risk_xg": {
+        "TBL": 0.0,
+        "BOS": 0.0
+      },
+      "class_diff_count": 0,
+      "mp_only_count": 0,
+      "nhl_only_count": 1,
+      "reason_codes": [
+        "NHL_ONLY",
+        "NHL_SUMMARY_DIVERGENCE",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020519,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020519,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "TOR": 23,
+        "VGK": 35
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "TOR": 23,
+        "VGK": 34
+      },
+      "mp_reg_sog": {
+        "TOR": 21,
+        "VGK": 30
+      },
+      "nhl_pbp_full_sog": {
+        "TOR": 23,
+        "VGK": 35
+      },
+      "nhl_landing_full_sog": {
+        "TOR": 23,
+        "VGK": 35
+      },
+      "sog_delta_vs_official": {
+        "TOR": 0,
+        "VGK": -1
+      },
+      "raw_mp_xg60_diagnostic": {
+        "TOR": 2.89312,
+        "VGK": 3.53668
+      },
+      "mp_risk_xg": {
+        "TOR": 0.0,
+        "VGK": 0.0
+      },
+      "class_diff_count": 0,
+      "mp_only_count": 0,
+      "nhl_only_count": 1,
+      "reason_codes": [
+        "NHL_ONLY",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020517,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020517,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "MIN": 36,
+        "WPG": 21
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "MIN": 36,
+        "WPG": 22
+      },
+      "mp_reg_sog": {
+        "MIN": 36,
+        "WPG": 22
+      },
+      "nhl_pbp_full_sog": {
+        "MIN": 36,
+        "WPG": 21
+      },
+      "nhl_landing_full_sog": {
+        "MIN": 36,
+        "WPG": 21
+      },
+      "sog_delta_vs_official": {
+        "MIN": 0,
+        "WPG": 1
+      },
+      "raw_mp_xg60_diagnostic": {
+        "MIN": 4.07119,
+        "WPG": 2.26034
+      },
+      "mp_risk_xg": {
+        "MIN": 0.0,
+        "WPG": 0.13268
+      },
+      "class_diff_count": 1,
+      "mp_only_count": 1,
+      "nhl_only_count": 1,
+      "reason_codes": [
+        "EVENT_CLASS_MISMATCH",
+        "MP_ONLY",
+        "NHL_ONLY",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020529,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020529,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "TOR": 25,
+        "ANA": 33
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "TOR": 23,
+        "ANA": 34
+      },
+      "mp_reg_sog": {
+        "TOR": 23,
+        "ANA": 34
+      },
+      "nhl_pbp_full_sog": {
+        "TOR": 25,
+        "ANA": 34
+      },
+      "nhl_landing_full_sog": {
+        "TOR": 25,
+        "ANA": 33
+      },
+      "sog_delta_vs_official": {
+        "TOR": -2,
+        "ANA": 1
+      },
+      "raw_mp_xg60_diagnostic": {
+        "TOR": 2.69828,
+        "ANA": 3.32729
+      },
+      "mp_risk_xg": {
+        "TOR": 0.06446,
+        "ANA": 0.0033
+      },
+      "class_diff_count": 2,
+      "mp_only_count": 1,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "EVENT_CLASS_MISMATCH",
+        "MP_ONLY",
+        "NHL_SUMMARY_DIVERGENCE",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020530,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020530,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "STL": 18,
+        "TBL": 31
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "STL": 18,
+        "TBL": 32
+      },
+      "mp_reg_sog": {
+        "STL": 18,
+        "TBL": 32
+      },
+      "nhl_pbp_full_sog": {
+        "STL": 18,
+        "TBL": 32
+      },
+      "nhl_landing_full_sog": {
+        "STL": 18,
+        "TBL": 31
+      },
+      "sog_delta_vs_official": {
+        "STL": 0,
+        "TBL": 1
+      },
+      "raw_mp_xg60_diagnostic": {
+        "STL": 2.78374,
+        "TBL": 2.87766
+      },
+      "mp_risk_xg": {
+        "STL": 0.0,
+        "TBL": 0.0
+      },
+      "class_diff_count": 0,
+      "mp_only_count": 0,
+      "nhl_only_count": 1,
+      "reason_codes": [
+        "NHL_ONLY",
+        "NHL_SUMMARY_DIVERGENCE",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020527,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020527,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "CAR": 36,
+        "BOS": 16
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "CAR": 36,
+        "BOS": 17
+      },
+      "mp_reg_sog": {
+        "CAR": 36,
+        "BOS": 17
+      },
+      "nhl_pbp_full_sog": {
+        "CAR": 36,
+        "BOS": 16
+      },
+      "nhl_landing_full_sog": {
+        "CAR": 36,
+        "BOS": 16
+      },
+      "sog_delta_vs_official": {
+        "CAR": 0,
+        "BOS": 1
+      },
+      "raw_mp_xg60_diagnostic": {
+        "CAR": 3.86601,
+        "BOS": 1.77273
+      },
+      "mp_risk_xg": {
+        "CAR": 0.0,
+        "BOS": 0.09859
+      },
+      "class_diff_count": 0,
+      "mp_only_count": 1,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "MP_ONLY",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020528,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020528,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "NYR": 32,
+        "CBJ": 23
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "NYR": 32,
+        "CBJ": 22
+      },
+      "mp_reg_sog": {
+        "NYR": 32,
+        "CBJ": 22
+      },
+      "nhl_pbp_full_sog": {
+        "NYR": 32,
+        "CBJ": 23
+      },
+      "nhl_landing_full_sog": {
+        "NYR": 32,
+        "CBJ": 23
+      },
+      "sog_delta_vs_official": {
+        "NYR": 0,
+        "CBJ": -1
+      },
+      "raw_mp_xg60_diagnostic": {
+        "NYR": 2.45533,
+        "CBJ": 2.48908
+      },
+      "mp_risk_xg": {
+        "NYR": 0.0,
+        "CBJ": 0.04326
+      },
+      "class_diff_count": 1,
+      "mp_only_count": 0,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "EVENT_CLASS_MISMATCH",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020533,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020533,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "MTL": 20,
+        "EDM": 21
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "MTL": 20,
+        "EDM": 20
+      },
+      "mp_reg_sog": {
+        "MTL": 20,
+        "EDM": 20
+      },
+      "nhl_pbp_full_sog": {
+        "MTL": 20,
+        "EDM": 21
+      },
+      "nhl_landing_full_sog": {
+        "MTL": 20,
+        "EDM": 21
+      },
+      "sog_delta_vs_official": {
+        "MTL": 0,
+        "EDM": -1
+      },
+      "raw_mp_xg60_diagnostic": {
+        "MTL": 2.82188,
+        "EDM": 2.34698
+      },
+      "mp_risk_xg": {
+        "MTL": 0.0,
+        "EDM": 0.04836
+      },
+      "class_diff_count": 0,
+      "mp_only_count": 1,
+      "nhl_only_count": 2,
+      "reason_codes": [
+        "MP_ONLY",
+        "NHL_ONLY",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH",
+        "TIME_CANDIDATE"
+      ]
+    }
+  },
+  {
+    "id": 2026020531,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020531,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "OTT": 21,
+        "BUF": 18
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "OTT": 21,
+        "BUF": 19
+      },
+      "mp_reg_sog": {
+        "OTT": 21,
+        "BUF": 18
+      },
+      "nhl_pbp_full_sog": {
+        "OTT": 23,
+        "BUF": 20
+      },
+      "nhl_landing_full_sog": {
+        "OTT": 23,
+        "BUF": 20
+      },
+      "sog_delta_vs_official": {
+        "OTT": 0,
+        "BUF": 1
+      },
+      "raw_mp_xg60_diagnostic": {
+        "OTT": 2.93396,
+        "BUF": 2.73125
+      },
+      "mp_risk_xg": {
+        "OTT": 0.06219,
+        "BUF": 0.05959
+      },
+      "class_diff_count": 1,
+      "mp_only_count": 1,
+      "nhl_only_count": 2,
+      "reason_codes": [
+        "EVENT_CLASS_MISMATCH",
+        "MP_ONLY",
+        "NHL_ONLY",
+        "NHL_SOURCE_SNAPSHOT_DIVERGENCE",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020540,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020540,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "PIT": 24,
+        "TBL": 23
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "PIT": 23,
+        "TBL": 23
+      },
+      "mp_reg_sog": {
+        "PIT": 23,
+        "TBL": 23
+      },
+      "nhl_pbp_full_sog": {
+        "PIT": 24,
+        "TBL": 23
+      },
+      "nhl_landing_full_sog": {
+        "PIT": 24,
+        "TBL": 23
+      },
+      "sog_delta_vs_official": {
+        "PIT": -1,
+        "TBL": 0
+      },
+      "raw_mp_xg60_diagnostic": {
+        "PIT": 3.13365,
+        "TBL": 2.61866
+      },
+      "mp_risk_xg": {
+        "PIT": 0.14118,
+        "TBL": 0.0
+      },
+      "class_diff_count": 1,
+      "mp_only_count": 0,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "EVENT_CLASS_MISMATCH",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020542,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020542,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "STL": 35,
+        "WPG": 32
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "STL": 34,
+        "WPG": 32
+      },
+      "mp_reg_sog": {
+        "STL": 31,
+        "WPG": 30
+      },
+      "nhl_pbp_full_sog": {
+        "STL": 35,
+        "WPG": 33
+      },
+      "nhl_landing_full_sog": {
+        "STL": 35,
+        "WPG": 33
+      },
+      "sog_delta_vs_official": {
+        "STL": -1,
+        "WPG": 0
+      },
+      "raw_mp_xg60_diagnostic": {
+        "STL": 2.64563,
+        "WPG": 2.71616
+      },
+      "mp_risk_xg": {
+        "STL": 0.0,
+        "WPG": 0.00637
+      },
+      "class_diff_count": 1,
+      "mp_only_count": 0,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "EVENT_CLASS_MISMATCH",
+        "NHL_SOURCE_SNAPSHOT_DIVERGENCE",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020547,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020547,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "PHI": 30,
+        "NYR": 27
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "PHI": 30,
+        "NYR": 26
+      },
+      "mp_reg_sog": {
+        "PHI": 30,
+        "NYR": 26
+      },
+      "nhl_pbp_full_sog": {
+        "PHI": 30,
+        "NYR": 27
+      },
+      "nhl_landing_full_sog": {
+        "PHI": 30,
+        "NYR": 27
+      },
+      "sog_delta_vs_official": {
+        "PHI": 0,
+        "NYR": -1
+      },
+      "raw_mp_xg60_diagnostic": {
+        "PHI": 4.21427,
+        "NYR": 2.21641
+      },
+      "mp_risk_xg": {
+        "PHI": 0.0,
+        "NYR": 0.0
+      },
+      "class_diff_count": 0,
+      "mp_only_count": 0,
+      "nhl_only_count": 1,
+      "reason_codes": [
+        "NHL_ONLY",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020554,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020554,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "PIT": 14,
+        "LAK": 46
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "PIT": 14,
+        "LAK": 45
+      },
+      "mp_reg_sog": {
+        "PIT": 11,
+        "LAK": 44
+      },
+      "nhl_pbp_full_sog": {
+        "PIT": 14,
+        "LAK": 45
+      },
+      "nhl_landing_full_sog": {
+        "PIT": 14,
+        "LAK": 45
+      },
+      "sog_delta_vs_official": {
+        "PIT": 0,
+        "LAK": -1
+      },
+      "raw_mp_xg60_diagnostic": {
+        "PIT": 2.27147,
+        "LAK": 5.06395
+      },
+      "mp_risk_xg": {
+        "PIT": 0.0,
+        "LAK": 0.17566
+      },
+      "class_diff_count": 2,
+      "mp_only_count": 2,
+      "nhl_only_count": 3,
+      "reason_codes": [
+        "EVENT_CLASS_MISMATCH",
+        "MP_ONLY",
+        "NHL_ONLY",
+        "NHL_SOURCE_SNAPSHOT_DIVERGENCE",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOURCE_VERSION_MISMATCH",
+        "TIME_CANDIDATE"
+      ]
+    }
+  },
+  {
+    "id": 2026020565,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020565,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "COL": 35,
+        "CAR": 34
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "COL": 34,
+        "CAR": 34
+      },
+      "mp_reg_sog": {
+        "COL": 33,
+        "CAR": 31
+      },
+      "nhl_pbp_full_sog": {
+        "COL": 35,
+        "CAR": 34
+      },
+      "nhl_landing_full_sog": {
+        "COL": 35,
+        "CAR": 34
+      },
+      "sog_delta_vs_official": {
+        "COL": -1,
+        "CAR": 0
+      },
+      "raw_mp_xg60_diagnostic": {
+        "COL": 3.38705,
+        "CAR": 3.93599
+      },
+      "mp_risk_xg": {
+        "COL": 0.00224,
+        "CAR": 0.0
+      },
+      "class_diff_count": 0,
+      "mp_only_count": 1,
+      "nhl_only_count": 1,
+      "reason_codes": [
+        "MP_ONLY",
+        "NHL_ONLY",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020572,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020572,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "CBJ": 31,
+        "LAK": 37
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "CBJ": 32,
+        "LAK": 37
+      },
+      "mp_reg_sog": {
+        "CBJ": 30,
+        "LAK": 33
+      },
+      "nhl_pbp_full_sog": {
+        "CBJ": 32,
+        "LAK": 37
+      },
+      "nhl_landing_full_sog": {
+        "CBJ": 31,
+        "LAK": 37
+      },
+      "sog_delta_vs_official": {
+        "CBJ": 1,
+        "LAK": 0
+      },
+      "raw_mp_xg60_diagnostic": {
+        "CBJ": 2.36859,
+        "LAK": 3.94637
+      },
+      "mp_risk_xg": {
+        "CBJ": 0.0,
+        "LAK": 0.0
+      },
+      "class_diff_count": 0,
+      "mp_only_count": 0,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "NHL_SUMMARY_DIVERGENCE",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020588,
+    "actual_run_status": "rejected",
+    "legacy_replay": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "legacy_record": {
+      "status": "rejected",
+      "reason": "Official shots on goal mismatch"
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020588,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "VAN": 21,
+        "UTA": 32
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "VAN": 20,
+        "UTA": 32
+      },
+      "mp_reg_sog": {
+        "VAN": 20,
+        "UTA": 32
+      },
+      "nhl_pbp_full_sog": {
+        "VAN": 21,
+        "UTA": 32
+      },
+      "nhl_landing_full_sog": {
+        "VAN": 21,
+        "UTA": 32
+      },
+      "sog_delta_vs_official": {
+        "VAN": -1,
+        "UTA": 0
+      },
+      "raw_mp_xg60_diagnostic": {
+        "VAN": 2.61351,
+        "UTA": 2.92518
+      },
+      "mp_risk_xg": {
+        "VAN": 0.0,
+        "UTA": 0.0
+      },
+      "class_diff_count": 0,
+      "mp_only_count": 0,
+      "nhl_only_count": 1,
+      "reason_codes": [
+        "NHL_ONLY",
+        "OFFICIAL_SOG_MISMATCH",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020615,
+    "actual_run_status": "verified",
+    "legacy_replay": {
+      "status": "verified",
+      "xg_home_60": 2.92982,
+      "xg_away_60": 2.87729,
+      "regulation_unblocked_attempts": [
+        44,
+        30
+      ],
+      "full_game_sog": [
+        31,
+        18
+      ]
+    },
+    "legacy_record": {
+      "status": "verified",
+      "xg_home_60": 2.92982,
+      "xg_away_60": 2.87729,
+      "regulation_unblocked_attempts": [
+        44,
+        30
+      ],
+      "full_game_sog": [
+        31,
+        18
+      ]
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020615,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "MTL": 31,
+        "DAL": 18
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "MTL": 31,
+        "DAL": 18
+      },
+      "mp_reg_sog": {
+        "MTL": 28,
+        "DAL": 17
+      },
+      "nhl_pbp_full_sog": {
+        "MTL": 31,
+        "DAL": 18
+      },
+      "nhl_landing_full_sog": {
+        "MTL": 31,
+        "DAL": 18
+      },
+      "sog_delta_vs_official": {
+        "MTL": 0,
+        "DAL": 0
+      },
+      "raw_mp_xg60_diagnostic": {
+        "MTL": 2.92982,
+        "DAL": 2.87729
+      },
+      "mp_risk_xg": {
+        "MTL": 0.0,
+        "DAL": 0.0
+      },
+      "class_diff_count": 0,
+      "mp_only_count": 0,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020616,
+    "actual_run_status": "verified",
+    "legacy_replay": {
+      "status": "verified",
+      "xg_home_60": 3.394383,
+      "xg_away_60": 1.94361,
+      "regulation_unblocked_attempts": [
+        54,
+        25
+      ],
+      "full_game_sog": [
+        34,
+        16
+      ]
+    },
+    "legacy_record": {
+      "status": "verified",
+      "xg_home_60": 3.394383,
+      "xg_away_60": 1.94361,
+      "regulation_unblocked_attempts": [
+        54,
+        25
+      ],
+      "full_game_sog": [
+        34,
+        16
+      ]
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020616,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "NJD": 34,
+        "BOS": 16
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "NJD": 34,
+        "BOS": 16
+      },
+      "mp_reg_sog": {
+        "NJD": 34,
+        "BOS": 16
+      },
+      "nhl_pbp_full_sog": {
+        "NJD": 34,
+        "BOS": 16
+      },
+      "nhl_landing_full_sog": {
+        "NJD": 34,
+        "BOS": 16
+      },
+      "sog_delta_vs_official": {
+        "NJD": 0,
+        "BOS": 0
+      },
+      "raw_mp_xg60_diagnostic": {
+        "NJD": 3.394383,
+        "BOS": 1.94361
+      },
+      "mp_risk_xg": {
+        "NJD": 0.0,
+        "BOS": 0.0
+      },
+      "class_diff_count": 0,
+      "mp_only_count": 0,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020617,
+    "actual_run_status": "verified",
+    "legacy_replay": {
+      "status": "verified",
+      "xg_home_60": 3.16568,
+      "xg_away_60": 2.99766,
+      "regulation_unblocked_attempts": [
+        40,
+        43
+      ],
+      "full_game_sog": [
+        28,
+        31
+      ]
+    },
+    "legacy_record": {
+      "status": "verified",
+      "xg_home_60": 3.16568,
+      "xg_away_60": 2.99766,
+      "regulation_unblocked_attempts": [
+        40,
+        43
+      ],
+      "full_game_sog": [
+        28,
+        31
+      ]
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020617,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "NYI": 28,
+        "OTT": 31
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "NYI": 28,
+        "OTT": 31
+      },
+      "mp_reg_sog": {
+        "NYI": 28,
+        "OTT": 31
+      },
+      "nhl_pbp_full_sog": {
+        "NYI": 28,
+        "OTT": 31
+      },
+      "nhl_landing_full_sog": {
+        "NYI": 28,
+        "OTT": 31
+      },
+      "sog_delta_vs_official": {
+        "NYI": 0,
+        "OTT": 0
+      },
+      "raw_mp_xg60_diagnostic": {
+        "NYI": 3.16568,
+        "OTT": 2.99766
+      },
+      "mp_risk_xg": {
+        "NYI": 0.0,
+        "OTT": 0.0
+      },
+      "class_diff_count": 0,
+      "mp_only_count": 0,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020618,
+    "actual_run_status": "verified",
+    "legacy_replay": {
+      "status": "verified",
+      "xg_home_60": 2.10812,
+      "xg_away_60": 3.72077,
+      "regulation_unblocked_attempts": [
+        34,
+        55
+      ],
+      "full_game_sog": [
+        25,
+        38
+      ]
+    },
+    "legacy_record": {
+      "status": "verified",
+      "xg_home_60": 2.10812,
+      "xg_away_60": 3.72077,
+      "regulation_unblocked_attempts": [
+        34,
+        55
+      ],
+      "full_game_sog": [
+        25,
+        38
+      ]
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020618,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "ANA": 25,
+        "COL": 38
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "ANA": 25,
+        "COL": 38
+      },
+      "mp_reg_sog": {
+        "ANA": 25,
+        "COL": 38
+      },
+      "nhl_pbp_full_sog": {
+        "ANA": 25,
+        "COL": 38
+      },
+      "nhl_landing_full_sog": {
+        "ANA": 25,
+        "COL": 38
+      },
+      "sog_delta_vs_official": {
+        "ANA": 0,
+        "COL": 0
+      },
+      "raw_mp_xg60_diagnostic": {
+        "ANA": 2.10812,
+        "COL": 3.72077
+      },
+      "mp_risk_xg": {
+        "ANA": 0.0,
+        "COL": 0.0
+      },
+      "class_diff_count": 0,
+      "mp_only_count": 0,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020612,
+    "actual_run_status": "verified",
+    "legacy_replay": {
+      "status": "verified",
+      "xg_home_60": 3.29047,
+      "xg_away_60": 1.90011,
+      "regulation_unblocked_attempts": [
+        43,
+        36
+      ],
+      "full_game_sog": [
+        28,
+        21
+      ]
+    },
+    "legacy_record": {
+      "status": "verified",
+      "xg_home_60": 3.29047,
+      "xg_away_60": 1.90011,
+      "regulation_unblocked_attempts": [
+        43,
+        36
+      ],
+      "full_game_sog": [
+        28,
+        21
+      ]
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020612,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "CHI": 28,
+        "PHI": 21
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "CHI": 28,
+        "PHI": 21
+      },
+      "mp_reg_sog": {
+        "CHI": 28,
+        "PHI": 21
+      },
+      "nhl_pbp_full_sog": {
+        "CHI": 28,
+        "PHI": 21
+      },
+      "nhl_landing_full_sog": {
+        "CHI": 28,
+        "PHI": 21
+      },
+      "sog_delta_vs_official": {
+        "CHI": 0,
+        "PHI": 0
+      },
+      "raw_mp_xg60_diagnostic": {
+        "CHI": 3.29047,
+        "PHI": 1.90011
+      },
+      "mp_risk_xg": {
+        "CHI": 0.0,
+        "PHI": 0.0
+      },
+      "class_diff_count": 0,
+      "mp_only_count": 0,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020613,
+    "actual_run_status": "verified",
+    "legacy_replay": {
+      "status": "verified",
+      "xg_home_60": 2.35141,
+      "xg_away_60": 2.38141,
+      "regulation_unblocked_attempts": [
+        40,
+        43
+      ],
+      "full_game_sog": [
+        28,
+        29
+      ]
+    },
+    "legacy_record": {
+      "status": "verified",
+      "xg_home_60": 2.35141,
+      "xg_away_60": 2.38141,
+      "regulation_unblocked_attempts": [
+        40,
+        43
+      ],
+      "full_game_sog": [
+        28,
+        29
+      ]
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020613,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "CBJ": 28,
+        "EDM": 29
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "CBJ": 28,
+        "EDM": 29
+      },
+      "mp_reg_sog": {
+        "CBJ": 27,
+        "EDM": 25
+      },
+      "nhl_pbp_full_sog": {
+        "CBJ": 29,
+        "EDM": 29
+      },
+      "nhl_landing_full_sog": {
+        "CBJ": 29,
+        "EDM": 29
+      },
+      "sog_delta_vs_official": {
+        "CBJ": 0,
+        "EDM": 0
+      },
+      "raw_mp_xg60_diagnostic": {
+        "CBJ": 2.35141,
+        "EDM": 2.38141
+      },
+      "mp_risk_xg": {
+        "CBJ": 0.0,
+        "EDM": 0.0
+      },
+      "class_diff_count": 0,
+      "mp_only_count": 0,
+      "nhl_only_count": 1,
+      "reason_codes": [
+        "NHL_ONLY",
+        "NHL_SOURCE_SNAPSHOT_DIVERGENCE",
+        "SOG_PBP_MISMATCH",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  },
+  {
+    "id": 2026020614,
+    "actual_run_status": "verified",
+    "legacy_replay": {
+      "status": "verified",
+      "xg_home_60": 3.08308,
+      "xg_away_60": 2.67518,
+      "regulation_unblocked_attempts": [
+        47,
+        34
+      ],
+      "full_game_sog": [
+        29,
+        19
+      ]
+    },
+    "legacy_record": {
+      "status": "verified",
+      "xg_home_60": 3.08308,
+      "xg_away_60": 2.67518,
+      "regulation_unblocked_attempts": [
+        47,
+        34
+      ],
+      "full_game_sog": [
+        29,
+        19
+      ]
+    },
+    "diagnostic": {
+      "mode": "TEST_ONLY",
+      "production_approved": false,
+      "nhl_game_id": 2026020614,
+      "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "official_full_sog": {
+        "STL": 29,
+        "NYR": 19
+      },
+      "candidate_correction_xg": null,
+      "nhl_only_xg": null,
+      "event_evidence": "ARCHIVED_DIAGNOSTIC",
+      "mp_full_sog": {
+        "STL": 29,
+        "NYR": 19
+      },
+      "mp_reg_sog": {
+        "STL": 29,
+        "NYR": 19
+      },
+      "nhl_pbp_full_sog": {
+        "STL": 29,
+        "NYR": 19
+      },
+      "nhl_landing_full_sog": {
+        "STL": 29,
+        "NYR": 19
+      },
+      "sog_delta_vs_official": {
+        "STL": 0,
+        "NYR": 0
+      },
+      "raw_mp_xg60_diagnostic": {
+        "STL": 3.08308,
+        "NYR": 2.67518
+      },
+      "mp_risk_xg": {
+        "STL": 0.0782,
+        "NYR": 0.0
+      },
+      "class_diff_count": 0,
+      "mp_only_count": 1,
+      "nhl_only_count": 0,
+      "reason_codes": [
+        "MP_ONLY",
+        "SOURCE_VERSION_MISMATCH"
+      ]
+    }
+  }
+]

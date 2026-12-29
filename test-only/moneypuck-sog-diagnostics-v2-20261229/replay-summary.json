@@ -1,0 +1,70 @@
+{
+  "scope": "TEST_ONLY",
+  "archive_sha256": "ad3d1a01a4199848af79996fab22537b4a7e7824542416c540cfedfc75258fc8",
+  "manifest_verified": 95,
+  "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+  "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+  "target_results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+  "all_195": {
+    "n": 195,
+    "actual_run": {
+      "rejected": 34,
+      "verified": 161
+    },
+    "morning_replay": {
+      "rejected": 34,
+      "verified": 160,
+      "missing": 1
+    },
+    "same_status_as_afternoon": 194,
+    "legacy_candidate_equal": 195
+  },
+  "rejected_34": {
+    "n": 34,
+    "actual_run": {
+      "rejected": 34
+    },
+    "morning_replay": {
+      "rejected": 34
+    },
+    "same_status_as_afternoon": 34,
+    "legacy_candidate_equal": 34
+  },
+  "prior_verified_controls_7": {
+    "n": 7,
+    "actual_run": {
+      "verified": 7
+    },
+    "morning_replay": {
+      "verified": 7
+    },
+    "same_status_as_afternoon": 7,
+    "legacy_candidate_equal": 7
+  },
+  "diagnostic_codes_41": {
+    "BLOCK_CANDIDATE": 4,
+    "MP_ONLY": 17,
+    "OFFICIAL_SOG_MISMATCH": 34,
+    "SOG_PBP_MISMATCH": 29,
+    "SOURCE_VERSION_MISMATCH": 41,
+    "EVENT_CLASS_MISMATCH": 20,
+    "NHL_ONLY": 16,
+    "SHOOTER_CANDIDATE": 2,
+    "NHL_SUMMARY_DIVERGENCE": 6,
+    "TIME_CANDIDATE": 2,
+    "NHL_SOURCE_SNAPSHOT_DIVERGENCE": 4
+  },
+  "actual_archived_xg_pairs": 160,
+  "actual_archived_xg_exact": 160,
+  "actual_archived_max_abs_xg_delta": 0.0,
+  "verified_replay_xg_exact": 160,
+  "actual_status_changes": [
+    {
+      "id": 2026020625,
+      "actual": "verified",
+      "replay": "missing"
+    }
+  ],
+  "production_approved": false,
+  "odds_papi_credits": 0
+}
