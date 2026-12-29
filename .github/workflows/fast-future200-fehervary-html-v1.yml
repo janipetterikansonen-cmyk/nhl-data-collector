@@ -99,7 +99,7 @@ jobs:
         if: always()
         run: |
           mkdir -p expansion-evidence
-          python -c 'import json,os; json.dump({"scope":"TEST_ONLY","production_approved":False,"run_id":os.environ["GITHUB_RUN_ID"],"run_attempt":os.environ["GITHUB_RUN_ATTEMPT"],"head_sha":os.environ["GITHUB_SHA"]},open("expansion-evidence/attempt-receipt.json","w"),sort_keys=True)'
+          python -c 'import json,os; json.dump({"scope":"TEST_ONLY","production_approved":False,"run_id":os.environ["GITHUB_RUN_ID"],"run_attempt":os.environ["GITHUB_RUN_ATTEMPT"],"head_sha":os.environ["GITHUB_SHA"],"prior_os_hold_run":52534085613},open("expansion-evidence/attempt-receipt.json","w"),sort_keys=True)'
           for f in route-receipt.json environment-audit.json; do if test -f "$f"; then cp "$f" expansion-evidence/; fi; done
           if test -f os-audit/verification.json; then cp os-audit/verification.json expansion-evidence/os-verification.json; fi
           if test -f source-lock/SHA256SUMS; then cp source-lock/SHA256SUMS expansion-evidence/package-sha256sums; fi
