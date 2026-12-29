@@ -71,15 +71,8 @@ jobs:
           python test-only/fast-future200-campaign/html_shift_adapter.py prior-diagnostic.zip prior-batch02.zip adapter-evidence
           ADAPTER_ROOT="$PWD/adapter-evidence" python test-only/fast-future200-campaign/test_html_shift_adapter.py 2>&1 | tee adapter-evidence/adapter-tests.log
       - name: Replay only two archived controls offline
-        env:
-          http_proxy: http://127.0.0.1:9
-          https_proxy: http://127.0.0.1:9
-          HTTP_PROXY: http://127.0.0.1:9
-          HTTPS_PROXY: http://127.0.0.1:9
-          ALL_PROXY: http://127.0.0.1:9
-          NO_PROXY: ''
-          no_proxy: ''
         run: |
+          export http_proxy=http://127.0.0.1:9 https_proxy=http://127.0.0.1:9 HTTP_PROXY=http://127.0.0.1:9 HTTPS_PROXY=http://127.0.0.1:9 ALL_PROXY=http://127.0.0.1:9 NO_PROXY="" no_proxy=""
           Rscript test-only/fast-future200-campaign/html_shift_replay.R adapter-evidence
       - name: Compare original archived and HTML-derived raw CHANGE lineage features and xG
         if: always()
