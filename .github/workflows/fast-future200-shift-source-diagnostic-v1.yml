@@ -1,0 +1,68 @@
+name: FastRhockey bounded shift source diagnostic TEST ONLY
+on:
+  push:
+    branches: [test-only/xg-replay59-20261225]
+    paths: ['.github/workflows/fast-future200-shift-source-diagnostic-v1.yml']
+concurrency:
+  group: fast-future200-source-campaign-v1
+  cancel-in-progress: false
+permissions:
+  contents: read
+  actions: read
+jobs:
+  recheck:
+    if: github.ref == 'refs/heads/test-only/xg-replay59-20261225' && github.run_attempt == '1'
+    runs-on: ubuntu-26.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a
+        with:
+          r-version: '4.6.2'
+      - name: Verify OS/runtime and select only permitted route
+        id: route
+        run: |
+          python scripts/test_verify_fastrhockey_os.py
+          set +e
+          bash scripts/capture_fastrhockey_os.sh
+          rc=$?
+          set -e
+          test "$rc" -eq 0 || test "$rc" -eq 2
+          python test-only/fast-future200-os-candidate/route_gate.py data/audit/fastrhockey-os-baseline-20261223.sha256 test-only/fast-future200-os-candidate/aws-candidate.sha256 os-audit
+          python -c 'import json; r=json.load(open("route-receipt.json")); assert r["original_gate"]=="PASS" and r["route"]=="ORIGINAL_SOURCE19_TEST_ONLY" and r["production_approved"] is False'
+
+      - name: Fixed 18-request source diagnostic (no enrollment)
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_RUN_ATTEMPT" = 1
+          curl --silent --show-error --fail --location --retry 2 -H "Authorization: Bearer $GH_TEST_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/18067581422/zip" -o prior02.zip
+          curl --silent --show-error --fail --location --retry 2 -H "Authorization: Bearer $GH_TEST_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/18078755763/zip" -o newhold.zip
+          python test-only/fast-future200-campaign/shift_diagnostic.py collect prior02.zip newhold.zip shift-diagnostic
+      - name: Seal diagnostic evidence only
+        if: always()
+        run: |
+          test -d shift-diagnostic
+          cp route-receipt.json shift-diagnostic/
+          cp os-audit/verification.json shift-diagnostic/os-verification.json
+          python test-only/fast-future200-campaign/seal.py seal shift-diagnostic
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        id: evidence_upload
+        with:
+          name: fast-future200-shift-diagnostic-${{ github.run_id }}-${{ github.run_attempt }}
+          path: shift-diagnostic/
+          if-no-files-found: error
+      - name: Verify uploaded ZIP against every local byte
+        if: steps.evidence_upload.outcome == 'success'
+        env:
+          GH_TEST_TOKEN: ${{ github.token }}
+          ART_ID: ${{ steps.evidence_upload.outputs.artifact-id }}
+          ART_DIGEST: ${{ steps.evidence_upload.outputs.artifact-digest }}
+        run: |
+          curl --silent --show-error --fail --location --retry 2 -H "Authorization: Bearer $GH_TEST_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART_ID/zip" -o diagnostic-readback.zip
+          python test-only/fast-future200-campaign/seal.py readback shift-diagnostic diagnostic-readback.zip "$ART_DIGEST" diagnostic-readback.json
