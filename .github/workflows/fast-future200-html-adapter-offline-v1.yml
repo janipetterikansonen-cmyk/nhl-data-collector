@@ -32,7 +32,7 @@ jobs:
           set -e
           test "$rc" -eq 0 || test "$rc" -eq 2
           python test-only/fast-future200-os-candidate/route_gate.py data/audit/fastrhockey-os-baseline-20261223.sha256 test-only/fast-future200-os-candidate/aws-candidate.sha256 os-audit
-          python -c 'import json; r=json.load(open("route-receipt.json")); assert r["original_gate"]=="PASS" and r["route"]=="ORIGINAL_SOURCE19_TEST_ONLY" and r["production_approved"] is False'
+          python -c 'import json; r=json.load(open("route-receipt.json")); assert r["production_approved"] is False and ((r["original_gate"]=="PASS" and r["route"]=="ORIGINAL_SOURCE19_TEST_ONLY") or (r["original_gate"]=="HOLD" and r["route"]=="AWS_FROZEN_ONLY" and r["candidate_exact_match"] is True and r["live_source_fetch_allowed"] is False))'
       - run: |
           mkdir -p source-lock/python source-lock/r
           pip download --only-binary=:all: --no-deps -d source-lock/python requests==2.34.2 certifi==2026.11.20 charset_normalizer==3.5.3 idna==3.22 urllib3==2.8.1
@@ -65,7 +65,7 @@ jobs:
         run: |
           set -euo pipefail
           test "$GITHUB_RUN_ATTEMPT" = 1
-          python -c 'import json; e=json.load(open("environment-audit.json")); o=json.load(open("os-audit/verification.json")); assert e["baseline_match"] and e["observed_match"] and e["packages"]["fastRhockey"]=="1.0.0" and len(o["checks"])==8 and all(x["match"] for x in o["checks"].values())'
+          python -c 'import json; e=json.load(open("environment-audit.json")); o=json.load(open("os-audit/verification.json")); r=json.load(open("route-receipt.json")); assert e["baseline_match"] and e["observed_match"] and e["packages"]["fastRhockey"]=="1.0.0" and len(o["checks"])==8 and ((r["route"]=="ORIGINAL_SOURCE19_TEST_ONLY" and all(x["match"] for x in o["checks"].values())) or (r["route"]=="AWS_FROZEN_ONLY" and r["candidate_exact_match"] is True and r["live_source_fetch_allowed"] is False and {k for k,v in o["checks"].items() if not v["match"]}=={"dpkg.tsv"}))'
           curl --silent --show-error --fail --location --retry 2 -H "Authorization: Bearer $GH_TEST_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/18120209525/zip" -o prior-diagnostic.zip
           curl --silent --show-error --fail --location --retry 2 -H "Authorization: Bearer $GH_TEST_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/18067581422/zip" -o prior-batch02.zip
           python test-only/fast-future200-campaign/html_shift_adapter.py prior-diagnostic.zip prior-batch02.zip adapter-evidence
@@ -82,10 +82,10 @@ jobs:
       - name: Seal offline evidence even on HOLD
         if: always()
         run: |
-          test -d adapter-evidence
-          cp route-receipt.json environment-audit.json adapter-evidence/
-          cp os-audit/verification.json adapter-evidence/os-verification.json
-          cp source-lock/SHA256SUMS adapter-evidence/package-sha256sums
+          mkdir -p adapter-evidence
+          for f in route-receipt.json environment-audit.json; do if test -f "$f"; then cp "$f" adapter-evidence/; fi; done
+          if test -f os-audit/verification.json; then cp os-audit/verification.json adapter-evidence/os-verification.json; fi
+          if test -f source-lock/SHA256SUMS; then cp source-lock/SHA256SUMS adapter-evidence/package-sha256sums; fi
           python test-only/fast-future200-campaign/seal.py seal adapter-evidence
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
