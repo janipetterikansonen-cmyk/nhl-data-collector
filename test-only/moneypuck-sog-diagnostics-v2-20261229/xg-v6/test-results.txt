@@ -1,0 +1,17 @@
+test_aggregate_requires_counts (__main__.Tests.test_aggregate_requires_counts) ... ok
+test_ambiguous (__main__.Tests.test_ambiguous) ... ok
+test_class (__main__.Tests.test_class) ... ok
+test_coordinate (__main__.Tests.test_coordinate) ... ok
+test_game_change (__main__.Tests.test_game_change) ... ok
+test_history (__main__.Tests.test_history) ... ok
+test_hold (__main__.Tests.test_hold) ... ok
+test_missing (__main__.Tests.test_missing) ... ok
+test_reassign (__main__.Tests.test_reassign) ... ok
+test_same (__main__.Tests.test_same) ... ok
+test_season (__main__.Tests.test_season) ... ok
+test_xg (__main__.Tests.test_xg) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.012s
+
+OK

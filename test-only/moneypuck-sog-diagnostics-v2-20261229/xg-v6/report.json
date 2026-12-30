@@ -1,0 +1,6975 @@
+{
+  "scope": "TEST_ONLY",
+  "backup_sha256": "6cf6bc7289cca90a6350b2814f6b841f99a3640b2dd296f08ebc3a76286249f1",
+  "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+  "exact_target_source_available": false,
+  "source_old_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+  "source_new_sha256": "7b0aa3c99818ad9ccf5015a61d26833ac44276777a83e2acd0c935102afe76ee",
+  "backup_snapshots": 31,
+  "backup_distinct_source_hashes": 29,
+  "backup_total_records": 3258,
+  "snapshots": [
+    {
+      "name": "20261203T111306801272Z.json",
+      "sha256": "1887f239589d96fcdd4d85446a731e51f3c314701023c10ee1a4904443842467",
+      "source_sha256": "f7465493fa78b3d89471704461d178714c1912516aee292d21d2ccbb4a9d44c5",
+      "results_sha256": "90b514f4bf657bccf1c33424c45fcf56f4dab3d9b849c744db17c217fd90fa5b",
+      "counts": {
+        "verified": 10,
+        "missing": 0,
+        "rejected": 7
+      },
+      "records": 17
+    },
+    {
+      "name": "20261204T062758333698Z.json",
+      "sha256": "eadc8e5f5fc4c099546bccb70f249721b08fd41ae82a5ba0b56902f409791c77",
+      "source_sha256": "07851bd77aab6c663f54e1f693b5f0e440a7fa5ec301109a2b3452fb00d0e629",
+      "results_sha256": "431e9c8d1db814b8026c24c9b3d146b07ae1dacc7b8872ac898d6d7e7c29e38a",
+      "counts": {
+        "verified": 14,
+        "missing": 5,
+        "rejected": 9
+      },
+      "records": 28
+    },
+    {
+      "name": "20261205T062038451759Z.json",
+      "sha256": "d94ed9fa80bb1188457d42cfa0a37e504f03b3a7ccfaa76ff33a863a9c3f0ce0",
+      "source_sha256": "9d7e477a28ed42c5000bc8756703a2d0b5d789ad73635682e22f73cf4f0af3fe",
+      "results_sha256": "f1978738fa17c088531901592a5f19ade50f9753a27359c4bb78389c8448993a",
+      "counts": {
+        "verified": 15,
+        "missing": 3,
+        "rejected": 15
+      },
+      "records": 33
+    },
+    {
+      "name": "20261205T203252604528Z.json",
+      "sha256": "34d7a26f35b196619c30a6003f5f7cf5ca7eabe1c0867d540b00359a2f689ff7",
+      "source_sha256": "ac0c2d546d8763553ca3d8e1aebd75737e913360561c78fc9f9bd55789b71dee",
+      "results_sha256": "afaa325b9c0f87d08cb15f7ea16ab4af665f7bf15f230b08aa26e6a4e6d38c2c",
+      "counts": {
+        "verified": 17,
+        "missing": 0,
+        "rejected": 16
+      },
+      "records": 33
+    },
+    {
+      "name": "20261207T064546404853Z.json",
+      "sha256": "d8725ad9c6a4aa9b473f90616e64387f97114d82e53660296f3cc1d90ef06c12",
+      "source_sha256": "986adef6ff7c08f014713df93c367e75980e4a084eab1c3b2983ed55292e64fd",
+      "results_sha256": "abca85634797d90d7f34d9b90267e8932d28e7a8ab211fbe2bb2f0d4e38bdd54",
+      "counts": {
+        "verified": 33,
+        "missing": 2,
+        "rejected": 16
+      },
+      "records": 51
+    },
+    {
+      "name": "20261207T101808277151Z.json",
+      "sha256": "d8709586a7f4c31afc9c06fb515bfc19634a5f3c561d54cf58033dcd0314c9aa",
+      "source_sha256": "bf188941d5c51b052ca986ab4160b908df8a105609f06f6caa1d2ca10eea1eb8",
+      "results_sha256": "8b75e34be8c998d5e63450c77cbf7e64a04260ea7536120ad2c7941171ca072f",
+      "counts": {
+        "verified": 35,
+        "missing": 0,
+        "rejected": 16
+      },
+      "records": 51
+    },
+    {
+      "name": "20261207T102828377090Z.json",
+      "sha256": "7d247b5203a773c2c706ae09f93eb30c6845e31bb400fed79f058c1bd868e24c",
+      "source_sha256": "bf188941d5c51b052ca986ab4160b908df8a105609f06f6caa1d2ca10eea1eb8",
+      "results_sha256": "8b75e34be8c998d5e63450c77cbf7e64a04260ea7536120ad2c7941171ca072f",
+      "counts": {
+        "verified": 35,
+        "missing": 0,
+        "rejected": 16
+      },
+      "records": 51
+    },
+    {
+      "name": "20261207T110151086492Z.json",
+      "sha256": "1a07a127df45abab0fb621cf1ec28527fb7971e4f2a789861113f87df47be71f",
+      "source_sha256": "bf188941d5c51b052ca986ab4160b908df8a105609f06f6caa1d2ca10eea1eb8",
+      "results_sha256": "8b75e34be8c998d5e63450c77cbf7e64a04260ea7536120ad2c7941171ca072f",
+      "counts": {
+        "verified": 35,
+        "missing": 0,
+        "rejected": 16
+      },
+      "records": 51
+    },
+    {
+      "name": "20261208T062432462727Z.json",
+      "sha256": "1cf47e822e84b63e21e7eb704627cb4a15fb9c15e52d8a577e1136e3634833c4",
+      "source_sha256": "04cdefa505b142c69c1db0e2c67aa92cf42f8972add24449c2c504dd67399a82",
+      "results_sha256": "e067e26f32b5739a826808d1f98a0627a6f81b31d32a26a368db211f51f433c0",
+      "counts": {
+        "verified": 38,
+        "missing": 1,
+        "rejected": 16
+      },
+      "records": 55
+    },
+    {
+      "name": "20261209T070701504725Z.json",
+      "sha256": "e840d3262e0fd5eda0d1e60349e243b51158dd7209600a6119ca19b7f8dde10b",
+      "source_sha256": "da98c696c4250541a7da6feb9c0c4da9fb1294d2da96736557a6075dd4a805bf",
+      "results_sha256": "5ac2ee1ec2f75dc474a33b2a65356ca6b749caedbbdaa596d7eb7a5c154bccf8",
+      "counts": {
+        "verified": 44,
+        "missing": 4,
+        "rejected": 17
+      },
+      "records": 65
+    },
+    {
+      "name": "20261210T071158492431Z.json",
+      "sha256": "df9effec1c21488766069073c583183bd6e69230b072a1acf152edd97fe6bc84",
+      "source_sha256": "5868c08ee7871ccc4f526534523f016f19d6024d2f0839fe68c5164e04c09166",
+      "results_sha256": "db187abddb5f8e3fa2907ecc0c36f5dcde5533eba98974bfad9f22a104263f93",
+      "counts": {
+        "verified": 49,
+        "missing": 1,
+        "rejected": 18
+      },
+      "records": 68
+    },
+    {
+      "name": "20261211T070515521329Z.json",
+      "sha256": "d20f310d0b00fb2b338158e0342f50e4513188df3031301362dbeed6a0df562e",
+      "source_sha256": "a6fb0b639d513fcc7be507c73928a8794ab7b1435fc2eff650eace251bd6bbe1",
+      "results_sha256": "179e2c09ee20928af773fc92bc74dcf181d36dabce1a52c2739870e34fe8d1bd",
+      "counts": {
+        "verified": 57,
+        "missing": 3,
+        "rejected": 19
+      },
+      "records": 79
+    },
+    {
+      "name": "20261212T065020995930Z.json",
+      "sha256": "66180e0c1726c6111f201acfe2ece498cca0471b7d34df563dad34781bb486eb",
+      "source_sha256": "34f13cc7b9449c4629d285071cb07e33bd73c2dd60b1aec2399cc02c31e688c4",
+      "results_sha256": "5a2bb81c3c5d88b30c433b5685b510c25f59548efcdc49a3b38be3ddccc9c847",
+      "counts": {
+        "verified": 63,
+        "missing": 1,
+        "rejected": 19
+      },
+      "records": 83
+    },
+    {
+      "name": "20261213T072932444457Z.json",
+      "sha256": "522379aca519456be8aad999402481d83ec576f396a884a833d5fc1dac21dd9a",
+      "source_sha256": "290901e6bff3159c6759113a283b7cb321563196d2262c9f9cc2606af599d240",
+      "results_sha256": "54421892c851e0d512872ff7703d4c0ac0e6df42963a25494a75aebfefcedb2b",
+      "counts": {
+        "verified": 67,
+        "missing": 2,
+        "rejected": 20
+      },
+      "records": 89
+    },
+    {
+      "name": "20261213T185704000814Z.json",
+      "sha256": "3952f5d27cb03bcb101efcbf561a549e4322def748c1e042ad74522de1f07ebf",
+      "source_sha256": "c070eec91278ece704aa22fc31d0d13fe856ca7756eb44a2e363093cc431df2f",
+      "results_sha256": "9c9ae0ff3df89a9ae582283a9690c4f69acb5cdf0009181751a5f5406a1e0bd2",
+      "counts": {
+        "verified": 75,
+        "missing": 0,
+        "rejected": 21
+      },
+      "records": 96
+    },
+    {
+      "name": "20261214T230509322746Z.json",
+      "sha256": "ed459c720a987a4694b07c44468fd2adec96f65e048e9bd19f7c9ebf9ecde4ce",
+      "source_sha256": "1383d97d7df04249c52d87780f28776a81cea4be38df48643e699200cca38b5b",
+      "results_sha256": "d8ef15e106b89c41d5d559938d132b67a45158b3b86caa774381d4da82d7cd2a",
+      "counts": {
+        "verified": 75,
+        "missing": 1,
+        "rejected": 25
+      },
+      "records": 101
+    },
+    {
+      "name": "20261216T012707593546Z.json",
+      "sha256": "6c662eaf9915d478b66e0feb45e994d8d7254516e6be5350a3b56c394d283a17",
+      "source_sha256": "cf17ca4193b35639b68d928a42c21f770f0220f46ba93a41f4d1cce9b93dbe00",
+      "results_sha256": "cc2ce7b2338d37b343bd4d5f22c44f10e148bf6078e94ffab3e6b08d41df0ea6",
+      "counts": {
+        "verified": 78,
+        "missing": 0,
+        "rejected": 27
+      },
+      "records": 105
+    },
+    {
+      "name": "20261216T161256857090Z.json",
+      "sha256": "6dbaac9682c955d2d149b09c10a9c1c62630798af45f7b7e1c10693922ee9946",
+      "source_sha256": "d55168ca821dff6bdb4479c33568861617ff6dd35df5671c883ffc7ec12cf8b0",
+      "results_sha256": "bddb87befa36b6166beae7ec235ffc03ae7264094ad69b830df931b4a549b1d1",
+      "counts": {
+        "verified": 87,
+        "missing": 0,
+        "rejected": 29
+      },
+      "records": 116
+    },
+    {
+      "name": "20261217T115054475075Z.json",
+      "sha256": "93935f455d399c5404b04c2f49473124ecb7ebcf5d102f1ce165f11f73bf6eb6",
+      "source_sha256": "05bbd342952318ced90549d6c2d5fbfaf7063b180928ba339e701c74c44bb5c0",
+      "results_sha256": "63002b1eeb5a14875b9bbb8082acf2ce3c0779ef95306e989dc02b080c42b879",
+      "counts": {
+        "verified": 90,
+        "missing": 0,
+        "rejected": 30
+      },
+      "records": 120
+    },
+    {
+      "name": "20261218T113051586439Z.json",
+      "sha256": "a561dae91f0e3a8b4ccad2bf1e3a60174dadd6ef7edd4923e01ff3df0779c691",
+      "source_sha256": "fc23d1819383f4e53e40a7a916e33062d85eec593a7e5fb96e27d73eb495fce8",
+      "results_sha256": "46c2b18066c2b4d34d5596ee344dcdef9bc625d5f07ba9b6d95825daf18d9829",
+      "counts": {
+        "verified": 97,
+        "missing": 0,
+        "rejected": 31
+      },
+      "records": 128
+    },
+    {
+      "name": "20261219T105606934941Z.json",
+      "sha256": "8c484210462b5de77344dedbca349b980305a0327465d8306497b4755140d3ff",
+      "source_sha256": "64127a6bd31510567913226368c4f3438bd7eb071169eb1ddd21feb777b63db1",
+      "results_sha256": "c3af99e62484ac2ab24471c09277e19dfa11e458a3f9d7a15fb66b5028adbddd",
+      "counts": {
+        "verified": 104,
+        "missing": 0,
+        "rejected": 32
+      },
+      "records": 136
+    },
+    {
+      "name": "20261220T105954762560Z.json",
+      "sha256": "eb022be468071cf9a5e87618332feca2b1a75effe5e3dcf6cdbb7b227ff39bb4",
+      "source_sha256": "61046a4638f12e14dcdd9a1ede44ba0222b465e72b055bac5047ea5063059f11",
+      "results_sha256": "6306ed0f364d6109579371c9fe2340c44112601a6d166ba004ccaf75b0f44457",
+      "counts": {
+        "verified": 112,
+        "missing": 0,
+        "rejected": 33
+      },
+      "records": 145
+    },
+    {
+      "name": "20261221T132425714846Z.json",
+      "sha256": "005f9d550f913f87ce221c26efd4322f3b175a205e61aa12400e212315fbb13e",
+      "source_sha256": "c9955d59f7c86fb926a73d7a40598e3b61955b40638eb2ff41852ba7321f0d12",
+      "results_sha256": "1a6fde7d66a9e082847402f5ee7ef7f00bbb86d1698bdadec6bfe251aff62665",
+      "counts": {
+        "verified": 121,
+        "missing": 0,
+        "rejected": 33
+      },
+      "records": 154
+    },
+    {
+      "name": "20261222T125330992240Z.json",
+      "sha256": "4c8db320ed0b1f0247d02e2400545bdab0d5700e3ff53b69ad023c761f085053",
+      "source_sha256": "044d939208302ef2616e8edd3106a260d35dbbfe1fe7ae93cfc5f32ef80b8f97",
+      "results_sha256": "f2092b1cb67c89e28ae213ad761026b7a00c59ea7311cf201ffdb6a880f0b0d8",
+      "counts": {
+        "verified": 125,
+        "missing": 0,
+        "rejected": 34
+      },
+      "records": 159
+    },
+    {
+      "name": "20261223T123406553403Z.json",
+      "sha256": "3f319505458e48b93f788fccf6481c8b4fd8394ed5ef8d23d749acf0605fcf35",
+      "source_sha256": "1aefed87f49e31c1d6fa460b67f52471752d1811f7379b63509803a5d2e595b8",
+      "results_sha256": "006dae2af1dd8ebe276d62fc1117b48868e19536df9130f0d67a409e24236e8c",
+      "counts": {
+        "verified": 136,
+        "missing": 0,
+        "rejected": 34
+      },
+      "records": 170
+    },
+    {
+      "name": "20261224T124226868743Z.json",
+      "sha256": "92fa09acee62416809438572b8d91a72158d9d7a7cf8e85274592009bcb44872",
+      "source_sha256": "a2e4213195701bfa779fdadc12f851083fb1ace1e6e9af6883805f0f6d859849",
+      "results_sha256": "006dae2af1dd8ebe276d62fc1117b48868e19536df9130f0d67a409e24236e8c",
+      "counts": {
+        "verified": 136,
+        "missing": 0,
+        "rejected": 34
+      },
+      "records": 170
+    },
+    {
+      "name": "20261225T122850075841Z.json",
+      "sha256": "8486459fa0061fb2f58a4b9fec05734da7f10b952e387b231d838eb8b804bffd",
+      "source_sha256": "c5fe5feca6706b5550838483680f977d4bc96c89b512c16d5ab65bc1c5f0f7d8",
+      "results_sha256": "006dae2af1dd8ebe276d62fc1117b48868e19536df9130f0d67a409e24236e8c",
+      "counts": {
+        "verified": 136,
+        "missing": 0,
+        "rejected": 34
+      },
+      "records": 170
+    },
+    {
+      "name": "20261226T115023731990Z.json",
+      "sha256": "ccc3e312646c9dd028020a7cfbaeb08645cc2751e940cdb251fe931c00aeaf73",
+      "source_sha256": "52d58aa4e58cac4979195d184845089a4c40a0c12cfc1bde56611899a7ed2671",
+      "results_sha256": "006dae2af1dd8ebe276d62fc1117b48868e19536df9130f0d67a409e24236e8c",
+      "counts": {
+        "verified": 136,
+        "missing": 0,
+        "rejected": 34
+      },
+      "records": 170
+    },
+    {
+      "name": "20261227T115806906840Z.json",
+      "sha256": "2adb195922d2fd694a0174a97df914d1735896519367d5a031bde43b0ae63878",
+      "source_sha256": "09993dbdb90cb246b69064a7df771e6b2f4796ff6b9f504bff99f77587c92f00",
+      "results_sha256": "c831d954b2f8b02f7d2892dd30dd8ed4b86262103fbadc203b7fda2809352401",
+      "counts": {
+        "verified": 147,
+        "missing": 0,
+        "rejected": 34
+      },
+      "records": 181
+    },
+    {
+      "name": "20261228T144213267041Z.json",
+      "sha256": "ca100d717813d5f8f327d20d82b1e7b32f1a8ffa681765462fa141dc922a1bd6",
+      "source_sha256": "2c54b962237d577840df682aeb8a53989c38b35a6239f3720950a0819acc3204",
+      "results_sha256": "66a96d0f16aac5b17450519c4311eb398c635d0d74ac733ffaad4bc826ea79ea",
+      "counts": {
+        "verified": 154,
+        "missing": 0,
+        "rejected": 34
+      },
+      "records": 188
+    },
+    {
+      "name": "20261229T134958988457Z.json",
+      "sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8",
+      "source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+      "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+      "counts": {
+        "verified": 161,
+        "missing": 0,
+        "rejected": 34
+      },
+      "records": 195
+    }
+  ],
+  "rejected34_prior_verified": 6,
+  "nine_prior_verified": 4,
+  "historic_verified_aggregate_matches_current": 6,
+  "historic_verified_xg_changed_games": [],
+  "season_old": {
+    "total_rows": 52070,
+    "invalid_key_rows": 0,
+    "ambiguous_keys": 0,
+    "duplicate_global_shot_ids": 506
+  },
+  "season_new": {
+    "total_rows": 52585,
+    "invalid_key_rows": 0,
+    "ambiguous_keys": 0,
+    "duplicate_global_shot_ids": 446
+  },
+  "season_comparison": {
+    "new_only": 515,
+    "all_fields_equal": 51564,
+    "shot_id_only": 506
+  },
+  "season_by_game": {
+    "2026020001": {
+      "all_fields_equal": 55
+    },
+    "2026020002": {
+      "all_fields_equal": 75
+    },
+    "2026020003": {
+      "all_fields_equal": 71
+    },
+    "2026020004": {
+      "all_fields_equal": 78
+    },
+    "2026020005": {
+      "all_fields_equal": 90
+    },
+    "2026020006": {
+      "all_fields_equal": 87
+    },
+    "2026020007": {
+      "all_fields_equal": 80
+    },
+    "2026020008": {
+      "all_fields_equal": 82
+    },
+    "2026020009": {
+      "all_fields_equal": 93
+    },
+    "2026020010": {
+      "all_fields_equal": 76
+    },
+    "2026020011": {
+      "all_fields_equal": 71
+    },
+    "2026020012": {
+      "all_fields_equal": 84
+    },
+    "2026020013": {
+      "all_fields_equal": 85
+    },
+    "2026020014": {
+      "all_fields_equal": 88
+    },
+    "2026020015": {
+      "all_fields_equal": 76
+    },
+    "2026020016": {
+      "all_fields_equal": 97
+    },
+    "2026020017": {
+      "all_fields_equal": 61
+    },
+    "2026020018": {
+      "all_fields_equal": 87
+    },
+    "2026020019": {
+      "all_fields_equal": 109
+    },
+    "2026020020": {
+      "all_fields_equal": 73
+    },
+    "2026020021": {
+      "all_fields_equal": 77
+    },
+    "2026020022": {
+      "all_fields_equal": 81
+    },
+    "2026020023": {
+      "all_fields_equal": 91
+    },
+    "2026020024": {
+      "all_fields_equal": 90
+    },
+    "2026020025": {
+      "all_fields_equal": 91
+    },
+    "2026020026": {
+      "all_fields_equal": 86
+    },
+    "2026020027": {
+      "all_fields_equal": 81
+    },
+    "2026020028": {
+      "all_fields_equal": 69
+    },
+    "2026020029": {
+      "all_fields_equal": 99
+    },
+    "2026020030": {
+      "all_fields_equal": 86
+    },
+    "2026020031": {
+      "all_fields_equal": 77
+    },
+    "2026020032": {
+      "all_fields_equal": 87
+    },
+    "2026020033": {
+      "all_fields_equal": 80
+    },
+    "2026020034": {
+      "all_fields_equal": 93
+    },
+    "2026020035": {
+      "all_fields_equal": 99
+    },
+    "2026020036": {
+      "all_fields_equal": 78
+    },
+    "2026020037": {
+      "all_fields_equal": 82
+    },
+    "2026020038": {
+      "all_fields_equal": 101
+    },
+    "2026020039": {
+      "all_fields_equal": 68
+    },
+    "2026020040": {
+      "all_fields_equal": 75
+    },
+    "2026020041": {
+      "all_fields_equal": 70
+    },
+    "2026020042": {
+      "all_fields_equal": 95
+    },
+    "2026020043": {
+      "all_fields_equal": 63
+    },
+    "2026020044": {
+      "all_fields_equal": 96
+    },
+    "2026020045": {
+      "all_fields_equal": 78
+    },
+    "2026020046": {
+      "all_fields_equal": 81
+    },
+    "2026020047": {
+      "all_fields_equal": 90
+    },
+    "2026020048": {
+      "all_fields_equal": 71
+    },
+    "2026020049": {
+      "all_fields_equal": 77
+    },
+    "2026020050": {
+      "all_fields_equal": 79
+    },
+    "2026020051": {
+      "all_fields_equal": 79
+    },
+    "2026020052": {
+      "all_fields_equal": 78
+    },
+    "2026020053": {
+      "all_fields_equal": 87
+    },
+    "2026020054": {
+      "all_fields_equal": 93
+    },
+    "2026020055": {
+      "all_fields_equal": 87
+    },
+    "2026020056": {
+      "all_fields_equal": 84
+    },
+    "2026020057": {
+      "all_fields_equal": 71
+    },
+    "2026020058": {
+      "all_fields_equal": 85
+    },
+    "2026020059": {
+      "all_fields_equal": 78
+    },
+    "2026020060": {
+      "all_fields_equal": 95
+    },
+    "2026020061": {
+      "all_fields_equal": 74
+    },
+    "2026020062": {
+      "all_fields_equal": 62
+    },
+    "2026020063": {
+      "all_fields_equal": 78
+    },
+    "2026020064": {
+      "all_fields_equal": 92
+    },
+    "2026020065": {
+      "all_fields_equal": 99
+    },
+    "2026020066": {
+      "all_fields_equal": 97
+    },
+    "2026020067": {
+      "all_fields_equal": 79
+    },
+    "2026020068": {
+      "all_fields_equal": 95
+    },
+    "2026020069": {
+      "all_fields_equal": 62
+    },
+    "2026020070": {
+      "all_fields_equal": 74
+    },
+    "2026020071": {
+      "all_fields_equal": 82
+    },
+    "2026020072": {
+      "all_fields_equal": 70
+    },
+    "2026020073": {
+      "all_fields_equal": 96
+    },
+    "2026020074": {
+      "all_fields_equal": 95
+    },
+    "2026020075": {
+      "all_fields_equal": 91
+    },
+    "2026020076": {
+      "all_fields_equal": 68
+    },
+    "2026020077": {
+      "all_fields_equal": 79
+    },
+    "2026020078": {
+      "all_fields_equal": 93
+    },
+    "2026020079": {
+      "all_fields_equal": 76
+    },
+    "2026020080": {
+      "all_fields_equal": 83
+    },
+    "2026020081": {
+      "all_fields_equal": 61
+    },
+    "2026020082": {
+      "all_fields_equal": 84
+    },
+    "2026020083": {
+      "all_fields_equal": 88
+    },
+    "2026020084": {
+      "all_fields_equal": 91
+    },
+    "2026020085": {
+      "all_fields_equal": 80
+    },
+    "2026020086": {
+      "all_fields_equal": 78
+    },
+    "2026020087": {
+      "all_fields_equal": 88
+    },
+    "2026020088": {
+      "all_fields_equal": 80
+    },
+    "2026020089": {
+      "all_fields_equal": 92
+    },
+    "2026020090": {
+      "all_fields_equal": 91
+    },
+    "2026020091": {
+      "all_fields_equal": 92
+    },
+    "2026020092": {
+      "all_fields_equal": 75
+    },
+    "2026020093": {
+      "all_fields_equal": 87
+    },
+    "2026020094": {
+      "all_fields_equal": 79
+    },
+    "2026020095": {
+      "all_fields_equal": 73
+    },
+    "2026020096": {
+      "all_fields_equal": 67
+    },
+    "2026020097": {
+      "all_fields_equal": 86
+    },
+    "2026020098": {
+      "all_fields_equal": 71
+    },
+    "2026020099": {
+      "all_fields_equal": 78
+    },
+    "2026020100": {
+      "all_fields_equal": 78
+    },
+    "2026020101": {
+      "all_fields_equal": 72
+    },
+    "2026020102": {
+      "all_fields_equal": 81
+    },
+    "2026020103": {
+      "all_fields_equal": 103
+    },
+    "2026020104": {
+      "all_fields_equal": 85
+    },
+    "2026020105": {
+      "all_fields_equal": 83
+    },
+    "2026020106": {
+      "all_fields_equal": 92
+    },
+    "2026020107": {
+      "all_fields_equal": 73
+    },
+    "2026020108": {
+      "all_fields_equal": 91
+    },
+    "2026020109": {
+      "all_fields_equal": 70
+    },
+    "2026020110": {
+      "all_fields_equal": 74
+    },
+    "2026020111": {
+      "all_fields_equal": 89
+    },
+    "2026020112": {
+      "all_fields_equal": 86
+    },
+    "2026020113": {
+      "all_fields_equal": 72
+    },
+    "2026020114": {
+      "all_fields_equal": 88
+    },
+    "2026020115": {
+      "all_fields_equal": 109
+    },
+    "2026020116": {
+      "all_fields_equal": 92
+    },
+    "2026020117": {
+      "all_fields_equal": 78
+    },
+    "2026020118": {
+      "all_fields_equal": 90
+    },
+    "2026020119": {
+      "all_fields_equal": 97
+    },
+    "2026020120": {
+      "all_fields_equal": 88
+    },
+    "2026020121": {
+      "all_fields_equal": 88
+    },
+    "2026020122": {
+      "all_fields_equal": 90
+    },
+    "2026020123": {
+      "all_fields_equal": 82
+    },
+    "2026020124": {
+      "all_fields_equal": 90
+    },
+    "2026020125": {
+      "all_fields_equal": 76
+    },
+    "2026020126": {
+      "all_fields_equal": 89
+    },
+    "2026020127": {
+      "all_fields_equal": 100
+    },
+    "2026020128": {
+      "all_fields_equal": 75
+    },
+    "2026020129": {
+      "all_fields_equal": 92
+    },
+    "2026020130": {
+      "all_fields_equal": 79
+    },
+    "2026020131": {
+      "all_fields_equal": 74
+    },
+    "2026020132": {
+      "all_fields_equal": 79
+    },
+    "2026020133": {
+      "all_fields_equal": 78
+    },
+    "2026020134": {
+      "all_fields_equal": 72
+    },
+    "2026020135": {
+      "all_fields_equal": 79
+    },
+    "2026020136": {
+      "all_fields_equal": 106
+    },
+    "2026020137": {
+      "all_fields_equal": 86
+    },
+    "2026020138": {
+      "all_fields_equal": 75
+    },
+    "2026020139": {
+      "all_fields_equal": 103
+    },
+    "2026020140": {
+      "all_fields_equal": 77
+    },
+    "2026020141": {
+      "all_fields_equal": 97
+    },
+    "2026020142": {
+      "all_fields_equal": 101
+    },
+    "2026020143": {
+      "all_fields_equal": 83
+    },
+    "2026020144": {
+      "all_fields_equal": 82
+    },
+    "2026020145": {
+      "all_fields_equal": 83
+    },
+    "2026020146": {
+      "all_fields_equal": 90
+    },
+    "2026020147": {
+      "all_fields_equal": 71
+    },
+    "2026020148": {
+      "all_fields_equal": 92
+    },
+    "2026020149": {
+      "all_fields_equal": 90
+    },
+    "2026020150": {
+      "all_fields_equal": 91
+    },
+    "2026020151": {
+      "all_fields_equal": 87
+    },
+    "2026020152": {
+      "all_fields_equal": 79
+    },
+    "2026020153": {
+      "all_fields_equal": 66
+    },
+    "2026020154": {
+      "all_fields_equal": 93
+    },
+    "2026020155": {
+      "all_fields_equal": 96
+    },
+    "2026020156": {
+      "all_fields_equal": 113
+    },
+    "2026020157": {
+      "all_fields_equal": 74
+    },
+    "2026020158": {
+      "all_fields_equal": 71
+    },
+    "2026020159": {
+      "all_fields_equal": 101
+    },
+    "2026020160": {
+      "all_fields_equal": 87
+    },
+    "2026020161": {
+      "all_fields_equal": 78
+    },
+    "2026020162": {
+      "all_fields_equal": 84
+    },
+    "2026020163": {
+      "all_fields_equal": 81
+    },
+    "2026020164": {
+      "all_fields_equal": 91
+    },
+    "2026020165": {
+      "all_fields_equal": 72
+    },
+    "2026020166": {
+      "all_fields_equal": 73
+    },
+    "2026020167": {
+      "all_fields_equal": 88
+    },
+    "2026020168": {
+      "all_fields_equal": 80
+    },
+    "2026020169": {
+      "all_fields_equal": 68
+    },
+    "2026020170": {
+      "all_fields_equal": 88
+    },
+    "2026020171": {
+      "all_fields_equal": 80
+    },
+    "2026020172": {
+      "all_fields_equal": 89
+    },
+    "2026020173": {
+      "all_fields_equal": 81
+    },
+    "2026020174": {
+      "all_fields_equal": 71
+    },
+    "2026020175": {
+      "all_fields_equal": 88
+    },
+    "2026020176": {
+      "all_fields_equal": 98
+    },
+    "2026020177": {
+      "all_fields_equal": 95
+    },
+    "2026020178": {
+      "all_fields_equal": 71
+    },
+    "2026020179": {
+      "all_fields_equal": 90
+    },
+    "2026020180": {
+      "all_fields_equal": 92
+    },
+    "2026020181": {
+      "all_fields_equal": 80
+    },
+    "2026020182": {
+      "all_fields_equal": 95
+    },
+    "2026020183": {
+      "all_fields_equal": 83
+    },
+    "2026020184": {
+      "all_fields_equal": 82
+    },
+    "2026020185": {
+      "all_fields_equal": 84
+    },
+    "2026020186": {
+      "all_fields_equal": 91
+    },
+    "2026020187": {
+      "all_fields_equal": 87
+    },
+    "2026020188": {
+      "all_fields_equal": 67
+    },
+    "2026020189": {
+      "all_fields_equal": 67
+    },
+    "2026020190": {
+      "all_fields_equal": 99
+    },
+    "2026020191": {
+      "all_fields_equal": 98
+    },
+    "2026020192": {
+      "all_fields_equal": 89
+    },
+    "2026020193": {
+      "all_fields_equal": 67
+    },
+    "2026020194": {
+      "all_fields_equal": 81
+    },
+    "2026020195": {
+      "all_fields_equal": 87
+    },
+    "2026020196": {
+      "all_fields_equal": 92
+    },
+    "2026020197": {
+      "all_fields_equal": 81
+    },
+    "2026020198": {
+      "all_fields_equal": 95
+    },
+    "2026020199": {
+      "all_fields_equal": 78
+    },
+    "2026020200": {
+      "all_fields_equal": 91
+    },
+    "2026020201": {
+      "all_fields_equal": 96
+    },
+    "2026020202": {
+      "all_fields_equal": 72
+    },
+    "2026020203": {
+      "all_fields_equal": 80
+    },
+    "2026020204": {
+      "all_fields_equal": 80
+    },
+    "2026020205": {
+      "all_fields_equal": 96
+    },
+    "2026020206": {
+      "all_fields_equal": 78
+    },
+    "2026020207": {
+      "all_fields_equal": 82
+    },
+    "2026020208": {
+      "all_fields_equal": 89
+    },
+    "2026020209": {
+      "all_fields_equal": 62
+    },
+    "2026020210": {
+      "all_fields_equal": 84
+    },
+    "2026020211": {
+      "all_fields_equal": 92
+    },
+    "2026020212": {
+      "all_fields_equal": 86
+    },
+    "2026020213": {
+      "all_fields_equal": 71
+    },
+    "2026020214": {
+      "all_fields_equal": 77
+    },
+    "2026020215": {
+      "all_fields_equal": 81
+    },
+    "2026020216": {
+      "all_fields_equal": 71
+    },
+    "2026020217": {
+      "all_fields_equal": 107
+    },
+    "2026020218": {
+      "all_fields_equal": 69
+    },
+    "2026020219": {
+      "all_fields_equal": 91
+    },
+    "2026020220": {
+      "all_fields_equal": 66
+    },
+    "2026020221": {
+      "all_fields_equal": 89
+    },
+    "2026020222": {
+      "all_fields_equal": 92
+    },
+    "2026020223": {
+      "all_fields_equal": 83
+    },
+    "2026020224": {
+      "all_fields_equal": 79
+    },
+    "2026020225": {
+      "all_fields_equal": 63
+    },
+    "2026020226": {
+      "all_fields_equal": 83
+    },
+    "2026020227": {
+      "all_fields_equal": 99
+    },
+    "2026020228": {
+      "all_fields_equal": 89
+    },
+    "2026020229": {
+      "all_fields_equal": 70
+    },
+    "2026020230": {
+      "all_fields_equal": 77
+    },
+    "2026020231": {
+      "all_fields_equal": 74
+    },
+    "2026020232": {
+      "all_fields_equal": 80
+    },
+    "2026020233": {
+      "all_fields_equal": 88
+    },
+    "2026020234": {
+      "all_fields_equal": 88
+    },
+    "2026020235": {
+      "all_fields_equal": 82
+    },
+    "2026020236": {
+      "all_fields_equal": 101
+    },
+    "2026020237": {
+      "all_fields_equal": 101
+    },
+    "2026020238": {
+      "all_fields_equal": 77
+    },
+    "2026020239": {
+      "all_fields_equal": 87
+    },
+    "2026020240": {
+      "all_fields_equal": 89
+    },
+    "2026020241": {
+      "all_fields_equal": 83
+    },
+    "2026020242": {
+      "all_fields_equal": 69
+    },
+    "2026020243": {
+      "all_fields_equal": 74
+    },
+    "2026020244": {
+      "all_fields_equal": 85
+    },
+    "2026020245": {
+      "all_fields_equal": 85
+    },
+    "2026020246": {
+      "all_fields_equal": 75
+    },
+    "2026020247": {
+      "all_fields_equal": 77
+    },
+    "2026020248": {
+      "all_fields_equal": 77
+    },
+    "2026020249": {
+      "all_fields_equal": 91
+    },
+    "2026020250": {
+      "all_fields_equal": 91
+    },
+    "2026020251": {
+      "all_fields_equal": 92
+    },
+    "2026020252": {
+      "all_fields_equal": 93
+    },
+    "2026020253": {
+      "all_fields_equal": 78
+    },
+    "2026020254": {
+      "all_fields_equal": 91
+    },
+    "2026020255": {
+      "all_fields_equal": 91
+    },
+    "2026020256": {
+      "all_fields_equal": 84
+    },
+    "2026020257": {
+      "all_fields_equal": 68
+    },
+    "2026020258": {
+      "all_fields_equal": 88
+    },
+    "2026020259": {
+      "all_fields_equal": 83
+    },
+    "2026020260": {
+      "all_fields_equal": 79
+    },
+    "2026020261": {
+      "all_fields_equal": 88
+    },
+    "2026020262": {
+      "all_fields_equal": 93
+    },
+    "2026020263": {
+      "all_fields_equal": 85
+    },
+    "2026020264": {
+      "all_fields_equal": 75
+    },
+    "2026020265": {
+      "all_fields_equal": 88
+    },
+    "2026020266": {
+      "all_fields_equal": 86
+    },
+    "2026020267": {
+      "all_fields_equal": 87
+    },
+    "2026020268": {
+      "all_fields_equal": 90
+    },
+    "2026020269": {
+      "all_fields_equal": 93
+    },
+    "2026020270": {
+      "all_fields_equal": 96
+    },
+    "2026020271": {
+      "all_fields_equal": 76
+    },
+    "2026020272": {
+      "all_fields_equal": 84
+    },
+    "2026020273": {
+      "all_fields_equal": 90
+    },
+    "2026020274": {
+      "all_fields_equal": 73
+    },
+    "2026020275": {
+      "all_fields_equal": 83
+    },
+    "2026020276": {
+      "all_fields_equal": 75
+    },
+    "2026020277": {
+      "all_fields_equal": 102
+    },
+    "2026020278": {
+      "all_fields_equal": 88
+    },
+    "2026020279": {
+      "all_fields_equal": 78
+    },
+    "2026020280": {
+      "all_fields_equal": 72
+    },
+    "2026020281": {
+      "all_fields_equal": 96
+    },
+    "2026020282": {
+      "all_fields_equal": 93
+    },
+    "2026020283": {
+      "all_fields_equal": 79
+    },
+    "2026020284": {
+      "all_fields_equal": 69
+    },
+    "2026020285": {
+      "all_fields_equal": 97
+    },
+    "2026020286": {
+      "all_fields_equal": 87
+    },
+    "2026020287": {
+      "all_fields_equal": 89
+    },
+    "2026020288": {
+      "all_fields_equal": 72
+    },
+    "2026020289": {
+      "all_fields_equal": 95
+    },
+    "2026020290": {
+      "all_fields_equal": 95
+    },
+    "2026020291": {
+      "all_fields_equal": 78
+    },
+    "2026020292": {
+      "all_fields_equal": 82
+    },
+    "2026020293": {
+      "all_fields_equal": 79
+    },
+    "2026020294": {
+      "all_fields_equal": 77
+    },
+    "2026020295": {
+      "all_fields_equal": 83
+    },
+    "2026020296": {
+      "all_fields_equal": 86
+    },
+    "2026020297": {
+      "all_fields_equal": 80
+    },
+    "2026020298": {
+      "all_fields_equal": 104
+    },
+    "2026020299": {
+      "all_fields_equal": 82
+    },
+    "2026020300": {
+      "all_fields_equal": 85
+    },
+    "2026020301": {
+      "all_fields_equal": 80
+    },
+    "2026020302": {
+      "all_fields_equal": 83
+    },
+    "2026020303": {
+      "all_fields_equal": 86
+    },
+    "2026020304": {
+      "all_fields_equal": 98
+    },
+    "2026020305": {
+      "all_fields_equal": 66
+    },
+    "2026020306": {
+      "all_fields_equal": 92
+    },
+    "2026020307": {
+      "all_fields_equal": 95
+    },
+    "2026020308": {
+      "all_fields_equal": 72
+    },
+    "2026020309": {
+      "all_fields_equal": 87
+    },
+    "2026020310": {
+      "all_fields_equal": 84
+    },
+    "2026020311": {
+      "all_fields_equal": 99
+    },
+    "2026020312": {
+      "all_fields_equal": 79
+    },
+    "2026020313": {
+      "all_fields_equal": 78
+    },
+    "2026020314": {
+      "all_fields_equal": 66
+    },
+    "2026020315": {
+      "all_fields_equal": 88
+    },
+    "2026020316": {
+      "all_fields_equal": 75
+    },
+    "2026020317": {
+      "all_fields_equal": 73
+    },
+    "2026020318": {
+      "all_fields_equal": 103
+    },
+    "2026020319": {
+      "all_fields_equal": 83
+    },
+    "2026020320": {
+      "all_fields_equal": 78
+    },
+    "2026020321": {
+      "all_fields_equal": 92
+    },
+    "2026020322": {
+      "all_fields_equal": 76
+    },
+    "2026020323": {
+      "all_fields_equal": 87
+    },
+    "2026020324": {
+      "all_fields_equal": 71
+    },
+    "2026020325": {
+      "all_fields_equal": 89
+    },
+    "2026020326": {
+      "all_fields_equal": 81
+    },
+    "2026020327": {
+      "all_fields_equal": 67
+    },
+    "2026020328": {
+      "all_fields_equal": 88
+    },
+    "2026020329": {
+      "all_fields_equal": 97
+    },
+    "2026020330": {
+      "all_fields_equal": 94
+    },
+    "2026020331": {
+      "all_fields_equal": 69
+    },
+    "2026020332": {
+      "all_fields_equal": 105
+    },
+    "2026020333": {
+      "all_fields_equal": 76
+    },
+    "2026020334": {
+      "all_fields_equal": 90
+    },
+    "2026020335": {
+      "all_fields_equal": 68
+    },
+    "2026020336": {
+      "all_fields_equal": 103
+    },
+    "2026020337": {
+      "all_fields_equal": 79
+    },
+    "2026020338": {
+      "all_fields_equal": 86
+    },
+    "2026020339": {
+      "all_fields_equal": 96
+    },
+    "2026020340": {
+      "all_fields_equal": 90
+    },
+    "2026020341": {
+      "all_fields_equal": 72
+    },
+    "2026020342": {
+      "all_fields_equal": 73
+    },
+    "2026020343": {
+      "all_fields_equal": 83
+    },
+    "2026020344": {
+      "all_fields_equal": 82
+    },
+    "2026020345": {
+      "all_fields_equal": 92
+    },
+    "2026020346": {
+      "all_fields_equal": 84
+    },
+    "2026020347": {
+      "all_fields_equal": 85
+    },
+    "2026020348": {
+      "all_fields_equal": 67
+    },
+    "2026020349": {
+      "all_fields_equal": 73
+    },
+    "2026020350": {
+      "all_fields_equal": 93
+    },
+    "2026020351": {
+      "all_fields_equal": 76
+    },
+    "2026020352": {
+      "all_fields_equal": 82
+    },
+    "2026020353": {
+      "all_fields_equal": 82
+    },
+    "2026020354": {
+      "all_fields_equal": 81
+    },
+    "2026020355": {
+      "all_fields_equal": 74
+    },
+    "2026020356": {
+      "all_fields_equal": 93
+    },
+    "2026020357": {
+      "all_fields_equal": 108
+    },
+    "2026020358": {
+      "all_fields_equal": 79
+    },
+    "2026020359": {
+      "all_fields_equal": 78
+    },
+    "2026020360": {
+      "all_fields_equal": 90
+    },
+    "2026020361": {
+      "all_fields_equal": 80
+    },
+    "2026020362": {
+      "all_fields_equal": 80
+    },
+    "2026020363": {
+      "all_fields_equal": 94
+    },
+    "2026020364": {
+      "all_fields_equal": 88
+    },
+    "2026020365": {
+      "all_fields_equal": 66
+    },
+    "2026020366": {
+      "all_fields_equal": 81
+    },
+    "2026020367": {
+      "all_fields_equal": 81
+    },
+    "2026020368": {
+      "all_fields_equal": 98
+    },
+    "2026020369": {
+      "all_fields_equal": 93
+    },
+    "2026020370": {
+      "all_fields_equal": 72
+    },
+    "2026020371": {
+      "all_fields_equal": 74
+    },
+    "2026020372": {
+      "all_fields_equal": 91
+    },
+    "2026020373": {
+      "all_fields_equal": 97
+    },
+    "2026020374": {
+      "all_fields_equal": 89
+    },
+    "2026020375": {
+      "all_fields_equal": 87
+    },
+    "2026020376": {
+      "all_fields_equal": 80
+    },
+    "2026020377": {
+      "all_fields_equal": 88
+    },
+    "2026020378": {
+      "all_fields_equal": 72
+    },
+    "2026020379": {
+      "all_fields_equal": 80
+    },
+    "2026020380": {
+      "all_fields_equal": 91
+    },
+    "2026020381": {
+      "all_fields_equal": 79
+    },
+    "2026020382": {
+      "all_fields_equal": 75
+    },
+    "2026020383": {
+      "all_fields_equal": 80
+    },
+    "2026020384": {
+      "all_fields_equal": 78
+    },
+    "2026020385": {
+      "all_fields_equal": 78
+    },
+    "2026020386": {
+      "all_fields_equal": 67
+    },
+    "2026020387": {
+      "all_fields_equal": 83
+    },
+    "2026020388": {
+      "all_fields_equal": 82
+    },
+    "2026020389": {
+      "all_fields_equal": 86
+    },
+    "2026020390": {
+      "all_fields_equal": 88
+    },
+    "2026020391": {
+      "all_fields_equal": 81
+    },
+    "2026020392": {
+      "all_fields_equal": 86
+    },
+    "2026020393": {
+      "all_fields_equal": 81
+    },
+    "2026020394": {
+      "all_fields_equal": 74
+    },
+    "2026020395": {
+      "all_fields_equal": 75
+    },
+    "2026020396": {
+      "all_fields_equal": 67
+    },
+    "2026020397": {
+      "all_fields_equal": 102
+    },
+    "2026020398": {
+      "all_fields_equal": 80
+    },
+    "2026020399": {
+      "all_fields_equal": 97
+    },
+    "2026020400": {
+      "all_fields_equal": 78
+    },
+    "2026020401": {
+      "all_fields_equal": 87
+    },
+    "2026020402": {
+      "all_fields_equal": 93
+    },
+    "2026020403": {
+      "all_fields_equal": 75
+    },
+    "2026020404": {
+      "all_fields_equal": 66
+    },
+    "2026020405": {
+      "all_fields_equal": 76
+    },
+    "2026020406": {
+      "all_fields_equal": 79
+    },
+    "2026020407": {
+      "all_fields_equal": 73
+    },
+    "2026020408": {
+      "all_fields_equal": 79
+    },
+    "2026020409": {
+      "all_fields_equal": 77
+    },
+    "2026020410": {
+      "all_fields_equal": 84
+    },
+    "2026020411": {
+      "all_fields_equal": 67
+    },
+    "2026020412": {
+      "all_fields_equal": 86
+    },
+    "2026020413": {
+      "all_fields_equal": 69
+    },
+    "2026020414": {
+      "all_fields_equal": 90
+    },
+    "2026020415": {
+      "all_fields_equal": 69
+    },
+    "2026020416": {
+      "all_fields_equal": 65
+    },
+    "2026020417": {
+      "all_fields_equal": 85
+    },
+    "2026020418": {
+      "all_fields_equal": 87
+    },
+    "2026020419": {
+      "all_fields_equal": 88
+    },
+    "2026020420": {
+      "all_fields_equal": 86
+    },
+    "2026020421": {
+      "all_fields_equal": 92
+    },
+    "2026020422": {
+      "all_fields_equal": 83
+    },
+    "2026020423": {
+      "all_fields_equal": 80
+    },
+    "2026020424": {
+      "all_fields_equal": 86
+    },
+    "2026020425": {
+      "all_fields_equal": 89
+    },
+    "2026020426": {
+      "all_fields_equal": 91
+    },
+    "2026020427": {
+      "all_fields_equal": 96
+    },
+    "2026020428": {
+      "all_fields_equal": 75
+    },
+    "2026020429": {
+      "all_fields_equal": 87
+    },
+    "2026020430": {
+      "all_fields_equal": 77
+    },
+    "2026020431": {
+      "all_fields_equal": 99
+    },
+    "2026020432": {
+      "all_fields_equal": 87
+    },
+    "2026020433": {
+      "all_fields_equal": 80
+    },
+    "2026020434": {
+      "all_fields_equal": 69
+    },
+    "2026020435": {
+      "all_fields_equal": 88
+    },
+    "2026020436": {
+      "all_fields_equal": 70
+    },
+    "2026020437": {
+      "all_fields_equal": 84
+    },
+    "2026020438": {
+      "all_fields_equal": 93
+    },
+    "2026020439": {
+      "all_fields_equal": 60
+    },
+    "2026020440": {
+      "all_fields_equal": 95
+    },
+    "2026020441": {
+      "all_fields_equal": 79
+    },
+    "2026020442": {
+      "all_fields_equal": 80
+    },
+    "2026020443": {
+      "all_fields_equal": 84
+    },
+    "2026020444": {
+      "all_fields_equal": 88
+    },
+    "2026020445": {
+      "all_fields_equal": 70
+    },
+    "2026020446": {
+      "all_fields_equal": 74
+    },
+    "2026020447": {
+      "all_fields_equal": 97
+    },
+    "2026020448": {
+      "all_fields_equal": 87
+    },
+    "2026020449": {
+      "all_fields_equal": 75
+    },
+    "2026020450": {
+      "all_fields_equal": 85
+    },
+    "2026020451": {
+      "all_fields_equal": 81
+    },
+    "2026020452": {
+      "all_fields_equal": 80
+    },
+    "2026020453": {
+      "all_fields_equal": 95
+    },
+    "2026020454": {
+      "all_fields_equal": 73
+    },
+    "2026020455": {
+      "all_fields_equal": 97
+    },
+    "2026020456": {
+      "all_fields_equal": 96
+    },
+    "2026020457": {
+      "all_fields_equal": 62
+    },
+    "2026020458": {
+      "all_fields_equal": 92
+    },
+    "2026020459": {
+      "all_fields_equal": 82
+    },
+    "2026020460": {
+      "all_fields_equal": 89
+    },
+    "2026020461": {
+      "all_fields_equal": 91
+    },
+    "2026020462": {
+      "all_fields_equal": 70
+    },
+    "2026020463": {
+      "all_fields_equal": 70
+    },
+    "2026020464": {
+      "all_fields_equal": 82
+    },
+    "2026020465": {
+      "all_fields_equal": 88
+    },
+    "2026020466": {
+      "all_fields_equal": 70
+    },
+    "2026020467": {
+      "all_fields_equal": 91
+    },
+    "2026020468": {
+      "all_fields_equal": 76
+    },
+    "2026020469": {
+      "all_fields_equal": 74
+    },
+    "2026020470": {
+      "all_fields_equal": 100
+    },
+    "2026020471": {
+      "all_fields_equal": 94
+    },
+    "2026020472": {
+      "all_fields_equal": 91
+    },
+    "2026020473": {
+      "all_fields_equal": 79
+    },
+    "2026020474": {
+      "all_fields_equal": 87
+    },
+    "2026020475": {
+      "all_fields_equal": 61
+    },
+    "2026020476": {
+      "all_fields_equal": 88
+    },
+    "2026020477": {
+      "all_fields_equal": 100
+    },
+    "2026020478": {
+      "all_fields_equal": 85
+    },
+    "2026020479": {
+      "all_fields_equal": 94
+    },
+    "2026020480": {
+      "all_fields_equal": 73
+    },
+    "2026020481": {
+      "all_fields_equal": 100
+    },
+    "2026020482": {
+      "all_fields_equal": 98
+    },
+    "2026020483": {
+      "all_fields_equal": 87
+    },
+    "2026020484": {
+      "all_fields_equal": 91
+    },
+    "2026020485": {
+      "all_fields_equal": 71
+    },
+    "2026020486": {
+      "all_fields_equal": 104
+    },
+    "2026020487": {
+      "all_fields_equal": 77
+    },
+    "2026020488": {
+      "all_fields_equal": 90
+    },
+    "2026020489": {
+      "all_fields_equal": 67
+    },
+    "2026020490": {
+      "all_fields_equal": 91
+    },
+    "2026020491": {
+      "all_fields_equal": 94
+    },
+    "2026020492": {
+      "all_fields_equal": 95
+    },
+    "2026020493": {
+      "all_fields_equal": 88
+    },
+    "2026020494": {
+      "all_fields_equal": 74
+    },
+    "2026020495": {
+      "all_fields_equal": 84
+    },
+    "2026020496": {
+      "all_fields_equal": 76
+    },
+    "2026020497": {
+      "all_fields_equal": 64
+    },
+    "2026020498": {
+      "all_fields_equal": 82
+    },
+    "2026020499": {
+      "all_fields_equal": 86
+    },
+    "2026020500": {
+      "all_fields_equal": 65
+    },
+    "2026020501": {
+      "all_fields_equal": 62
+    },
+    "2026020502": {
+      "all_fields_equal": 76
+    },
+    "2026020503": {
+      "all_fields_equal": 90
+    },
+    "2026020504": {
+      "all_fields_equal": 99
+    },
+    "2026020505": {
+      "all_fields_equal": 95
+    },
+    "2026020506": {
+      "all_fields_equal": 92
+    },
+    "2026020507": {
+      "all_fields_equal": 86
+    },
+    "2026020508": {
+      "all_fields_equal": 72
+    },
+    "2026020509": {
+      "all_fields_equal": 78
+    },
+    "2026020510": {
+      "all_fields_equal": 82
+    },
+    "2026020511": {
+      "all_fields_equal": 93
+    },
+    "2026020512": {
+      "all_fields_equal": 88
+    },
+    "2026020513": {
+      "all_fields_equal": 88
+    },
+    "2026020514": {
+      "all_fields_equal": 76
+    },
+    "2026020515": {
+      "all_fields_equal": 74
+    },
+    "2026020516": {
+      "all_fields_equal": 77
+    },
+    "2026020517": {
+      "all_fields_equal": 92
+    },
+    "2026020518": {
+      "all_fields_equal": 80
+    },
+    "2026020519": {
+      "all_fields_equal": 79
+    },
+    "2026020520": {
+      "all_fields_equal": 73
+    },
+    "2026020521": {
+      "all_fields_equal": 98
+    },
+    "2026020522": {
+      "all_fields_equal": 78
+    },
+    "2026020523": {
+      "all_fields_equal": 82
+    },
+    "2026020524": {
+      "all_fields_equal": 78
+    },
+    "2026020525": {
+      "all_fields_equal": 81
+    },
+    "2026020526": {
+      "all_fields_equal": 83
+    },
+    "2026020527": {
+      "all_fields_equal": 83
+    },
+    "2026020528": {
+      "all_fields_equal": 83
+    },
+    "2026020529": {
+      "all_fields_equal": 92
+    },
+    "2026020530": {
+      "all_fields_equal": 79
+    },
+    "2026020531": {
+      "all_fields_equal": 73
+    },
+    "2026020532": {
+      "all_fields_equal": 82
+    },
+    "2026020533": {
+      "all_fields_equal": 71
+    },
+    "2026020534": {
+      "all_fields_equal": 63
+    },
+    "2026020535": {
+      "all_fields_equal": 84
+    },
+    "2026020536": {
+      "all_fields_equal": 90
+    },
+    "2026020537": {
+      "all_fields_equal": 93
+    },
+    "2026020538": {
+      "all_fields_equal": 89
+    },
+    "2026020539": {
+      "all_fields_equal": 79
+    },
+    "2026020540": {
+      "all_fields_equal": 72
+    },
+    "2026020541": {
+      "all_fields_equal": 69
+    },
+    "2026020542": {
+      "all_fields_equal": 97
+    },
+    "2026020543": {
+      "all_fields_equal": 89
+    },
+    "2026020544": {
+      "all_fields_equal": 83
+    },
+    "2026020545": {
+      "all_fields_equal": 83
+    },
+    "2026020546": {
+      "all_fields_equal": 68
+    },
+    "2026020547": {
+      "all_fields_equal": 83
+    },
+    "2026020548": {
+      "all_fields_equal": 101
+    },
+    "2026020549": {
+      "all_fields_equal": 70
+    },
+    "2026020550": {
+      "all_fields_equal": 78
+    },
+    "2026020551": {
+      "all_fields_equal": 84
+    },
+    "2026020552": {
+      "all_fields_equal": 97
+    },
+    "2026020553": {
+      "all_fields_equal": 76
+    },
+    "2026020554": {
+      "all_fields_equal": 91
+    },
+    "2026020555": {
+      "all_fields_equal": 82
+    },
+    "2026020556": {
+      "all_fields_equal": 103
+    },
+    "2026020557": {
+      "all_fields_equal": 81
+    },
+    "2026020558": {
+      "all_fields_equal": 84
+    },
+    "2026020559": {
+      "all_fields_equal": 78
+    },
+    "2026020560": {
+      "all_fields_equal": 77
+    },
+    "2026020561": {
+      "all_fields_equal": 68
+    },
+    "2026020562": {
+      "all_fields_equal": 70
+    },
+    "2026020563": {
+      "all_fields_equal": 87
+    },
+    "2026020564": {
+      "all_fields_equal": 71
+    },
+    "2026020565": {
+      "all_fields_equal": 99
+    },
+    "2026020566": {
+      "all_fields_equal": 89
+    },
+    "2026020567": {
+      "all_fields_equal": 97
+    },
+    "2026020568": {
+      "all_fields_equal": 98
+    },
+    "2026020569": {
+      "all_fields_equal": 75
+    },
+    "2026020570": {
+      "all_fields_equal": 102
+    },
+    "2026020571": {
+      "all_fields_equal": 85
+    },
+    "2026020572": {
+      "all_fields_equal": 103
+    },
+    "2026020573": {
+      "all_fields_equal": 91
+    },
+    "2026020574": {
+      "all_fields_equal": 89
+    },
+    "2026020575": {
+      "all_fields_equal": 70
+    },
+    "2026020576": {
+      "all_fields_equal": 82
+    },
+    "2026020577": {
+      "all_fields_equal": 101
+    },
+    "2026020578": {
+      "all_fields_equal": 84
+    },
+    "2026020579": {
+      "all_fields_equal": 92
+    },
+    "2026020580": {
+      "all_fields_equal": 84
+    },
+    "2026020581": {
+      "all_fields_equal": 77
+    },
+    "2026020582": {
+      "all_fields_equal": 85
+    },
+    "2026020583": {
+      "all_fields_equal": 96
+    },
+    "2026020584": {
+      "all_fields_equal": 90
+    },
+    "2026020585": {
+      "all_fields_equal": 91
+    },
+    "2026020586": {
+      "all_fields_equal": 104
+    },
+    "2026020587": {
+      "all_fields_equal": 68
+    },
+    "2026020588": {
+      "all_fields_equal": 76
+    },
+    "2026020589": {
+      "all_fields_equal": 93
+    },
+    "2026020590": {
+      "all_fields_equal": 85
+    },
+    "2026020591": {
+      "all_fields_equal": 68
+    },
+    "2026020592": {
+      "all_fields_equal": 81
+    },
+    "2026020593": {
+      "all_fields_equal": 77
+    },
+    "2026020594": {
+      "all_fields_equal": 70
+    },
+    "2026020595": {
+      "all_fields_equal": 89
+    },
+    "2026020596": {
+      "all_fields_equal": 102
+    },
+    "2026020597": {
+      "all_fields_equal": 94
+    },
+    "2026020598": {
+      "all_fields_equal": 85
+    },
+    "2026020599": {
+      "all_fields_equal": 68
+    },
+    "2026020600": {
+      "all_fields_equal": 78
+    },
+    "2026020601": {
+      "all_fields_equal": 85
+    },
+    "2026020602": {
+      "all_fields_equal": 75
+    },
+    "2026020603": {
+      "all_fields_equal": 81
+    },
+    "2026020604": {
+      "all_fields_equal": 86
+    },
+    "2026020605": {
+      "all_fields_equal": 86
+    },
+    "2026020606": {
+      "all_fields_equal": 73
+    },
+    "2026020607": {
+      "all_fields_equal": 83
+    },
+    "2026020608": {
+      "all_fields_equal": 92
+    },
+    "2026020609": {
+      "all_fields_equal": 80
+    },
+    "2026020610": {
+      "all_fields_equal": 91
+    },
+    "2026020611": {
+      "all_fields_equal": 90
+    },
+    "2026020612": {
+      "all_fields_equal": 79
+    },
+    "2026020613": {
+      "all_fields_equal": 89
+    },
+    "2026020614": {
+      "all_fields_equal": 81
+    },
+    "2026020615": {
+      "all_fields_equal": 81
+    },
+    "2026020616": {
+      "all_fields_equal": 79
+    },
+    "2026020617": {
+      "all_fields_equal": 83
+    },
+    "2026020618": {
+      "all_fields_equal": 89
+    },
+    "2026020619": {
+      "shot_id_only": 65
+    },
+    "2026020620": {
+      "shot_id_only": 83
+    },
+    "2026020621": {
+      "shot_id_only": 105
+    },
+    "2026020622": {
+      "shot_id_only": 85
+    },
+    "2026020623": {
+      "shot_id_only": 83
+    },
+    "2026020624": {
+      "shot_id_only": 85
+    },
+    "2026020625": {
+      "new_only": 69
+    },
+    "2026020626": {
+      "new_only": 103
+    },
+    "2026020627": {
+      "new_only": 84
+    },
+    "2026020628": {
+      "new_only": 93
+    },
+    "2026020629": {
+      "new_only": 79
+    },
+    "2026020630": {
+      "new_only": 87
+    }
+  },
+  "games": [
+    {
+      "game": 2026020431,
+      "in_nine": false,
+      "first_snapshot": "20261203T111306801272Z.json",
+      "status_counts": {
+        "rejected": 31
+      },
+      "history": [
+        {
+          "snapshot": "20261203T111306801272Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T062038451759Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T203252604528Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T064546404853Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T101808277151Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T102828377090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T110151086492Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261208T062432462727Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261209T070701504725Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261210T071158492431Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261211T070515521329Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261212T065020995930Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T072932444457Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T185704000814Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "3.00039",
+          "5.08278"
+        ],
+        "attempts": [
+          44,
+          55
+        ],
+        "sog": [
+          30,
+          35
+        ],
+        "rows": 99
+      },
+      "new_source": {
+        "xg": [
+          "3.00039",
+          "5.08278"
+        ],
+        "attempts": [
+          44,
+          55
+        ],
+        "sog": [
+          30,
+          35
+        ],
+        "rows": 99
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020432,
+      "in_nine": false,
+      "first_snapshot": "20261203T111306801272Z.json",
+      "status_counts": {
+        "rejected": 31
+      },
+      "history": [
+        {
+          "snapshot": "20261203T111306801272Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T062038451759Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T203252604528Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T064546404853Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T101808277151Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T102828377090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T110151086492Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261208T062432462727Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261209T070701504725Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261210T071158492431Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261211T070515521329Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261212T065020995930Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T072932444457Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T185704000814Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "4.65192",
+          "2.73497"
+        ],
+        "attempts": [
+          45,
+          42
+        ],
+        "sog": [
+          25,
+          30
+        ],
+        "rows": 87
+      },
+      "new_source": {
+        "xg": [
+          "4.65192",
+          "2.73497"
+        ],
+        "attempts": [
+          45,
+          42
+        ],
+        "sog": [
+          25,
+          30
+        ],
+        "rows": 87
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020435,
+      "in_nine": false,
+      "first_snapshot": "20261203T111306801272Z.json",
+      "status_counts": {
+        "rejected": 31
+      },
+      "history": [
+        {
+          "snapshot": "20261203T111306801272Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T062038451759Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T203252604528Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T064546404853Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T101808277151Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T102828377090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T110151086492Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261208T062432462727Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261209T070701504725Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261210T071158492431Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261211T070515521329Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261212T065020995930Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T072932444457Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T185704000814Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "2.01450",
+          "3.20103"
+        ],
+        "attempts": [
+          32,
+          49
+        ],
+        "sog": [
+          21,
+          31
+        ],
+        "rows": 88
+      },
+      "new_source": {
+        "xg": [
+          "2.01450",
+          "3.20103"
+        ],
+        "attempts": [
+          32,
+          49
+        ],
+        "sog": [
+          21,
+          31
+        ],
+        "rows": 88
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020437,
+      "in_nine": false,
+      "first_snapshot": "20261203T111306801272Z.json",
+      "status_counts": {
+        "rejected": 31
+      },
+      "history": [
+        {
+          "snapshot": "20261203T111306801272Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T062038451759Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T203252604528Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T064546404853Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T101808277151Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T102828377090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T110151086492Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261208T062432462727Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261209T070701504725Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261210T071158492431Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261211T070515521329Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261212T065020995930Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T072932444457Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T185704000814Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "4.34930",
+          "3.45390"
+        ],
+        "attempts": [
+          47,
+          37
+        ],
+        "sog": [
+          34,
+          22
+        ],
+        "rows": 84
+      },
+      "new_source": {
+        "xg": [
+          "4.34930",
+          "3.45390"
+        ],
+        "attempts": [
+          47,
+          37
+        ],
+        "sog": [
+          34,
+          22
+        ],
+        "rows": 84
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020438,
+      "in_nine": false,
+      "first_snapshot": "20261203T111306801272Z.json",
+      "status_counts": {
+        "rejected": 31
+      },
+      "history": [
+        {
+          "snapshot": "20261203T111306801272Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T062038451759Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T203252604528Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T064546404853Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T101808277151Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T102828377090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T110151086492Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261208T062432462727Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261209T070701504725Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261210T071158492431Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261211T070515521329Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261212T065020995930Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T072932444457Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T185704000814Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "2.89446",
+          "3.34568"
+        ],
+        "attempts": [
+          46,
+          47
+        ],
+        "sog": [
+          24,
+          29
+        ],
+        "rows": 93
+      },
+      "new_source": {
+        "xg": [
+          "2.89446",
+          "3.34568"
+        ],
+        "attempts": [
+          46,
+          47
+        ],
+        "sog": [
+          24,
+          29
+        ],
+        "rows": 93
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020439,
+      "in_nine": false,
+      "first_snapshot": "20261203T111306801272Z.json",
+      "status_counts": {
+        "rejected": 31
+      },
+      "history": [
+        {
+          "snapshot": "20261203T111306801272Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T062038451759Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T203252604528Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T064546404853Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T101808277151Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T102828377090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T110151086492Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261208T062432462727Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261209T070701504725Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261210T071158492431Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261211T070515521329Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261212T065020995930Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T072932444457Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T185704000814Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "3.31587",
+          "1.97664"
+        ],
+        "attempts": [
+          31,
+          29
+        ],
+        "sog": [
+          21,
+          23
+        ],
+        "rows": 60
+      },
+      "new_source": {
+        "xg": [
+          "3.31587",
+          "1.97664"
+        ],
+        "attempts": [
+          31,
+          29
+        ],
+        "sog": [
+          21,
+          23
+        ],
+        "rows": 60
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020440,
+      "in_nine": false,
+      "first_snapshot": "20261203T111306801272Z.json",
+      "status_counts": {
+        "rejected": 31
+      },
+      "history": [
+        {
+          "snapshot": "20261203T111306801272Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T062038451759Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T203252604528Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T064546404853Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T101808277151Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T102828377090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T110151086492Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261208T062432462727Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261209T070701504725Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261210T071158492431Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261211T070515521329Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261212T065020995930Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T072932444457Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T185704000814Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "1.86511",
+          "6.49847"
+        ],
+        "attempts": [
+          38,
+          57
+        ],
+        "sog": [
+          23,
+          40
+        ],
+        "rows": 95
+      },
+      "new_source": {
+        "xg": [
+          "1.86511",
+          "6.49847"
+        ],
+        "attempts": [
+          38,
+          57
+        ],
+        "sog": [
+          23,
+          40
+        ],
+        "rows": 95
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020445,
+      "in_nine": true,
+      "first_snapshot": "20261203T111306801272Z.json",
+      "status_counts": {
+        "verified": 1,
+        "rejected": 30
+      },
+      "history": [
+        {
+          "snapshot": "20261203T111306801272Z.json",
+          "status": "verified"
+        },
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T062038451759Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T203252604528Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T064546404853Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T101808277151Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T102828377090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T110151086492Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261208T062432462727Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261209T070701504725Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261210T071158492431Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261211T070515521329Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261212T065020995930Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T072932444457Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T185704000814Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [
+        {
+          "snapshot": "20261203T111306801272Z.json",
+          "source_sha256": "f7465493fa78b3d89471704461d178714c1912516aee292d21d2ccbb4a9d44c5",
+          "prior_xg": [
+            2.13395,
+            3.10669
+          ],
+          "prior_sog": [
+            23,
+            19
+          ],
+          "prior_attempts": [
+            33,
+            37
+          ],
+          "exact_old_raw_aggregate": true,
+          "exact_new_raw_aggregate": true
+        }
+      ],
+      "old_source": {
+        "xg": [
+          "2.13395",
+          "3.10669"
+        ],
+        "attempts": [
+          33,
+          37
+        ],
+        "sog": [
+          23,
+          19
+        ],
+        "rows": 70
+      },
+      "new_source": {
+        "xg": [
+          "2.13395",
+          "3.10669"
+        ],
+        "attempts": [
+          33,
+          37
+        ],
+        "sog": [
+          23,
+          19
+        ],
+        "rows": 70
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020447,
+      "in_nine": true,
+      "first_snapshot": "20261203T111306801272Z.json",
+      "status_counts": {
+        "verified": 1,
+        "rejected": 30
+      },
+      "history": [
+        {
+          "snapshot": "20261203T111306801272Z.json",
+          "status": "verified"
+        },
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T062038451759Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T203252604528Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T064546404853Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T101808277151Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T102828377090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T110151086492Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261208T062432462727Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261209T070701504725Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261210T071158492431Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261211T070515521329Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261212T065020995930Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T072932444457Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T185704000814Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [
+        {
+          "snapshot": "20261203T111306801272Z.json",
+          "source_sha256": "f7465493fa78b3d89471704461d178714c1912516aee292d21d2ccbb4a9d44c5",
+          "prior_xg": [
+            3.94824,
+            2.89084
+          ],
+          "prior_sog": [
+            38,
+            30
+          ],
+          "prior_attempts": [
+            52,
+            36
+          ],
+          "exact_old_raw_aggregate": true,
+          "exact_new_raw_aggregate": true
+        }
+      ],
+      "old_source": {
+        "xg": [
+          "3.94824",
+          "2.89084"
+        ],
+        "attempts": [
+          52,
+          36
+        ],
+        "sog": [
+          38,
+          30
+        ],
+        "rows": 97
+      },
+      "new_source": {
+        "xg": [
+          "3.94824",
+          "2.89084"
+        ],
+        "attempts": [
+          52,
+          36
+        ],
+        "sog": [
+          38,
+          30
+        ],
+        "rows": 97
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020449,
+      "in_nine": false,
+      "first_snapshot": "20261204T062758333698Z.json",
+      "status_counts": {
+        "verified": 1,
+        "rejected": 29
+      },
+      "history": [
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "status": "verified"
+        },
+        {
+          "snapshot": "20261205T062038451759Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T203252604528Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T064546404853Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T101808277151Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T102828377090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T110151086492Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261208T062432462727Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261209T070701504725Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261210T071158492431Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261211T070515521329Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261212T065020995930Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T072932444457Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T185704000814Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "source_sha256": "07851bd77aab6c663f54e1f693b5f0e440a7fa5ec301109a2b3452fb00d0e629",
+          "prior_xg": [
+            2.40527,
+            3.10177
+          ],
+          "prior_sog": [
+            26,
+            21
+          ],
+          "prior_attempts": [
+            38,
+            37
+          ],
+          "exact_old_raw_aggregate": true,
+          "exact_new_raw_aggregate": true
+        }
+      ],
+      "old_source": {
+        "xg": [
+          "2.40527",
+          "3.10177"
+        ],
+        "attempts": [
+          38,
+          37
+        ],
+        "sog": [
+          26,
+          21
+        ],
+        "rows": 75
+      },
+      "new_source": {
+        "xg": [
+          "2.40527",
+          "3.10177"
+        ],
+        "attempts": [
+          38,
+          37
+        ],
+        "sog": [
+          26,
+          21
+        ],
+        "rows": 75
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020450,
+      "in_nine": true,
+      "first_snapshot": "20261204T062758333698Z.json",
+      "status_counts": {
+        "verified": 1,
+        "rejected": 29
+      },
+      "history": [
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "status": "verified"
+        },
+        {
+          "snapshot": "20261205T062038451759Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T203252604528Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T064546404853Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T101808277151Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T102828377090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T110151086492Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261208T062432462727Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261209T070701504725Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261210T071158492431Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261211T070515521329Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261212T065020995930Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T072932444457Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T185704000814Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "source_sha256": "07851bd77aab6c663f54e1f693b5f0e440a7fa5ec301109a2b3452fb00d0e629",
+          "prior_xg": [
+            1.99737,
+            3.68404
+          ],
+          "prior_sog": [
+            31,
+            25
+          ],
+          "prior_attempts": [
+            44,
+            41
+          ],
+          "exact_old_raw_aggregate": true,
+          "exact_new_raw_aggregate": true
+        }
+      ],
+      "old_source": {
+        "xg": [
+          "1.99737",
+          "3.68404"
+        ],
+        "attempts": [
+          44,
+          41
+        ],
+        "sog": [
+          31,
+          25
+        ],
+        "rows": 85
+      },
+      "new_source": {
+        "xg": [
+          "1.99737",
+          "3.68404"
+        ],
+        "attempts": [
+          44,
+          41
+        ],
+        "sog": [
+          31,
+          25
+        ],
+        "rows": 85
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020451,
+      "in_nine": true,
+      "first_snapshot": "20261204T062758333698Z.json",
+      "status_counts": {
+        "verified": 1,
+        "rejected": 29
+      },
+      "history": [
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "status": "verified"
+        },
+        {
+          "snapshot": "20261205T062038451759Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T203252604528Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T064546404853Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T101808277151Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T102828377090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T110151086492Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261208T062432462727Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261209T070701504725Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261210T071158492431Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261211T070515521329Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261212T065020995930Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T072932444457Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T185704000814Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "source_sha256": "07851bd77aab6c663f54e1f693b5f0e440a7fa5ec301109a2b3452fb00d0e629",
+          "prior_xg": [
+            3.33511,
+            3.39272
+          ],
+          "prior_sog": [
+            28,
+            24
+          ],
+          "prior_attempts": [
+            42,
+            39
+          ],
+          "exact_old_raw_aggregate": true,
+          "exact_new_raw_aggregate": true
+        }
+      ],
+      "old_source": {
+        "xg": [
+          "3.33511",
+          "3.39272"
+        ],
+        "attempts": [
+          42,
+          39
+        ],
+        "sog": [
+          28,
+          24
+        ],
+        "rows": 81
+      },
+      "new_source": {
+        "xg": [
+          "3.33511",
+          "3.39272"
+        ],
+        "attempts": [
+          42,
+          39
+        ],
+        "sog": [
+          28,
+          24
+        ],
+        "rows": 81
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020452,
+      "in_nine": false,
+      "first_snapshot": "20261204T062758333698Z.json",
+      "status_counts": {
+        "verified": 1,
+        "rejected": 29
+      },
+      "history": [
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "status": "verified"
+        },
+        {
+          "snapshot": "20261205T062038451759Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T203252604528Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T064546404853Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T101808277151Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T102828377090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T110151086492Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261208T062432462727Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261209T070701504725Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261210T071158492431Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261211T070515521329Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261212T065020995930Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T072932444457Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T185704000814Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "source_sha256": "07851bd77aab6c663f54e1f693b5f0e440a7fa5ec301109a2b3452fb00d0e629",
+          "prior_xg": [
+            4.44163,
+            2.10768
+          ],
+          "prior_sog": [
+            36,
+            21
+          ],
+          "prior_attempts": [
+            50,
+            30
+          ],
+          "exact_old_raw_aggregate": true,
+          "exact_new_raw_aggregate": true
+        }
+      ],
+      "old_source": {
+        "xg": [
+          "4.44163",
+          "2.10768"
+        ],
+        "attempts": [
+          50,
+          30
+        ],
+        "sog": [
+          36,
+          21
+        ],
+        "rows": 80
+      },
+      "new_source": {
+        "xg": [
+          "4.44163",
+          "2.10768"
+        ],
+        "attempts": [
+          50,
+          30
+        ],
+        "sog": [
+          36,
+          21
+        ],
+        "rows": 80
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020458,
+      "in_nine": true,
+      "first_snapshot": "20261204T062758333698Z.json",
+      "status_counts": {
+        "missing": 1,
+        "rejected": 29
+      },
+      "history": [
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "status": "missing"
+        },
+        {
+          "snapshot": "20261205T062038451759Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T203252604528Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T064546404853Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T101808277151Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T102828377090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T110151086492Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261208T062432462727Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261209T070701504725Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261210T071158492431Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261211T070515521329Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261212T065020995930Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T072932444457Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T185704000814Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "3.63308",
+          "2.44603"
+        ],
+        "attempts": [
+          50,
+          42
+        ],
+        "sog": [
+          34,
+          23
+        ],
+        "rows": 92
+      },
+      "new_source": {
+        "xg": [
+          "3.63308",
+          "2.44603"
+        ],
+        "attempts": [
+          50,
+          42
+        ],
+        "sog": [
+          34,
+          23
+        ],
+        "rows": 92
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020459,
+      "in_nine": true,
+      "first_snapshot": "20261205T062038451759Z.json",
+      "status_counts": {
+        "rejected": 29
+      },
+      "history": [
+        {
+          "snapshot": "20261205T062038451759Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261205T203252604528Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T064546404853Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T101808277151Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T102828377090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T110151086492Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261208T062432462727Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261209T070701504725Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261210T071158492431Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261211T070515521329Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261212T065020995930Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T072932444457Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T185704000814Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "1.71611",
+          "4.48619"
+        ],
+        "attempts": [
+          36,
+          46
+        ],
+        "sog": [
+          23,
+          30
+        ],
+        "rows": 82
+      },
+      "new_source": {
+        "xg": [
+          "1.71611",
+          "4.48619"
+        ],
+        "attempts": [
+          36,
+          46
+        ],
+        "sog": [
+          23,
+          30
+        ],
+        "rows": 82
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020462,
+      "in_nine": false,
+      "first_snapshot": "20261205T062038451759Z.json",
+      "status_counts": {
+        "missing": 1,
+        "rejected": 28
+      },
+      "history": [
+        {
+          "snapshot": "20261205T062038451759Z.json",
+          "status": "missing"
+        },
+        {
+          "snapshot": "20261205T203252604528Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T064546404853Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T101808277151Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T102828377090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261207T110151086492Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261208T062432462727Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261209T070701504725Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261210T071158492431Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261211T070515521329Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261212T065020995930Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T072932444457Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T185704000814Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "3.30719",
+          "2.34974"
+        ],
+        "attempts": [
+          43,
+          27
+        ],
+        "sog": [
+          25,
+          19
+        ],
+        "rows": 70
+      },
+      "new_source": {
+        "xg": [
+          "3.30719",
+          "2.34974"
+        ],
+        "attempts": [
+          43,
+          27
+        ],
+        "sog": [
+          25,
+          19
+        ],
+        "rows": 70
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020490,
+      "in_nine": false,
+      "first_snapshot": "20261209T070701504725Z.json",
+      "status_counts": {
+        "rejected": 22
+      },
+      "history": [
+        {
+          "snapshot": "20261209T070701504725Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261210T071158492431Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261211T070515521329Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261212T065020995930Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T072932444457Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T185704000814Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "6.80172",
+          "1.31445"
+        ],
+        "attempts": [
+          70,
+          21
+        ],
+        "sog": [
+          43,
+          14
+        ],
+        "rows": 91
+      },
+      "new_source": {
+        "xg": [
+          "6.80172",
+          "1.31445"
+        ],
+        "attempts": [
+          70,
+          21
+        ],
+        "sog": [
+          43,
+          14
+        ],
+        "rows": 91
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020491,
+      "in_nine": false,
+      "first_snapshot": "20261209T070701504725Z.json",
+      "status_counts": {
+        "missing": 1,
+        "rejected": 21
+      },
+      "history": [
+        {
+          "snapshot": "20261209T070701504725Z.json",
+          "status": "missing"
+        },
+        {
+          "snapshot": "20261210T071158492431Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261211T070515521329Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261212T065020995930Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T072932444457Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T185704000814Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "2.65231",
+          "3.90509"
+        ],
+        "attempts": [
+          25,
+          69
+        ],
+        "sog": [
+          17,
+          45
+        ],
+        "rows": 94
+      },
+      "new_source": {
+        "xg": [
+          "2.65231",
+          "3.90509"
+        ],
+        "attempts": [
+          25,
+          69
+        ],
+        "sog": [
+          17,
+          45
+        ],
+        "rows": 94
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020502,
+      "in_nine": false,
+      "first_snapshot": "20261211T070515521329Z.json",
+      "status_counts": {
+        "rejected": 20
+      },
+      "history": [
+        {
+          "snapshot": "20261211T070515521329Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261212T065020995930Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T072932444457Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T185704000814Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "4.11795",
+          "2.69638"
+        ],
+        "attempts": [
+          42,
+          34
+        ],
+        "sog": [
+          35,
+          31
+        ],
+        "rows": 76
+      },
+      "new_source": {
+        "xg": [
+          "4.11795",
+          "2.69638"
+        ],
+        "attempts": [
+          42,
+          34
+        ],
+        "sog": [
+          35,
+          31
+        ],
+        "rows": 76
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020517,
+      "in_nine": false,
+      "first_snapshot": "20261213T072932444457Z.json",
+      "status_counts": {
+        "rejected": 18
+      },
+      "history": [
+        {
+          "snapshot": "20261213T072932444457Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261213T185704000814Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "4.07119",
+          "2.26034"
+        ],
+        "attempts": [
+          58,
+          34
+        ],
+        "sog": [
+          36,
+          22
+        ],
+        "rows": 92
+      },
+      "new_source": {
+        "xg": [
+          "4.07119",
+          "2.26034"
+        ],
+        "attempts": [
+          58,
+          34
+        ],
+        "sog": [
+          36,
+          22
+        ],
+        "rows": 92
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020519,
+      "in_nine": false,
+      "first_snapshot": "20261213T185704000814Z.json",
+      "status_counts": {
+        "rejected": 17
+      },
+      "history": [
+        {
+          "snapshot": "20261213T185704000814Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "2.89312",
+          "3.53668"
+        ],
+        "attempts": [
+          28,
+          43
+        ],
+        "sog": [
+          23,
+          34
+        ],
+        "rows": 79
+      },
+      "new_source": {
+        "xg": [
+          "2.89312",
+          "3.53668"
+        ],
+        "attempts": [
+          28,
+          43
+        ],
+        "sog": [
+          23,
+          34
+        ],
+        "rows": 79
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020527,
+      "in_nine": false,
+      "first_snapshot": "20261214T230509322746Z.json",
+      "status_counts": {
+        "rejected": 16
+      },
+      "history": [
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "3.86601",
+          "1.77273"
+        ],
+        "attempts": [
+          53,
+          30
+        ],
+        "sog": [
+          36,
+          17
+        ],
+        "rows": 83
+      },
+      "new_source": {
+        "xg": [
+          "3.86601",
+          "1.77273"
+        ],
+        "attempts": [
+          53,
+          30
+        ],
+        "sog": [
+          36,
+          17
+        ],
+        "rows": 83
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020528,
+      "in_nine": true,
+      "first_snapshot": "20261214T230509322746Z.json",
+      "status_counts": {
+        "rejected": 16
+      },
+      "history": [
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "2.45533",
+          "2.48908"
+        ],
+        "attempts": [
+          46,
+          37
+        ],
+        "sog": [
+          32,
+          22
+        ],
+        "rows": 83
+      },
+      "new_source": {
+        "xg": [
+          "2.45533",
+          "2.48908"
+        ],
+        "attempts": [
+          46,
+          37
+        ],
+        "sog": [
+          32,
+          22
+        ],
+        "rows": 83
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020529,
+      "in_nine": false,
+      "first_snapshot": "20261214T230509322746Z.json",
+      "status_counts": {
+        "rejected": 16
+      },
+      "history": [
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "2.69828",
+          "3.32729"
+        ],
+        "attempts": [
+          41,
+          51
+        ],
+        "sog": [
+          23,
+          34
+        ],
+        "rows": 92
+      },
+      "new_source": {
+        "xg": [
+          "2.69828",
+          "3.32729"
+        ],
+        "attempts": [
+          41,
+          51
+        ],
+        "sog": [
+          23,
+          34
+        ],
+        "rows": 92
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020530,
+      "in_nine": false,
+      "first_snapshot": "20261214T230509322746Z.json",
+      "status_counts": {
+        "rejected": 16
+      },
+      "history": [
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "2.78374",
+          "2.87766"
+        ],
+        "attempts": [
+          34,
+          45
+        ],
+        "sog": [
+          18,
+          32
+        ],
+        "rows": 79
+      },
+      "new_source": {
+        "xg": [
+          "2.78374",
+          "2.87766"
+        ],
+        "attempts": [
+          34,
+          45
+        ],
+        "sog": [
+          18,
+          32
+        ],
+        "rows": 79
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020531,
+      "in_nine": false,
+      "first_snapshot": "20261214T230509322746Z.json",
+      "status_counts": {
+        "missing": 1,
+        "rejected": 15
+      },
+      "history": [
+        {
+          "snapshot": "20261214T230509322746Z.json",
+          "status": "missing"
+        },
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "2.93396",
+          "2.73125"
+        ],
+        "attempts": [
+          34,
+          37
+        ],
+        "sog": [
+          21,
+          19
+        ],
+        "rows": 73
+      },
+      "new_source": {
+        "xg": [
+          "2.93396",
+          "2.73125"
+        ],
+        "attempts": [
+          34,
+          37
+        ],
+        "sog": [
+          21,
+          19
+        ],
+        "rows": 73
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020533,
+      "in_nine": false,
+      "first_snapshot": "20261216T012707593546Z.json",
+      "status_counts": {
+        "rejected": 15
+      },
+      "history": [
+        {
+          "snapshot": "20261216T012707593546Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "2.82188",
+          "2.34698"
+        ],
+        "attempts": [
+          34,
+          37
+        ],
+        "sog": [
+          20,
+          20
+        ],
+        "rows": 71
+      },
+      "new_source": {
+        "xg": [
+          "2.82188",
+          "2.34698"
+        ],
+        "attempts": [
+          34,
+          37
+        ],
+        "sog": [
+          20,
+          20
+        ],
+        "rows": 71
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020540,
+      "in_nine": true,
+      "first_snapshot": "20261216T161256857090Z.json",
+      "status_counts": {
+        "rejected": 14
+      },
+      "history": [
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "3.13365",
+          "2.61866"
+        ],
+        "attempts": [
+          34,
+          38
+        ],
+        "sog": [
+          23,
+          23
+        ],
+        "rows": 72
+      },
+      "new_source": {
+        "xg": [
+          "3.13365",
+          "2.61866"
+        ],
+        "attempts": [
+          34,
+          38
+        ],
+        "sog": [
+          23,
+          23
+        ],
+        "rows": 72
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020542,
+      "in_nine": true,
+      "first_snapshot": "20261216T161256857090Z.json",
+      "status_counts": {
+        "rejected": 14
+      },
+      "history": [
+        {
+          "snapshot": "20261216T161256857090Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "2.64563",
+          "2.71616"
+        ],
+        "attempts": [
+          44,
+          45
+        ],
+        "sog": [
+          34,
+          32
+        ],
+        "rows": 97
+      },
+      "new_source": {
+        "xg": [
+          "2.64563",
+          "2.71616"
+        ],
+        "attempts": [
+          44,
+          45
+        ],
+        "sog": [
+          34,
+          32
+        ],
+        "rows": 97
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020547,
+      "in_nine": false,
+      "first_snapshot": "20261217T115054475075Z.json",
+      "status_counts": {
+        "rejected": 13
+      },
+      "history": [
+        {
+          "snapshot": "20261217T115054475075Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "4.21427",
+          "2.21641"
+        ],
+        "attempts": [
+          39,
+          44
+        ],
+        "sog": [
+          30,
+          26
+        ],
+        "rows": 83
+      },
+      "new_source": {
+        "xg": [
+          "4.21427",
+          "2.21641"
+        ],
+        "attempts": [
+          39,
+          44
+        ],
+        "sog": [
+          30,
+          26
+        ],
+        "rows": 83
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020554,
+      "in_nine": false,
+      "first_snapshot": "20261218T113051586439Z.json",
+      "status_counts": {
+        "rejected": 12
+      },
+      "history": [
+        {
+          "snapshot": "20261218T113051586439Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "2.27147",
+          "5.06395"
+        ],
+        "attempts": [
+          21,
+          65
+        ],
+        "sog": [
+          14,
+          45
+        ],
+        "rows": 91
+      },
+      "new_source": {
+        "xg": [
+          "2.27147",
+          "5.06395"
+        ],
+        "attempts": [
+          21,
+          65
+        ],
+        "sog": [
+          14,
+          45
+        ],
+        "rows": 91
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020565,
+      "in_nine": false,
+      "first_snapshot": "20261219T105606934941Z.json",
+      "status_counts": {
+        "rejected": 11
+      },
+      "history": [
+        {
+          "snapshot": "20261219T105606934941Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "3.38705",
+          "3.93599"
+        ],
+        "attempts": [
+          42,
+          49
+        ],
+        "sog": [
+          34,
+          34
+        ],
+        "rows": 99
+      },
+      "new_source": {
+        "xg": [
+          "3.38705",
+          "3.93599"
+        ],
+        "attempts": [
+          42,
+          49
+        ],
+        "sog": [
+          34,
+          34
+        ],
+        "rows": 99
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020572,
+      "in_nine": false,
+      "first_snapshot": "20261220T105954762560Z.json",
+      "status_counts": {
+        "rejected": 10
+      },
+      "history": [
+        {
+          "snapshot": "20261220T105954762560Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261221T132425714846Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "2.36859",
+          "3.94637"
+        ],
+        "attempts": [
+          42,
+          52
+        ],
+        "sog": [
+          32,
+          37
+        ],
+        "rows": 103
+      },
+      "new_source": {
+        "xg": [
+          "2.36859",
+          "3.94637"
+        ],
+        "attempts": [
+          42,
+          52
+        ],
+        "sog": [
+          32,
+          37
+        ],
+        "rows": 103
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020588,
+      "in_nine": false,
+      "first_snapshot": "20261222T125330992240Z.json",
+      "status_counts": {
+        "rejected": 8
+      },
+      "history": [
+        {
+          "snapshot": "20261222T125330992240Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261223T123406553403Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261224T124226868743Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261225T122850075841Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261226T115023731990Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261227T115806906840Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261228T144213267041Z.json",
+          "status": "rejected"
+        },
+        {
+          "snapshot": "20261229T134958988457Z.json",
+          "status": "rejected"
+        }
+      ],
+      "prior_verified": [],
+      "old_source": {
+        "xg": [
+          "2.61351",
+          "2.92518"
+        ],
+        "attempts": [
+          24,
+          52
+        ],
+        "sog": [
+          20,
+          32
+        ],
+        "rows": 76
+      },
+      "new_source": {
+        "xg": [
+          "2.61351",
+          "2.92518"
+        ],
+        "attempts": [
+          24,
+          52
+        ],
+        "sog": [
+          20,
+          32
+        ],
+        "rows": 76
+      },
+      "latest_actual_reason": "Official shots on goal mismatch",
+      "correction_xg": null,
+      "status": "HOLD"
+    }
+  ],
+  "accepted": 0,
+  "production_approved": false,
+  "odds_papi_credits": 0
+}
