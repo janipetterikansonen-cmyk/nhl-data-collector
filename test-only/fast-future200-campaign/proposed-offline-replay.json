@@ -1,0 +1,88 @@
+{
+  "accepted_new_snapshots": 0,
+  "approval_required": true,
+  "games": [
+    {
+      "aliases": [],
+      "expected_regulation_xg": 81,
+      "expected_rows": 762,
+      "gameId": 2026020112,
+      "input_pins": {
+        "away.headers": "d84f7b4688a51467dfc7bfc4b1256408d8f80766044863ed5e8d8045b21a9cc9",
+        "away.raw": "b1bbeec49b4fe1c51f6297524a320aaf61cee7be146fa1a2db3e10af0bf27707",
+        "away.receipt.json": "7610d025e8b1d9977efec9be867484633633d80317c107647e08d343b74ce47e",
+        "direct-lineage.json": "17d35c8e4d4687f0ea0a387171f6169f400a7a548da41a325c9c4757ed07ff62",
+        "fast-events.json": "3b477226ddd0e07db5b3ee7a5769fcd08941e5f70944935f8eddd4651f1e04e5",
+        "fast-pbp-source.json": "f91c527814246322b1ef42c5d84ceb6229147908cf29f4dee349f0858f370492",
+        "fast-raw.json": "0e0caadba7e94736f0498eac30d80d751bcc7d67b1c12d9b13b04ac6a7f216bf",
+        "fast-shift-source.json": "9835f6071107084a95ebed8382d05a11487058802591c207ecf9c5a8598680de",
+        "home.headers": "b26786526767555a417b4aadd6b10a795d04734473a678b06b4dc42ce33fe1bf",
+        "home.raw": "75ee240f4dc7c981961f95c78d4fe4967bee1983fc0bb949d8da986abf4a41ee",
+        "home.receipt.json": "7a67eb4ff8ffcc4b8d08e74aa01f572c17e1ba5621a2104e036067b2a3da7ed6",
+        "receipt.json": "0364036669c1696c9700b07add94193c9bfc1b55a4dd1f56ace66f998ab77913",
+        "snapshot-verification.json": "2235ff4347742fa2b4ec8d2fb0395a176377e3e3d9921104b6dbc96aebf5e75e"
+      },
+      "status": "STRICT_STRUCTURE_EXACT"
+    },
+    {
+      "expected_regulation_xg": 72,
+      "expected_rows": 798,
+      "gameId": 2026020094,
+      "input_pins": {
+        "away.headers": "fe055f8640c46105bcaa6fca38002a322d418282e575a7f24637d8a0c7e831ee",
+        "away.raw": "033207336b7f4c464e839d6b1e73747ffc9c4191151ad5a2ae909c394ed08e94",
+        "away.receipt.json": "a7598ef93d30d38f7954638bbbaa1019b57b4e11320e297ae5e74c5008a564c1",
+        "direct-lineage.json": "d742842a07cc3e4ca9c47fce8738dd87053dc7c065810c95d1672751bec5e364",
+        "fast-events.json": "166b2d89802a409e71678d6cd1032367cda9f2db0910bcff7ff266ccca02e57a",
+        "fast-pbp-source.json": "b5a4b1ecb58d0820d3fe22ecd63620b9e6a686cd535d54f84b451626f9bd5001",
+        "fast-raw.json": "c3445ce5a84db945da7c6ece9b3d366935e4b53179efe151434416153c6bc556",
+        "fast-shift-source.json": "9e5bcda237cf0b70108987fded62ae7918735816c01362bf78aa21a60114fce7",
+        "home.headers": "9c5e531c26387488208d8617d564bbd32eb3bca7d0ad489876b0bcb7d4821a0d",
+        "home.raw": "a1f2a83b223d8e925f5fdf78badc6b41926b32f7cc9e79d463e3b48e8e17a60f",
+        "home.receipt.json": "36f6e386606ee50cd5b7d0a68424f9fca34fbdf99855151a272f1e19262dd428",
+        "receipt.json": "c795fdecb96585cdb8fa35849575bc62ae33da34ab92d9b004c81084aa5304e7",
+        "snapshot-verification.json": "27f7519f80e2e2f2060698254a34ee4dff7348bad9f14bdcc78c249198911eeb"
+      },
+      "proposed_exact_heading_diagnostic_only": {
+        "html_heading": "89 GAUDREAU, FREDDY",
+        "html_sha256": "033207336b7f4c464e839d6b1e73747ffc9c4191151ad5a2ae909c394ed08e94",
+        "jersey": 89,
+        "no_alias_inheritance": true,
+        "playerId": 8477919,
+        "roster_default_only": true,
+        "roster_name": "Frederick Gaudreau",
+        "side": "away",
+        "source_name": "Freddy Gaudreau",
+        "target_change_refs": {
+          "off": 19,
+          "on": 19
+        },
+        "target_overtime_shifts": 0,
+        "target_regulation_shifts": 19,
+        "target_shift_rows": 19,
+        "teamId": 55
+      },
+      "status": "HOLD_STRICT_NAME"
+    }
+  ],
+  "matrix_sha256": "0b492f6e3801c064dad9cc4bcb56a413b056aae8e5c412c5085b1d928b19b12e",
+  "nhl_calls": 0,
+  "odds_papi_credits": 0,
+  "original_gate_unchanged": true,
+  "prior_artifact_id": 18270847514,
+  "prior_artifact_sha256": "97dc36cd1b7b9f5679cb2b8234f7cbee2259eb60f3b439a5cb5ed15dad1d5589",
+  "prior_run_id": 52822106452,
+  "prior_structure_sha256": "64121d17047e98bd8df1f70ddaa000ac24684ee1958869052186e4eee990ee58",
+  "production_approved": false,
+  "real_locks": 0,
+  "requirements": [
+    "strict original names/RAW gate stays HOLD",
+    "ephemeral exact source-pinned diagnostic only, never general alias",
+    "verify complete actual HTML shift multiset/order and summaries including OT before xG replay",
+    "archived-json baseline raw lineage and events exact",
+    "new HTML-derived full raw lineup identity and non-display fields exact except explicitly bound name tokens",
+    "xG calculated exclusively periods 1–3, exact official lineage, features and values",
+    "no new requests or production changes"
+  ],
+  "scope": "PROPOSED_TEST_ONLY_NOT_AUTHORIZED"
+}
