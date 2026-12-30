@@ -1,0 +1,18 @@
+test_bad_count (__main__.Tests.test_bad_count) ... ok
+test_change (__main__.Tests.test_change) ... ok
+test_det_three_versions (__main__.Tests.test_det_three_versions) ... ok
+test_history (__main__.Tests.test_history) ... ok
+test_hold (__main__.Tests.test_hold) ... ok
+test_id (__main__.Tests.test_id) ... ok
+test_landing_drift (__main__.Tests.test_landing_drift) ... ok
+test_nine (__main__.Tests.test_nine) ... ok
+test_same (__main__.Tests.test_same) ... ok
+test_sha_bound (__main__.Tests.test_sha_bound) ... ok
+test_shootout_scope (__main__.Tests.test_shootout_scope) ... ok
+test_state (__main__.Tests.test_state) ... ok
+test_valid (__main__.Tests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.031s
+
+OK

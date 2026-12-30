@@ -1,0 +1,5678 @@
+{
+  "scope": "TEST_ONLY",
+  "projection_sha256": "a2e63bd93c0829b0198b5b3b1d433e5aecedd63a3411885f0e9e8e8dc094702f",
+  "backup_sha256": "6cf6bc7289cca90a6350b2814f6b841f99a3640b2dd296f08ebc3a76286249f1",
+  "parent_report_sha256": "40b6b8101714de23a3bc68696c38fa1a3da52bf112883dbf36e21d5e6b1e7d68",
+  "official_files_sha_bound": 18,
+  "official_game_observations": 427,
+  "games_count": 34,
+  "official_sog_changes": 8,
+  "formerly_verified_to_rejected_evidenced": 6,
+  "initial_missing_with_official_change": 2,
+  "no_observed_official_change": 26,
+  "morning_target_sog_discrepancies": 3,
+  "regulation_score_unchanged": 34,
+  "nine_sog_change": 5,
+  "new_accepted": 0,
+  "production_approved": false,
+  "odds_papi_credits": 0,
+  "games": [
+    {
+      "game": 2026020431,
+      "teams": [
+        "NYR",
+        "CAR"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        29,
+        35
+      ],
+      "target_official_sog": [
+        29,
+        35
+      ],
+      "current_mp_sog": [
+        30,
+        35
+      ],
+      "original_xg": [
+        "3.00039",
+        "5.08278"
+      ],
+      "morning_official_landing_sog": [
+        29,
+        35
+      ],
+      "morning_official_pbp_sog": [
+        29,
+        35
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261203T111306801272Z.json",
+        "commit": "e9765bf56cb2906c865ef0dcc4bf27049202c6bb",
+        "results_sha256": "90b514f4bf657bccf1c33424c45fcf56f4dab3d9b849c744db17c217fd90fa5b",
+        "official_payload_sha256": "5ee1c8e86187f2c15fbcebb3a8a8dd8979c51095f20cd12475033e3b11543cf3",
+        "sog": [
+          29,
+          35
+        ],
+        "teams": [
+          "NYR",
+          "CAR"
+        ],
+        "regulation_score": [
+          0,
+          5
+        ],
+        "periods": {
+          "1": [
+            0,
+            1
+          ],
+          "2": [
+            0,
+            1
+          ],
+          "3": [
+            0,
+            3
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "5ee1c8e86187f2c15fbcebb3a8a8dd8979c51095f20cd12475033e3b11543cf3",
+        "sog": [
+          29,
+          35
+        ],
+        "teams": [
+          "NYR",
+          "CAR"
+        ],
+        "regulation_score": [
+          0,
+          5
+        ],
+        "periods": {
+          "1": [
+            0,
+            1
+          ],
+          "2": [
+            0,
+            1
+          ],
+          "3": [
+            0,
+            3
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261203T111306801272Z.json",
+        "commit": "e9765bf56cb2906c865ef0dcc4bf27049202c6bb",
+        "results_sha256": "90b514f4bf657bccf1c33424c45fcf56f4dab3d9b849c744db17c217fd90fa5b",
+        "official_payload_sha256": "5ee1c8e86187f2c15fbcebb3a8a8dd8979c51095f20cd12475033e3b11543cf3",
+        "sog": [
+          29,
+          35
+        ],
+        "teams": [
+          "NYR",
+          "CAR"
+        ],
+        "regulation_score": [
+          0,
+          5
+        ],
+        "periods": {
+          "1": [
+            0,
+            1
+          ],
+          "2": [
+            0,
+            1
+          ],
+          "3": [
+            0,
+            3
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 18,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020432,
+      "teams": [
+        "PIT",
+        "CBJ"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        25,
+        31
+      ],
+      "target_official_sog": [
+        25,
+        31
+      ],
+      "current_mp_sog": [
+        25,
+        30
+      ],
+      "original_xg": [
+        "4.65192",
+        "2.73497"
+      ],
+      "morning_official_landing_sog": [
+        25,
+        31
+      ],
+      "morning_official_pbp_sog": [
+        25,
+        31
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261203T111306801272Z.json",
+        "commit": "e9765bf56cb2906c865ef0dcc4bf27049202c6bb",
+        "results_sha256": "90b514f4bf657bccf1c33424c45fcf56f4dab3d9b849c744db17c217fd90fa5b",
+        "official_payload_sha256": "0396f746ed4b604181e7b1424c44fcb3c637283ff351fa7297a68a1c12c8b7f9",
+        "sog": [
+          25,
+          31
+        ],
+        "teams": [
+          "PIT",
+          "CBJ"
+        ],
+        "regulation_score": [
+          3,
+          5
+        ],
+        "periods": {
+          "1": [
+            2,
+            1
+          ],
+          "2": [
+            0,
+            1
+          ],
+          "3": [
+            1,
+            3
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "0396f746ed4b604181e7b1424c44fcb3c637283ff351fa7297a68a1c12c8b7f9",
+        "sog": [
+          25,
+          31
+        ],
+        "teams": [
+          "PIT",
+          "CBJ"
+        ],
+        "regulation_score": [
+          3,
+          5
+        ],
+        "periods": {
+          "1": [
+            2,
+            1
+          ],
+          "2": [
+            0,
+            1
+          ],
+          "3": [
+            1,
+            3
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261203T111306801272Z.json",
+        "commit": "e9765bf56cb2906c865ef0dcc4bf27049202c6bb",
+        "results_sha256": "90b514f4bf657bccf1c33424c45fcf56f4dab3d9b849c744db17c217fd90fa5b",
+        "official_payload_sha256": "0396f746ed4b604181e7b1424c44fcb3c637283ff351fa7297a68a1c12c8b7f9",
+        "sog": [
+          25,
+          31
+        ],
+        "teams": [
+          "PIT",
+          "CBJ"
+        ],
+        "regulation_score": [
+          3,
+          5
+        ],
+        "periods": {
+          "1": [
+            2,
+            1
+          ],
+          "2": [
+            0,
+            1
+          ],
+          "3": [
+            1,
+            3
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 18,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020435,
+      "teams": [
+        "UTA",
+        "MTL"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        21,
+        32
+      ],
+      "target_official_sog": [
+        21,
+        32
+      ],
+      "current_mp_sog": [
+        21,
+        31
+      ],
+      "original_xg": [
+        "2.01450",
+        "3.20103"
+      ],
+      "morning_official_landing_sog": [
+        21,
+        32
+      ],
+      "morning_official_pbp_sog": [
+        21,
+        32
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261203T111306801272Z.json",
+        "commit": "e9765bf56cb2906c865ef0dcc4bf27049202c6bb",
+        "results_sha256": "90b514f4bf657bccf1c33424c45fcf56f4dab3d9b849c744db17c217fd90fa5b",
+        "official_payload_sha256": "df1595f6e1caf93c6a58f3531bc345228907f99a984681c0e873f7a70b11a682",
+        "sog": [
+          21,
+          32
+        ],
+        "teams": [
+          "UTA",
+          "MTL"
+        ],
+        "regulation_score": [
+          0,
+          0
+        ],
+        "periods": {
+          "1": [
+            0,
+            0
+          ],
+          "2": [
+            0,
+            0
+          ],
+          "3": [
+            0,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "df1595f6e1caf93c6a58f3531bc345228907f99a984681c0e873f7a70b11a682",
+        "sog": [
+          21,
+          32
+        ],
+        "teams": [
+          "UTA",
+          "MTL"
+        ],
+        "regulation_score": [
+          0,
+          0
+        ],
+        "periods": {
+          "1": [
+            0,
+            0
+          ],
+          "2": [
+            0,
+            0
+          ],
+          "3": [
+            0,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261203T111306801272Z.json",
+        "commit": "e9765bf56cb2906c865ef0dcc4bf27049202c6bb",
+        "results_sha256": "90b514f4bf657bccf1c33424c45fcf56f4dab3d9b849c744db17c217fd90fa5b",
+        "official_payload_sha256": "df1595f6e1caf93c6a58f3531bc345228907f99a984681c0e873f7a70b11a682",
+        "sog": [
+          21,
+          32
+        ],
+        "teams": [
+          "UTA",
+          "MTL"
+        ],
+        "regulation_score": [
+          0,
+          0
+        ],
+        "periods": {
+          "1": [
+            0,
+            0
+          ],
+          "2": [
+            0,
+            0
+          ],
+          "3": [
+            0,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 18,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020437,
+      "teams": [
+        "NJD",
+        "SJS"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        33,
+        23
+      ],
+      "target_official_sog": [
+        33,
+        23
+      ],
+      "current_mp_sog": [
+        34,
+        22
+      ],
+      "original_xg": [
+        "4.34930",
+        "3.45390"
+      ],
+      "morning_official_landing_sog": [
+        33,
+        23
+      ],
+      "morning_official_pbp_sog": [
+        33,
+        23
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261203T111306801272Z.json",
+        "commit": "e9765bf56cb2906c865ef0dcc4bf27049202c6bb",
+        "results_sha256": "90b514f4bf657bccf1c33424c45fcf56f4dab3d9b849c744db17c217fd90fa5b",
+        "official_payload_sha256": "e09f4d3cbbcbdda6943baa682475b6b6c5250346452722e364527f0d6df5e3a2",
+        "sog": [
+          33,
+          23
+        ],
+        "teams": [
+          "NJD",
+          "SJS"
+        ],
+        "regulation_score": [
+          5,
+          2
+        ],
+        "periods": {
+          "1": [
+            3,
+            1
+          ],
+          "2": [
+            1,
+            0
+          ],
+          "3": [
+            1,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "e09f4d3cbbcbdda6943baa682475b6b6c5250346452722e364527f0d6df5e3a2",
+        "sog": [
+          33,
+          23
+        ],
+        "teams": [
+          "NJD",
+          "SJS"
+        ],
+        "regulation_score": [
+          5,
+          2
+        ],
+        "periods": {
+          "1": [
+            3,
+            1
+          ],
+          "2": [
+            1,
+            0
+          ],
+          "3": [
+            1,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261203T111306801272Z.json",
+        "commit": "e9765bf56cb2906c865ef0dcc4bf27049202c6bb",
+        "results_sha256": "90b514f4bf657bccf1c33424c45fcf56f4dab3d9b849c744db17c217fd90fa5b",
+        "official_payload_sha256": "e09f4d3cbbcbdda6943baa682475b6b6c5250346452722e364527f0d6df5e3a2",
+        "sog": [
+          33,
+          23
+        ],
+        "teams": [
+          "NJD",
+          "SJS"
+        ],
+        "regulation_score": [
+          5,
+          2
+        ],
+        "periods": {
+          "1": [
+            3,
+            1
+          ],
+          "2": [
+            1,
+            0
+          ],
+          "3": [
+            1,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 18,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020438,
+      "teams": [
+        "NYI",
+        "FLA"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        25,
+        31
+      ],
+      "target_official_sog": [
+        25,
+        31
+      ],
+      "current_mp_sog": [
+        24,
+        29
+      ],
+      "original_xg": [
+        "2.89446",
+        "3.34568"
+      ],
+      "morning_official_landing_sog": [
+        25,
+        31
+      ],
+      "morning_official_pbp_sog": [
+        25,
+        31
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261203T111306801272Z.json",
+        "commit": "e9765bf56cb2906c865ef0dcc4bf27049202c6bb",
+        "results_sha256": "90b514f4bf657bccf1c33424c45fcf56f4dab3d9b849c744db17c217fd90fa5b",
+        "official_payload_sha256": "ed123099a4f633e6e0cbd79b8b69d9a6ea03677ee5ece7c87cb70d47bfc77b8e",
+        "sog": [
+          25,
+          31
+        ],
+        "teams": [
+          "NYI",
+          "FLA"
+        ],
+        "regulation_score": [
+          3,
+          6
+        ],
+        "periods": {
+          "1": [
+            1,
+            3
+          ],
+          "2": [
+            1,
+            2
+          ],
+          "3": [
+            1,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "ed123099a4f633e6e0cbd79b8b69d9a6ea03677ee5ece7c87cb70d47bfc77b8e",
+        "sog": [
+          25,
+          31
+        ],
+        "teams": [
+          "NYI",
+          "FLA"
+        ],
+        "regulation_score": [
+          3,
+          6
+        ],
+        "periods": {
+          "1": [
+            1,
+            3
+          ],
+          "2": [
+            1,
+            2
+          ],
+          "3": [
+            1,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261203T111306801272Z.json",
+        "commit": "e9765bf56cb2906c865ef0dcc4bf27049202c6bb",
+        "results_sha256": "90b514f4bf657bccf1c33424c45fcf56f4dab3d9b849c744db17c217fd90fa5b",
+        "official_payload_sha256": "ed123099a4f633e6e0cbd79b8b69d9a6ea03677ee5ece7c87cb70d47bfc77b8e",
+        "sog": [
+          25,
+          31
+        ],
+        "teams": [
+          "NYI",
+          "FLA"
+        ],
+        "regulation_score": [
+          3,
+          6
+        ],
+        "periods": {
+          "1": [
+            1,
+            3
+          ],
+          "2": [
+            1,
+            2
+          ],
+          "3": [
+            1,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 18,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020439,
+      "teams": [
+        "WSH",
+        "VAN"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        21,
+        22
+      ],
+      "target_official_sog": [
+        21,
+        22
+      ],
+      "current_mp_sog": [
+        21,
+        23
+      ],
+      "original_xg": [
+        "3.31587",
+        "1.97664"
+      ],
+      "morning_official_landing_sog": [
+        21,
+        22
+      ],
+      "morning_official_pbp_sog": [
+        21,
+        22
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261203T111306801272Z.json",
+        "commit": "e9765bf56cb2906c865ef0dcc4bf27049202c6bb",
+        "results_sha256": "90b514f4bf657bccf1c33424c45fcf56f4dab3d9b849c744db17c217fd90fa5b",
+        "official_payload_sha256": "db4e436e6a8316fd4c4585a5cc7febfbcff70faf28555758e3636cc58cbf2757",
+        "sog": [
+          21,
+          22
+        ],
+        "teams": [
+          "WSH",
+          "VAN"
+        ],
+        "regulation_score": [
+          3,
+          0
+        ],
+        "periods": {
+          "1": [
+            0,
+            0
+          ],
+          "2": [
+            1,
+            0
+          ],
+          "3": [
+            2,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "db4e436e6a8316fd4c4585a5cc7febfbcff70faf28555758e3636cc58cbf2757",
+        "sog": [
+          21,
+          22
+        ],
+        "teams": [
+          "WSH",
+          "VAN"
+        ],
+        "regulation_score": [
+          3,
+          0
+        ],
+        "periods": {
+          "1": [
+            0,
+            0
+          ],
+          "2": [
+            1,
+            0
+          ],
+          "3": [
+            2,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261203T111306801272Z.json",
+        "commit": "e9765bf56cb2906c865ef0dcc4bf27049202c6bb",
+        "results_sha256": "90b514f4bf657bccf1c33424c45fcf56f4dab3d9b849c744db17c217fd90fa5b",
+        "official_payload_sha256": "db4e436e6a8316fd4c4585a5cc7febfbcff70faf28555758e3636cc58cbf2757",
+        "sog": [
+          21,
+          22
+        ],
+        "teams": [
+          "WSH",
+          "VAN"
+        ],
+        "regulation_score": [
+          3,
+          0
+        ],
+        "periods": {
+          "1": [
+            0,
+            0
+          ],
+          "2": [
+            1,
+            0
+          ],
+          "3": [
+            2,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 18,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020440,
+      "teams": [
+        "BOS",
+        "COL"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        24,
+        40
+      ],
+      "target_official_sog": [
+        24,
+        40
+      ],
+      "current_mp_sog": [
+        23,
+        40
+      ],
+      "original_xg": [
+        "1.86511",
+        "6.49847"
+      ],
+      "morning_official_landing_sog": [
+        24,
+        40
+      ],
+      "morning_official_pbp_sog": [
+        24,
+        40
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261203T111306801272Z.json",
+        "commit": "e9765bf56cb2906c865ef0dcc4bf27049202c6bb",
+        "results_sha256": "90b514f4bf657bccf1c33424c45fcf56f4dab3d9b849c744db17c217fd90fa5b",
+        "official_payload_sha256": "3dee28fa59f13dda5fedc88bf5beda00236756d31c8903b3ead72743168300c3",
+        "sog": [
+          24,
+          40
+        ],
+        "teams": [
+          "BOS",
+          "COL"
+        ],
+        "regulation_score": [
+          3,
+          6
+        ],
+        "periods": {
+          "1": [
+            1,
+            1
+          ],
+          "2": [
+            1,
+            2
+          ],
+          "3": [
+            1,
+            3
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "3dee28fa59f13dda5fedc88bf5beda00236756d31c8903b3ead72743168300c3",
+        "sog": [
+          24,
+          40
+        ],
+        "teams": [
+          "BOS",
+          "COL"
+        ],
+        "regulation_score": [
+          3,
+          6
+        ],
+        "periods": {
+          "1": [
+            1,
+            1
+          ],
+          "2": [
+            1,
+            2
+          ],
+          "3": [
+            1,
+            3
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261203T111306801272Z.json",
+        "commit": "e9765bf56cb2906c865ef0dcc4bf27049202c6bb",
+        "results_sha256": "90b514f4bf657bccf1c33424c45fcf56f4dab3d9b849c744db17c217fd90fa5b",
+        "official_payload_sha256": "3dee28fa59f13dda5fedc88bf5beda00236756d31c8903b3ead72743168300c3",
+        "sog": [
+          24,
+          40
+        ],
+        "teams": [
+          "BOS",
+          "COL"
+        ],
+        "regulation_score": [
+          3,
+          6
+        ],
+        "periods": {
+          "1": [
+            1,
+            1
+          ],
+          "2": [
+            1,
+            2
+          ],
+          "3": [
+            1,
+            3
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 18,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020445,
+      "teams": [
+        "MTL",
+        "TBL"
+      ],
+      "in_nine": true,
+      "first_official_sog": [
+        23,
+        19
+      ],
+      "target_official_sog": [
+        22,
+        19
+      ],
+      "current_mp_sog": [
+        23,
+        19
+      ],
+      "original_xg": [
+        "2.13395",
+        "3.10669"
+      ],
+      "morning_official_landing_sog": [
+        22,
+        19
+      ],
+      "morning_official_pbp_sog": [
+        22,
+        19
+      ],
+      "latest_nhl_landing_sog": [
+        22,
+        19
+      ],
+      "first_mp_status": "verified",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [
+        {
+          "before": "20261203T111306801272Z.json",
+          "after": "20261204T062758333698Z.json",
+          "before_sog": [
+            23,
+            19
+          ],
+          "after_sog": [
+            22,
+            19
+          ],
+          "before_status": "verified",
+          "after_status": "rejected"
+        }
+      ],
+      "first_evidence": {
+        "snapshot": "20261203T111306801272Z.json",
+        "commit": "e9765bf56cb2906c865ef0dcc4bf27049202c6bb",
+        "results_sha256": "90b514f4bf657bccf1c33424c45fcf56f4dab3d9b849c744db17c217fd90fa5b",
+        "official_payload_sha256": "b0777d0bc5d70a87b3cae97fab33e25a1cb847682c3cc3048dffd03e92998d08",
+        "sog": [
+          23,
+          19
+        ],
+        "teams": [
+          "MTL",
+          "TBL"
+        ],
+        "regulation_score": [
+          1,
+          2
+        ],
+        "periods": {
+          "1": [
+            0,
+            0
+          ],
+          "2": [
+            0,
+            1
+          ],
+          "3": [
+            1,
+            1
+          ]
+        },
+        "mp_status": "verified",
+        "mp_reason": null,
+        "mp_verified_sog": [
+          23,
+          19
+        ],
+        "mp_verified_xg": [
+          2.13395,
+          3.10669
+        ]
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "e93cad971bc4fafb73af7bacf26add6757d45f969b6c7e49db0935fc59416f11",
+        "sog": [
+          22,
+          19
+        ],
+        "teams": [
+          "MTL",
+          "TBL"
+        ],
+        "regulation_score": [
+          1,
+          2
+        ],
+        "periods": {
+          "1": [
+            0,
+            0
+          ],
+          "2": [
+            0,
+            1
+          ],
+          "3": [
+            1,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [
+        {
+          "snapshot": "20261203T111306801272Z.json",
+          "commit": "e9765bf56cb2906c865ef0dcc4bf27049202c6bb",
+          "results_sha256": "90b514f4bf657bccf1c33424c45fcf56f4dab3d9b849c744db17c217fd90fa5b",
+          "official_payload_sha256": "b0777d0bc5d70a87b3cae97fab33e25a1cb847682c3cc3048dffd03e92998d08",
+          "sog": [
+            23,
+            19
+          ],
+          "teams": [
+            "MTL",
+            "TBL"
+          ],
+          "regulation_score": [
+            1,
+            2
+          ],
+          "periods": {
+            "1": [
+              0,
+              0
+            ],
+            "2": [
+              0,
+              1
+            ],
+            "3": [
+              1,
+              1
+            ]
+          },
+          "mp_status": "verified",
+          "mp_reason": null,
+          "mp_verified_sog": [
+            23,
+            19
+          ],
+          "mp_verified_xg": [
+            2.13395,
+            3.10669
+          ]
+        }
+      ],
+      "first_rejected_evidence": {
+        "snapshot": "20261204T062758333698Z.json",
+        "commit": "f2e8d80082074cac1025305c8dd7ee31dc2d124c",
+        "results_sha256": "431e9c8d1db814b8026c24c9b3d146b07ae1dacc7b8872ac898d6d7e7c29e38a",
+        "official_payload_sha256": "e93cad971bc4fafb73af7bacf26add6757d45f969b6c7e49db0935fc59416f11",
+        "sog": [
+          22,
+          19
+        ],
+        "teams": [
+          "MTL",
+          "TBL"
+        ],
+        "regulation_score": [
+          1,
+          2
+        ],
+        "periods": {
+          "1": [
+            0,
+            0
+          ],
+          "2": [
+            0,
+            1
+          ],
+          "3": [
+            1,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 18,
+      "official_sog_change_observed": true,
+      "former_gate_transition_evidenced": true,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "VERIFIED_TO_REJECTED_OFFICIAL_SOG_CHANGE",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020447,
+      "teams": [
+        "UTA",
+        "WPG"
+      ],
+      "in_nine": true,
+      "first_official_sog": [
+        38,
+        30
+      ],
+      "target_official_sog": [
+        39,
+        32
+      ],
+      "current_mp_sog": [
+        38,
+        30
+      ],
+      "original_xg": [
+        "3.94824",
+        "2.89084"
+      ],
+      "morning_official_landing_sog": [
+        39,
+        32
+      ],
+      "morning_official_pbp_sog": [
+        39,
+        32
+      ],
+      "latest_nhl_landing_sog": [
+        39,
+        32
+      ],
+      "first_mp_status": "verified",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [
+        {
+          "before": "20261203T111306801272Z.json",
+          "after": "20261204T062758333698Z.json",
+          "before_sog": [
+            38,
+            30
+          ],
+          "after_sog": [
+            39,
+            32
+          ],
+          "before_status": "verified",
+          "after_status": "rejected"
+        }
+      ],
+      "first_evidence": {
+        "snapshot": "20261203T111306801272Z.json",
+        "commit": "e9765bf56cb2906c865ef0dcc4bf27049202c6bb",
+        "results_sha256": "90b514f4bf657bccf1c33424c45fcf56f4dab3d9b849c744db17c217fd90fa5b",
+        "official_payload_sha256": "bf4a23895a18fac01e9f9acf6f53eaa0a3a93bb19bd563a93c084cec69321225",
+        "sog": [
+          38,
+          30
+        ],
+        "teams": [
+          "UTA",
+          "WPG"
+        ],
+        "regulation_score": [
+          5,
+          5
+        ],
+        "periods": {
+          "1": [
+            2,
+            1
+          ],
+          "2": [
+            2,
+            2
+          ],
+          "3": [
+            1,
+            2
+          ]
+        },
+        "mp_status": "verified",
+        "mp_reason": null,
+        "mp_verified_sog": [
+          38,
+          30
+        ],
+        "mp_verified_xg": [
+          3.94824,
+          2.89084
+        ]
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "3c48b253167c77c01ce77f1e03b6ed245362289286753c25c53f1fcd21edd61b",
+        "sog": [
+          39,
+          32
+        ],
+        "teams": [
+          "UTA",
+          "WPG"
+        ],
+        "regulation_score": [
+          5,
+          5
+        ],
+        "periods": {
+          "1": [
+            2,
+            1
+          ],
+          "2": [
+            2,
+            2
+          ],
+          "3": [
+            1,
+            2
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [
+        {
+          "snapshot": "20261203T111306801272Z.json",
+          "commit": "e9765bf56cb2906c865ef0dcc4bf27049202c6bb",
+          "results_sha256": "90b514f4bf657bccf1c33424c45fcf56f4dab3d9b849c744db17c217fd90fa5b",
+          "official_payload_sha256": "bf4a23895a18fac01e9f9acf6f53eaa0a3a93bb19bd563a93c084cec69321225",
+          "sog": [
+            38,
+            30
+          ],
+          "teams": [
+            "UTA",
+            "WPG"
+          ],
+          "regulation_score": [
+            5,
+            5
+          ],
+          "periods": {
+            "1": [
+              2,
+              1
+            ],
+            "2": [
+              2,
+              2
+            ],
+            "3": [
+              1,
+              2
+            ]
+          },
+          "mp_status": "verified",
+          "mp_reason": null,
+          "mp_verified_sog": [
+            38,
+            30
+          ],
+          "mp_verified_xg": [
+            3.94824,
+            2.89084
+          ]
+        }
+      ],
+      "first_rejected_evidence": {
+        "snapshot": "20261204T062758333698Z.json",
+        "commit": "f2e8d80082074cac1025305c8dd7ee31dc2d124c",
+        "results_sha256": "431e9c8d1db814b8026c24c9b3d146b07ae1dacc7b8872ac898d6d7e7c29e38a",
+        "official_payload_sha256": "3c48b253167c77c01ce77f1e03b6ed245362289286753c25c53f1fcd21edd61b",
+        "sog": [
+          39,
+          32
+        ],
+        "teams": [
+          "UTA",
+          "WPG"
+        ],
+        "regulation_score": [
+          5,
+          5
+        ],
+        "periods": {
+          "1": [
+            2,
+            1
+          ],
+          "2": [
+            2,
+            2
+          ],
+          "3": [
+            1,
+            2
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 18,
+      "official_sog_change_observed": true,
+      "former_gate_transition_evidenced": true,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "VERIFIED_TO_REJECTED_OFFICIAL_SOG_CHANGE",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020449,
+      "teams": [
+        "OTT",
+        "NJD"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        26,
+        21
+      ],
+      "target_official_sog": [
+        26,
+        22
+      ],
+      "current_mp_sog": [
+        26,
+        21
+      ],
+      "original_xg": [
+        "2.40527",
+        "3.10177"
+      ],
+      "morning_official_landing_sog": [
+        26,
+        22
+      ],
+      "morning_official_pbp_sog": [
+        26,
+        22
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "verified",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [
+        {
+          "before": "20261204T062758333698Z.json",
+          "after": "20261205T062038451759Z.json",
+          "before_sog": [
+            26,
+            21
+          ],
+          "after_sog": [
+            26,
+            22
+          ],
+          "before_status": "verified",
+          "after_status": "rejected"
+        }
+      ],
+      "first_evidence": {
+        "snapshot": "20261204T062758333698Z.json",
+        "commit": "f2e8d80082074cac1025305c8dd7ee31dc2d124c",
+        "results_sha256": "431e9c8d1db814b8026c24c9b3d146b07ae1dacc7b8872ac898d6d7e7c29e38a",
+        "official_payload_sha256": "23dc75b47bdafe7ad668829c04314e6b54aa741dcfb0e880e425eeca47ce3bdc",
+        "sog": [
+          26,
+          21
+        ],
+        "teams": [
+          "OTT",
+          "NJD"
+        ],
+        "regulation_score": [
+          1,
+          5
+        ],
+        "periods": {
+          "1": [
+            1,
+            1
+          ],
+          "2": [
+            0,
+            3
+          ],
+          "3": [
+            0,
+            1
+          ]
+        },
+        "mp_status": "verified",
+        "mp_reason": null,
+        "mp_verified_sog": [
+          26,
+          21
+        ],
+        "mp_verified_xg": [
+          2.40527,
+          3.10177
+        ]
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "ab1b8f4762393592dbc26ee2b53243cd6aac800f5be72c596b051c556137f4af",
+        "sog": [
+          26,
+          22
+        ],
+        "teams": [
+          "OTT",
+          "NJD"
+        ],
+        "regulation_score": [
+          1,
+          5
+        ],
+        "periods": {
+          "1": [
+            1,
+            1
+          ],
+          "2": [
+            0,
+            3
+          ],
+          "3": [
+            0,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "commit": "f2e8d80082074cac1025305c8dd7ee31dc2d124c",
+          "results_sha256": "431e9c8d1db814b8026c24c9b3d146b07ae1dacc7b8872ac898d6d7e7c29e38a",
+          "official_payload_sha256": "23dc75b47bdafe7ad668829c04314e6b54aa741dcfb0e880e425eeca47ce3bdc",
+          "sog": [
+            26,
+            21
+          ],
+          "teams": [
+            "OTT",
+            "NJD"
+          ],
+          "regulation_score": [
+            1,
+            5
+          ],
+          "periods": {
+            "1": [
+              1,
+              1
+            ],
+            "2": [
+              0,
+              3
+            ],
+            "3": [
+              0,
+              1
+            ]
+          },
+          "mp_status": "verified",
+          "mp_reason": null,
+          "mp_verified_sog": [
+            26,
+            21
+          ],
+          "mp_verified_xg": [
+            2.40527,
+            3.10177
+          ]
+        }
+      ],
+      "first_rejected_evidence": {
+        "snapshot": "20261205T062038451759Z.json",
+        "commit": "ace8d4519dc3809c29e65f73385d98b060cded59",
+        "results_sha256": "f1978738fa17c088531901592a5f19ade50f9753a27359c4bb78389c8448993a",
+        "official_payload_sha256": "ab1b8f4762393592dbc26ee2b53243cd6aac800f5be72c596b051c556137f4af",
+        "sog": [
+          26,
+          22
+        ],
+        "teams": [
+          "OTT",
+          "NJD"
+        ],
+        "regulation_score": [
+          1,
+          5
+        ],
+        "periods": {
+          "1": [
+            1,
+            1
+          ],
+          "2": [
+            0,
+            3
+          ],
+          "3": [
+            0,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 17,
+      "official_sog_change_observed": true,
+      "former_gate_transition_evidenced": true,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "VERIFIED_TO_REJECTED_OFFICIAL_SOG_CHANGE",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020450,
+      "teams": [
+        "DET",
+        "COL"
+      ],
+      "in_nine": true,
+      "first_official_sog": [
+        31,
+        25
+      ],
+      "target_official_sog": [
+        32,
+        26
+      ],
+      "current_mp_sog": [
+        31,
+        25
+      ],
+      "original_xg": [
+        "1.99737",
+        "3.68404"
+      ],
+      "morning_official_landing_sog": [
+        32,
+        26
+      ],
+      "morning_official_pbp_sog": [
+        32,
+        26
+      ],
+      "latest_nhl_landing_sog": [
+        32,
+        26
+      ],
+      "first_mp_status": "verified",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [
+        {
+          "before": "20261204T062758333698Z.json",
+          "after": "20261205T062038451759Z.json",
+          "before_sog": [
+            31,
+            25
+          ],
+          "after_sog": [
+            32,
+            25
+          ],
+          "before_status": "verified",
+          "after_status": "rejected"
+        },
+        {
+          "before": "20261205T062038451759Z.json",
+          "after": "20261205T203252604528Z.json",
+          "before_sog": [
+            32,
+            25
+          ],
+          "after_sog": [
+            32,
+            26
+          ],
+          "before_status": "rejected",
+          "after_status": "rejected"
+        }
+      ],
+      "first_evidence": {
+        "snapshot": "20261204T062758333698Z.json",
+        "commit": "f2e8d80082074cac1025305c8dd7ee31dc2d124c",
+        "results_sha256": "431e9c8d1db814b8026c24c9b3d146b07ae1dacc7b8872ac898d6d7e7c29e38a",
+        "official_payload_sha256": "bd6e3540cc2ffd83ee25e6950eb6a16753ab0d3d0ead056fae0bde8aa5676691",
+        "sog": [
+          31,
+          25
+        ],
+        "teams": [
+          "DET",
+          "COL"
+        ],
+        "regulation_score": [
+          0,
+          4
+        ],
+        "periods": {
+          "1": [
+            0,
+            1
+          ],
+          "2": [
+            0,
+            3
+          ],
+          "3": [
+            0,
+            0
+          ]
+        },
+        "mp_status": "verified",
+        "mp_reason": null,
+        "mp_verified_sog": [
+          31,
+          25
+        ],
+        "mp_verified_xg": [
+          1.99737,
+          3.68404
+        ]
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "a4191b6d762166e5f8dcc7eb15a4143a088a6f298dbb6b07dc203c4b96834dff",
+        "sog": [
+          32,
+          26
+        ],
+        "teams": [
+          "DET",
+          "COL"
+        ],
+        "regulation_score": [
+          0,
+          4
+        ],
+        "periods": {
+          "1": [
+            0,
+            1
+          ],
+          "2": [
+            0,
+            3
+          ],
+          "3": [
+            0,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "commit": "f2e8d80082074cac1025305c8dd7ee31dc2d124c",
+          "results_sha256": "431e9c8d1db814b8026c24c9b3d146b07ae1dacc7b8872ac898d6d7e7c29e38a",
+          "official_payload_sha256": "bd6e3540cc2ffd83ee25e6950eb6a16753ab0d3d0ead056fae0bde8aa5676691",
+          "sog": [
+            31,
+            25
+          ],
+          "teams": [
+            "DET",
+            "COL"
+          ],
+          "regulation_score": [
+            0,
+            4
+          ],
+          "periods": {
+            "1": [
+              0,
+              1
+            ],
+            "2": [
+              0,
+              3
+            ],
+            "3": [
+              0,
+              0
+            ]
+          },
+          "mp_status": "verified",
+          "mp_reason": null,
+          "mp_verified_sog": [
+            31,
+            25
+          ],
+          "mp_verified_xg": [
+            1.99737,
+            3.68404
+          ]
+        }
+      ],
+      "first_rejected_evidence": {
+        "snapshot": "20261205T062038451759Z.json",
+        "commit": "ace8d4519dc3809c29e65f73385d98b060cded59",
+        "results_sha256": "f1978738fa17c088531901592a5f19ade50f9753a27359c4bb78389c8448993a",
+        "official_payload_sha256": "06227579b66982a97d15b7083ecb43fd07b5e8430686662d9a6bbe683b1ad651",
+        "sog": [
+          32,
+          25
+        ],
+        "teams": [
+          "DET",
+          "COL"
+        ],
+        "regulation_score": [
+          0,
+          4
+        ],
+        "periods": {
+          "1": [
+            0,
+            1
+          ],
+          "2": [
+            0,
+            3
+          ],
+          "3": [
+            0,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 17,
+      "official_sog_change_observed": true,
+      "former_gate_transition_evidenced": true,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "VERIFIED_TO_REJECTED_OFFICIAL_SOG_CHANGE",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020451,
+      "teams": [
+        "NYR",
+        "SJS"
+      ],
+      "in_nine": true,
+      "first_official_sog": [
+        28,
+        24
+      ],
+      "target_official_sog": [
+        30,
+        25
+      ],
+      "current_mp_sog": [
+        28,
+        24
+      ],
+      "original_xg": [
+        "3.33511",
+        "3.39272"
+      ],
+      "morning_official_landing_sog": [
+        30,
+        25
+      ],
+      "morning_official_pbp_sog": [
+        30,
+        25
+      ],
+      "latest_nhl_landing_sog": [
+        30,
+        25
+      ],
+      "first_mp_status": "verified",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [
+        {
+          "before": "20261204T062758333698Z.json",
+          "after": "20261205T062038451759Z.json",
+          "before_sog": [
+            28,
+            24
+          ],
+          "after_sog": [
+            30,
+            25
+          ],
+          "before_status": "verified",
+          "after_status": "rejected"
+        }
+      ],
+      "first_evidence": {
+        "snapshot": "20261204T062758333698Z.json",
+        "commit": "f2e8d80082074cac1025305c8dd7ee31dc2d124c",
+        "results_sha256": "431e9c8d1db814b8026c24c9b3d146b07ae1dacc7b8872ac898d6d7e7c29e38a",
+        "official_payload_sha256": "833f5c8aebacd77cdf499078a5eabe08e1ed57de3bf3ad239166487c4ae03225",
+        "sog": [
+          28,
+          24
+        ],
+        "teams": [
+          "NYR",
+          "SJS"
+        ],
+        "regulation_score": [
+          10,
+          3
+        ],
+        "periods": {
+          "1": [
+            4,
+            1
+          ],
+          "2": [
+            4,
+            2
+          ],
+          "3": [
+            2,
+            0
+          ]
+        },
+        "mp_status": "verified",
+        "mp_reason": null,
+        "mp_verified_sog": [
+          28,
+          24
+        ],
+        "mp_verified_xg": [
+          3.33511,
+          3.39272
+        ]
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "8d1c6840f15e3dd30019854a5c5f6867be7e947175eedf5d3b073e8d546f2c92",
+        "sog": [
+          30,
+          25
+        ],
+        "teams": [
+          "NYR",
+          "SJS"
+        ],
+        "regulation_score": [
+          10,
+          3
+        ],
+        "periods": {
+          "1": [
+            4,
+            1
+          ],
+          "2": [
+            4,
+            2
+          ],
+          "3": [
+            2,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "commit": "f2e8d80082074cac1025305c8dd7ee31dc2d124c",
+          "results_sha256": "431e9c8d1db814b8026c24c9b3d146b07ae1dacc7b8872ac898d6d7e7c29e38a",
+          "official_payload_sha256": "833f5c8aebacd77cdf499078a5eabe08e1ed57de3bf3ad239166487c4ae03225",
+          "sog": [
+            28,
+            24
+          ],
+          "teams": [
+            "NYR",
+            "SJS"
+          ],
+          "regulation_score": [
+            10,
+            3
+          ],
+          "periods": {
+            "1": [
+              4,
+              1
+            ],
+            "2": [
+              4,
+              2
+            ],
+            "3": [
+              2,
+              0
+            ]
+          },
+          "mp_status": "verified",
+          "mp_reason": null,
+          "mp_verified_sog": [
+            28,
+            24
+          ],
+          "mp_verified_xg": [
+            3.33511,
+            3.39272
+          ]
+        }
+      ],
+      "first_rejected_evidence": {
+        "snapshot": "20261205T062038451759Z.json",
+        "commit": "ace8d4519dc3809c29e65f73385d98b060cded59",
+        "results_sha256": "f1978738fa17c088531901592a5f19ade50f9753a27359c4bb78389c8448993a",
+        "official_payload_sha256": "8d1c6840f15e3dd30019854a5c5f6867be7e947175eedf5d3b073e8d546f2c92",
+        "sog": [
+          30,
+          25
+        ],
+        "teams": [
+          "NYR",
+          "SJS"
+        ],
+        "regulation_score": [
+          10,
+          3
+        ],
+        "periods": {
+          "1": [
+            4,
+            1
+          ],
+          "2": [
+            4,
+            2
+          ],
+          "3": [
+            2,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 17,
+      "official_sog_change_observed": true,
+      "former_gate_transition_evidenced": true,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "VERIFIED_TO_REJECTED_OFFICIAL_SOG_CHANGE",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020452,
+      "teams": [
+        "PHI",
+        "NYI"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        36,
+        21
+      ],
+      "target_official_sog": [
+        36,
+        22
+      ],
+      "current_mp_sog": [
+        36,
+        21
+      ],
+      "original_xg": [
+        "4.44163",
+        "2.10768"
+      ],
+      "morning_official_landing_sog": [
+        36,
+        22
+      ],
+      "morning_official_pbp_sog": [
+        36,
+        22
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "verified",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [
+        {
+          "before": "20261204T062758333698Z.json",
+          "after": "20261205T062038451759Z.json",
+          "before_sog": [
+            36,
+            21
+          ],
+          "after_sog": [
+            36,
+            22
+          ],
+          "before_status": "verified",
+          "after_status": "rejected"
+        }
+      ],
+      "first_evidence": {
+        "snapshot": "20261204T062758333698Z.json",
+        "commit": "f2e8d80082074cac1025305c8dd7ee31dc2d124c",
+        "results_sha256": "431e9c8d1db814b8026c24c9b3d146b07ae1dacc7b8872ac898d6d7e7c29e38a",
+        "official_payload_sha256": "21875e12d3f1ea29be75a449a59b51004942ac58f8c19c3c1f2cfaced1bf3a18",
+        "sog": [
+          36,
+          21
+        ],
+        "teams": [
+          "PHI",
+          "NYI"
+        ],
+        "regulation_score": [
+          2,
+          3
+        ],
+        "periods": {
+          "1": [
+            0,
+            1
+          ],
+          "2": [
+            2,
+            1
+          ],
+          "3": [
+            0,
+            1
+          ]
+        },
+        "mp_status": "verified",
+        "mp_reason": null,
+        "mp_verified_sog": [
+          36,
+          21
+        ],
+        "mp_verified_xg": [
+          4.44163,
+          2.10768
+        ]
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "27c3bf25f43e4cc48541f48d7f9287fc903ec577e1ed1cc387956bcf145589e7",
+        "sog": [
+          36,
+          22
+        ],
+        "teams": [
+          "PHI",
+          "NYI"
+        ],
+        "regulation_score": [
+          2,
+          3
+        ],
+        "periods": {
+          "1": [
+            0,
+            1
+          ],
+          "2": [
+            2,
+            1
+          ],
+          "3": [
+            0,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [
+        {
+          "snapshot": "20261204T062758333698Z.json",
+          "commit": "f2e8d80082074cac1025305c8dd7ee31dc2d124c",
+          "results_sha256": "431e9c8d1db814b8026c24c9b3d146b07ae1dacc7b8872ac898d6d7e7c29e38a",
+          "official_payload_sha256": "21875e12d3f1ea29be75a449a59b51004942ac58f8c19c3c1f2cfaced1bf3a18",
+          "sog": [
+            36,
+            21
+          ],
+          "teams": [
+            "PHI",
+            "NYI"
+          ],
+          "regulation_score": [
+            2,
+            3
+          ],
+          "periods": {
+            "1": [
+              0,
+              1
+            ],
+            "2": [
+              2,
+              1
+            ],
+            "3": [
+              0,
+              1
+            ]
+          },
+          "mp_status": "verified",
+          "mp_reason": null,
+          "mp_verified_sog": [
+            36,
+            21
+          ],
+          "mp_verified_xg": [
+            4.44163,
+            2.10768
+          ]
+        }
+      ],
+      "first_rejected_evidence": {
+        "snapshot": "20261205T062038451759Z.json",
+        "commit": "ace8d4519dc3809c29e65f73385d98b060cded59",
+        "results_sha256": "f1978738fa17c088531901592a5f19ade50f9753a27359c4bb78389c8448993a",
+        "official_payload_sha256": "27c3bf25f43e4cc48541f48d7f9287fc903ec577e1ed1cc387956bcf145589e7",
+        "sog": [
+          36,
+          22
+        ],
+        "teams": [
+          "PHI",
+          "NYI"
+        ],
+        "regulation_score": [
+          2,
+          3
+        ],
+        "periods": {
+          "1": [
+            0,
+            1
+          ],
+          "2": [
+            2,
+            1
+          ],
+          "3": [
+            0,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 17,
+      "official_sog_change_observed": true,
+      "former_gate_transition_evidenced": true,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "VERIFIED_TO_REJECTED_OFFICIAL_SOG_CHANGE",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020458,
+      "teams": [
+        "VGK",
+        "UTA"
+      ],
+      "in_nine": true,
+      "first_official_sog": [
+        34,
+        23
+      ],
+      "target_official_sog": [
+        33,
+        23
+      ],
+      "current_mp_sog": [
+        34,
+        23
+      ],
+      "original_xg": [
+        "3.63308",
+        "2.44603"
+      ],
+      "morning_official_landing_sog": [
+        33,
+        23
+      ],
+      "morning_official_pbp_sog": [
+        33,
+        23
+      ],
+      "latest_nhl_landing_sog": [
+        33,
+        23
+      ],
+      "first_mp_status": "missing",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [
+        {
+          "before": "20261204T062758333698Z.json",
+          "after": "20261205T062038451759Z.json",
+          "before_sog": [
+            34,
+            23
+          ],
+          "after_sog": [
+            33,
+            23
+          ],
+          "before_status": "missing",
+          "after_status": "rejected"
+        }
+      ],
+      "first_evidence": {
+        "snapshot": "20261204T062758333698Z.json",
+        "commit": "f2e8d80082074cac1025305c8dd7ee31dc2d124c",
+        "results_sha256": "431e9c8d1db814b8026c24c9b3d146b07ae1dacc7b8872ac898d6d7e7c29e38a",
+        "official_payload_sha256": "be65e0204fc7e3b7a6c6963275bc2e4a3d7322bacec764e4f5f428001f67d7b5",
+        "sog": [
+          34,
+          23
+        ],
+        "teams": [
+          "VGK",
+          "UTA"
+        ],
+        "regulation_score": [
+          6,
+          1
+        ],
+        "periods": {
+          "1": [
+            2,
+            1
+          ],
+          "2": [
+            1,
+            0
+          ],
+          "3": [
+            3,
+            0
+          ]
+        },
+        "mp_status": "missing",
+        "mp_reason": null,
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "8fba79fa58989646c52b328a02b02fc6b780e0a5ee1139ee6e77e9823101975e",
+        "sog": [
+          33,
+          23
+        ],
+        "teams": [
+          "VGK",
+          "UTA"
+        ],
+        "regulation_score": [
+          6,
+          1
+        ],
+        "periods": {
+          "1": [
+            2,
+            1
+          ],
+          "2": [
+            1,
+            0
+          ],
+          "3": [
+            3,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261205T062038451759Z.json",
+        "commit": "ace8d4519dc3809c29e65f73385d98b060cded59",
+        "results_sha256": "f1978738fa17c088531901592a5f19ade50f9753a27359c4bb78389c8448993a",
+        "official_payload_sha256": "8fba79fa58989646c52b328a02b02fc6b780e0a5ee1139ee6e77e9823101975e",
+        "sog": [
+          33,
+          23
+        ],
+        "teams": [
+          "VGK",
+          "UTA"
+        ],
+        "regulation_score": [
+          6,
+          1
+        ],
+        "periods": {
+          "1": [
+            2,
+            1
+          ],
+          "2": [
+            1,
+            0
+          ],
+          "3": [
+            3,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 17,
+      "official_sog_change_observed": true,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "OFFICIAL_SOG_CHANGED_WHILE_MP_INITIAL_MISSING",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020459,
+      "teams": [
+        "LAK",
+        "MIN"
+      ],
+      "in_nine": true,
+      "first_official_sog": [
+        23,
+        29
+      ],
+      "target_official_sog": [
+        23,
+        29
+      ],
+      "current_mp_sog": [
+        23,
+        30
+      ],
+      "original_xg": [
+        "1.71611",
+        "4.48619"
+      ],
+      "morning_official_landing_sog": [
+        23,
+        29
+      ],
+      "morning_official_pbp_sog": [
+        23,
+        29
+      ],
+      "latest_nhl_landing_sog": [
+        23,
+        29
+      ],
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261205T062038451759Z.json",
+        "commit": "ace8d4519dc3809c29e65f73385d98b060cded59",
+        "results_sha256": "f1978738fa17c088531901592a5f19ade50f9753a27359c4bb78389c8448993a",
+        "official_payload_sha256": "4ac4a98ac13b91990b9e86252eab036d9c91a944a64f2783e7efe8ca25cfce3d",
+        "sog": [
+          23,
+          29
+        ],
+        "teams": [
+          "LAK",
+          "MIN"
+        ],
+        "regulation_score": [
+          3,
+          5
+        ],
+        "periods": {
+          "1": [
+            0,
+            1
+          ],
+          "2": [
+            1,
+            1
+          ],
+          "3": [
+            2,
+            3
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "4ac4a98ac13b91990b9e86252eab036d9c91a944a64f2783e7efe8ca25cfce3d",
+        "sog": [
+          23,
+          29
+        ],
+        "teams": [
+          "LAK",
+          "MIN"
+        ],
+        "regulation_score": [
+          3,
+          5
+        ],
+        "periods": {
+          "1": [
+            0,
+            1
+          ],
+          "2": [
+            1,
+            1
+          ],
+          "3": [
+            2,
+            3
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261205T062038451759Z.json",
+        "commit": "ace8d4519dc3809c29e65f73385d98b060cded59",
+        "results_sha256": "f1978738fa17c088531901592a5f19ade50f9753a27359c4bb78389c8448993a",
+        "official_payload_sha256": "4ac4a98ac13b91990b9e86252eab036d9c91a944a64f2783e7efe8ca25cfce3d",
+        "sog": [
+          23,
+          29
+        ],
+        "teams": [
+          "LAK",
+          "MIN"
+        ],
+        "regulation_score": [
+          3,
+          5
+        ],
+        "periods": {
+          "1": [
+            0,
+            1
+          ],
+          "2": [
+            1,
+            1
+          ],
+          "3": [
+            2,
+            3
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 16,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020462,
+      "teams": [
+        "VAN",
+        "BUF"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        25,
+        19
+      ],
+      "target_official_sog": [
+        26,
+        19
+      ],
+      "current_mp_sog": [
+        25,
+        19
+      ],
+      "original_xg": [
+        "3.30719",
+        "2.34974"
+      ],
+      "morning_official_landing_sog": [
+        26,
+        19
+      ],
+      "morning_official_pbp_sog": [
+        26,
+        19
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "missing",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [
+        {
+          "before": "20261205T062038451759Z.json",
+          "after": "20261205T203252604528Z.json",
+          "before_sog": [
+            25,
+            19
+          ],
+          "after_sog": [
+            26,
+            19
+          ],
+          "before_status": "missing",
+          "after_status": "rejected"
+        }
+      ],
+      "first_evidence": {
+        "snapshot": "20261205T062038451759Z.json",
+        "commit": "ace8d4519dc3809c29e65f73385d98b060cded59",
+        "results_sha256": "f1978738fa17c088531901592a5f19ade50f9753a27359c4bb78389c8448993a",
+        "official_payload_sha256": "19a7a13d4afed41789a11752c858595be8aa0b4f32b012d25d47b4aca1f4379b",
+        "sog": [
+          25,
+          19
+        ],
+        "teams": [
+          "VAN",
+          "BUF"
+        ],
+        "regulation_score": [
+          4,
+          6
+        ],
+        "periods": {
+          "1": [
+            3,
+            1
+          ],
+          "2": [
+            0,
+            3
+          ],
+          "3": [
+            1,
+            2
+          ]
+        },
+        "mp_status": "missing",
+        "mp_reason": null,
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "7ed12a2a832536c792d5f2791e2eb3ea03ed5633e9c9c171417b7edade124946",
+        "sog": [
+          26,
+          19
+        ],
+        "teams": [
+          "VAN",
+          "BUF"
+        ],
+        "regulation_score": [
+          4,
+          6
+        ],
+        "periods": {
+          "1": [
+            3,
+            1
+          ],
+          "2": [
+            0,
+            3
+          ],
+          "3": [
+            1,
+            2
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261205T203252604528Z.json",
+        "commit": "e8d0a0d8a884afe97951555839dffad82ead9606",
+        "results_sha256": "afaa325b9c0f87d08cb15f7ea16ab4af665f7bf15f230b08aa26e6a4e6d38c2c",
+        "official_payload_sha256": "7ed12a2a832536c792d5f2791e2eb3ea03ed5633e9c9c171417b7edade124946",
+        "sog": [
+          26,
+          19
+        ],
+        "teams": [
+          "VAN",
+          "BUF"
+        ],
+        "regulation_score": [
+          4,
+          6
+        ],
+        "periods": {
+          "1": [
+            3,
+            1
+          ],
+          "2": [
+            0,
+            3
+          ],
+          "3": [
+            1,
+            2
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 16,
+      "official_sog_change_observed": true,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "OFFICIAL_SOG_CHANGED_WHILE_MP_INITIAL_MISSING",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020490,
+      "teams": [
+        "CAR",
+        "NYR"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        42,
+        14
+      ],
+      "target_official_sog": [
+        42,
+        14
+      ],
+      "current_mp_sog": [
+        43,
+        14
+      ],
+      "original_xg": [
+        "6.80172",
+        "1.31445"
+      ],
+      "morning_official_landing_sog": [
+        42,
+        14
+      ],
+      "morning_official_pbp_sog": [
+        42,
+        14
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261209T070701504725Z.json",
+        "commit": "b606254566da6375b0f909371ce8a1e5473b495f",
+        "results_sha256": "5ac2ee1ec2f75dc474a33b2a65356ca6b749caedbbdaa596d7eb7a5c154bccf8",
+        "official_payload_sha256": "8cbe0c7167c6e47f015a2cfa82eae8609ebb0b8f89592d61573a6c19394afd5f",
+        "sog": [
+          42,
+          14
+        ],
+        "teams": [
+          "CAR",
+          "NYR"
+        ],
+        "regulation_score": [
+          6,
+          0
+        ],
+        "periods": {
+          "1": [
+            2,
+            0
+          ],
+          "2": [
+            1,
+            0
+          ],
+          "3": [
+            3,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "8cbe0c7167c6e47f015a2cfa82eae8609ebb0b8f89592d61573a6c19394afd5f",
+        "sog": [
+          42,
+          14
+        ],
+        "teams": [
+          "CAR",
+          "NYR"
+        ],
+        "regulation_score": [
+          6,
+          0
+        ],
+        "periods": {
+          "1": [
+            2,
+            0
+          ],
+          "2": [
+            1,
+            0
+          ],
+          "3": [
+            3,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261209T070701504725Z.json",
+        "commit": "b606254566da6375b0f909371ce8a1e5473b495f",
+        "results_sha256": "5ac2ee1ec2f75dc474a33b2a65356ca6b749caedbbdaa596d7eb7a5c154bccf8",
+        "official_payload_sha256": "8cbe0c7167c6e47f015a2cfa82eae8609ebb0b8f89592d61573a6c19394afd5f",
+        "sog": [
+          42,
+          14
+        ],
+        "teams": [
+          "CAR",
+          "NYR"
+        ],
+        "regulation_score": [
+          6,
+          0
+        ],
+        "periods": {
+          "1": [
+            2,
+            0
+          ],
+          "2": [
+            1,
+            0
+          ],
+          "3": [
+            3,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 14,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020491,
+      "teams": [
+        "STL",
+        "COL"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        16,
+        45
+      ],
+      "target_official_sog": [
+        16,
+        45
+      ],
+      "current_mp_sog": [
+        17,
+        45
+      ],
+      "original_xg": [
+        "2.65231",
+        "3.90509"
+      ],
+      "morning_official_landing_sog": [
+        16,
+        45
+      ],
+      "morning_official_pbp_sog": [
+        16,
+        45
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "missing",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261209T070701504725Z.json",
+        "commit": "b606254566da6375b0f909371ce8a1e5473b495f",
+        "results_sha256": "5ac2ee1ec2f75dc474a33b2a65356ca6b749caedbbdaa596d7eb7a5c154bccf8",
+        "official_payload_sha256": "2f639ee6240a8732252b0519859f28e96ea85494d0e694ac737513d45c21c19b",
+        "sog": [
+          16,
+          45
+        ],
+        "teams": [
+          "STL",
+          "COL"
+        ],
+        "regulation_score": [
+          5,
+          2
+        ],
+        "periods": {
+          "1": [
+            2,
+            1
+          ],
+          "2": [
+            2,
+            1
+          ],
+          "3": [
+            1,
+            0
+          ]
+        },
+        "mp_status": "missing",
+        "mp_reason": null,
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "2f639ee6240a8732252b0519859f28e96ea85494d0e694ac737513d45c21c19b",
+        "sog": [
+          16,
+          45
+        ],
+        "teams": [
+          "STL",
+          "COL"
+        ],
+        "regulation_score": [
+          5,
+          2
+        ],
+        "periods": {
+          "1": [
+            2,
+            1
+          ],
+          "2": [
+            2,
+            1
+          ],
+          "3": [
+            1,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261210T071158492431Z.json",
+        "commit": "dc9846d6fcbe25e68d4fdab7f044d6c848308938",
+        "results_sha256": "db187abddb5f8e3fa2907ecc0c36f5dcde5533eba98974bfad9f22a104263f93",
+        "official_payload_sha256": "2f639ee6240a8732252b0519859f28e96ea85494d0e694ac737513d45c21c19b",
+        "sog": [
+          16,
+          45
+        ],
+        "teams": [
+          "STL",
+          "COL"
+        ],
+        "regulation_score": [
+          5,
+          2
+        ],
+        "periods": {
+          "1": [
+            2,
+            1
+          ],
+          "2": [
+            2,
+            1
+          ],
+          "3": [
+            1,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 14,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020502,
+      "teams": [
+        "TBL",
+        "BOS"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        35,
+        30
+      ],
+      "target_official_sog": [
+        35,
+        30
+      ],
+      "current_mp_sog": [
+        35,
+        31
+      ],
+      "original_xg": [
+        "4.11795",
+        "2.69638"
+      ],
+      "morning_official_landing_sog": [
+        35,
+        30
+      ],
+      "morning_official_pbp_sog": [
+        35,
+        30
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261211T070515521329Z.json",
+        "commit": "066b87ada5f9634a663a46ef666b0063b898e2fd",
+        "results_sha256": "179e2c09ee20928af773fc92bc74dcf181d36dabce1a52c2739870e34fe8d1bd",
+        "official_payload_sha256": "dd00adb41ee86aeb900c2eaa330e009baddc0c7ea1dfa0904291d28adc735efc",
+        "sog": [
+          35,
+          30
+        ],
+        "teams": [
+          "TBL",
+          "BOS"
+        ],
+        "regulation_score": [
+          1,
+          5
+        ],
+        "periods": {
+          "1": [
+            1,
+            2
+          ],
+          "2": [
+            0,
+            1
+          ],
+          "3": [
+            0,
+            2
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "dd00adb41ee86aeb900c2eaa330e009baddc0c7ea1dfa0904291d28adc735efc",
+        "sog": [
+          35,
+          30
+        ],
+        "teams": [
+          "TBL",
+          "BOS"
+        ],
+        "regulation_score": [
+          1,
+          5
+        ],
+        "periods": {
+          "1": [
+            1,
+            2
+          ],
+          "2": [
+            0,
+            1
+          ],
+          "3": [
+            0,
+            2
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261211T070515521329Z.json",
+        "commit": "066b87ada5f9634a663a46ef666b0063b898e2fd",
+        "results_sha256": "179e2c09ee20928af773fc92bc74dcf181d36dabce1a52c2739870e34fe8d1bd",
+        "official_payload_sha256": "dd00adb41ee86aeb900c2eaa330e009baddc0c7ea1dfa0904291d28adc735efc",
+        "sog": [
+          35,
+          30
+        ],
+        "teams": [
+          "TBL",
+          "BOS"
+        ],
+        "regulation_score": [
+          1,
+          5
+        ],
+        "periods": {
+          "1": [
+            1,
+            2
+          ],
+          "2": [
+            0,
+            1
+          ],
+          "3": [
+            0,
+            2
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 12,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020517,
+      "teams": [
+        "MIN",
+        "WPG"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        36,
+        21
+      ],
+      "target_official_sog": [
+        36,
+        21
+      ],
+      "current_mp_sog": [
+        36,
+        22
+      ],
+      "original_xg": [
+        "4.07119",
+        "2.26034"
+      ],
+      "morning_official_landing_sog": [
+        36,
+        21
+      ],
+      "morning_official_pbp_sog": [
+        36,
+        21
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261213T072932444457Z.json",
+        "commit": "05a5e4159989a37c0c71f64516e14fbbc9611df9",
+        "results_sha256": "54421892c851e0d512872ff7703d4c0ac0e6df42963a25494a75aebfefcedb2b",
+        "official_payload_sha256": "d3654dc59ea050ac3a5d9b57bf7ca678605f22c8f4f5bc2159d39cc887c623eb",
+        "sog": [
+          36,
+          21
+        ],
+        "teams": [
+          "MIN",
+          "WPG"
+        ],
+        "regulation_score": [
+          3,
+          1
+        ],
+        "periods": {
+          "1": [
+            2,
+            1
+          ],
+          "2": [
+            0,
+            0
+          ],
+          "3": [
+            1,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "d3654dc59ea050ac3a5d9b57bf7ca678605f22c8f4f5bc2159d39cc887c623eb",
+        "sog": [
+          36,
+          21
+        ],
+        "teams": [
+          "MIN",
+          "WPG"
+        ],
+        "regulation_score": [
+          3,
+          1
+        ],
+        "periods": {
+          "1": [
+            2,
+            1
+          ],
+          "2": [
+            0,
+            0
+          ],
+          "3": [
+            1,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261213T072932444457Z.json",
+        "commit": "05a5e4159989a37c0c71f64516e14fbbc9611df9",
+        "results_sha256": "54421892c851e0d512872ff7703d4c0ac0e6df42963a25494a75aebfefcedb2b",
+        "official_payload_sha256": "d3654dc59ea050ac3a5d9b57bf7ca678605f22c8f4f5bc2159d39cc887c623eb",
+        "sog": [
+          36,
+          21
+        ],
+        "teams": [
+          "MIN",
+          "WPG"
+        ],
+        "regulation_score": [
+          3,
+          1
+        ],
+        "periods": {
+          "1": [
+            2,
+            1
+          ],
+          "2": [
+            0,
+            0
+          ],
+          "3": [
+            1,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 11,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020519,
+      "teams": [
+        "TOR",
+        "VGK"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        23,
+        35
+      ],
+      "target_official_sog": [
+        23,
+        35
+      ],
+      "current_mp_sog": [
+        23,
+        34
+      ],
+      "original_xg": [
+        "2.89312",
+        "3.53668"
+      ],
+      "morning_official_landing_sog": [
+        23,
+        35
+      ],
+      "morning_official_pbp_sog": [
+        23,
+        35
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261213T185704000814Z.json",
+        "commit": "16e952003edfd9b64773821a01d96988637b0912",
+        "results_sha256": "9c9ae0ff3df89a9ae582283a9690c4f69acb5cdf0009181751a5f5406a1e0bd2",
+        "official_payload_sha256": "14b72dccb168f477d474d17970b1efd983d92288c4cb4dd93e1effe0da49b07e",
+        "sog": [
+          23,
+          35
+        ],
+        "teams": [
+          "TOR",
+          "VGK"
+        ],
+        "regulation_score": [
+          3,
+          3
+        ],
+        "periods": {
+          "1": [
+            0,
+            0
+          ],
+          "2": [
+            2,
+            2
+          ],
+          "3": [
+            1,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "14b72dccb168f477d474d17970b1efd983d92288c4cb4dd93e1effe0da49b07e",
+        "sog": [
+          23,
+          35
+        ],
+        "teams": [
+          "TOR",
+          "VGK"
+        ],
+        "regulation_score": [
+          3,
+          3
+        ],
+        "periods": {
+          "1": [
+            0,
+            0
+          ],
+          "2": [
+            2,
+            2
+          ],
+          "3": [
+            1,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261213T185704000814Z.json",
+        "commit": "16e952003edfd9b64773821a01d96988637b0912",
+        "results_sha256": "9c9ae0ff3df89a9ae582283a9690c4f69acb5cdf0009181751a5f5406a1e0bd2",
+        "official_payload_sha256": "14b72dccb168f477d474d17970b1efd983d92288c4cb4dd93e1effe0da49b07e",
+        "sog": [
+          23,
+          35
+        ],
+        "teams": [
+          "TOR",
+          "VGK"
+        ],
+        "regulation_score": [
+          3,
+          3
+        ],
+        "periods": {
+          "1": [
+            0,
+            0
+          ],
+          "2": [
+            2,
+            2
+          ],
+          "3": [
+            1,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 10,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020527,
+      "teams": [
+        "CAR",
+        "BOS"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        36,
+        16
+      ],
+      "target_official_sog": [
+        36,
+        16
+      ],
+      "current_mp_sog": [
+        36,
+        17
+      ],
+      "original_xg": [
+        "3.86601",
+        "1.77273"
+      ],
+      "morning_official_landing_sog": [
+        36,
+        16
+      ],
+      "morning_official_pbp_sog": [
+        36,
+        16
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261214T230509322746Z.json",
+        "commit": "4f0c94de54cd6880794513882afdebcbe8927cdd",
+        "results_sha256": "d8ef15e106b89c41d5d559938d132b67a45158b3b86caa774381d4da82d7cd2a",
+        "official_payload_sha256": "a986b798197dabdd75fde164c09d9934b84282397c7a0db5375ee40f68d75ba4",
+        "sog": [
+          36,
+          16
+        ],
+        "teams": [
+          "CAR",
+          "BOS"
+        ],
+        "regulation_score": [
+          4,
+          1
+        ],
+        "periods": {
+          "1": [
+            1,
+            1
+          ],
+          "2": [
+            2,
+            0
+          ],
+          "3": [
+            1,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "a986b798197dabdd75fde164c09d9934b84282397c7a0db5375ee40f68d75ba4",
+        "sog": [
+          36,
+          16
+        ],
+        "teams": [
+          "CAR",
+          "BOS"
+        ],
+        "regulation_score": [
+          4,
+          1
+        ],
+        "periods": {
+          "1": [
+            1,
+            1
+          ],
+          "2": [
+            2,
+            0
+          ],
+          "3": [
+            1,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261214T230509322746Z.json",
+        "commit": "4f0c94de54cd6880794513882afdebcbe8927cdd",
+        "results_sha256": "d8ef15e106b89c41d5d559938d132b67a45158b3b86caa774381d4da82d7cd2a",
+        "official_payload_sha256": "a986b798197dabdd75fde164c09d9934b84282397c7a0db5375ee40f68d75ba4",
+        "sog": [
+          36,
+          16
+        ],
+        "teams": [
+          "CAR",
+          "BOS"
+        ],
+        "regulation_score": [
+          4,
+          1
+        ],
+        "periods": {
+          "1": [
+            1,
+            1
+          ],
+          "2": [
+            2,
+            0
+          ],
+          "3": [
+            1,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 9,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020528,
+      "teams": [
+        "NYR",
+        "CBJ"
+      ],
+      "in_nine": true,
+      "first_official_sog": [
+        32,
+        23
+      ],
+      "target_official_sog": [
+        32,
+        23
+      ],
+      "current_mp_sog": [
+        32,
+        22
+      ],
+      "original_xg": [
+        "2.45533",
+        "2.48908"
+      ],
+      "morning_official_landing_sog": [
+        32,
+        23
+      ],
+      "morning_official_pbp_sog": [
+        32,
+        23
+      ],
+      "latest_nhl_landing_sog": [
+        32,
+        23
+      ],
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261214T230509322746Z.json",
+        "commit": "4f0c94de54cd6880794513882afdebcbe8927cdd",
+        "results_sha256": "d8ef15e106b89c41d5d559938d132b67a45158b3b86caa774381d4da82d7cd2a",
+        "official_payload_sha256": "ff9a996734b2893fbb2ed95f1608b89cf3069c813c9835b1bb358949f534915b",
+        "sog": [
+          32,
+          23
+        ],
+        "teams": [
+          "NYR",
+          "CBJ"
+        ],
+        "regulation_score": [
+          2,
+          1
+        ],
+        "periods": {
+          "1": [
+            0,
+            1
+          ],
+          "2": [
+            1,
+            0
+          ],
+          "3": [
+            1,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "ff9a996734b2893fbb2ed95f1608b89cf3069c813c9835b1bb358949f534915b",
+        "sog": [
+          32,
+          23
+        ],
+        "teams": [
+          "NYR",
+          "CBJ"
+        ],
+        "regulation_score": [
+          2,
+          1
+        ],
+        "periods": {
+          "1": [
+            0,
+            1
+          ],
+          "2": [
+            1,
+            0
+          ],
+          "3": [
+            1,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261214T230509322746Z.json",
+        "commit": "4f0c94de54cd6880794513882afdebcbe8927cdd",
+        "results_sha256": "d8ef15e106b89c41d5d559938d132b67a45158b3b86caa774381d4da82d7cd2a",
+        "official_payload_sha256": "ff9a996734b2893fbb2ed95f1608b89cf3069c813c9835b1bb358949f534915b",
+        "sog": [
+          32,
+          23
+        ],
+        "teams": [
+          "NYR",
+          "CBJ"
+        ],
+        "regulation_score": [
+          2,
+          1
+        ],
+        "periods": {
+          "1": [
+            0,
+            1
+          ],
+          "2": [
+            1,
+            0
+          ],
+          "3": [
+            1,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 9,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020529,
+      "teams": [
+        "TOR",
+        "ANA"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        25,
+        33
+      ],
+      "target_official_sog": [
+        25,
+        33
+      ],
+      "current_mp_sog": [
+        23,
+        34
+      ],
+      "original_xg": [
+        "2.69828",
+        "3.32729"
+      ],
+      "morning_official_landing_sog": [
+        25,
+        33
+      ],
+      "morning_official_pbp_sog": [
+        25,
+        33
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261214T230509322746Z.json",
+        "commit": "4f0c94de54cd6880794513882afdebcbe8927cdd",
+        "results_sha256": "d8ef15e106b89c41d5d559938d132b67a45158b3b86caa774381d4da82d7cd2a",
+        "official_payload_sha256": "ec475a82b0ca02e92c42115398b6668ef9a72a894fc4e35c7f70ce3f79f56ddb",
+        "sog": [
+          25,
+          33
+        ],
+        "teams": [
+          "TOR",
+          "ANA"
+        ],
+        "regulation_score": [
+          3,
+          4
+        ],
+        "periods": {
+          "1": [
+            1,
+            1
+          ],
+          "2": [
+            0,
+            2
+          ],
+          "3": [
+            2,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "ec475a82b0ca02e92c42115398b6668ef9a72a894fc4e35c7f70ce3f79f56ddb",
+        "sog": [
+          25,
+          33
+        ],
+        "teams": [
+          "TOR",
+          "ANA"
+        ],
+        "regulation_score": [
+          3,
+          4
+        ],
+        "periods": {
+          "1": [
+            1,
+            1
+          ],
+          "2": [
+            0,
+            2
+          ],
+          "3": [
+            2,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261214T230509322746Z.json",
+        "commit": "4f0c94de54cd6880794513882afdebcbe8927cdd",
+        "results_sha256": "d8ef15e106b89c41d5d559938d132b67a45158b3b86caa774381d4da82d7cd2a",
+        "official_payload_sha256": "ec475a82b0ca02e92c42115398b6668ef9a72a894fc4e35c7f70ce3f79f56ddb",
+        "sog": [
+          25,
+          33
+        ],
+        "teams": [
+          "TOR",
+          "ANA"
+        ],
+        "regulation_score": [
+          3,
+          4
+        ],
+        "periods": {
+          "1": [
+            1,
+            1
+          ],
+          "2": [
+            0,
+            2
+          ],
+          "3": [
+            2,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 9,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020530,
+      "teams": [
+        "STL",
+        "TBL"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        18,
+        31
+      ],
+      "target_official_sog": [
+        18,
+        31
+      ],
+      "current_mp_sog": [
+        18,
+        32
+      ],
+      "original_xg": [
+        "2.78374",
+        "2.87766"
+      ],
+      "morning_official_landing_sog": [
+        18,
+        31
+      ],
+      "morning_official_pbp_sog": [
+        18,
+        31
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261214T230509322746Z.json",
+        "commit": "4f0c94de54cd6880794513882afdebcbe8927cdd",
+        "results_sha256": "d8ef15e106b89c41d5d559938d132b67a45158b3b86caa774381d4da82d7cd2a",
+        "official_payload_sha256": "52843d1984678fd7ba5dbc378dd845bd8b5bc2cff90ac41915245911e90b8188",
+        "sog": [
+          18,
+          31
+        ],
+        "teams": [
+          "STL",
+          "TBL"
+        ],
+        "regulation_score": [
+          2,
+          7
+        ],
+        "periods": {
+          "1": [
+            2,
+            1
+          ],
+          "2": [
+            0,
+            4
+          ],
+          "3": [
+            0,
+            2
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "52843d1984678fd7ba5dbc378dd845bd8b5bc2cff90ac41915245911e90b8188",
+        "sog": [
+          18,
+          31
+        ],
+        "teams": [
+          "STL",
+          "TBL"
+        ],
+        "regulation_score": [
+          2,
+          7
+        ],
+        "periods": {
+          "1": [
+            2,
+            1
+          ],
+          "2": [
+            0,
+            4
+          ],
+          "3": [
+            0,
+            2
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261214T230509322746Z.json",
+        "commit": "4f0c94de54cd6880794513882afdebcbe8927cdd",
+        "results_sha256": "d8ef15e106b89c41d5d559938d132b67a45158b3b86caa774381d4da82d7cd2a",
+        "official_payload_sha256": "52843d1984678fd7ba5dbc378dd845bd8b5bc2cff90ac41915245911e90b8188",
+        "sog": [
+          18,
+          31
+        ],
+        "teams": [
+          "STL",
+          "TBL"
+        ],
+        "regulation_score": [
+          2,
+          7
+        ],
+        "periods": {
+          "1": [
+            2,
+            1
+          ],
+          "2": [
+            0,
+            4
+          ],
+          "3": [
+            0,
+            2
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 9,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020531,
+      "teams": [
+        "OTT",
+        "BUF"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        21,
+        18
+      ],
+      "target_official_sog": [
+        21,
+        18
+      ],
+      "current_mp_sog": [
+        21,
+        19
+      ],
+      "original_xg": [
+        "2.93396",
+        "2.73125"
+      ],
+      "morning_official_landing_sog": [
+        23,
+        20
+      ],
+      "morning_official_pbp_sog": [
+        23,
+        20
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "missing",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261214T230509322746Z.json",
+        "commit": "4f0c94de54cd6880794513882afdebcbe8927cdd",
+        "results_sha256": "d8ef15e106b89c41d5d559938d132b67a45158b3b86caa774381d4da82d7cd2a",
+        "official_payload_sha256": "0db007095d5e72b0d83b0ec29d6c38049605d293ed86393b06d91d8c8fa3007b",
+        "sog": [
+          21,
+          18
+        ],
+        "teams": [
+          "OTT",
+          "BUF"
+        ],
+        "regulation_score": [
+          3,
+          3
+        ],
+        "periods": {
+          "1": [
+            2,
+            0
+          ],
+          "2": [
+            1,
+            2
+          ],
+          "3": [
+            0,
+            1
+          ]
+        },
+        "mp_status": "missing",
+        "mp_reason": null,
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "0db007095d5e72b0d83b0ec29d6c38049605d293ed86393b06d91d8c8fa3007b",
+        "sog": [
+          21,
+          18
+        ],
+        "teams": [
+          "OTT",
+          "BUF"
+        ],
+        "regulation_score": [
+          3,
+          3
+        ],
+        "periods": {
+          "1": [
+            2,
+            0
+          ],
+          "2": [
+            1,
+            2
+          ],
+          "3": [
+            0,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261216T012707593546Z.json",
+        "commit": "6a0f08313e2c01fbfa72bd274a8fac481ddbf464",
+        "results_sha256": "cc2ce7b2338d37b343bd4d5f22c44f10e148bf6078e94ffab3e6b08d41df0ea6",
+        "official_payload_sha256": "0db007095d5e72b0d83b0ec29d6c38049605d293ed86393b06d91d8c8fa3007b",
+        "sog": [
+          21,
+          18
+        ],
+        "teams": [
+          "OTT",
+          "BUF"
+        ],
+        "regulation_score": [
+          3,
+          3
+        ],
+        "periods": {
+          "1": [
+            2,
+            0
+          ],
+          "2": [
+            1,
+            2
+          ],
+          "3": [
+            0,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 9,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": true,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020533,
+      "teams": [
+        "MTL",
+        "EDM"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        20,
+        21
+      ],
+      "target_official_sog": [
+        20,
+        21
+      ],
+      "current_mp_sog": [
+        20,
+        20
+      ],
+      "original_xg": [
+        "2.82188",
+        "2.34698"
+      ],
+      "morning_official_landing_sog": [
+        20,
+        21
+      ],
+      "morning_official_pbp_sog": [
+        20,
+        21
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261216T012707593546Z.json",
+        "commit": "6a0f08313e2c01fbfa72bd274a8fac481ddbf464",
+        "results_sha256": "cc2ce7b2338d37b343bd4d5f22c44f10e148bf6078e94ffab3e6b08d41df0ea6",
+        "official_payload_sha256": "b34dcd770d194efb9776688897e3c9bff33b31b87a358d3da0bb662f7be699cd",
+        "sog": [
+          20,
+          21
+        ],
+        "teams": [
+          "MTL",
+          "EDM"
+        ],
+        "regulation_score": [
+          4,
+          1
+        ],
+        "periods": {
+          "1": [
+            3,
+            1
+          ],
+          "2": [
+            1,
+            0
+          ],
+          "3": [
+            0,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "b34dcd770d194efb9776688897e3c9bff33b31b87a358d3da0bb662f7be699cd",
+        "sog": [
+          20,
+          21
+        ],
+        "teams": [
+          "MTL",
+          "EDM"
+        ],
+        "regulation_score": [
+          4,
+          1
+        ],
+        "periods": {
+          "1": [
+            3,
+            1
+          ],
+          "2": [
+            1,
+            0
+          ],
+          "3": [
+            0,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261216T012707593546Z.json",
+        "commit": "6a0f08313e2c01fbfa72bd274a8fac481ddbf464",
+        "results_sha256": "cc2ce7b2338d37b343bd4d5f22c44f10e148bf6078e94ffab3e6b08d41df0ea6",
+        "official_payload_sha256": "b34dcd770d194efb9776688897e3c9bff33b31b87a358d3da0bb662f7be699cd",
+        "sog": [
+          20,
+          21
+        ],
+        "teams": [
+          "MTL",
+          "EDM"
+        ],
+        "regulation_score": [
+          4,
+          1
+        ],
+        "periods": {
+          "1": [
+            3,
+            1
+          ],
+          "2": [
+            1,
+            0
+          ],
+          "3": [
+            0,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 8,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020540,
+      "teams": [
+        "PIT",
+        "TBL"
+      ],
+      "in_nine": true,
+      "first_official_sog": [
+        24,
+        23
+      ],
+      "target_official_sog": [
+        24,
+        23
+      ],
+      "current_mp_sog": [
+        23,
+        23
+      ],
+      "original_xg": [
+        "3.13365",
+        "2.61866"
+      ],
+      "morning_official_landing_sog": [
+        24,
+        23
+      ],
+      "morning_official_pbp_sog": [
+        24,
+        23
+      ],
+      "latest_nhl_landing_sog": [
+        24,
+        23
+      ],
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261216T161256857090Z.json",
+        "commit": "68c7c23d9d7494f47b4beb1fa659c3efef954aaa",
+        "results_sha256": "bddb87befa36b6166beae7ec235ffc03ae7264094ad69b830df931b4a549b1d1",
+        "official_payload_sha256": "d7af2bf2535705f693f95645fb974ea0053fc31e00d6e0523d25e08b1ecc3cc1",
+        "sog": [
+          24,
+          23
+        ],
+        "teams": [
+          "PIT",
+          "TBL"
+        ],
+        "regulation_score": [
+          6,
+          2
+        ],
+        "periods": {
+          "1": [
+            2,
+            0
+          ],
+          "2": [
+            2,
+            1
+          ],
+          "3": [
+            2,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "d7af2bf2535705f693f95645fb974ea0053fc31e00d6e0523d25e08b1ecc3cc1",
+        "sog": [
+          24,
+          23
+        ],
+        "teams": [
+          "PIT",
+          "TBL"
+        ],
+        "regulation_score": [
+          6,
+          2
+        ],
+        "periods": {
+          "1": [
+            2,
+            0
+          ],
+          "2": [
+            2,
+            1
+          ],
+          "3": [
+            2,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261216T161256857090Z.json",
+        "commit": "68c7c23d9d7494f47b4beb1fa659c3efef954aaa",
+        "results_sha256": "bddb87befa36b6166beae7ec235ffc03ae7264094ad69b830df931b4a549b1d1",
+        "official_payload_sha256": "d7af2bf2535705f693f95645fb974ea0053fc31e00d6e0523d25e08b1ecc3cc1",
+        "sog": [
+          24,
+          23
+        ],
+        "teams": [
+          "PIT",
+          "TBL"
+        ],
+        "regulation_score": [
+          6,
+          2
+        ],
+        "periods": {
+          "1": [
+            2,
+            0
+          ],
+          "2": [
+            2,
+            1
+          ],
+          "3": [
+            2,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 7,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020542,
+      "teams": [
+        "STL",
+        "WPG"
+      ],
+      "in_nine": true,
+      "first_official_sog": [
+        35,
+        32
+      ],
+      "target_official_sog": [
+        35,
+        32
+      ],
+      "current_mp_sog": [
+        34,
+        32
+      ],
+      "original_xg": [
+        "2.64563",
+        "2.71616"
+      ],
+      "morning_official_landing_sog": [
+        35,
+        33
+      ],
+      "morning_official_pbp_sog": [
+        35,
+        33
+      ],
+      "latest_nhl_landing_sog": [
+        35,
+        33
+      ],
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261216T161256857090Z.json",
+        "commit": "68c7c23d9d7494f47b4beb1fa659c3efef954aaa",
+        "results_sha256": "bddb87befa36b6166beae7ec235ffc03ae7264094ad69b830df931b4a549b1d1",
+        "official_payload_sha256": "838f9852b2fa05bcb32a86c8057e8b8764ce98faaf695d511f9990fbb8a2fafd",
+        "sog": [
+          35,
+          32
+        ],
+        "teams": [
+          "STL",
+          "WPG"
+        ],
+        "regulation_score": [
+          1,
+          1
+        ],
+        "periods": {
+          "1": [
+            0,
+            0
+          ],
+          "2": [
+            1,
+            1
+          ],
+          "3": [
+            0,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "838f9852b2fa05bcb32a86c8057e8b8764ce98faaf695d511f9990fbb8a2fafd",
+        "sog": [
+          35,
+          32
+        ],
+        "teams": [
+          "STL",
+          "WPG"
+        ],
+        "regulation_score": [
+          1,
+          1
+        ],
+        "periods": {
+          "1": [
+            0,
+            0
+          ],
+          "2": [
+            1,
+            1
+          ],
+          "3": [
+            0,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261216T161256857090Z.json",
+        "commit": "68c7c23d9d7494f47b4beb1fa659c3efef954aaa",
+        "results_sha256": "bddb87befa36b6166beae7ec235ffc03ae7264094ad69b830df931b4a549b1d1",
+        "official_payload_sha256": "838f9852b2fa05bcb32a86c8057e8b8764ce98faaf695d511f9990fbb8a2fafd",
+        "sog": [
+          35,
+          32
+        ],
+        "teams": [
+          "STL",
+          "WPG"
+        ],
+        "regulation_score": [
+          1,
+          1
+        ],
+        "periods": {
+          "1": [
+            0,
+            0
+          ],
+          "2": [
+            1,
+            1
+          ],
+          "3": [
+            0,
+            0
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 7,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": true,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020547,
+      "teams": [
+        "PHI",
+        "NYR"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        30,
+        27
+      ],
+      "target_official_sog": [
+        30,
+        27
+      ],
+      "current_mp_sog": [
+        30,
+        26
+      ],
+      "original_xg": [
+        "4.21427",
+        "2.21641"
+      ],
+      "morning_official_landing_sog": [
+        30,
+        27
+      ],
+      "morning_official_pbp_sog": [
+        30,
+        27
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261217T115054475075Z.json",
+        "commit": "7ed84bb10276ee900a2a7d43b89a0b876d371b28",
+        "results_sha256": "63002b1eeb5a14875b9bbb8082acf2ce3c0779ef95306e989dc02b080c42b879",
+        "official_payload_sha256": "646e0dead42db72fc45c25f68b8d0af28b9f2d60e43c641574afe3837a7496d0",
+        "sog": [
+          30,
+          27
+        ],
+        "teams": [
+          "PHI",
+          "NYR"
+        ],
+        "regulation_score": [
+          4,
+          2
+        ],
+        "periods": {
+          "1": [
+            2,
+            0
+          ],
+          "2": [
+            1,
+            0
+          ],
+          "3": [
+            1,
+            2
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "646e0dead42db72fc45c25f68b8d0af28b9f2d60e43c641574afe3837a7496d0",
+        "sog": [
+          30,
+          27
+        ],
+        "teams": [
+          "PHI",
+          "NYR"
+        ],
+        "regulation_score": [
+          4,
+          2
+        ],
+        "periods": {
+          "1": [
+            2,
+            0
+          ],
+          "2": [
+            1,
+            0
+          ],
+          "3": [
+            1,
+            2
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261217T115054475075Z.json",
+        "commit": "7ed84bb10276ee900a2a7d43b89a0b876d371b28",
+        "results_sha256": "63002b1eeb5a14875b9bbb8082acf2ce3c0779ef95306e989dc02b080c42b879",
+        "official_payload_sha256": "646e0dead42db72fc45c25f68b8d0af28b9f2d60e43c641574afe3837a7496d0",
+        "sog": [
+          30,
+          27
+        ],
+        "teams": [
+          "PHI",
+          "NYR"
+        ],
+        "regulation_score": [
+          4,
+          2
+        ],
+        "periods": {
+          "1": [
+            2,
+            0
+          ],
+          "2": [
+            1,
+            0
+          ],
+          "3": [
+            1,
+            2
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 6,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020554,
+      "teams": [
+        "PIT",
+        "LAK"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        14,
+        46
+      ],
+      "target_official_sog": [
+        14,
+        46
+      ],
+      "current_mp_sog": [
+        14,
+        45
+      ],
+      "original_xg": [
+        "2.27147",
+        "5.06395"
+      ],
+      "morning_official_landing_sog": [
+        14,
+        45
+      ],
+      "morning_official_pbp_sog": [
+        14,
+        45
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261218T113051586439Z.json",
+        "commit": "48c0cbf29ef2c63f54768ad52e7bb82eac2d8106",
+        "results_sha256": "46c2b18066c2b4d34d5596ee344dcdef9bc625d5f07ba9b6d95825daf18d9829",
+        "official_payload_sha256": "fd7433257bc3d0c35efaa741d61ad3a0df061256c1c9fb45ef0478c26d57d07a",
+        "sog": [
+          14,
+          46
+        ],
+        "teams": [
+          "PIT",
+          "LAK"
+        ],
+        "regulation_score": [
+          2,
+          2
+        ],
+        "periods": {
+          "1": [
+            2,
+            1
+          ],
+          "2": [
+            0,
+            0
+          ],
+          "3": [
+            0,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "fd7433257bc3d0c35efaa741d61ad3a0df061256c1c9fb45ef0478c26d57d07a",
+        "sog": [
+          14,
+          46
+        ],
+        "teams": [
+          "PIT",
+          "LAK"
+        ],
+        "regulation_score": [
+          2,
+          2
+        ],
+        "periods": {
+          "1": [
+            2,
+            1
+          ],
+          "2": [
+            0,
+            0
+          ],
+          "3": [
+            0,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261218T113051586439Z.json",
+        "commit": "48c0cbf29ef2c63f54768ad52e7bb82eac2d8106",
+        "results_sha256": "46c2b18066c2b4d34d5596ee344dcdef9bc625d5f07ba9b6d95825daf18d9829",
+        "official_payload_sha256": "fd7433257bc3d0c35efaa741d61ad3a0df061256c1c9fb45ef0478c26d57d07a",
+        "sog": [
+          14,
+          46
+        ],
+        "teams": [
+          "PIT",
+          "LAK"
+        ],
+        "regulation_score": [
+          2,
+          2
+        ],
+        "periods": {
+          "1": [
+            2,
+            1
+          ],
+          "2": [
+            0,
+            0
+          ],
+          "3": [
+            0,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 5,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": true,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020565,
+      "teams": [
+        "COL",
+        "CAR"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        35,
+        34
+      ],
+      "target_official_sog": [
+        35,
+        34
+      ],
+      "current_mp_sog": [
+        34,
+        34
+      ],
+      "original_xg": [
+        "3.38705",
+        "3.93599"
+      ],
+      "morning_official_landing_sog": [
+        35,
+        34
+      ],
+      "morning_official_pbp_sog": [
+        35,
+        34
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261219T105606934941Z.json",
+        "commit": "0f58b8a64400b3922cad70702e2e038db207bf12",
+        "results_sha256": "c3af99e62484ac2ab24471c09277e19dfa11e458a3f9d7a15fb66b5028adbddd",
+        "official_payload_sha256": "618cad8bfb4ca9b896ed15143a6063cddf2a21041bebdb959673dfa99b85755c",
+        "sog": [
+          35,
+          34
+        ],
+        "teams": [
+          "COL",
+          "CAR"
+        ],
+        "regulation_score": [
+          3,
+          3
+        ],
+        "periods": {
+          "1": [
+            0,
+            0
+          ],
+          "2": [
+            2,
+            1
+          ],
+          "3": [
+            1,
+            2
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "618cad8bfb4ca9b896ed15143a6063cddf2a21041bebdb959673dfa99b85755c",
+        "sog": [
+          35,
+          34
+        ],
+        "teams": [
+          "COL",
+          "CAR"
+        ],
+        "regulation_score": [
+          3,
+          3
+        ],
+        "periods": {
+          "1": [
+            0,
+            0
+          ],
+          "2": [
+            2,
+            1
+          ],
+          "3": [
+            1,
+            2
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261219T105606934941Z.json",
+        "commit": "0f58b8a64400b3922cad70702e2e038db207bf12",
+        "results_sha256": "c3af99e62484ac2ab24471c09277e19dfa11e458a3f9d7a15fb66b5028adbddd",
+        "official_payload_sha256": "618cad8bfb4ca9b896ed15143a6063cddf2a21041bebdb959673dfa99b85755c",
+        "sog": [
+          35,
+          34
+        ],
+        "teams": [
+          "COL",
+          "CAR"
+        ],
+        "regulation_score": [
+          3,
+          3
+        ],
+        "periods": {
+          "1": [
+            0,
+            0
+          ],
+          "2": [
+            2,
+            1
+          ],
+          "3": [
+            1,
+            2
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 4,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020572,
+      "teams": [
+        "CBJ",
+        "LAK"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        31,
+        37
+      ],
+      "target_official_sog": [
+        31,
+        37
+      ],
+      "current_mp_sog": [
+        32,
+        37
+      ],
+      "original_xg": [
+        "2.36859",
+        "3.94637"
+      ],
+      "morning_official_landing_sog": [
+        31,
+        37
+      ],
+      "morning_official_pbp_sog": [
+        31,
+        37
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261220T105954762560Z.json",
+        "commit": "476eea7dbff6e1ea789f43820367cb5568e1900a",
+        "results_sha256": "6306ed0f364d6109579371c9fe2340c44112601a6d166ba004ccaf75b0f44457",
+        "official_payload_sha256": "ee4eac83e9ad05aebb79638a33b843e143db0213a1212d6bdbe2fd0cc502d04e",
+        "sog": [
+          31,
+          37
+        ],
+        "teams": [
+          "CBJ",
+          "LAK"
+        ],
+        "regulation_score": [
+          5,
+          5
+        ],
+        "periods": {
+          "1": [
+            1,
+            2
+          ],
+          "2": [
+            0,
+            1
+          ],
+          "3": [
+            4,
+            2
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "ee4eac83e9ad05aebb79638a33b843e143db0213a1212d6bdbe2fd0cc502d04e",
+        "sog": [
+          31,
+          37
+        ],
+        "teams": [
+          "CBJ",
+          "LAK"
+        ],
+        "regulation_score": [
+          5,
+          5
+        ],
+        "periods": {
+          "1": [
+            1,
+            2
+          ],
+          "2": [
+            0,
+            1
+          ],
+          "3": [
+            4,
+            2
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261220T105954762560Z.json",
+        "commit": "476eea7dbff6e1ea789f43820367cb5568e1900a",
+        "results_sha256": "6306ed0f364d6109579371c9fe2340c44112601a6d166ba004ccaf75b0f44457",
+        "official_payload_sha256": "ee4eac83e9ad05aebb79638a33b843e143db0213a1212d6bdbe2fd0cc502d04e",
+        "sog": [
+          31,
+          37
+        ],
+        "teams": [
+          "CBJ",
+          "LAK"
+        ],
+        "regulation_score": [
+          5,
+          5
+        ],
+        "periods": {
+          "1": [
+            1,
+            2
+          ],
+          "2": [
+            0,
+            1
+          ],
+          "3": [
+            4,
+            2
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 3,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020588,
+      "teams": [
+        "VAN",
+        "UTA"
+      ],
+      "in_nine": false,
+      "first_official_sog": [
+        21,
+        32
+      ],
+      "target_official_sog": [
+        21,
+        32
+      ],
+      "current_mp_sog": [
+        20,
+        32
+      ],
+      "original_xg": [
+        "2.61351",
+        "2.92518"
+      ],
+      "morning_official_landing_sog": [
+        21,
+        32
+      ],
+      "morning_official_pbp_sog": [
+        21,
+        32
+      ],
+      "latest_nhl_landing_sog": null,
+      "first_mp_status": "rejected",
+      "latest_mp_status": "rejected",
+      "observed_transitions": [],
+      "first_evidence": {
+        "snapshot": "20261222T125330992240Z.json",
+        "commit": "26ab22e4b1c1edbf3e40de3c15b2d2e89be60779",
+        "results_sha256": "f2092b1cb67c89e28ae213ad761026b7a00c59ea7311cf201ffdb6a880f0b0d8",
+        "official_payload_sha256": "a46e50f07d38b02c922aad96482712edc215d7ea3647497726499056edaaa89f",
+        "sog": [
+          21,
+          32
+        ],
+        "teams": [
+          "VAN",
+          "UTA"
+        ],
+        "regulation_score": [
+          5,
+          1
+        ],
+        "periods": {
+          "1": [
+            1,
+            0
+          ],
+          "2": [
+            2,
+            0
+          ],
+          "3": [
+            2,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "last_evidence": {
+        "snapshot": "20261229T134958988457Z.json",
+        "commit": "a6ff7ea563bd163eef4ec6dfe95a7e618e8e244d",
+        "results_sha256": "00abeb0b149c33dde3486f0502656d1b99b0ff9386e6499a6a85e76a462f42e9",
+        "official_payload_sha256": "a46e50f07d38b02c922aad96482712edc215d7ea3647497726499056edaaa89f",
+        "sog": [
+          21,
+          32
+        ],
+        "teams": [
+          "VAN",
+          "UTA"
+        ],
+        "regulation_score": [
+          5,
+          1
+        ],
+        "periods": {
+          "1": [
+            1,
+            0
+          ],
+          "2": [
+            2,
+            0
+          ],
+          "3": [
+            2,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "prior_gate_evidence": [],
+      "first_rejected_evidence": {
+        "snapshot": "20261222T125330992240Z.json",
+        "commit": "26ab22e4b1c1edbf3e40de3c15b2d2e89be60779",
+        "results_sha256": "f2092b1cb67c89e28ae213ad761026b7a00c59ea7311cf201ffdb6a880f0b0d8",
+        "official_payload_sha256": "a46e50f07d38b02c922aad96482712edc215d7ea3647497726499056edaaa89f",
+        "sog": [
+          21,
+          32
+        ],
+        "teams": [
+          "VAN",
+          "UTA"
+        ],
+        "regulation_score": [
+          5,
+          1
+        ],
+        "periods": {
+          "1": [
+            1,
+            0
+          ],
+          "2": [
+            2,
+            0
+          ],
+          "3": [
+            2,
+            1
+          ]
+        },
+        "mp_status": "rejected",
+        "mp_reason": "Official shots on goal mismatch",
+        "mp_verified_sog": null,
+        "mp_verified_xg": null
+      },
+      "selected_observation_count": 2,
+      "official_sog_change_observed": false,
+      "former_gate_transition_evidenced": false,
+      "regulation_score_unchanged": true,
+      "morning_differs_from_target": false,
+      "label": "NO_OFFICIAL_SOG_CHANGE_IN_SELECTED_RUNS",
+      "corrected_xg": null,
+      "status": "HOLD"
+    }
+  ]
+}
