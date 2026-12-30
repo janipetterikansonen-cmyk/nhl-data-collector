@@ -1,0 +1,177 @@
+{
+  "scope": "TEST_ONLY",
+  "moneypuck": {
+    "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
+    "source": "MoneyPuck.com",
+    "sha256": "7b0aa3c99818ad9ccf5015a61d26833ac44276777a83e2acd0c935102afe76ee",
+    "bytes": 8432071,
+    "http_status": 200,
+    "http_date": "Wed, 30 Dec 2026 06:09:03 GMT",
+    "last_modified": "Wed, 30 Dec 2026 03:29:23 GMT",
+    "etag": "7072737ea7cfbf9d4bae406e27fb9cc3"
+  },
+  "nhl": [
+    {
+      "game": 2026020445,
+      "kind": "play-by-play",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020445/play-by-play",
+      "sha256": "60eb1c08fc7ad34f38508609d17c7487adb35110916ee57d02aef244a8c68c1e",
+      "bytes": 135635,
+      "date": "Wed, 30 Dec 2026 06:10:24 GMT",
+      "status": 200
+    },
+    {
+      "game": 2026020445,
+      "kind": "landing",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020445/landing",
+      "sha256": "a06930d808cf5056b6b07c17c00a54b7f3790178f1b31fcae1a8bc7d5ecb1cc2",
+      "bytes": 10702,
+      "date": "Wed, 30 Dec 2026 06:10:24 GMT",
+      "status": 200
+    },
+    {
+      "game": 2026020447,
+      "kind": "play-by-play",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020447/play-by-play",
+      "sha256": "b4fcac3278c2a272b22117c34c5810630ad93d2fbd1a9f487345a75b67c6eb91",
+      "bytes": 146068,
+      "date": "Wed, 30 Dec 2026 06:10:24 GMT",
+      "status": 200
+    },
+    {
+      "game": 2026020447,
+      "kind": "landing",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020447/landing",
+      "sha256": "fe0379f5bd58e7725151aae69fc2220dfce6367b8b210641932a040cd5400675",
+      "bytes": 20064,
+      "date": "Wed, 30 Dec 2026 06:10:24 GMT",
+      "status": 200
+    },
+    {
+      "game": 2026020450,
+      "kind": "play-by-play",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020450/play-by-play",
+      "sha256": "7d2f4fb648532520ee28263a08ee11906a80eec770e51989c4d55cc9f3568e92",
+      "bytes": 117079,
+      "date": "Wed, 30 Dec 2026 06:10:25 GMT",
+      "status": 200
+    },
+    {
+      "game": 2026020450,
+      "kind": "landing",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020450/landing",
+      "sha256": "39c73c5d5efacb4b61dde49183ac58a8e2b67975f9b0c34318da0b15c00bc3db",
+      "bytes": 8310,
+      "date": "Wed, 30 Dec 2026 06:10:26 GMT",
+      "status": 200
+    },
+    {
+      "game": 2026020451,
+      "kind": "play-by-play",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020451/play-by-play",
+      "sha256": "8bcca92520d0d20f2c4f2117f01eda78b22751eed2f7e47d61ff7e80b3bef9b6",
+      "bytes": 139528,
+      "date": "Wed, 30 Dec 2026 06:10:25 GMT",
+      "status": 200
+    },
+    {
+      "game": 2026020451,
+      "kind": "landing",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020451/landing",
+      "sha256": "fa801efdd7cc8352d82134b7f1dac410cb54584ddbdcb091ffe636674ff57f9e",
+      "bytes": 20839,
+      "date": "Wed, 30 Dec 2026 06:10:26 GMT",
+      "status": 200
+    },
+    {
+      "game": 2026020458,
+      "kind": "play-by-play",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020458/play-by-play",
+      "sha256": "2380c2ce65a08a09e8ca1431a6a8c73703cfff5fb5f275f9ef5e9b6d435cbcbd",
+      "bytes": 131989,
+      "date": "Wed, 30 Dec 2026 06:10:27 GMT",
+      "status": 200
+    },
+    {
+      "game": 2026020458,
+      "kind": "landing",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020458/landing",
+      "sha256": "7e3faf4153e1b234295f999319eb495b2f8b56f310c2e3eed16aac5cfaa6118f",
+      "bytes": 12328,
+      "date": "Wed, 30 Dec 2026 06:10:27 GMT",
+      "status": 200
+    },
+    {
+      "game": 2026020459,
+      "kind": "play-by-play",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020459/play-by-play",
+      "sha256": "66d946f746df3526fe7b1359fe968eb76f6c31cf0b620d49a2058a219163f019",
+      "bytes": 140846,
+      "date": "Wed, 30 Dec 2026 06:10:27 GMT",
+      "status": 200
+    },
+    {
+      "game": 2026020459,
+      "kind": "landing",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020459/landing",
+      "sha256": "d38d0586ffbb848de46943c2724c81ce4d78ab425f6a7b7311d6e4e9f4ba4c4d",
+      "bytes": 12751,
+      "date": "Wed, 30 Dec 2026 06:10:27 GMT",
+      "status": 200
+    },
+    {
+      "game": 2026020528,
+      "kind": "play-by-play",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020528/play-by-play",
+      "sha256": "df1551bf7d98d79c1c85cc1993318385ffb6d37eb15d5a08df6a75175cf27588",
+      "bytes": 127462,
+      "date": "Wed, 30 Dec 2026 06:10:30 GMT",
+      "status": 200
+    },
+    {
+      "game": 2026020528,
+      "kind": "landing",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020528/landing",
+      "sha256": "2bbc3fd55230520df834d6fce77d0ba6da450de66e59b17f2777ca2859346fa9",
+      "bytes": 8675,
+      "date": "Wed, 30 Dec 2026 06:10:30 GMT",
+      "status": 200
+    },
+    {
+      "game": 2026020540,
+      "kind": "play-by-play",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020540/play-by-play",
+      "sha256": "25b480fdd03242fa01d2d38a81da2c794e025ad3a68a7c6849c8372153446910",
+      "bytes": 135627,
+      "date": "Wed, 30 Dec 2026 06:10:30 GMT",
+      "status": 200
+    },
+    {
+      "game": 2026020540,
+      "kind": "landing",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020540/landing",
+      "sha256": "918d54f1da58890082f047d76a157d06fa35e7dcaad69f545436adf122f99b14",
+      "bytes": 18418,
+      "date": "Wed, 30 Dec 2026 06:10:30 GMT",
+      "status": 200
+    },
+    {
+      "game": 2026020542,
+      "kind": "play-by-play",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020542/play-by-play",
+      "sha256": "595f7eb0fe886b12b368b0ae5e568659efcc3483b22de7ce0aa05a5b47b74672",
+      "bytes": 125339,
+      "date": "Wed, 30 Dec 2026 06:10:32 GMT",
+      "status": 200
+    },
+    {
+      "game": 2026020542,
+      "kind": "landing",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020542/landing",
+      "sha256": "6ca9e39a4e0afa56746ee17c369cf366e721c9d00248f2d46e162020c3545a6b",
+      "bytes": 9404,
+      "date": "Wed, 30 Dec 2026 06:10:32 GMT",
+      "status": 200
+    }
+  ]
+}
