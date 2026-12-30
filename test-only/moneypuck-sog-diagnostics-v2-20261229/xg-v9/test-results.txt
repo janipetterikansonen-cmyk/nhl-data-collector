@@ -1,0 +1,32 @@
+test_actual_report (__main__.Tests.test_actual_report) ... ok
+test_anchor_competition (__main__.Tests.test_anchor_competition) ... ok
+test_blocker_roster (__main__.Tests.test_blocker_roster) ... ok
+test_class_independent (__main__.Tests.test_class_independent) ... ok
+test_deterministic (__main__.Tests.test_deterministic) ... ok
+test_duplicate_exact (__main__.Tests.test_duplicate_exact) ... ok
+test_duplicate_nhl_event (__main__.Tests.test_duplicate_nhl_event) ... ok
+test_missing_coordinate (__main__.Tests.test_missing_coordinate) ... ok
+test_missing_game (__main__.Tests.test_missing_game) ... ok
+test_missing_shooter_identity (__main__.Tests.test_missing_shooter_identity) ... ok
+test_near (__main__.Tests.test_near) ... ok
+test_near_competition (__main__.Tests.test_near_competition) ... ok
+test_no_xg_imputation (__main__.Tests.test_no_xg_imputation) ... ok
+test_official_block (__main__.Tests.test_official_block) ... ok
+test_official_coordinates (__main__.Tests.test_official_coordinates) ... ok
+test_ot_separate (__main__.Tests.test_ot_separate) ... ok
+test_outside_coord (__main__.Tests.test_outside_coord) ... ok
+test_outside_time (__main__.Tests.test_outside_time) ... ok
+test_period (__main__.Tests.test_period) ... ok
+test_renumber (__main__.Tests.test_renumber) ... ok
+test_shooter (__main__.Tests.test_shooter) ... ok
+test_shootout_exclusion (__main__.Tests.test_shootout_exclusion) ... ok
+test_swapped_ids (__main__.Tests.test_swapped_ids) ... ok
+test_team (__main__.Tests.test_team) ... ok
+test_wrong_clock (__main__.Tests.test_wrong_clock) ... ok
+test_wrong_owner (__main__.Tests.test_wrong_owner) ... ok
+test_wrong_team_orientation (__main__.Tests.test_wrong_team_orientation) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.036s
+
+OK

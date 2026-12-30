@@ -1,0 +1,2523 @@
+{
+  "scope": "TEST_ONLY",
+  "source_receipts": [
+    {
+      "sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "bytes": 8349442,
+      "status": 200,
+      "utc": "2026-12-29T06:30:50.208462+00:00",
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+    },
+    {
+      "sha256": "7b0aa3c99818ad9ccf5015a61d26833ac44276777a83e2acd0c935102afe76ee",
+      "bytes": 8432071,
+      "status": 200,
+      "utc": "2026-12-30T06:09:03+00:00",
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+    }
+  ],
+  "games": 630,
+  "season_mapping": {
+    "exact": 52065,
+    "near_suggestions": 0,
+    "unmatched_left": 5,
+    "unmatched_right": 520,
+    "renumbered_exact": 0,
+    "exact_provider_xg_changes": 0,
+    "shotid_only_v8": 506
+  },
+  "version_changed_games": {
+    "2026020319": {
+      "summary": {
+        "exact": 81,
+        "exact_regulation": 81,
+        "exact_ot": 0,
+        "renumbered_exact": 0,
+        "near_suggestions": 0,
+        "unmatched_left": 2,
+        "unmatched_right": 2,
+        "regulation_class_conflicts": 0,
+        "ot_class_conflicts": 0,
+        "regulation_class_conflict_left_xg_exposure": {},
+        "exact_provider_xg_changes": 0,
+        "corrected_xg": null,
+        "status": "HOLD_TEST_ONLY",
+        "production_approved": false
+      },
+      "unmatched_left": [
+        {
+          "id": 139,
+          "period": 2,
+          "team": "CBJ",
+          "event": "SHOT",
+          "xg": "0.01675",
+          "candidates": [
+            139,
+            140
+          ],
+          "reason": "AMBIGUOUS_OR_COMPETING"
+        },
+        {
+          "id": 140,
+          "period": 2,
+          "team": "CBJ",
+          "event": "SHOT",
+          "xg": "0.02841",
+          "candidates": [
+            139,
+            140
+          ],
+          "reason": "AMBIGUOUS_OR_COMPETING"
+        }
+      ],
+      "unmatched_right": [
+        {
+          "id": 139,
+          "period": 2,
+          "team": "CBJ",
+          "event": "SHOT",
+          "xg": "0.01675",
+          "candidates": [
+            139,
+            140
+          ],
+          "reason": "AMBIGUOUS_OR_COMPETING"
+        },
+        {
+          "id": 140,
+          "period": 2,
+          "team": "CBJ",
+          "event": "SHOT",
+          "xg": "0.02841",
+          "candidates": [
+            139,
+            140
+          ],
+          "reason": "AMBIGUOUS_OR_COMPETING"
+        }
+      ],
+      "whole_game_added": false
+    },
+    "2026020374": {
+      "summary": {
+        "exact": 88,
+        "exact_regulation": 88,
+        "exact_ot": 0,
+        "renumbered_exact": 0,
+        "near_suggestions": 0,
+        "unmatched_left": 1,
+        "unmatched_right": 1,
+        "regulation_class_conflicts": 0,
+        "ot_class_conflicts": 0,
+        "regulation_class_conflict_left_xg_exposure": {},
+        "exact_provider_xg_changes": 0,
+        "corrected_xg": null,
+        "status": "HOLD_TEST_ONLY",
+        "production_approved": false
+      },
+      "unmatched_left": [
+        {
+          "id": 280,
+          "period": 3,
+          "team": "TBL",
+          "event": "MISS",
+          "xg": "0.60334",
+          "candidates": [],
+          "reason": "INVALID_PHYSICAL_IDENTITY"
+        }
+      ],
+      "unmatched_right": [
+        {
+          "id": 280,
+          "period": 3,
+          "team": "TBL",
+          "event": "MISS",
+          "xg": "0.60334",
+          "candidates": [],
+          "reason": "INVALID_PHYSICAL_IDENTITY"
+        }
+      ],
+      "whole_game_added": false
+    },
+    "2026020487": {
+      "summary": {
+        "exact": 75,
+        "exact_regulation": 75,
+        "exact_ot": 0,
+        "renumbered_exact": 0,
+        "near_suggestions": 0,
+        "unmatched_left": 2,
+        "unmatched_right": 2,
+        "regulation_class_conflicts": 0,
+        "ot_class_conflicts": 0,
+        "regulation_class_conflict_left_xg_exposure": {},
+        "exact_provider_xg_changes": 0,
+        "corrected_xg": null,
+        "status": "HOLD_TEST_ONLY",
+        "production_approved": false
+      },
+      "unmatched_left": [
+        {
+          "id": 74,
+          "period": 1,
+          "team": "ANA",
+          "event": "SHOT",
+          "xg": "0.04209",
+          "candidates": [
+            73,
+            74,
+            75
+          ],
+          "reason": "AMBIGUOUS_OR_COMPETING"
+        },
+        {
+          "id": 75,
+          "period": 1,
+          "team": "ANA",
+          "event": "SHOT",
+          "xg": "0.0245",
+          "candidates": [
+            73,
+            74,
+            75
+          ],
+          "reason": "AMBIGUOUS_OR_COMPETING"
+        }
+      ],
+      "unmatched_right": [
+        {
+          "id": 74,
+          "period": 1,
+          "team": "ANA",
+          "event": "SHOT",
+          "xg": "0.04209",
+          "candidates": [
+            73,
+            74,
+            75
+          ],
+          "reason": "AMBIGUOUS_OR_COMPETING"
+        },
+        {
+          "id": 75,
+          "period": 1,
+          "team": "ANA",
+          "event": "SHOT",
+          "xg": "0.0245",
+          "candidates": [
+            73,
+            74,
+            75
+          ],
+          "reason": "AMBIGUOUS_OR_COMPETING"
+        }
+      ],
+      "whole_game_added": false
+    },
+    "2026020625": {
+      "summary": {
+        "exact": 0,
+        "exact_regulation": 0,
+        "exact_ot": 0,
+        "renumbered_exact": 0,
+        "near_suggestions": 0,
+        "unmatched_left": 0,
+        "unmatched_right": 69,
+        "regulation_class_conflicts": 0,
+        "ot_class_conflicts": 0,
+        "regulation_class_conflict_left_xg_exposure": {},
+        "exact_provider_xg_changes": 0,
+        "corrected_xg": null,
+        "status": "HOLD_TEST_ONLY",
+        "production_approved": false
+      },
+      "unmatched_left": null,
+      "unmatched_right": null,
+      "whole_game_added": true
+    },
+    "2026020626": {
+      "summary": {
+        "exact": 0,
+        "exact_regulation": 0,
+        "exact_ot": 0,
+        "renumbered_exact": 0,
+        "near_suggestions": 0,
+        "unmatched_left": 0,
+        "unmatched_right": 103,
+        "regulation_class_conflicts": 0,
+        "ot_class_conflicts": 0,
+        "regulation_class_conflict_left_xg_exposure": {},
+        "exact_provider_xg_changes": 0,
+        "corrected_xg": null,
+        "status": "HOLD_TEST_ONLY",
+        "production_approved": false
+      },
+      "unmatched_left": null,
+      "unmatched_right": null,
+      "whole_game_added": true
+    },
+    "2026020627": {
+      "summary": {
+        "exact": 0,
+        "exact_regulation": 0,
+        "exact_ot": 0,
+        "renumbered_exact": 0,
+        "near_suggestions": 0,
+        "unmatched_left": 0,
+        "unmatched_right": 84,
+        "regulation_class_conflicts": 0,
+        "ot_class_conflicts": 0,
+        "regulation_class_conflict_left_xg_exposure": {},
+        "exact_provider_xg_changes": 0,
+        "corrected_xg": null,
+        "status": "HOLD_TEST_ONLY",
+        "production_approved": false
+      },
+      "unmatched_left": null,
+      "unmatched_right": null,
+      "whole_game_added": true
+    },
+    "2026020628": {
+      "summary": {
+        "exact": 0,
+        "exact_regulation": 0,
+        "exact_ot": 0,
+        "renumbered_exact": 0,
+        "near_suggestions": 0,
+        "unmatched_left": 0,
+        "unmatched_right": 93,
+        "regulation_class_conflicts": 0,
+        "ot_class_conflicts": 0,
+        "regulation_class_conflict_left_xg_exposure": {},
+        "exact_provider_xg_changes": 0,
+        "corrected_xg": null,
+        "status": "HOLD_TEST_ONLY",
+        "production_approved": false
+      },
+      "unmatched_left": null,
+      "unmatched_right": null,
+      "whole_game_added": true
+    },
+    "2026020629": {
+      "summary": {
+        "exact": 0,
+        "exact_regulation": 0,
+        "exact_ot": 0,
+        "renumbered_exact": 0,
+        "near_suggestions": 0,
+        "unmatched_left": 0,
+        "unmatched_right": 79,
+        "regulation_class_conflicts": 0,
+        "ot_class_conflicts": 0,
+        "regulation_class_conflict_left_xg_exposure": {},
+        "exact_provider_xg_changes": 0,
+        "corrected_xg": null,
+        "status": "HOLD_TEST_ONLY",
+        "production_approved": false
+      },
+      "unmatched_left": null,
+      "unmatched_right": null,
+      "whole_game_added": true
+    },
+    "2026020630": {
+      "summary": {
+        "exact": 0,
+        "exact_regulation": 0,
+        "exact_ot": 0,
+        "renumbered_exact": 0,
+        "near_suggestions": 0,
+        "unmatched_left": 0,
+        "unmatched_right": 87,
+        "regulation_class_conflicts": 0,
+        "ot_class_conflicts": 0,
+        "regulation_class_conflict_left_xg_exposure": {},
+        "exact_provider_xg_changes": 0,
+        "corrected_xg": null,
+        "status": "HOLD_TEST_ONLY",
+        "production_approved": false
+      },
+      "unmatched_left": null,
+      "unmatched_right": null,
+      "whole_game_added": true
+    }
+  },
+  "nine": {
+    "2026020445": {
+      "mp_revision": {
+        "exact": 70,
+        "exact_regulation": 70,
+        "exact_ot": 0,
+        "renumbered_exact": 0,
+        "near_suggestions": 0,
+        "unmatched_left": 0,
+        "unmatched_right": 0,
+        "regulation_class_conflicts": 0,
+        "ot_class_conflicts": 0,
+        "regulation_class_conflict_left_xg_exposure": {},
+        "exact_provider_xg_changes": 0,
+        "corrected_xg": null,
+        "status": "HOLD_TEST_ONLY",
+        "production_approved": false
+      },
+      "versions": {
+        "before": {
+          "summary": {
+            "exact": 70,
+            "exact_regulation": 70,
+            "exact_ot": 0,
+            "renumbered_exact": 70,
+            "near_suggestions": 0,
+            "unmatched_left": 0,
+            "unmatched_right": 26,
+            "regulation_class_conflicts": 1,
+            "ot_class_conflicts": 0,
+            "regulation_class_conflict_left_xg_exposure": {
+              "MTL": "0.07454"
+            },
+            "exact_provider_xg_changes": 0,
+            "corrected_xg": null,
+            "status": "HOLD_TEST_ONLY",
+            "production_approved": false,
+            "official_pbp_counted_sog": [
+              22,
+              19
+            ],
+            "official_pbp_header_sog": [
+              22,
+              19
+            ],
+            "official_landing_sog": [
+              22,
+              19
+            ],
+            "excluded_so": 0,
+            "endpoint_sog_consistent": true,
+            "mp_receipt": {
+              "sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+              "bytes": 8349442,
+              "status": 200,
+              "utc": "2026-12-29T06:30:50.208462+00:00",
+              "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+            },
+            "nhl_receipts": [
+              {
+                "sha256": "a06930d808cf5056b6b07c17c00a54b7f3790178f1b31fcae1a8bc7d5ecb1cc2",
+                "bytes": 10702,
+                "status": 200,
+                "utc": "2026-12-29T06:31:17.139455+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020445/landing",
+                "game": 2026020445,
+                "kind": "landing"
+              },
+              {
+                "sha256": "60eb1c08fc7ad34f38508609d17c7487adb35110916ee57d02aef244a8c68c1e",
+                "bytes": 135635,
+                "status": 200,
+                "utc": "2026-12-29T06:31:16.918394+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020445/play-by-play",
+                "game": 2026020445,
+                "kind": "play-by-play"
+              }
+            ]
+          },
+          "unmatched_left": [],
+          "unmatched_right": [],
+          "all_pairs_sha256": "b07ed2a57f08bed9fe8d9f3a1a3311578d94a908d768406fe8d2de213c9dbaab",
+          "exceptions": [
+            {
+              "left": 25,
+              "right": 102,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 1,
+              "team": "MTL",
+              "player": 8483457,
+              "time_before": 189,
+              "time_after": 189,
+              "coordinates_before": [
+                "-77",
+                "18"
+              ],
+              "coordinates_after": [
+                "-77",
+                "18"
+              ],
+              "left_class": "SHOT",
+              "right_class": "MISS",
+              "class_conflict": true,
+              "left_xg": "0.07454",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            }
+          ],
+          "exact_pair_ids": "9:62 17:85 21:95 24:99 25:102 26:106 28:116 33:128 34:129 35:130 41:139 44:146 46:151 51:161 57:180 64:196 77:236 78:237 79:302 85:262 89:283 93:286 99:300 100:401 111:391 119:470 124:472 128:482 130:491 136:566 143:585 156:619 165:654 166:655 167:303 174:677 182:703 185:708 191:713 195:724 201:735 203:742 205:746 214:759 224:803 227:788 232:800 235:851 236:853 237:854 241:861 242:862 243:863 254:886 264:925 265:943 269:950 270:951 279:971 283:977 285:978 290:984 291:993 296:1004 297:1012 323:1187 326:1209 329:1212 333:836 334:1220",
+          "unmatched_right_counts": {
+            "BLOCK": 26
+          }
+        },
+        "after": {
+          "summary": {
+            "exact": 70,
+            "exact_regulation": 70,
+            "exact_ot": 0,
+            "renumbered_exact": 70,
+            "near_suggestions": 0,
+            "unmatched_left": 0,
+            "unmatched_right": 26,
+            "regulation_class_conflicts": 1,
+            "ot_class_conflicts": 0,
+            "regulation_class_conflict_left_xg_exposure": {
+              "MTL": "0.07454"
+            },
+            "exact_provider_xg_changes": 0,
+            "corrected_xg": null,
+            "status": "HOLD_TEST_ONLY",
+            "production_approved": false,
+            "official_pbp_counted_sog": [
+              22,
+              19
+            ],
+            "official_pbp_header_sog": [
+              22,
+              19
+            ],
+            "official_landing_sog": [
+              22,
+              19
+            ],
+            "excluded_so": 0,
+            "endpoint_sog_consistent": true,
+            "mp_receipt": {
+              "sha256": "7b0aa3c99818ad9ccf5015a61d26833ac44276777a83e2acd0c935102afe76ee",
+              "bytes": 8432071,
+              "status": 200,
+              "utc": "2026-12-30T06:09:03+00:00",
+              "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+            },
+            "nhl_receipts": [
+              {
+                "sha256": "a06930d808cf5056b6b07c17c00a54b7f3790178f1b31fcae1a8bc7d5ecb1cc2",
+                "bytes": 10702,
+                "status": 200,
+                "utc": "2026-12-30T06:10:24+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020445/landing",
+                "game": 2026020445,
+                "kind": "landing"
+              },
+              {
+                "sha256": "60eb1c08fc7ad34f38508609d17c7487adb35110916ee57d02aef244a8c68c1e",
+                "bytes": 135635,
+                "status": 200,
+                "utc": "2026-12-30T06:10:24+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020445/play-by-play",
+                "game": 2026020445,
+                "kind": "play-by-play"
+              }
+            ]
+          },
+          "unmatched_left": [],
+          "unmatched_right": [],
+          "all_pairs_sha256": "b07ed2a57f08bed9fe8d9f3a1a3311578d94a908d768406fe8d2de213c9dbaab",
+          "exceptions": [
+            {
+              "left": 25,
+              "right": 102,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 1,
+              "team": "MTL",
+              "player": 8483457,
+              "time_before": 189,
+              "time_after": 189,
+              "coordinates_before": [
+                "-77",
+                "18"
+              ],
+              "coordinates_after": [
+                "-77",
+                "18"
+              ],
+              "left_class": "SHOT",
+              "right_class": "MISS",
+              "class_conflict": true,
+              "left_xg": "0.07454",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            }
+          ],
+          "exact_pair_ids": "9:62 17:85 21:95 24:99 25:102 26:106 28:116 33:128 34:129 35:130 41:139 44:146 46:151 51:161 57:180 64:196 77:236 78:237 79:302 85:262 89:283 93:286 99:300 100:401 111:391 119:470 124:472 128:482 130:491 136:566 143:585 156:619 165:654 166:655 167:303 174:677 182:703 185:708 191:713 195:724 201:735 203:742 205:746 214:759 224:803 227:788 232:800 235:851 236:853 237:854 241:861 242:862 243:863 254:886 264:925 265:943 269:950 270:951 279:971 283:977 285:978 290:984 291:993 296:1004 297:1012 323:1187 326:1209 329:1212 333:836 334:1220",
+          "unmatched_right_counts": {
+            "BLOCK": 26
+          }
+        }
+      },
+      "alignment_unchanged": true
+    },
+    "2026020447": {
+      "mp_revision": {
+        "exact": 97,
+        "exact_regulation": 88,
+        "exact_ot": 9,
+        "renumbered_exact": 0,
+        "near_suggestions": 0,
+        "unmatched_left": 0,
+        "unmatched_right": 0,
+        "regulation_class_conflicts": 0,
+        "ot_class_conflicts": 0,
+        "regulation_class_conflict_left_xg_exposure": {},
+        "exact_provider_xg_changes": 0,
+        "corrected_xg": null,
+        "status": "HOLD_TEST_ONLY",
+        "production_approved": false
+      },
+      "versions": {
+        "before": {
+          "summary": {
+            "exact": 97,
+            "exact_regulation": 88,
+            "exact_ot": 9,
+            "renumbered_exact": 97,
+            "near_suggestions": 0,
+            "unmatched_left": 0,
+            "unmatched_right": 33,
+            "regulation_class_conflicts": 2,
+            "ot_class_conflicts": 0,
+            "regulation_class_conflict_left_xg_exposure": {
+              "UTA": "0.00942",
+              "WPG": "0.04178"
+            },
+            "exact_provider_xg_changes": 0,
+            "corrected_xg": null,
+            "status": "HOLD_TEST_ONLY",
+            "production_approved": false,
+            "official_pbp_counted_sog": [
+              39,
+              32
+            ],
+            "official_pbp_header_sog": [
+              39,
+              32
+            ],
+            "official_landing_sog": [
+              39,
+              32
+            ],
+            "excluded_so": 5,
+            "endpoint_sog_consistent": true,
+            "mp_receipt": {
+              "sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+              "bytes": 8349442,
+              "status": 200,
+              "utc": "2026-12-29T06:30:50.208462+00:00",
+              "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+            },
+            "nhl_receipts": [
+              {
+                "sha256": "fe0379f5bd58e7725151aae69fc2220dfce6367b8b210641932a040cd5400675",
+                "bytes": 20064,
+                "status": 200,
+                "utc": "2026-12-29T06:31:20.489762+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020447/landing",
+                "game": 2026020447,
+                "kind": "landing"
+              },
+              {
+                "sha256": "b4fcac3278c2a272b22117c34c5810630ad93d2fbd1a9f487345a75b67c6eb91",
+                "bytes": 146068,
+                "status": 200,
+                "utc": "2026-12-29T06:31:20.472486+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020447/play-by-play",
+                "game": 2026020447,
+                "kind": "play-by-play"
+              }
+            ]
+          },
+          "unmatched_left": [],
+          "unmatched_right": [
+            {
+              "id": 1431,
+              "period": 4,
+              "team": "WPG",
+              "event": "SHOT",
+              "xg": null,
+              "candidates": [
+                339
+              ],
+              "reason": "AMBIGUOUS_OR_COMPETING"
+            }
+          ],
+          "all_pairs_sha256": "279210841abb9f792edd53dd82ab281e679f2f0d4921039a3016248fe898bc1e",
+          "exceptions": [
+            {
+              "left": 213,
+              "right": 785,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 2,
+              "team": "WPG",
+              "player": 8481043,
+              "time_before": 2334,
+              "time_after": 2334,
+              "coordinates_before": [
+                "62",
+                "-25"
+              ],
+              "coordinates_after": [
+                "62",
+                "-25"
+              ],
+              "left_class": "MISS",
+              "right_class": "SHOT",
+              "class_conflict": true,
+              "left_xg": "0.04178",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            },
+            {
+              "left": 293,
+              "right": 984,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 3,
+              "team": "UTA",
+              "player": 8475314,
+              "time_before": 3130,
+              "time_after": 3130,
+              "coordinates_before": [
+                "87",
+                "-8"
+              ],
+              "coordinates_after": [
+                "87",
+                "-8"
+              ],
+              "left_class": "MISS",
+              "right_class": "SHOT",
+              "class_conflict": true,
+              "left_xg": "0.00942",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            }
+          ],
+          "exact_pair_ids": "9:73 14:82 15:251 19:92 20:93 23:103 30:110 39:134 40:140 42:202 49:219 50:220 52:152 55:229 57:230 59:236 68:370 69:371 70:302 71:381 72:153 76:252 77:405 78:406 80:415 81:426 82:427 91:457 97:462 102:479 109:496 110:497 112:498 113:508 117:516 118:518 120:521 122:530 124:531 129:539 138:558 142:571 143:572 144:575 148:582 153:155 155:156 156:157 161:615 162:616 166:637 167:642 171:648 172:705 178:719 188:732 189:733 193:748 196:755 198:761 199:306 203:768 210:777 213:785 215:307 216:789 218:794 220:801 229:816 245:853 247:870 250:875 252:881 262:906 263:907 265:912 266:913 267:914 271:918 286:964 287:965 293:984 294:254 304:1011 315:1049 318:1055 320:1068 322:1070 328:1089 329:1092 330:1097 331:1106 335:1111 336:1112 338:1114 339:1115 342:1122",
+          "unmatched_right_counts": {
+            "BLOCK": 32,
+            "SHOT": 1
+          }
+        },
+        "after": {
+          "summary": {
+            "exact": 97,
+            "exact_regulation": 88,
+            "exact_ot": 9,
+            "renumbered_exact": 97,
+            "near_suggestions": 0,
+            "unmatched_left": 0,
+            "unmatched_right": 33,
+            "regulation_class_conflicts": 2,
+            "ot_class_conflicts": 0,
+            "regulation_class_conflict_left_xg_exposure": {
+              "UTA": "0.00942",
+              "WPG": "0.04178"
+            },
+            "exact_provider_xg_changes": 0,
+            "corrected_xg": null,
+            "status": "HOLD_TEST_ONLY",
+            "production_approved": false,
+            "official_pbp_counted_sog": [
+              39,
+              32
+            ],
+            "official_pbp_header_sog": [
+              39,
+              32
+            ],
+            "official_landing_sog": [
+              39,
+              32
+            ],
+            "excluded_so": 5,
+            "endpoint_sog_consistent": true,
+            "mp_receipt": {
+              "sha256": "7b0aa3c99818ad9ccf5015a61d26833ac44276777a83e2acd0c935102afe76ee",
+              "bytes": 8432071,
+              "status": 200,
+              "utc": "2026-12-30T06:09:03+00:00",
+              "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+            },
+            "nhl_receipts": [
+              {
+                "sha256": "fe0379f5bd58e7725151aae69fc2220dfce6367b8b210641932a040cd5400675",
+                "bytes": 20064,
+                "status": 200,
+                "utc": "2026-12-30T06:10:24+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020447/landing",
+                "game": 2026020447,
+                "kind": "landing"
+              },
+              {
+                "sha256": "b4fcac3278c2a272b22117c34c5810630ad93d2fbd1a9f487345a75b67c6eb91",
+                "bytes": 146068,
+                "status": 200,
+                "utc": "2026-12-30T06:10:24+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020447/play-by-play",
+                "game": 2026020447,
+                "kind": "play-by-play"
+              }
+            ]
+          },
+          "unmatched_left": [],
+          "unmatched_right": [
+            {
+              "id": 1431,
+              "period": 4,
+              "team": "WPG",
+              "event": "SHOT",
+              "xg": null,
+              "candidates": [
+                339
+              ],
+              "reason": "AMBIGUOUS_OR_COMPETING"
+            }
+          ],
+          "all_pairs_sha256": "279210841abb9f792edd53dd82ab281e679f2f0d4921039a3016248fe898bc1e",
+          "exceptions": [
+            {
+              "left": 213,
+              "right": 785,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 2,
+              "team": "WPG",
+              "player": 8481043,
+              "time_before": 2334,
+              "time_after": 2334,
+              "coordinates_before": [
+                "62",
+                "-25"
+              ],
+              "coordinates_after": [
+                "62",
+                "-25"
+              ],
+              "left_class": "MISS",
+              "right_class": "SHOT",
+              "class_conflict": true,
+              "left_xg": "0.04178",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            },
+            {
+              "left": 293,
+              "right": 984,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 3,
+              "team": "UTA",
+              "player": 8475314,
+              "time_before": 3130,
+              "time_after": 3130,
+              "coordinates_before": [
+                "87",
+                "-8"
+              ],
+              "coordinates_after": [
+                "87",
+                "-8"
+              ],
+              "left_class": "MISS",
+              "right_class": "SHOT",
+              "class_conflict": true,
+              "left_xg": "0.00942",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            }
+          ],
+          "exact_pair_ids": "9:73 14:82 15:251 19:92 20:93 23:103 30:110 39:134 40:140 42:202 49:219 50:220 52:152 55:229 57:230 59:236 68:370 69:371 70:302 71:381 72:153 76:252 77:405 78:406 80:415 81:426 82:427 91:457 97:462 102:479 109:496 110:497 112:498 113:508 117:516 118:518 120:521 122:530 124:531 129:539 138:558 142:571 143:572 144:575 148:582 153:155 155:156 156:157 161:615 162:616 166:637 167:642 171:648 172:705 178:719 188:732 189:733 193:748 196:755 198:761 199:306 203:768 210:777 213:785 215:307 216:789 218:794 220:801 229:816 245:853 247:870 250:875 252:881 262:906 263:907 265:912 266:913 267:914 271:918 286:964 287:965 293:984 294:254 304:1011 315:1049 318:1055 320:1068 322:1070 328:1089 329:1092 330:1097 331:1106 335:1111 336:1112 338:1114 339:1115 342:1122",
+          "unmatched_right_counts": {
+            "BLOCK": 32,
+            "SHOT": 1
+          }
+        }
+      },
+      "alignment_unchanged": true
+    },
+    "2026020450": {
+      "mp_revision": {
+        "exact": 85,
+        "exact_regulation": 85,
+        "exact_ot": 0,
+        "renumbered_exact": 0,
+        "near_suggestions": 0,
+        "unmatched_left": 0,
+        "unmatched_right": 0,
+        "regulation_class_conflicts": 0,
+        "ot_class_conflicts": 0,
+        "regulation_class_conflict_left_xg_exposure": {},
+        "exact_provider_xg_changes": 0,
+        "corrected_xg": null,
+        "status": "HOLD_TEST_ONLY",
+        "production_approved": false
+      },
+      "versions": {
+        "before": {
+          "summary": {
+            "exact": 85,
+            "exact_regulation": 85,
+            "exact_ot": 0,
+            "renumbered_exact": 85,
+            "near_suggestions": 0,
+            "unmatched_left": 0,
+            "unmatched_right": 18,
+            "regulation_class_conflicts": 2,
+            "ot_class_conflicts": 0,
+            "regulation_class_conflict_left_xg_exposure": {
+              "COL": "0.15471",
+              "DET": "0.00498"
+            },
+            "exact_provider_xg_changes": 0,
+            "corrected_xg": null,
+            "status": "HOLD_TEST_ONLY",
+            "production_approved": false,
+            "official_pbp_counted_sog": [
+              32,
+              26
+            ],
+            "official_pbp_header_sog": [
+              32,
+              26
+            ],
+            "official_landing_sog": [
+              32,
+              26
+            ],
+            "excluded_so": 0,
+            "endpoint_sog_consistent": true,
+            "mp_receipt": {
+              "sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+              "bytes": 8349442,
+              "status": 200,
+              "utc": "2026-12-29T06:30:50.208462+00:00",
+              "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+            },
+            "nhl_receipts": [
+              {
+                "sha256": "39c73c5d5efacb4b61dde49183ac58a8e2b67975f9b0c34318da0b15c00bc3db",
+                "bytes": 8310,
+                "status": 200,
+                "utc": "2026-12-29T06:31:23.797398+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020450/landing",
+                "game": 2026020450,
+                "kind": "landing"
+              },
+              {
+                "sha256": "7d2f4fb648532520ee28263a08ee11906a80eec770e51989c4d55cc9f3568e92",
+                "bytes": 117079,
+                "status": 200,
+                "utc": "2026-12-29T06:31:23.837424+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020450/play-by-play",
+                "game": 2026020450,
+                "kind": "play-by-play"
+              }
+            ]
+          },
+          "unmatched_left": [],
+          "unmatched_right": [],
+          "all_pairs_sha256": "d00efd4ca2b7e534aa41108567d271b0b5031d6d9b21db1a3eb57ca5969e35fd",
+          "exceptions": [
+            {
+              "left": 57,
+              "right": 153,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 1,
+              "team": "DET",
+              "player": 8481542,
+              "time_before": 556,
+              "time_after": 556,
+              "coordinates_before": [
+                "-34",
+                "37"
+              ],
+              "coordinates_after": [
+                "-34",
+                "37"
+              ],
+              "left_class": "MISS",
+              "right_class": "SHOT",
+              "class_conflict": true,
+              "left_xg": "0.00498",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            },
+            {
+              "left": 250,
+              "right": 921,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 3,
+              "team": "COL",
+              "player": 8480069,
+              "time_before": 3152,
+              "time_after": 3152,
+              "coordinates_before": [
+                "69",
+                "-10"
+              ],
+              "coordinates_after": [
+                "69",
+                "-10"
+              ],
+              "left_class": "MISS",
+              "right_class": "SHOT",
+              "class_conflict": true,
+              "left_xg": "0.15471",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            }
+          ],
+          "exact_pair_ids": "8:57 10:65 18:96 19:97 20:98 21:99 22:105 31:121 34:132 35:139 38:202 41:212 45:224 46:301 47:225 48:226 51:231 57:153 65:302 67:152 78:361 80:371 81:303 83:374 91:154 92:410 93:411 94:412 96:414 99:419 110:448 113:453 114:458 115:465 116:157 117:155 119:471 125:481 128:486 131:489 132:501 139:516 144:528 145:533 149:306 153:542 156:552 159:565 160:566 161:307 162:573 170:595 173:598 177:668 182:684 184:691 189:699 192:755 196:764 197:765 200:771 201:774 204:783 211:799 214:807 220:827 223:846 224:158 225:159 226:851 228:310 229:863 233:873 239:311 246:913 250:921 253:927 256:940 258:949 262:955 263:956 264:959 266:968 275:995 277:998",
+          "unmatched_right_counts": {
+            "BLOCK": 18
+          }
+        },
+        "after": {
+          "summary": {
+            "exact": 85,
+            "exact_regulation": 85,
+            "exact_ot": 0,
+            "renumbered_exact": 85,
+            "near_suggestions": 0,
+            "unmatched_left": 0,
+            "unmatched_right": 18,
+            "regulation_class_conflicts": 2,
+            "ot_class_conflicts": 0,
+            "regulation_class_conflict_left_xg_exposure": {
+              "COL": "0.15471",
+              "DET": "0.00498"
+            },
+            "exact_provider_xg_changes": 0,
+            "corrected_xg": null,
+            "status": "HOLD_TEST_ONLY",
+            "production_approved": false,
+            "official_pbp_counted_sog": [
+              32,
+              26
+            ],
+            "official_pbp_header_sog": [
+              32,
+              26
+            ],
+            "official_landing_sog": [
+              32,
+              26
+            ],
+            "excluded_so": 0,
+            "endpoint_sog_consistent": true,
+            "mp_receipt": {
+              "sha256": "7b0aa3c99818ad9ccf5015a61d26833ac44276777a83e2acd0c935102afe76ee",
+              "bytes": 8432071,
+              "status": 200,
+              "utc": "2026-12-30T06:09:03+00:00",
+              "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+            },
+            "nhl_receipts": [
+              {
+                "sha256": "39c73c5d5efacb4b61dde49183ac58a8e2b67975f9b0c34318da0b15c00bc3db",
+                "bytes": 8310,
+                "status": 200,
+                "utc": "2026-12-30T06:10:26+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020450/landing",
+                "game": 2026020450,
+                "kind": "landing"
+              },
+              {
+                "sha256": "7d2f4fb648532520ee28263a08ee11906a80eec770e51989c4d55cc9f3568e92",
+                "bytes": 117079,
+                "status": 200,
+                "utc": "2026-12-30T06:10:25+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020450/play-by-play",
+                "game": 2026020450,
+                "kind": "play-by-play"
+              }
+            ]
+          },
+          "unmatched_left": [],
+          "unmatched_right": [],
+          "all_pairs_sha256": "d00efd4ca2b7e534aa41108567d271b0b5031d6d9b21db1a3eb57ca5969e35fd",
+          "exceptions": [
+            {
+              "left": 57,
+              "right": 153,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 1,
+              "team": "DET",
+              "player": 8481542,
+              "time_before": 556,
+              "time_after": 556,
+              "coordinates_before": [
+                "-34",
+                "37"
+              ],
+              "coordinates_after": [
+                "-34",
+                "37"
+              ],
+              "left_class": "MISS",
+              "right_class": "SHOT",
+              "class_conflict": true,
+              "left_xg": "0.00498",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            },
+            {
+              "left": 250,
+              "right": 921,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 3,
+              "team": "COL",
+              "player": 8480069,
+              "time_before": 3152,
+              "time_after": 3152,
+              "coordinates_before": [
+                "69",
+                "-10"
+              ],
+              "coordinates_after": [
+                "69",
+                "-10"
+              ],
+              "left_class": "MISS",
+              "right_class": "SHOT",
+              "class_conflict": true,
+              "left_xg": "0.15471",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            }
+          ],
+          "exact_pair_ids": "8:57 10:65 18:96 19:97 20:98 21:99 22:105 31:121 34:132 35:139 38:202 41:212 45:224 46:301 47:225 48:226 51:231 57:153 65:302 67:152 78:361 80:371 81:303 83:374 91:154 92:410 93:411 94:412 96:414 99:419 110:448 113:453 114:458 115:465 116:157 117:155 119:471 125:481 128:486 131:489 132:501 139:516 144:528 145:533 149:306 153:542 156:552 159:565 160:566 161:307 162:573 170:595 173:598 177:668 182:684 184:691 189:699 192:755 196:764 197:765 200:771 201:774 204:783 211:799 214:807 220:827 223:846 224:158 225:159 226:851 228:310 229:863 233:873 239:311 246:913 250:921 253:927 256:940 258:949 262:955 263:956 264:959 266:968 275:995 277:998",
+          "unmatched_right_counts": {
+            "BLOCK": 18
+          }
+        }
+      },
+      "alignment_unchanged": true
+    },
+    "2026020451": {
+      "mp_revision": {
+        "exact": 81,
+        "exact_regulation": 81,
+        "exact_ot": 0,
+        "renumbered_exact": 0,
+        "near_suggestions": 0,
+        "unmatched_left": 0,
+        "unmatched_right": 0,
+        "regulation_class_conflicts": 0,
+        "ot_class_conflicts": 0,
+        "regulation_class_conflict_left_xg_exposure": {},
+        "exact_provider_xg_changes": 0,
+        "corrected_xg": null,
+        "status": "HOLD_TEST_ONLY",
+        "production_approved": false
+      },
+      "versions": {
+        "before": {
+          "summary": {
+            "exact": 81,
+            "exact_regulation": 81,
+            "exact_ot": 0,
+            "renumbered_exact": 81,
+            "near_suggestions": 0,
+            "unmatched_left": 0,
+            "unmatched_right": 32,
+            "regulation_class_conflicts": 3,
+            "ot_class_conflicts": 0,
+            "regulation_class_conflict_left_xg_exposure": {
+              "NYR": "0.07465",
+              "SJS": "0.0222"
+            },
+            "exact_provider_xg_changes": 0,
+            "corrected_xg": null,
+            "status": "HOLD_TEST_ONLY",
+            "production_approved": false,
+            "official_pbp_counted_sog": [
+              30,
+              25
+            ],
+            "official_pbp_header_sog": [
+              30,
+              25
+            ],
+            "official_landing_sog": [
+              30,
+              25
+            ],
+            "excluded_so": 0,
+            "endpoint_sog_consistent": true,
+            "mp_receipt": {
+              "sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+              "bytes": 8349442,
+              "status": 200,
+              "utc": "2026-12-29T06:30:50.208462+00:00",
+              "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+            },
+            "nhl_receipts": [
+              {
+                "sha256": "fa801efdd7cc8352d82134b7f1dac410cb54584ddbdcb091ffe636674ff57f9e",
+                "bytes": 20839,
+                "status": 200,
+                "utc": "2026-12-29T06:31:23.829884+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020451/landing",
+                "game": 2026020451,
+                "kind": "landing"
+              },
+              {
+                "sha256": "8bcca92520d0d20f2c4f2117f01eda78b22751eed2f7e47d61ff7e80b3bef9b6",
+                "bytes": 139528,
+                "status": 200,
+                "utc": "2026-12-29T06:31:23.764024+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020451/play-by-play",
+                "game": 2026020451,
+                "kind": "play-by-play"
+              }
+            ]
+          },
+          "unmatched_left": [],
+          "unmatched_right": [],
+          "all_pairs_sha256": "b13e6e29028fff06b872bea93c9c3be180317460c23e61ba0be2cca13ca93b4c",
+          "exceptions": [
+            {
+              "left": 109,
+              "right": 407,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 1,
+              "team": "NYR",
+              "player": 8482073,
+              "time_before": 1138,
+              "time_after": 1138,
+              "coordinates_before": [
+                "-60",
+                "22"
+              ],
+              "coordinates_after": [
+                "-60",
+                "22"
+              ],
+              "left_class": "MISS",
+              "right_class": "SHOT",
+              "class_conflict": true,
+              "left_xg": "0.04273",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            },
+            {
+              "left": 175,
+              "right": 618,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 2,
+              "team": "NYR",
+              "player": 8481789,
+              "time_before": 1811,
+              "time_after": 1811,
+              "coordinates_before": [
+                "41",
+                "-12"
+              ],
+              "coordinates_after": [
+                "41",
+                "-12"
+              ],
+              "left_class": "MISS",
+              "right_class": "SHOT",
+              "class_conflict": true,
+              "left_xg": "0.03192",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            },
+            {
+              "left": 257,
+              "right": 872,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 3,
+              "team": "SJS",
+              "player": 8482700,
+              "time_before": 2708,
+              "time_after": 2708,
+              "coordinates_before": [
+                "43",
+                "24"
+              ],
+              "coordinates_after": [
+                "43",
+                "24"
+              ],
+              "left_class": "MISS",
+              "right_class": "SHOT",
+              "class_conflict": true,
+              "left_xg": "0.0222",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            }
+          ],
+          "exact_pair_ids": "9:58 11:63 15:75 22:92 23:101 24:110 26:111 32:251 35:124 38:131 42:137 45:138 49:147 50:252 53:155 55:156 58:162 64:179 79:233 87:304 91:314 95:451 102:344 107:404 108:405 109:407 111:408 112:452 117:416 126:438 127:439 131:505 132:512 137:519 138:254 140:522 147:538 148:545 159:572 160:574 162:578 166:588 175:618 179:624 192:708 197:718 198:728 199:734 202:739 203:740 204:742 211:754 215:762 220:771 221:773 225:780 227:786 232:792 233:795 235:799 240:824 243:838 247:856 248:858 257:872 266:889 271:907 272:909 277:255 278:925 285:256 293:953 296:959 299:981 300:984 305:991 306:992 312:1008 316:1017 317:1021 324:1050",
+          "unmatched_right_counts": {
+            "BLOCK": 32
+          }
+        },
+        "after": {
+          "summary": {
+            "exact": 81,
+            "exact_regulation": 81,
+            "exact_ot": 0,
+            "renumbered_exact": 81,
+            "near_suggestions": 0,
+            "unmatched_left": 0,
+            "unmatched_right": 32,
+            "regulation_class_conflicts": 3,
+            "ot_class_conflicts": 0,
+            "regulation_class_conflict_left_xg_exposure": {
+              "NYR": "0.07465",
+              "SJS": "0.0222"
+            },
+            "exact_provider_xg_changes": 0,
+            "corrected_xg": null,
+            "status": "HOLD_TEST_ONLY",
+            "production_approved": false,
+            "official_pbp_counted_sog": [
+              30,
+              25
+            ],
+            "official_pbp_header_sog": [
+              30,
+              25
+            ],
+            "official_landing_sog": [
+              30,
+              25
+            ],
+            "excluded_so": 0,
+            "endpoint_sog_consistent": true,
+            "mp_receipt": {
+              "sha256": "7b0aa3c99818ad9ccf5015a61d26833ac44276777a83e2acd0c935102afe76ee",
+              "bytes": 8432071,
+              "status": 200,
+              "utc": "2026-12-30T06:09:03+00:00",
+              "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+            },
+            "nhl_receipts": [
+              {
+                "sha256": "fa801efdd7cc8352d82134b7f1dac410cb54584ddbdcb091ffe636674ff57f9e",
+                "bytes": 20839,
+                "status": 200,
+                "utc": "2026-12-30T06:10:26+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020451/landing",
+                "game": 2026020451,
+                "kind": "landing"
+              },
+              {
+                "sha256": "8bcca92520d0d20f2c4f2117f01eda78b22751eed2f7e47d61ff7e80b3bef9b6",
+                "bytes": 139528,
+                "status": 200,
+                "utc": "2026-12-30T06:10:25+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020451/play-by-play",
+                "game": 2026020451,
+                "kind": "play-by-play"
+              }
+            ]
+          },
+          "unmatched_left": [],
+          "unmatched_right": [],
+          "all_pairs_sha256": "b13e6e29028fff06b872bea93c9c3be180317460c23e61ba0be2cca13ca93b4c",
+          "exceptions": [
+            {
+              "left": 109,
+              "right": 407,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 1,
+              "team": "NYR",
+              "player": 8482073,
+              "time_before": 1138,
+              "time_after": 1138,
+              "coordinates_before": [
+                "-60",
+                "22"
+              ],
+              "coordinates_after": [
+                "-60",
+                "22"
+              ],
+              "left_class": "MISS",
+              "right_class": "SHOT",
+              "class_conflict": true,
+              "left_xg": "0.04273",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            },
+            {
+              "left": 175,
+              "right": 618,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 2,
+              "team": "NYR",
+              "player": 8481789,
+              "time_before": 1811,
+              "time_after": 1811,
+              "coordinates_before": [
+                "41",
+                "-12"
+              ],
+              "coordinates_after": [
+                "41",
+                "-12"
+              ],
+              "left_class": "MISS",
+              "right_class": "SHOT",
+              "class_conflict": true,
+              "left_xg": "0.03192",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            },
+            {
+              "left": 257,
+              "right": 872,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 3,
+              "team": "SJS",
+              "player": 8482700,
+              "time_before": 2708,
+              "time_after": 2708,
+              "coordinates_before": [
+                "43",
+                "24"
+              ],
+              "coordinates_after": [
+                "43",
+                "24"
+              ],
+              "left_class": "MISS",
+              "right_class": "SHOT",
+              "class_conflict": true,
+              "left_xg": "0.0222",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            }
+          ],
+          "exact_pair_ids": "9:58 11:63 15:75 22:92 23:101 24:110 26:111 32:251 35:124 38:131 42:137 45:138 49:147 50:252 53:155 55:156 58:162 64:179 79:233 87:304 91:314 95:451 102:344 107:404 108:405 109:407 111:408 112:452 117:416 126:438 127:439 131:505 132:512 137:519 138:254 140:522 147:538 148:545 159:572 160:574 162:578 166:588 175:618 179:624 192:708 197:718 198:728 199:734 202:739 203:740 204:742 211:754 215:762 220:771 221:773 225:780 227:786 232:792 233:795 235:799 240:824 243:838 247:856 248:858 257:872 266:889 271:907 272:909 277:255 278:925 285:256 293:953 296:959 299:981 300:984 305:991 306:992 312:1008 316:1017 317:1021 324:1050",
+          "unmatched_right_counts": {
+            "BLOCK": 32
+          }
+        }
+      },
+      "alignment_unchanged": true
+    },
+    "2026020458": {
+      "mp_revision": {
+        "exact": 92,
+        "exact_regulation": 92,
+        "exact_ot": 0,
+        "renumbered_exact": 0,
+        "near_suggestions": 0,
+        "unmatched_left": 0,
+        "unmatched_right": 0,
+        "regulation_class_conflicts": 0,
+        "ot_class_conflicts": 0,
+        "regulation_class_conflict_left_xg_exposure": {},
+        "exact_provider_xg_changes": 0,
+        "corrected_xg": null,
+        "status": "HOLD_TEST_ONLY",
+        "production_approved": false
+      },
+      "versions": {
+        "before": {
+          "summary": {
+            "exact": 92,
+            "exact_regulation": 92,
+            "exact_ot": 0,
+            "renumbered_exact": 92,
+            "near_suggestions": 0,
+            "unmatched_left": 0,
+            "unmatched_right": 23,
+            "regulation_class_conflicts": 1,
+            "ot_class_conflicts": 0,
+            "regulation_class_conflict_left_xg_exposure": {
+              "VGK": "0.00774"
+            },
+            "exact_provider_xg_changes": 0,
+            "corrected_xg": null,
+            "status": "HOLD_TEST_ONLY",
+            "production_approved": false,
+            "official_pbp_counted_sog": [
+              33,
+              23
+            ],
+            "official_pbp_header_sog": [
+              33,
+              23
+            ],
+            "official_landing_sog": [
+              33,
+              23
+            ],
+            "excluded_so": 0,
+            "endpoint_sog_consistent": true,
+            "mp_receipt": {
+              "sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+              "bytes": 8349442,
+              "status": 200,
+              "utc": "2026-12-29T06:30:50.208462+00:00",
+              "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+            },
+            "nhl_receipts": [
+              {
+                "sha256": "7e3faf4153e1b234295f999319eb495b2f8b56f310c2e3eed16aac5cfaa6118f",
+                "bytes": 12328,
+                "status": 200,
+                "utc": "2026-12-29T06:31:26.981349+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020458/landing",
+                "game": 2026020458,
+                "kind": "landing"
+              },
+              {
+                "sha256": "2380c2ce65a08a09e8ca1431a6a8c73703cfff5fb5f275f9ef5e9b6d435cbcbd",
+                "bytes": 131989,
+                "status": 200,
+                "utc": "2026-12-29T06:31:26.995370+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020458/play-by-play",
+                "game": 2026020458,
+                "kind": "play-by-play"
+              }
+            ]
+          },
+          "unmatched_left": [],
+          "unmatched_right": [],
+          "all_pairs_sha256": "854e556d7c85a47d986ed82ab029e718096037172b6282a65afc67caaac333a1",
+          "exceptions": [
+            {
+              "left": 129,
+              "right": 539,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 2,
+              "team": "VGK",
+              "player": 8476881,
+              "time_before": 1566,
+              "time_after": 1566,
+              "coordinates_before": [
+                "4",
+                "15"
+              ],
+              "coordinates_after": [
+                "4",
+                "15"
+              ],
+              "left_class": "SHOT",
+              "right_class": "MISS",
+              "class_conflict": true,
+              "left_xg": "0.00774",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            }
+          ],
+          "exact_pair_ids": "7:61 9:68 14:87 18:151 19:102 23:108 24:202 32:127 33:451 34:130 35:133 37:142 40:147 41:148 45:258 46:452 47:260 50:278 63:307 68:321 71:339 72:341 77:355 80:375 83:380 86:394 91:401 97:418 100:424 115:505 119:518 125:529 129:539 135:605 139:616 140:619 142:620 145:637 151:656 154:661 161:678 164:684 172:694 173:704 176:711 177:712 181:153 182:717 186:734 189:154 190:740 194:754 197:760 206:780 209:783 216:789 220:802 223:810 227:822 230:828 233:841 236:845 239:852 250:876 257:904 259:918 260:453 263:929 264:930 266:932 267:933 270:938 271:939 274:945 275:946 276:947 280:964 281:965 282:209 287:977 288:978 289:980 290:986 293:994 296:997 303:1019 306:1026 307:1027 313:1036 316:212 317:211 318:1042",
+          "unmatched_right_counts": {
+            "BLOCK": 23
+          }
+        },
+        "after": {
+          "summary": {
+            "exact": 92,
+            "exact_regulation": 92,
+            "exact_ot": 0,
+            "renumbered_exact": 92,
+            "near_suggestions": 0,
+            "unmatched_left": 0,
+            "unmatched_right": 23,
+            "regulation_class_conflicts": 1,
+            "ot_class_conflicts": 0,
+            "regulation_class_conflict_left_xg_exposure": {
+              "VGK": "0.00774"
+            },
+            "exact_provider_xg_changes": 0,
+            "corrected_xg": null,
+            "status": "HOLD_TEST_ONLY",
+            "production_approved": false,
+            "official_pbp_counted_sog": [
+              33,
+              23
+            ],
+            "official_pbp_header_sog": [
+              33,
+              23
+            ],
+            "official_landing_sog": [
+              33,
+              23
+            ],
+            "excluded_so": 0,
+            "endpoint_sog_consistent": true,
+            "mp_receipt": {
+              "sha256": "7b0aa3c99818ad9ccf5015a61d26833ac44276777a83e2acd0c935102afe76ee",
+              "bytes": 8432071,
+              "status": 200,
+              "utc": "2026-12-30T06:09:03+00:00",
+              "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+            },
+            "nhl_receipts": [
+              {
+                "sha256": "7e3faf4153e1b234295f999319eb495b2f8b56f310c2e3eed16aac5cfaa6118f",
+                "bytes": 12328,
+                "status": 200,
+                "utc": "2026-12-30T06:10:27+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020458/landing",
+                "game": 2026020458,
+                "kind": "landing"
+              },
+              {
+                "sha256": "2380c2ce65a08a09e8ca1431a6a8c73703cfff5fb5f275f9ef5e9b6d435cbcbd",
+                "bytes": 131989,
+                "status": 200,
+                "utc": "2026-12-30T06:10:27+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020458/play-by-play",
+                "game": 2026020458,
+                "kind": "play-by-play"
+              }
+            ]
+          },
+          "unmatched_left": [],
+          "unmatched_right": [],
+          "all_pairs_sha256": "854e556d7c85a47d986ed82ab029e718096037172b6282a65afc67caaac333a1",
+          "exceptions": [
+            {
+              "left": 129,
+              "right": 539,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 2,
+              "team": "VGK",
+              "player": 8476881,
+              "time_before": 1566,
+              "time_after": 1566,
+              "coordinates_before": [
+                "4",
+                "15"
+              ],
+              "coordinates_after": [
+                "4",
+                "15"
+              ],
+              "left_class": "SHOT",
+              "right_class": "MISS",
+              "class_conflict": true,
+              "left_xg": "0.00774",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            }
+          ],
+          "exact_pair_ids": "7:61 9:68 14:87 18:151 19:102 23:108 24:202 32:127 33:451 34:130 35:133 37:142 40:147 41:148 45:258 46:452 47:260 50:278 63:307 68:321 71:339 72:341 77:355 80:375 83:380 86:394 91:401 97:418 100:424 115:505 119:518 125:529 129:539 135:605 139:616 140:619 142:620 145:637 151:656 154:661 161:678 164:684 172:694 173:704 176:711 177:712 181:153 182:717 186:734 189:154 190:740 194:754 197:760 206:780 209:783 216:789 220:802 223:810 227:822 230:828 233:841 236:845 239:852 250:876 257:904 259:918 260:453 263:929 264:930 266:932 267:933 270:938 271:939 274:945 275:946 276:947 280:964 281:965 282:209 287:977 288:978 289:980 290:986 293:994 296:997 303:1019 306:1026 307:1027 313:1036 316:212 317:211 318:1042",
+          "unmatched_right_counts": {
+            "BLOCK": 23
+          }
+        }
+      },
+      "alignment_unchanged": true
+    },
+    "2026020459": {
+      "mp_revision": {
+        "exact": 82,
+        "exact_regulation": 82,
+        "exact_ot": 0,
+        "renumbered_exact": 0,
+        "near_suggestions": 0,
+        "unmatched_left": 0,
+        "unmatched_right": 0,
+        "regulation_class_conflicts": 0,
+        "ot_class_conflicts": 0,
+        "regulation_class_conflict_left_xg_exposure": {},
+        "exact_provider_xg_changes": 0,
+        "corrected_xg": null,
+        "status": "HOLD_TEST_ONLY",
+        "production_approved": false
+      },
+      "versions": {
+        "before": {
+          "summary": {
+            "exact": 82,
+            "exact_regulation": 82,
+            "exact_ot": 0,
+            "renumbered_exact": 82,
+            "near_suggestions": 0,
+            "unmatched_left": 0,
+            "unmatched_right": 42,
+            "regulation_class_conflicts": 1,
+            "ot_class_conflicts": 0,
+            "regulation_class_conflict_left_xg_exposure": {
+              "MIN": "0.00941"
+            },
+            "exact_provider_xg_changes": 0,
+            "corrected_xg": null,
+            "status": "HOLD_TEST_ONLY",
+            "production_approved": false,
+            "official_pbp_counted_sog": [
+              23,
+              29
+            ],
+            "official_pbp_header_sog": [
+              23,
+              29
+            ],
+            "official_landing_sog": [
+              23,
+              29
+            ],
+            "excluded_so": 0,
+            "endpoint_sog_consistent": true,
+            "mp_receipt": {
+              "sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+              "bytes": 8349442,
+              "status": 200,
+              "utc": "2026-12-29T06:30:50.208462+00:00",
+              "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+            },
+            "nhl_receipts": [
+              {
+                "sha256": "d38d0586ffbb848de46943c2724c81ce4d78ab425f6a7b7311d6e4e9f4ba4c4d",
+                "bytes": 12751,
+                "status": 200,
+                "utc": "2026-12-29T06:31:29.733215+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020459/landing",
+                "game": 2026020459,
+                "kind": "landing"
+              },
+              {
+                "sha256": "66d946f746df3526fe7b1359fe968eb76f6c31cf0b620d49a2058a219163f019",
+                "bytes": 140846,
+                "status": 200,
+                "utc": "2026-12-29T06:31:29.732207+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020459/play-by-play",
+                "game": 2026020459,
+                "kind": "play-by-play"
+              }
+            ]
+          },
+          "unmatched_left": [],
+          "unmatched_right": [],
+          "all_pairs_sha256": "60a4405c0037b1c111884a1c2cd5dd8cf0da9b8e234bf90787417fdb495ff990",
+          "exceptions": [
+            {
+              "left": 211,
+              "right": 722,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 2,
+              "team": "MIN",
+              "player": 8485702,
+              "time_before": 2061,
+              "time_after": 2061,
+              "coordinates_before": [
+                "-75",
+                "-34"
+              ],
+              "coordinates_after": [
+                "-75",
+                "-34"
+              ],
+              "left_class": "SHOT",
+              "right_class": "MISS",
+              "class_conflict": true,
+              "left_xg": "0.00941",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            }
+          ],
+          "exact_pair_ids": "12:80 19:107 21:108 23:113 32:137 37:152 43:168 45:169 51:301 55:187 56:188 67:210 68:351 73:226 77:242 82:401 84:402 86:404 92:415 93:416 96:423 121:352 125:537 126:538 129:543 130:545 131:549 146:600 151:606 157:613 163:353 164:631 168:637 169:638 172:354 181:661 191:356 196:687 197:689 200:695 202:696 204:706 207:711 211:722 213:727 216:732 217:734 222:742 224:743 227:751 228:358 229:755 232:760 236:768 237:769 239:775 241:781 249:794 252:806 254:816 265:840 266:841 274:862 278:870 284:892 285:893 289:901 290:902 291:903 294:911 304:941 307:952 312:303 315:963 318:968 320:969 324:989 329:1056 330:359 335:304 336:1070 343:1077",
+          "unmatched_right_counts": {
+            "BLOCK": 42
+          }
+        },
+        "after": {
+          "summary": {
+            "exact": 82,
+            "exact_regulation": 82,
+            "exact_ot": 0,
+            "renumbered_exact": 82,
+            "near_suggestions": 0,
+            "unmatched_left": 0,
+            "unmatched_right": 42,
+            "regulation_class_conflicts": 1,
+            "ot_class_conflicts": 0,
+            "regulation_class_conflict_left_xg_exposure": {
+              "MIN": "0.00941"
+            },
+            "exact_provider_xg_changes": 0,
+            "corrected_xg": null,
+            "status": "HOLD_TEST_ONLY",
+            "production_approved": false,
+            "official_pbp_counted_sog": [
+              23,
+              29
+            ],
+            "official_pbp_header_sog": [
+              23,
+              29
+            ],
+            "official_landing_sog": [
+              23,
+              29
+            ],
+            "excluded_so": 0,
+            "endpoint_sog_consistent": true,
+            "mp_receipt": {
+              "sha256": "7b0aa3c99818ad9ccf5015a61d26833ac44276777a83e2acd0c935102afe76ee",
+              "bytes": 8432071,
+              "status": 200,
+              "utc": "2026-12-30T06:09:03+00:00",
+              "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+            },
+            "nhl_receipts": [
+              {
+                "sha256": "d38d0586ffbb848de46943c2724c81ce4d78ab425f6a7b7311d6e4e9f4ba4c4d",
+                "bytes": 12751,
+                "status": 200,
+                "utc": "2026-12-30T06:10:27+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020459/landing",
+                "game": 2026020459,
+                "kind": "landing"
+              },
+              {
+                "sha256": "66d946f746df3526fe7b1359fe968eb76f6c31cf0b620d49a2058a219163f019",
+                "bytes": 140846,
+                "status": 200,
+                "utc": "2026-12-30T06:10:27+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020459/play-by-play",
+                "game": 2026020459,
+                "kind": "play-by-play"
+              }
+            ]
+          },
+          "unmatched_left": [],
+          "unmatched_right": [],
+          "all_pairs_sha256": "60a4405c0037b1c111884a1c2cd5dd8cf0da9b8e234bf90787417fdb495ff990",
+          "exceptions": [
+            {
+              "left": 211,
+              "right": 722,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 2,
+              "team": "MIN",
+              "player": 8485702,
+              "time_before": 2061,
+              "time_after": 2061,
+              "coordinates_before": [
+                "-75",
+                "-34"
+              ],
+              "coordinates_after": [
+                "-75",
+                "-34"
+              ],
+              "left_class": "SHOT",
+              "right_class": "MISS",
+              "class_conflict": true,
+              "left_xg": "0.00941",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            }
+          ],
+          "exact_pair_ids": "12:80 19:107 21:108 23:113 32:137 37:152 43:168 45:169 51:301 55:187 56:188 67:210 68:351 73:226 77:242 82:401 84:402 86:404 92:415 93:416 96:423 121:352 125:537 126:538 129:543 130:545 131:549 146:600 151:606 157:613 163:353 164:631 168:637 169:638 172:354 181:661 191:356 196:687 197:689 200:695 202:696 204:706 207:711 211:722 213:727 216:732 217:734 222:742 224:743 227:751 228:358 229:755 232:760 236:768 237:769 239:775 241:781 249:794 252:806 254:816 265:840 266:841 274:862 278:870 284:892 285:893 289:901 290:902 291:903 294:911 304:941 307:952 312:303 315:963 318:968 320:969 324:989 329:1056 330:359 335:304 336:1070 343:1077",
+          "unmatched_right_counts": {
+            "BLOCK": 42
+          }
+        }
+      },
+      "alignment_unchanged": true
+    },
+    "2026020528": {
+      "mp_revision": {
+        "exact": 83,
+        "exact_regulation": 83,
+        "exact_ot": 0,
+        "renumbered_exact": 0,
+        "near_suggestions": 0,
+        "unmatched_left": 0,
+        "unmatched_right": 0,
+        "regulation_class_conflicts": 0,
+        "ot_class_conflicts": 0,
+        "regulation_class_conflict_left_xg_exposure": {},
+        "exact_provider_xg_changes": 0,
+        "corrected_xg": null,
+        "status": "HOLD_TEST_ONLY",
+        "production_approved": false
+      },
+      "versions": {
+        "before": {
+          "summary": {
+            "exact": 83,
+            "exact_regulation": 83,
+            "exact_ot": 0,
+            "renumbered_exact": 83,
+            "near_suggestions": 0,
+            "unmatched_left": 0,
+            "unmatched_right": 21,
+            "regulation_class_conflicts": 1,
+            "ot_class_conflicts": 0,
+            "regulation_class_conflict_left_xg_exposure": {
+              "CBJ": "0.04326"
+            },
+            "exact_provider_xg_changes": 0,
+            "corrected_xg": null,
+            "status": "HOLD_TEST_ONLY",
+            "production_approved": false,
+            "official_pbp_counted_sog": [
+              32,
+              23
+            ],
+            "official_pbp_header_sog": [
+              32,
+              23
+            ],
+            "official_landing_sog": [
+              32,
+              23
+            ],
+            "excluded_so": 0,
+            "endpoint_sog_consistent": true,
+            "mp_receipt": {
+              "sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+              "bytes": 8349442,
+              "status": 200,
+              "utc": "2026-12-29T06:30:50.208462+00:00",
+              "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+            },
+            "nhl_receipts": [
+              {
+                "sha256": "2bbc3fd55230520df834d6fce77d0ba6da450de66e59b17f2777ca2859346fa9",
+                "bytes": 8675,
+                "status": 200,
+                "utc": "2026-12-29T06:31:45.515730+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020528/landing",
+                "game": 2026020528,
+                "kind": "landing"
+              },
+              {
+                "sha256": "df1551bf7d98d79c1c85cc1993318385ffb6d37eb15d5a08df6a75175cf27588",
+                "bytes": 127462,
+                "status": 200,
+                "utc": "2026-12-29T06:31:45.328058+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020528/play-by-play",
+                "game": 2026020528,
+                "kind": "play-by-play"
+              }
+            ]
+          },
+          "unmatched_left": [],
+          "unmatched_right": [],
+          "all_pairs_sha256": "7f6a4da93a71e851a774adeec2864334bbccaae084166d1d2c2397a3f446b820",
+          "exceptions": [
+            {
+              "left": 221,
+              "right": 811,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 3,
+              "team": "CBJ",
+              "player": 8483485,
+              "time_before": 2463,
+              "time_after": 2463,
+              "coordinates_before": [
+                "87",
+                "-6"
+              ],
+              "coordinates_after": [
+                "87",
+                "-6"
+              ],
+              "left_class": "MISS",
+              "right_class": "SHOT",
+              "class_conflict": true,
+              "left_xg": "0.04326",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            }
+          ],
+          "exact_pair_ids": "7:59 18:94 25:105 30:502 31:117 38:140 46:158 52:168 53:174 54:175 60:192 61:193 62:195 64:197 65:259 66:260 67:270 70:276 72:284 77:286 82:551 85:306 91:325 102:363 105:369 108:374 110:376 114:392 115:393 126:461 128:466 137:483 139:487 144:500 150:503 151:628 152:630 153:631 165:653 173:699 178:710 187:728 193:740 198:747 207:781 209:784 212:788 214:789 220:810 221:811 224:825 230:840 231:848 234:854 239:860 242:872 246:880 248:889 250:893 255:906 256:907 261:913 264:919 266:920 267:925 268:1001 269:1002 278:943 280:954 281:955 284:962 285:964 286:966 287:972 290:976 291:977 292:988 297:998 298:999 303:1066 307:1096 312:504 315:1003",
+          "unmatched_right_counts": {
+            "BLOCK": 21
+          }
+        },
+        "after": {
+          "summary": {
+            "exact": 83,
+            "exact_regulation": 83,
+            "exact_ot": 0,
+            "renumbered_exact": 83,
+            "near_suggestions": 0,
+            "unmatched_left": 0,
+            "unmatched_right": 21,
+            "regulation_class_conflicts": 1,
+            "ot_class_conflicts": 0,
+            "regulation_class_conflict_left_xg_exposure": {
+              "CBJ": "0.04326"
+            },
+            "exact_provider_xg_changes": 0,
+            "corrected_xg": null,
+            "status": "HOLD_TEST_ONLY",
+            "production_approved": false,
+            "official_pbp_counted_sog": [
+              32,
+              23
+            ],
+            "official_pbp_header_sog": [
+              32,
+              23
+            ],
+            "official_landing_sog": [
+              32,
+              23
+            ],
+            "excluded_so": 0,
+            "endpoint_sog_consistent": true,
+            "mp_receipt": {
+              "sha256": "7b0aa3c99818ad9ccf5015a61d26833ac44276777a83e2acd0c935102afe76ee",
+              "bytes": 8432071,
+              "status": 200,
+              "utc": "2026-12-30T06:09:03+00:00",
+              "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+            },
+            "nhl_receipts": [
+              {
+                "sha256": "2bbc3fd55230520df834d6fce77d0ba6da450de66e59b17f2777ca2859346fa9",
+                "bytes": 8675,
+                "status": 200,
+                "utc": "2026-12-30T06:10:30+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020528/landing",
+                "game": 2026020528,
+                "kind": "landing"
+              },
+              {
+                "sha256": "df1551bf7d98d79c1c85cc1993318385ffb6d37eb15d5a08df6a75175cf27588",
+                "bytes": 127462,
+                "status": 200,
+                "utc": "2026-12-30T06:10:30+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020528/play-by-play",
+                "game": 2026020528,
+                "kind": "play-by-play"
+              }
+            ]
+          },
+          "unmatched_left": [],
+          "unmatched_right": [],
+          "all_pairs_sha256": "7f6a4da93a71e851a774adeec2864334bbccaae084166d1d2c2397a3f446b820",
+          "exceptions": [
+            {
+              "left": 221,
+              "right": 811,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 3,
+              "team": "CBJ",
+              "player": 8483485,
+              "time_before": 2463,
+              "time_after": 2463,
+              "coordinates_before": [
+                "87",
+                "-6"
+              ],
+              "coordinates_after": [
+                "87",
+                "-6"
+              ],
+              "left_class": "MISS",
+              "right_class": "SHOT",
+              "class_conflict": true,
+              "left_xg": "0.04326",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            }
+          ],
+          "exact_pair_ids": "7:59 18:94 25:105 30:502 31:117 38:140 46:158 52:168 53:174 54:175 60:192 61:193 62:195 64:197 65:259 66:260 67:270 70:276 72:284 77:286 82:551 85:306 91:325 102:363 105:369 108:374 110:376 114:392 115:393 126:461 128:466 137:483 139:487 144:500 150:503 151:628 152:630 153:631 165:653 173:699 178:710 187:728 193:740 198:747 207:781 209:784 212:788 214:789 220:810 221:811 224:825 230:840 231:848 234:854 239:860 242:872 246:880 248:889 250:893 255:906 256:907 261:913 264:919 266:920 267:925 268:1001 269:1002 278:943 280:954 281:955 284:962 285:964 286:966 287:972 290:976 291:977 292:988 297:998 298:999 303:1066 307:1096 312:504 315:1003",
+          "unmatched_right_counts": {
+            "BLOCK": 21
+          }
+        }
+      },
+      "alignment_unchanged": true
+    },
+    "2026020540": {
+      "mp_revision": {
+        "exact": 72,
+        "exact_regulation": 72,
+        "exact_ot": 0,
+        "renumbered_exact": 0,
+        "near_suggestions": 0,
+        "unmatched_left": 0,
+        "unmatched_right": 0,
+        "regulation_class_conflicts": 0,
+        "ot_class_conflicts": 0,
+        "regulation_class_conflict_left_xg_exposure": {},
+        "exact_provider_xg_changes": 0,
+        "corrected_xg": null,
+        "status": "HOLD_TEST_ONLY",
+        "production_approved": false
+      },
+      "versions": {
+        "before": {
+          "summary": {
+            "exact": 72,
+            "exact_regulation": 72,
+            "exact_ot": 0,
+            "renumbered_exact": 72,
+            "near_suggestions": 0,
+            "unmatched_left": 0,
+            "unmatched_right": 34,
+            "regulation_class_conflicts": 1,
+            "ot_class_conflicts": 0,
+            "regulation_class_conflict_left_xg_exposure": {
+              "PIT": "0.14118"
+            },
+            "exact_provider_xg_changes": 0,
+            "corrected_xg": null,
+            "status": "HOLD_TEST_ONLY",
+            "production_approved": false,
+            "official_pbp_counted_sog": [
+              24,
+              23
+            ],
+            "official_pbp_header_sog": [
+              24,
+              23
+            ],
+            "official_landing_sog": [
+              24,
+              23
+            ],
+            "excluded_so": 0,
+            "endpoint_sog_consistent": true,
+            "mp_receipt": {
+              "sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+              "bytes": 8349442,
+              "status": 200,
+              "utc": "2026-12-29T06:30:50.208462+00:00",
+              "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+            },
+            "nhl_receipts": [
+              {
+                "sha256": "918d54f1da58890082f047d76a157d06fa35e7dcaad69f545436adf122f99b14",
+                "bytes": 18418,
+                "status": 200,
+                "utc": "2026-12-29T06:31:48.337451+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020540/landing",
+                "game": 2026020540,
+                "kind": "landing"
+              },
+              {
+                "sha256": "25b480fdd03242fa01d2d38a81da2c794e025ad3a68a7c6849c8372153446910",
+                "bytes": 135627,
+                "status": 200,
+                "utc": "2026-12-29T06:31:48.291112+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020540/play-by-play",
+                "game": 2026020540,
+                "kind": "play-by-play"
+              }
+            ]
+          },
+          "unmatched_left": [],
+          "unmatched_right": [],
+          "all_pairs_sha256": "3ea48c519d7da2d3a57336884d2edb20e7909fff4f54bf098dda18fb47c23b54",
+          "exceptions": [
+            {
+              "left": 133,
+              "right": 572,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 2,
+              "team": "PIT",
+              "player": 8471724,
+              "time_before": 1381,
+              "time_after": 1381,
+              "coordinates_before": [
+                "-62",
+                "6"
+              ],
+              "coordinates_after": [
+                "-62",
+                "6"
+              ],
+              "left_class": "MISS",
+              "right_class": "SHOT",
+              "class_conflict": true,
+              "left_xg": "0.14118",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            }
+          ],
+          "exact_pair_ids": "15:83 25:116 30:123 31:251 32:126 33:128 34:130 52:190 54:301 55:252 60:212 69:18 70:253 79:237 82:246 95:437 98:451 103:459 113:498 116:302 119:554 133:572 135:574 140:597 147:612 148:613 149:614 157:645 168:681 169:683 177:708 180:714 181:254 187:726 188:727 191:734 193:742 194:745 198:761 199:762 203:773 208:781 213:803 218:809 219:810 227:832 231:844 235:849 237:851 238:303 239:304 242:858 253:880 256:894 262:911 267:912 268:913 280:948 282:953 285:966 287:514 297:516 298:1016 304:1033 305:1034 311:1044 315:1062 316:1067 320:306 321:1072 323:1077 324:1085",
+          "unmatched_right_counts": {
+            "BLOCK": 34
+          }
+        },
+        "after": {
+          "summary": {
+            "exact": 72,
+            "exact_regulation": 72,
+            "exact_ot": 0,
+            "renumbered_exact": 72,
+            "near_suggestions": 0,
+            "unmatched_left": 0,
+            "unmatched_right": 34,
+            "regulation_class_conflicts": 1,
+            "ot_class_conflicts": 0,
+            "regulation_class_conflict_left_xg_exposure": {
+              "PIT": "0.14118"
+            },
+            "exact_provider_xg_changes": 0,
+            "corrected_xg": null,
+            "status": "HOLD_TEST_ONLY",
+            "production_approved": false,
+            "official_pbp_counted_sog": [
+              24,
+              23
+            ],
+            "official_pbp_header_sog": [
+              24,
+              23
+            ],
+            "official_landing_sog": [
+              24,
+              23
+            ],
+            "excluded_so": 0,
+            "endpoint_sog_consistent": true,
+            "mp_receipt": {
+              "sha256": "7b0aa3c99818ad9ccf5015a61d26833ac44276777a83e2acd0c935102afe76ee",
+              "bytes": 8432071,
+              "status": 200,
+              "utc": "2026-12-30T06:09:03+00:00",
+              "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+            },
+            "nhl_receipts": [
+              {
+                "sha256": "918d54f1da58890082f047d76a157d06fa35e7dcaad69f545436adf122f99b14",
+                "bytes": 18418,
+                "status": 200,
+                "utc": "2026-12-30T06:10:30+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020540/landing",
+                "game": 2026020540,
+                "kind": "landing"
+              },
+              {
+                "sha256": "25b480fdd03242fa01d2d38a81da2c794e025ad3a68a7c6849c8372153446910",
+                "bytes": 135627,
+                "status": 200,
+                "utc": "2026-12-30T06:10:30+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020540/play-by-play",
+                "game": 2026020540,
+                "kind": "play-by-play"
+              }
+            ]
+          },
+          "unmatched_left": [],
+          "unmatched_right": [],
+          "all_pairs_sha256": "3ea48c519d7da2d3a57336884d2edb20e7909fff4f54bf098dda18fb47c23b54",
+          "exceptions": [
+            {
+              "left": 133,
+              "right": 572,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 2,
+              "team": "PIT",
+              "player": 8471724,
+              "time_before": 1381,
+              "time_after": 1381,
+              "coordinates_before": [
+                "-62",
+                "6"
+              ],
+              "coordinates_after": [
+                "-62",
+                "6"
+              ],
+              "left_class": "MISS",
+              "right_class": "SHOT",
+              "class_conflict": true,
+              "left_xg": "0.14118",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            }
+          ],
+          "exact_pair_ids": "15:83 25:116 30:123 31:251 32:126 33:128 34:130 52:190 54:301 55:252 60:212 69:18 70:253 79:237 82:246 95:437 98:451 103:459 113:498 116:302 119:554 133:572 135:574 140:597 147:612 148:613 149:614 157:645 168:681 169:683 177:708 180:714 181:254 187:726 188:727 191:734 193:742 194:745 198:761 199:762 203:773 208:781 213:803 218:809 219:810 227:832 231:844 235:849 237:851 238:303 239:304 242:858 253:880 256:894 262:911 267:912 268:913 280:948 282:953 285:966 287:514 297:516 298:1016 304:1033 305:1034 311:1044 315:1062 316:1067 320:306 321:1072 323:1077 324:1085",
+          "unmatched_right_counts": {
+            "BLOCK": 34
+          }
+        }
+      },
+      "alignment_unchanged": true
+    },
+    "2026020542": {
+      "mp_revision": {
+        "exact": 97,
+        "exact_regulation": 89,
+        "exact_ot": 8,
+        "renumbered_exact": 0,
+        "near_suggestions": 0,
+        "unmatched_left": 0,
+        "unmatched_right": 0,
+        "regulation_class_conflicts": 0,
+        "ot_class_conflicts": 0,
+        "regulation_class_conflict_left_xg_exposure": {},
+        "exact_provider_xg_changes": 0,
+        "corrected_xg": null,
+        "status": "HOLD_TEST_ONLY",
+        "production_approved": false
+      },
+      "versions": {
+        "before": {
+          "summary": {
+            "exact": 97,
+            "exact_regulation": 89,
+            "exact_ot": 8,
+            "renumbered_exact": 97,
+            "near_suggestions": 0,
+            "unmatched_left": 0,
+            "unmatched_right": 26,
+            "regulation_class_conflicts": 1,
+            "ot_class_conflicts": 0,
+            "regulation_class_conflict_left_xg_exposure": {
+              "WPG": "0.00637"
+            },
+            "exact_provider_xg_changes": 0,
+            "corrected_xg": null,
+            "status": "HOLD_TEST_ONLY",
+            "production_approved": false,
+            "official_pbp_counted_sog": [
+              35,
+              33
+            ],
+            "official_pbp_header_sog": [
+              35,
+              33
+            ],
+            "official_landing_sog": [
+              35,
+              33
+            ],
+            "excluded_so": 5,
+            "endpoint_sog_consistent": true,
+            "mp_receipt": {
+              "sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+              "bytes": 8349442,
+              "status": 200,
+              "utc": "2026-12-29T06:30:50.208462+00:00",
+              "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+            },
+            "nhl_receipts": [
+              {
+                "sha256": "6ca9e39a4e0afa56746ee17c369cf366e721c9d00248f2d46e162020c3545a6b",
+                "bytes": 9404,
+                "status": 200,
+                "utc": "2026-12-29T06:31:51.241097+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020542/landing",
+                "game": 2026020542,
+                "kind": "landing"
+              },
+              {
+                "sha256": "595f7eb0fe886b12b368b0ae5e568659efcc3483b22de7ce0aa05a5b47b74672",
+                "bytes": 125339,
+                "status": 200,
+                "utc": "2026-12-29T06:31:51.111832+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020542/play-by-play",
+                "game": 2026020542,
+                "kind": "play-by-play"
+              }
+            ]
+          },
+          "unmatched_left": [],
+          "unmatched_right": [
+            {
+              "id": 259,
+              "period": 4,
+              "team": "STL",
+              "event": "SHOT",
+              "xg": null,
+              "candidates": [],
+              "reason": "NO_PHYSICAL_CANDIDATE"
+            }
+          ],
+          "all_pairs_sha256": "8e4db7b65098343c2207d0ba1d3b3494fd4a0228693d15d81634843ac5ffdbc0",
+          "exceptions": [
+            {
+              "left": 153,
+              "right": 681,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 2,
+              "team": "WPG",
+              "player": 8476480,
+              "time_before": 1901,
+              "time_after": 1901,
+              "coordinates_before": [
+                "61",
+                "40"
+              ],
+              "coordinates_after": [
+                "61",
+                "40"
+              ],
+              "left_class": "MISS",
+              "right_class": "SHOT",
+              "class_conflict": true,
+              "left_xg": "0.00637",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            }
+          ],
+          "exact_pair_ids": "6:57 9:60 14:83 17:98 22:107 28:121 32:126 34:129 36:137 39:251 41:201 48:252 52:301 56:314 61:322 66:329 68:338 69:339 70:341 75:368 79:389 83:398 90:418 91:419 92:420 93:424 99:445 102:453 105:456 106:463 115:479 118:483 121:486 125:500 129:563 135:576 137:590 142:653 143:654 144:655 146:658 151:672 153:681 157:690 158:699 160:705 161:706 162:708 168:719 169:722 170:724 174:731 176:740 179:152 180:749 181:751 184:253 186:773 189:778 190:782 197:805 199:813 200:814 201:816 205:833 207:837 210:848 211:901 213:912 214:254 218:918 219:153 223:920 229:937 230:940 231:154 232:948 237:966 242:981 243:982 245:992 249:1008 251:1032 255:1038 259:255 266:1085 269:1098 272:1105 273:1107 280:1130 283:1137 285:1138 288:1148 289:1153 292:1162 293:1164 294:1165",
+          "unmatched_right_counts": {
+            "BLOCK": 25,
+            "SHOT": 1
+          }
+        },
+        "after": {
+          "summary": {
+            "exact": 97,
+            "exact_regulation": 89,
+            "exact_ot": 8,
+            "renumbered_exact": 97,
+            "near_suggestions": 0,
+            "unmatched_left": 0,
+            "unmatched_right": 26,
+            "regulation_class_conflicts": 1,
+            "ot_class_conflicts": 0,
+            "regulation_class_conflict_left_xg_exposure": {
+              "WPG": "0.00637"
+            },
+            "exact_provider_xg_changes": 0,
+            "corrected_xg": null,
+            "status": "HOLD_TEST_ONLY",
+            "production_approved": false,
+            "official_pbp_counted_sog": [
+              35,
+              33
+            ],
+            "official_pbp_header_sog": [
+              35,
+              33
+            ],
+            "official_landing_sog": [
+              35,
+              33
+            ],
+            "excluded_so": 5,
+            "endpoint_sog_consistent": true,
+            "mp_receipt": {
+              "sha256": "7b0aa3c99818ad9ccf5015a61d26833ac44276777a83e2acd0c935102afe76ee",
+              "bytes": 8432071,
+              "status": 200,
+              "utc": "2026-12-30T06:09:03+00:00",
+              "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+            },
+            "nhl_receipts": [
+              {
+                "sha256": "6ca9e39a4e0afa56746ee17c369cf366e721c9d00248f2d46e162020c3545a6b",
+                "bytes": 9404,
+                "status": 200,
+                "utc": "2026-12-30T06:10:32+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020542/landing",
+                "game": 2026020542,
+                "kind": "landing"
+              },
+              {
+                "sha256": "595f7eb0fe886b12b368b0ae5e568659efcc3483b22de7ce0aa05a5b47b74672",
+                "bytes": 125339,
+                "status": 200,
+                "utc": "2026-12-30T06:10:32+00:00",
+                "url": "https://api-web.nhle.com/v1/gamecenter/2026020542/play-by-play",
+                "game": 2026020542,
+                "kind": "play-by-play"
+              }
+            ]
+          },
+          "unmatched_left": [],
+          "unmatched_right": [
+            {
+              "id": 259,
+              "period": 4,
+              "team": "STL",
+              "event": "SHOT",
+              "xg": null,
+              "candidates": [],
+              "reason": "NO_PHYSICAL_CANDIDATE"
+            }
+          ],
+          "all_pairs_sha256": "8e4db7b65098343c2207d0ba1d3b3494fd4a0228693d15d81634843ac5ffdbc0",
+          "exceptions": [
+            {
+              "left": 153,
+              "right": 681,
+              "mode": "EXACT_UNIQUE_PHYSICAL",
+              "period": 2,
+              "team": "WPG",
+              "player": 8476480,
+              "time_before": 1901,
+              "time_after": 1901,
+              "coordinates_before": [
+                "61",
+                "40"
+              ],
+              "coordinates_after": [
+                "61",
+                "40"
+              ],
+              "left_class": "MISS",
+              "right_class": "SHOT",
+              "class_conflict": true,
+              "left_xg": "0.00637",
+              "right_xg": null,
+              "provider_xg_delta": null,
+              "corrected_xg": null
+            }
+          ],
+          "exact_pair_ids": "6:57 9:60 14:83 17:98 22:107 28:121 32:126 34:129 36:137 39:251 41:201 48:252 52:301 56:314 61:322 66:329 68:338 69:339 70:341 75:368 79:389 83:398 90:418 91:419 92:420 93:424 99:445 102:453 105:456 106:463 115:479 118:483 121:486 125:500 129:563 135:576 137:590 142:653 143:654 144:655 146:658 151:672 153:681 157:690 158:699 160:705 161:706 162:708 168:719 169:722 170:724 174:731 176:740 179:152 180:749 181:751 184:253 186:773 189:778 190:782 197:805 199:813 200:814 201:816 205:833 207:837 210:848 211:901 213:912 214:254 218:918 219:153 223:920 229:937 230:940 231:154 232:948 237:966 242:981 243:982 245:992 249:1008 251:1032 255:1038 259:255 266:1085 269:1098 272:1105 273:1107 280:1130 283:1137 285:1138 288:1148 289:1153 292:1162 293:1164 294:1165",
+          "unmatched_right_counts": {
+            "BLOCK": 25,
+            "SHOT": 1
+          }
+        }
+      },
+      "alignment_unchanged": true
+    }
+  },
+  "new_accepted": 0,
+  "corrected_xg": null,
+  "production_approved": false,
+  "odds_papi_credits": 0,
+  "full_report_sha256": "3046c70d56a3f71df011144bff81d22e74db90d47b8427fae82501160b888cb2",
+  "nine_latest_totals": {
+    "exact": 759,
+    "exact_regulation": 742,
+    "exact_ot": 17,
+    "near_suggestions": 0,
+    "unmatched_left": 0,
+    "unmatched_right": 255,
+    "regulation_class_conflicts": 13,
+    "ot_class_conflicts": 0
+  },
+  "nine_latest_class_directions": {
+    "SHOT_TO_MISS": 3,
+    "MISS_TO_SHOT": 10
+  },
+  "nine_latest_unmatched_nhl": {
+    "BLOCK": 253,
+    "SHOT": 2
+  },
+  "nine_latest_class_conflict_xg_exposure": "0.59024"
+}
