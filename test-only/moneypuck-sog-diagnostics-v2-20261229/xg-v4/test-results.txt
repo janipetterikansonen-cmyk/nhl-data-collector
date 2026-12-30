@@ -1,0 +1,24 @@
+test_ambiguous (__main__.Tests.test_ambiguous) ... ok
+test_baseline (__main__.Tests.test_baseline) ... ok
+test_exact (__main__.Tests.test_exact) ... ok
+test_exposure_union (__main__.Tests.test_exposure_union) ... ok
+test_hold (__main__.Tests.test_hold) ... ok
+test_missing_field (__main__.Tests.test_missing_field) ... ok
+test_nhl_intervening_event (__main__.Tests.test_nhl_intervening_event) ... ok
+test_no_mutation (__main__.Tests.test_no_mutation) ... ok
+test_ot_separation (__main__.Tests.test_ot_separation) ... ok
+test_real_cohort (__main__.Tests.test_real_cohort) ... ok
+test_unmatched (__main__.Tests.test_unmatched) ... ok
+test_wrong_event (__main__.Tests.test_wrong_event) ... ok
+test_wrong_order (__main__.Tests.test_wrong_order) ... ok
+test_wrong_period (__main__.Tests.test_wrong_period) ... ok
+test_wrong_player (__main__.Tests.test_wrong_player) ... ok
+test_wrong_team (__main__.Tests.test_wrong_team) ... ok
+test_wrong_time (__main__.Tests.test_wrong_time) ... ok
+test_wrong_x (__main__.Tests.test_wrong_x) ... ok
+test_wrong_y (__main__.Tests.test_wrong_y) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.003s
+
+OK

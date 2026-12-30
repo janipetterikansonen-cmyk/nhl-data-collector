@@ -1,0 +1,786 @@
+{
+  "scope": "TEST_ONLY",
+  "source_sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+  "target_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+  "exact_target_source_available": false,
+  "manifest_verified": 95,
+  "reg_exact_pairs": 742,
+  "class_counts": {
+    "SHOT->MISS": 3,
+    "MISS->SHOT": 10
+  },
+  "successors": 2,
+  "type_gaps": 8,
+  "exposed_unique_rows": 23,
+  "totals": {
+    "original_xg_total": "52.82888",
+    "class_original_xg": "0.59024",
+    "successor_original_xg": "0.09843",
+    "type_gap_original_xg": "1.06787",
+    "exposed_original_xg": "1.75654"
+  },
+  "full_sog_target_matches": 7,
+  "full_sog_morning_matches": 7,
+  "baseline_195_equal": 195,
+  "actual_archived_xg_exact": 160,
+  "new_accepted": 0,
+  "production_approved": false,
+  "odds_papi_credits": 0,
+  "games": [
+    {
+      "game": 2026020445,
+      "teams": [
+        "MTL",
+        "TBL"
+      ],
+      "reg_exact_pairs": 70,
+      "class_conflicts": [
+        {
+          "mp": "37009",
+          "nhl": 102,
+          "team": "MTL",
+          "period": 1,
+          "time": 189,
+          "mp_class": "SHOT",
+          "nhl_class": "MISS",
+          "original_xg": "0.07454",
+          "prior_original_xg_equal": true,
+          "shot_type_equal": true
+        }
+      ],
+      "successor_dependencies": [
+        {
+          "predecessor_mp": "37009",
+          "successor_mp": "37010",
+          "predecessor_nhl": 102,
+          "successor_nhl": 106,
+          "seconds": 36,
+          "original_successor_xg": "0.07167"
+        }
+      ],
+      "shot_type_gaps": [],
+      "original_xg_60": {
+        "MTL": "2.13395",
+        "TBL": "3.10669"
+      },
+      "original_xg_total": "5.24064",
+      "class_original_xg": "0.07454",
+      "successor_original_xg": "0.07167",
+      "type_gap_original_xg": "0",
+      "exposed_unique_rows": 2,
+      "exposed_original_xg": "0.14621",
+      "full_mp_sog": {
+        "MTL": 23,
+        "TBL": 19
+      },
+      "hypothetical_full_sog": {
+        "MTL": 22,
+        "TBL": 19
+      },
+      "nhl_morning_pbp_sog": {
+        "MTL": 22,
+        "TBL": 19
+      },
+      "nhl_morning_landing_sog": {
+        "MTL": 22,
+        "TBL": 19
+      },
+      "target_afternoon_sog": {
+        "MTL": 22,
+        "TBL": 19
+      },
+      "class_only_full_sog_matches_target": true,
+      "class_only_full_sog_matches_morning": true,
+      "overtime": {
+        "exact_pairs": 0,
+        "mp_only": [],
+        "nhl_only": [],
+        "class_conflicts": [],
+        "included_in_regulation_xg": false
+      },
+      "relabel_only_xg_delta": "0",
+      "candidate_correction_xg": null,
+      "production_approved": false,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020447,
+      "teams": [
+        "UTA",
+        "WPG"
+      ],
+      "reg_exact_pairs": 88,
+      "class_conflicts": [
+        {
+          "mp": "37212",
+          "nhl": 785,
+          "team": "WPG",
+          "period": 2,
+          "time": 2334,
+          "mp_class": "MISS",
+          "nhl_class": "SHOT",
+          "original_xg": "0.04178",
+          "prior_original_xg_equal": true,
+          "shot_type_equal": true
+        },
+        {
+          "mp": "37230",
+          "nhl": 984,
+          "team": "UTA",
+          "period": 3,
+          "time": 3130,
+          "mp_class": "MISS",
+          "nhl_class": "SHOT",
+          "original_xg": "0.00942",
+          "prior_original_xg_equal": true,
+          "shot_type_equal": true
+        }
+      ],
+      "successor_dependencies": [
+        {
+          "predecessor_mp": "37230",
+          "successor_mp": "37231",
+          "predecessor_nhl": 984,
+          "successor_nhl": 254,
+          "seconds": 1,
+          "original_successor_xg": "0.02676"
+        }
+      ],
+      "shot_type_gaps": [
+        {
+          "mp": "37154",
+          "nhl": 103,
+          "mp_type": "",
+          "nhl_type": "bat",
+          "original_xg": "0.18236"
+        }
+      ],
+      "original_xg_60": {
+        "UTA": "3.94824",
+        "WPG": "2.89084"
+      },
+      "original_xg_total": "6.83908",
+      "class_original_xg": "0.05120",
+      "successor_original_xg": "0.02676",
+      "type_gap_original_xg": "0.18236",
+      "exposed_unique_rows": 4,
+      "exposed_original_xg": "0.26032",
+      "full_mp_sog": {
+        "UTA": 38,
+        "WPG": 30
+      },
+      "hypothetical_full_sog": {
+        "UTA": 39,
+        "WPG": 31
+      },
+      "nhl_morning_pbp_sog": {
+        "UTA": 39,
+        "WPG": 32
+      },
+      "nhl_morning_landing_sog": {
+        "UTA": 39,
+        "WPG": 32
+      },
+      "target_afternoon_sog": {
+        "UTA": 39,
+        "WPG": 32
+      },
+      "class_only_full_sog_matches_target": false,
+      "class_only_full_sog_matches_morning": false,
+      "overtime": {
+        "exact_pairs": 9,
+        "mp_only": [],
+        "nhl_only": [
+          {
+            "uid": 1431,
+            "order": 842,
+            "period": 4,
+            "time": 3891,
+            "team": "WPG",
+            "player": 8476460,
+            "x": 87,
+            "y": 6,
+            "event": "SHOT"
+          }
+        ],
+        "class_conflicts": [],
+        "included_in_regulation_xg": false
+      },
+      "relabel_only_xg_delta": "0",
+      "candidate_correction_xg": null,
+      "production_approved": false,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020450,
+      "teams": [
+        "DET",
+        "COL"
+      ],
+      "reg_exact_pairs": 85,
+      "class_conflicts": [
+        {
+          "mp": "37425",
+          "nhl": 153,
+          "team": "DET",
+          "period": 1,
+          "time": 556,
+          "mp_class": "MISS",
+          "nhl_class": "SHOT",
+          "original_xg": "0.00498",
+          "prior_original_xg_equal": true,
+          "shot_type_equal": true
+        },
+        {
+          "mp": "37483",
+          "nhl": 921,
+          "team": "COL",
+          "period": 3,
+          "time": 3152,
+          "mp_class": "MISS",
+          "nhl_class": "SHOT",
+          "original_xg": "0.15471",
+          "prior_original_xg_equal": true,
+          "shot_type_equal": true
+        }
+      ],
+      "successor_dependencies": [],
+      "shot_type_gaps": [
+        {
+          "mp": "37443",
+          "nhl": 155,
+          "mp_type": "",
+          "nhl_type": "poke",
+          "original_xg": "0.02073"
+        },
+        {
+          "mp": "37476",
+          "nhl": 159,
+          "mp_type": "",
+          "nhl_type": "poke",
+          "original_xg": "0.05848"
+        }
+      ],
+      "original_xg_60": {
+        "DET": "1.99737",
+        "COL": "3.68404"
+      },
+      "original_xg_total": "5.68141",
+      "class_original_xg": "0.15969",
+      "successor_original_xg": "0",
+      "type_gap_original_xg": "0.07921",
+      "exposed_unique_rows": 4,
+      "exposed_original_xg": "0.23890",
+      "full_mp_sog": {
+        "DET": 31,
+        "COL": 25
+      },
+      "hypothetical_full_sog": {
+        "DET": 32,
+        "COL": 26
+      },
+      "nhl_morning_pbp_sog": {
+        "DET": 32,
+        "COL": 26
+      },
+      "nhl_morning_landing_sog": {
+        "DET": 32,
+        "COL": 26
+      },
+      "target_afternoon_sog": {
+        "DET": 32,
+        "COL": 26
+      },
+      "class_only_full_sog_matches_target": true,
+      "class_only_full_sog_matches_morning": true,
+      "overtime": {
+        "exact_pairs": 0,
+        "mp_only": [],
+        "nhl_only": [],
+        "class_conflicts": [],
+        "included_in_regulation_xg": false
+      },
+      "relabel_only_xg_delta": "0",
+      "candidate_correction_xg": null,
+      "production_approved": false,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020451,
+      "teams": [
+        "NYR",
+        "SJS"
+      ],
+      "reg_exact_pairs": 81,
+      "class_conflicts": [
+        {
+          "mp": "37518",
+          "nhl": 407,
+          "team": "NYR",
+          "period": 1,
+          "time": 1138,
+          "mp_class": "MISS",
+          "nhl_class": "SHOT",
+          "original_xg": "0.04273",
+          "prior_original_xg_equal": true,
+          "shot_type_equal": true
+        },
+        {
+          "mp": "37535",
+          "nhl": 618,
+          "team": "NYR",
+          "period": 2,
+          "time": 1811,
+          "mp_class": "MISS",
+          "nhl_class": "SHOT",
+          "original_xg": "0.03192",
+          "prior_original_xg_equal": true,
+          "shot_type_equal": true
+        },
+        {
+          "mp": "37557",
+          "nhl": 872,
+          "team": "SJS",
+          "period": 3,
+          "time": 2708,
+          "mp_class": "MISS",
+          "nhl_class": "SHOT",
+          "original_xg": "0.0222",
+          "prior_original_xg_equal": true,
+          "shot_type_equal": true
+        }
+      ],
+      "successor_dependencies": [],
+      "shot_type_gaps": [],
+      "original_xg_60": {
+        "NYR": "3.33511",
+        "SJS": "3.39272"
+      },
+      "original_xg_total": "6.72783",
+      "class_original_xg": "0.09685",
+      "successor_original_xg": "0",
+      "type_gap_original_xg": "0",
+      "exposed_unique_rows": 3,
+      "exposed_original_xg": "0.09685",
+      "full_mp_sog": {
+        "NYR": 28,
+        "SJS": 24
+      },
+      "hypothetical_full_sog": {
+        "NYR": 30,
+        "SJS": 25
+      },
+      "nhl_morning_pbp_sog": {
+        "NYR": 30,
+        "SJS": 25
+      },
+      "nhl_morning_landing_sog": {
+        "NYR": 30,
+        "SJS": 25
+      },
+      "target_afternoon_sog": {
+        "NYR": 30,
+        "SJS": 25
+      },
+      "class_only_full_sog_matches_target": true,
+      "class_only_full_sog_matches_morning": true,
+      "overtime": {
+        "exact_pairs": 0,
+        "mp_only": [],
+        "nhl_only": [],
+        "class_conflicts": [],
+        "included_in_regulation_xg": false
+      },
+      "relabel_only_xg_delta": "0",
+      "candidate_correction_xg": null,
+      "production_approved": false,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020458,
+      "teams": [
+        "VGK",
+        "UTA"
+      ],
+      "reg_exact_pairs": 92,
+      "class_conflicts": [
+        {
+          "mp": "38109",
+          "nhl": 539,
+          "team": "VGK",
+          "period": 2,
+          "time": 1566,
+          "mp_class": "SHOT",
+          "nhl_class": "MISS",
+          "original_xg": "0.00774",
+          "prior_original_xg_equal": true,
+          "shot_type_equal": true
+        }
+      ],
+      "successor_dependencies": [],
+      "shot_type_gaps": [
+        {
+          "mp": "38151",
+          "nhl": 946,
+          "mp_type": "",
+          "nhl_type": "poke",
+          "original_xg": "0.01496"
+        }
+      ],
+      "original_xg_60": {
+        "VGK": "3.63308",
+        "UTA": "2.44603"
+      },
+      "original_xg_total": "6.07911",
+      "class_original_xg": "0.00774",
+      "successor_original_xg": "0",
+      "type_gap_original_xg": "0.01496",
+      "exposed_unique_rows": 2,
+      "exposed_original_xg": "0.02270",
+      "full_mp_sog": {
+        "VGK": 34,
+        "UTA": 23
+      },
+      "hypothetical_full_sog": {
+        "VGK": 33,
+        "UTA": 23
+      },
+      "nhl_morning_pbp_sog": {
+        "VGK": 33,
+        "UTA": 23
+      },
+      "nhl_morning_landing_sog": {
+        "VGK": 33,
+        "UTA": 23
+      },
+      "target_afternoon_sog": {
+        "VGK": 33,
+        "UTA": 23
+      },
+      "class_only_full_sog_matches_target": true,
+      "class_only_full_sog_matches_morning": true,
+      "overtime": {
+        "exact_pairs": 0,
+        "mp_only": [],
+        "nhl_only": [],
+        "class_conflicts": [],
+        "included_in_regulation_xg": false
+      },
+      "relabel_only_xg_delta": "0",
+      "candidate_correction_xg": null,
+      "production_approved": false,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020459,
+      "teams": [
+        "LAK",
+        "MIN"
+      ],
+      "reg_exact_pairs": 82,
+      "class_conflicts": [
+        {
+          "mp": "38212",
+          "nhl": 722,
+          "team": "MIN",
+          "period": 2,
+          "time": 2061,
+          "mp_class": "SHOT",
+          "nhl_class": "MISS",
+          "original_xg": "0.00941",
+          "prior_original_xg_equal": true,
+          "shot_type_equal": true
+        }
+      ],
+      "successor_dependencies": [],
+      "shot_type_gaps": [],
+      "original_xg_60": {
+        "LAK": "1.71611",
+        "MIN": "4.48619"
+      },
+      "original_xg_total": "6.20230",
+      "class_original_xg": "0.00941",
+      "successor_original_xg": "0",
+      "type_gap_original_xg": "0",
+      "exposed_unique_rows": 1,
+      "exposed_original_xg": "0.00941",
+      "full_mp_sog": {
+        "LAK": 23,
+        "MIN": 30
+      },
+      "hypothetical_full_sog": {
+        "LAK": 23,
+        "MIN": 29
+      },
+      "nhl_morning_pbp_sog": {
+        "LAK": 23,
+        "MIN": 29
+      },
+      "nhl_morning_landing_sog": {
+        "LAK": 23,
+        "MIN": 29
+      },
+      "target_afternoon_sog": {
+        "LAK": 23,
+        "MIN": 29
+      },
+      "class_only_full_sog_matches_target": true,
+      "class_only_full_sog_matches_morning": true,
+      "overtime": {
+        "exact_pairs": 0,
+        "mp_only": [],
+        "nhl_only": [],
+        "class_conflicts": [],
+        "included_in_regulation_xg": false
+      },
+      "relabel_only_xg_delta": "0",
+      "candidate_correction_xg": null,
+      "production_approved": false,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020528,
+      "teams": [
+        "NYR",
+        "CBJ"
+      ],
+      "reg_exact_pairs": 83,
+      "class_conflicts": [
+        {
+          "mp": "43972",
+          "nhl": 811,
+          "team": "CBJ",
+          "period": 3,
+          "time": 2463,
+          "mp_class": "MISS",
+          "nhl_class": "SHOT",
+          "original_xg": "0.04326",
+          "prior_original_xg_equal": true,
+          "shot_type_equal": true
+        }
+      ],
+      "successor_dependencies": [],
+      "shot_type_gaps": [
+        {
+          "mp": "43995",
+          "nhl": 966,
+          "mp_type": "",
+          "nhl_type": "between-legs",
+          "original_xg": "0.03188"
+        }
+      ],
+      "original_xg_60": {
+        "NYR": "2.45533",
+        "CBJ": "2.48908"
+      },
+      "original_xg_total": "4.94441",
+      "class_original_xg": "0.04326",
+      "successor_original_xg": "0",
+      "type_gap_original_xg": "0.03188",
+      "exposed_unique_rows": 2,
+      "exposed_original_xg": "0.07514",
+      "full_mp_sog": {
+        "NYR": 32,
+        "CBJ": 22
+      },
+      "hypothetical_full_sog": {
+        "NYR": 32,
+        "CBJ": 23
+      },
+      "nhl_morning_pbp_sog": {
+        "NYR": 32,
+        "CBJ": 23
+      },
+      "nhl_morning_landing_sog": {
+        "NYR": 32,
+        "CBJ": 23
+      },
+      "target_afternoon_sog": {
+        "NYR": 32,
+        "CBJ": 23
+      },
+      "class_only_full_sog_matches_target": true,
+      "class_only_full_sog_matches_morning": true,
+      "overtime": {
+        "exact_pairs": 0,
+        "mp_only": [],
+        "nhl_only": [],
+        "class_conflicts": [],
+        "included_in_regulation_xg": false
+      },
+      "relabel_only_xg_delta": "0",
+      "candidate_correction_xg": null,
+      "production_approved": false,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020540,
+      "teams": [
+        "PIT",
+        "TBL"
+      ],
+      "reg_exact_pairs": 72,
+      "class_conflicts": [
+        {
+          "mp": "44833",
+          "nhl": 572,
+          "team": "PIT",
+          "period": 2,
+          "time": 1381,
+          "mp_class": "MISS",
+          "nhl_class": "SHOT",
+          "original_xg": "0.14118",
+          "prior_original_xg_equal": true,
+          "shot_type_equal": true
+        }
+      ],
+      "successor_dependencies": [],
+      "shot_type_gaps": [
+        {
+          "mp": "44830",
+          "nhl": 498,
+          "mp_type": "",
+          "nhl_type": "poke",
+          "original_xg": "0.18014"
+        }
+      ],
+      "original_xg_60": {
+        "PIT": "3.13365",
+        "TBL": "2.61866"
+      },
+      "original_xg_total": "5.75231",
+      "class_original_xg": "0.14118",
+      "successor_original_xg": "0",
+      "type_gap_original_xg": "0.18014",
+      "exposed_unique_rows": 2,
+      "exposed_original_xg": "0.32132",
+      "full_mp_sog": {
+        "PIT": 23,
+        "TBL": 23
+      },
+      "hypothetical_full_sog": {
+        "PIT": 24,
+        "TBL": 23
+      },
+      "nhl_morning_pbp_sog": {
+        "PIT": 24,
+        "TBL": 23
+      },
+      "nhl_morning_landing_sog": {
+        "PIT": 24,
+        "TBL": 23
+      },
+      "target_afternoon_sog": {
+        "PIT": 24,
+        "TBL": 23
+      },
+      "class_only_full_sog_matches_target": true,
+      "class_only_full_sog_matches_morning": true,
+      "overtime": {
+        "exact_pairs": 0,
+        "mp_only": [],
+        "nhl_only": [],
+        "class_conflicts": [],
+        "included_in_regulation_xg": false
+      },
+      "relabel_only_xg_delta": "0",
+      "candidate_correction_xg": null,
+      "production_approved": false,
+      "status": "HOLD"
+    },
+    {
+      "game": 2026020542,
+      "teams": [
+        "STL",
+        "WPG"
+      ],
+      "reg_exact_pairs": 89,
+      "class_conflicts": [
+        {
+          "mp": "45084",
+          "nhl": 681,
+          "team": "WPG",
+          "period": 2,
+          "time": 1901,
+          "mp_class": "MISS",
+          "nhl_class": "SHOT",
+          "original_xg": "0.00637",
+          "prior_original_xg_equal": true,
+          "shot_type_equal": true
+        }
+      ],
+      "successor_dependencies": [],
+      "shot_type_gaps": [
+        {
+          "mp": "45065",
+          "nhl": 419,
+          "mp_type": "",
+          "nhl_type": "bat",
+          "original_xg": "0.00437"
+        },
+        {
+          "mp": "45117",
+          "nhl": 154,
+          "mp_type": "",
+          "nhl_type": "bat",
+          "original_xg": "0.57495"
+        }
+      ],
+      "original_xg_60": {
+        "STL": "2.64563",
+        "WPG": "2.71616"
+      },
+      "original_xg_total": "5.36179",
+      "class_original_xg": "0.00637",
+      "successor_original_xg": "0",
+      "type_gap_original_xg": "0.57932",
+      "exposed_unique_rows": 3,
+      "exposed_original_xg": "0.58569",
+      "full_mp_sog": {
+        "STL": 34,
+        "WPG": 32
+      },
+      "hypothetical_full_sog": {
+        "STL": 34,
+        "WPG": 33
+      },
+      "nhl_morning_pbp_sog": {
+        "STL": 35,
+        "WPG": 33
+      },
+      "nhl_morning_landing_sog": {
+        "STL": 35,
+        "WPG": 33
+      },
+      "target_afternoon_sog": {
+        "STL": 35,
+        "WPG": 32
+      },
+      "class_only_full_sog_matches_target": false,
+      "class_only_full_sog_matches_morning": false,
+      "overtime": {
+        "exact_pairs": 8,
+        "mp_only": [],
+        "nhl_only": [
+          {
+            "uid": 259,
+            "order": 854,
+            "period": 4,
+            "time": 3887,
+            "team": "STL",
+            "player": 8482077,
+            "x": -72,
+            "y": 1,
+            "event": "SHOT"
+          }
+        ],
+        "class_conflicts": [],
+        "included_in_regulation_xg": false
+      },
+      "relabel_only_xg_delta": "0",
+      "candidate_correction_xg": null,
+      "production_approved": false,
+      "status": "HOLD"
+    }
+  ]
+}
