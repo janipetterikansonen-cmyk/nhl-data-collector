@@ -1,0 +1,260 @@
+{
+  "approved_nhl_requests": 0,
+  "matrix_sha256": "043fdc09234957551a5e3e50d72ad353354f1a31000e7af9a5b7343c55d6fb21",
+  "no_new_pbp_or_shift_requests": true,
+  "no_new_snapshots": true,
+  "no_retries": true,
+  "odds_papi_credits": 0,
+  "original_gate_unchanged": true,
+  "ot_so_hold": [
+    {
+      "date": "2026-10-13",
+      "gameId": 2026020094,
+      "jersey": 89,
+      "last_period_type": "SO",
+      "match": "SEA@PHI",
+      "pins": {
+        "lineage_sha256": "d742842a07cc3e4ca9c47fce8738dd87053dc7c065810c95d1672751bec5e364",
+        "pbp_sha256": "b5a4b1ecb58d0820d3fe22ecd63620b9e6a686cd535d54f84b451626f9bd5001",
+        "raw_sha256": "c3445ce5a84db945da7c6ece9b3d366935e4b53179efe151434416153c6bc556",
+        "shift_key_sha256": "0179a149fcef2949ce4756f2935753f9d25dcbf75a77fdce8713e9bb7f126732",
+        "shift_sha256": "9e5bcda237cf0b70108987fded62ae7918735816c01362bf78aa21a60114fce7"
+      },
+      "playerId": 8477919,
+      "roster_name": "Frederick Gaudreau",
+      "source_archive": "batch-01.zip",
+      "source_archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "source_name": "Freddy Gaudreau",
+      "teamId": 55
+    },
+    {
+      "date": "2026-10-15",
+      "gameId": 2026020111,
+      "jersey": 89,
+      "last_period_type": "OT",
+      "match": "SEA@TBL",
+      "pins": {
+        "lineage_sha256": "7306f0cee553f5bd2d650754e6a4471c623b1a0a75596713017448d4ed7a62c6",
+        "pbp_sha256": "6600eb7576e2357b046a231d11df3e4b65efbe66c95a69ad50aa03685b37affd",
+        "raw_sha256": "c1fd50201d729031e7dc499fe4ed729adb004462b84c4ebbadb87f0c41b4c017",
+        "shift_key_sha256": "83ddbeb084f7d08755311ac8d49ca43b884b6060eeef6bb778d54ba23023c884",
+        "shift_sha256": "df37b97fedd33bd1c3d199227604e4044db58d72791580b65e2ea430b42be769"
+      },
+      "playerId": 8477919,
+      "roster_name": "Frederick Gaudreau",
+      "source_archive": "batch-01.zip",
+      "source_archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "source_name": "Freddy Gaudreau",
+      "teamId": 55
+    },
+    {
+      "date": "2026-10-15",
+      "gameId": 2026020111,
+      "jersey": 25,
+      "last_period_type": "OT",
+      "match": "SEA@TBL",
+      "pins": {
+        "lineage_sha256": "7306f0cee553f5bd2d650754e6a4471c623b1a0a75596713017448d4ed7a62c6",
+        "pbp_sha256": "6600eb7576e2357b046a231d11df3e4b65efbe66c95a69ad50aa03685b37affd",
+        "raw_sha256": "c1fd50201d729031e7dc499fe4ed729adb004462b84c4ebbadb87f0c41b4c017",
+        "shift_key_sha256": "9998182bc253c040079c2ef9731f46082fdbf035f3a63cea018519829a54d40e",
+        "shift_sha256": "df37b97fedd33bd1c3d199227604e4044db58d72791580b65e2ea430b42be769"
+      },
+      "playerId": 8479705,
+      "roster_name": "Jeffrey Viel",
+      "source_archive": "batch-01.zip",
+      "source_archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "source_name": "Jeff Viel",
+      "teamId": 14
+    },
+    {
+      "date": "2026-10-15",
+      "gameId": 2026020112,
+      "jersey": 31,
+      "last_period_type": "OT",
+      "match": "VAN@FLA",
+      "pins": {
+        "lineage_sha256": "17d35c8e4d4687f0ea0a387171f6169f400a7a548da41a325c9c4757ed07ff62",
+        "pbp_sha256": "f91c527814246322b1ef42c5d84ceb6229147908cf29f4dee349f0858f370492",
+        "raw_sha256": "0e0caadba7e94736f0498eac30d80d751bcc7d67b1c12d9b13b04ac6a7f216bf",
+        "shift_key_sha256": "dc4eaeb52ca3f33ee364c6c64cecfc2de35b78bbb00187d8ceded4b94a4ac468",
+        "shift_sha256": "9835f6071107084a95ebed8382d05a11487058802591c207ecf9c5a8598680de"
+      },
+      "playerId": 8482447,
+      "roster_name": "Leevi Meriläinen",
+      "source_archive": "batch-01.zip",
+      "source_archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "source_name": "Leevi Merilainen",
+      "teamId": 23
+    },
+    {
+      "date": "2026-10-15",
+      "gameId": 2026020112,
+      "jersey": 88,
+      "last_period_type": "OT",
+      "match": "VAN@FLA",
+      "pins": {
+        "lineage_sha256": "17d35c8e4d4687f0ea0a387171f6169f400a7a548da41a325c9c4757ed07ff62",
+        "pbp_sha256": "f91c527814246322b1ef42c5d84ceb6229147908cf29f4dee349f0858f370492",
+        "raw_sha256": "0e0caadba7e94736f0498eac30d80d751bcc7d67b1c12d9b13b04ac6a7f216bf",
+        "shift_key_sha256": "1670fead57c57e0c333314e726bf4c4e778faa2a8ba631bb48895e201e0f986c",
+        "shift_sha256": "9835f6071107084a95ebed8382d05a11487058802591c207ecf9c5a8598680de"
+      },
+      "playerId": 8483476,
+      "roster_name": "Jonathan Lekkerimäki",
+      "source_archive": "batch-01.zip",
+      "source_archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "source_name": "Jonathan Lekkerimaki",
+      "teamId": 23
+    },
+    {
+      "date": "2026-10-15",
+      "gameId": 2026020114,
+      "jersey": 27,
+      "last_period_type": "OT",
+      "match": "WPG@CHI",
+      "pins": {
+        "lineage_sha256": "61fd96235a2594336ed6ff005d0a70eb35323cd8a6729004a89425e1ab46503f",
+        "pbp_sha256": "4d47ac6e94f300763acb2a5c3ba9d917b274b3e30bd3205f181beb878ffa6ccb",
+        "raw_sha256": "36cd52772e6e3441468c5134f25e2d542d2bb135e0c5dd66fb329492062fd52d",
+        "shift_key_sha256": "6670f15ee1aad6f1b68ec688c436cfe914affe0e9dbd10e3bc0124c6ed1eb290",
+        "shift_sha256": "63ff505a193b86f23d8d9c796d157e9df1d18a5ddf4c9c719f8e0d80b10305b3"
+      },
+      "playerId": 8482765,
+      "roster_name": "Isak Rosen",
+      "source_archive": "batch-01.zip",
+      "source_archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "source_name": "Isak RosÃ©n",
+      "teamId": 52
+    },
+    {
+      "date": "2026-10-20",
+      "gameId": 2026020147,
+      "jersey": 17,
+      "last_period_type": "OT",
+      "match": "BOS@DAL",
+      "pins": {
+        "lineage_sha256": "e2e1d68f31cbdb65fd764d01f7c655cc12163becdd99ff5c22147389ce1c39e8",
+        "pbp_sha256": "4d0261b9db83f36141af82e167cc66c5c70314ed0468232afd72bec84ce1fbb3",
+        "raw_sha256": "47ead20476673cb3fdb50f40fffbf8691eee0007ea118efa6abd301603b08877",
+        "shift_key_sha256": "ce2edd37f690b654456eee79c39ab7f1f7486040e29a013fad0976c3ebd714c4",
+        "shift_sha256": "bf7074b023aabff428b4c4c1128ac3fb79621912311fe4006321783c26bcbeae"
+      },
+      "playerId": 8478840,
+      "roster_name": "Will Borgen",
+      "source_archive": "batch-02.zip",
+      "source_archive_sha256": "34dd48069cfc5fb14e3a64645e049f233b2e1bacd3156261e4d2e92d2f361eab",
+      "source_name": "William Borgen",
+      "teamId": 6
+    },
+    {
+      "date": "2026-10-20",
+      "gameId": 2026020149,
+      "jersey": 89,
+      "last_period_type": "SO",
+      "match": "DET@SEA",
+      "pins": {
+        "lineage_sha256": "acb384aa9f29d608aaf7c275be00cc4a33f6c7d8783c878365d3885b6afd1b73",
+        "pbp_sha256": "f43ad929827481176545dd23a228d228539445b631596aa4dd572ae50f34946d",
+        "raw_sha256": "e44ca7bf86bd664783d2a5b8b2dfa23ce928c54831733e18b01d5011ae1d3b2f",
+        "shift_key_sha256": "6891937947f083dc6952e7af9138f219cb7df62969e532719e918d0490614d28",
+        "shift_sha256": "b87b9297fcac17a85a2433919e42ad25ac4d2004d80304c2f19951dfe6204b59"
+      },
+      "playerId": 8477919,
+      "roster_name": "Frederick Gaudreau",
+      "source_archive": "batch-02.zip",
+      "source_archive_sha256": "34dd48069cfc5fb14e3a64645e049f233b2e1bacd3156261e4d2e92d2f361eab",
+      "source_name": "Freddy Gaudreau",
+      "teamId": 55
+    }
+  ],
+  "production_approved": false,
+  "proposed_max_html_gets": 6,
+  "regulation_only": [
+    {
+      "date": "2026-10-17",
+      "gameId": 2026020123,
+      "jersey": 88,
+      "last_period_type": "REG",
+      "match": "VAN@TBL",
+      "pins": {
+        "lineage_sha256": "9f477faa4fa3de64211915044a32dac36eb0d7e2ac75c46a5e39d815bb63fc20",
+        "pbp_sha256": "a0615490dd198fe2c5ae7382258be9ab61015d0f2a4e88509dd3d8abf1a5034e",
+        "raw_sha256": "86cac68a3117162a82cf709e7048fe435e4275ebf0eaa0366adf0a2ad14f049a",
+        "shift_key_sha256": "8258aa937921faa49713e02eac712eb2e9de09f32a112e724ac6863fc8f68604",
+        "shift_sha256": "aae4bbfa890ae9e77dbf93963d7d6ee4942c1823a4b1249c1cab9e7a3fed0c73"
+      },
+      "playerId": 8483476,
+      "proposed_urls": [
+        "https://www.nhl.com/scores/htmlreports/20262027/TH020123.HTM",
+        "https://www.nhl.com/scores/htmlreports/20262027/TV020123.HTM"
+      ],
+      "roster_name": "Jonathan Lekkerimäki",
+      "source_archive": "batch-01.zip",
+      "source_archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "source_name": "Jonathan Lekkerimaki",
+      "teamId": 23,
+      "xg_events_expected": 83
+    },
+    {
+      "date": "2026-10-17",
+      "gameId": 2026020132,
+      "jersey": 17,
+      "last_period_type": "REG",
+      "match": "BOS@LAK",
+      "pins": {
+        "lineage_sha256": "b59484b07c36fc0b32dd854340f6b2c807eaa166c342f92b784bfecb6fc44289",
+        "pbp_sha256": "ec1e2eae0d2910894e19c5b0b4e46ef4e03e0e9b9d217e1490456ac95a2abaee",
+        "raw_sha256": "cc4389da8b28b307fc3fb31afbac8d542320bb71f39b9064986405173c7a92dc",
+        "shift_key_sha256": "6cb5c92d51bb5a3a321c8c16421b0ac3f3c679318dea8c37fa5e54529e1e4a6b",
+        "shift_sha256": "29dce31b19e0b089ca301f305a1eca5f6f4e97526e7b585e8d74cf808fb1a70f"
+      },
+      "playerId": 8478840,
+      "proposed_urls": [
+        "https://www.nhl.com/scores/htmlreports/20262027/TH020132.HTM",
+        "https://www.nhl.com/scores/htmlreports/20262027/TV020132.HTM"
+      ],
+      "roster_name": "Will Borgen",
+      "source_archive": "batch-02.zip",
+      "source_archive_sha256": "34dd48069cfc5fb14e3a64645e049f233b2e1bacd3156261e4d2e92d2f361eab",
+      "source_name": "William Borgen",
+      "teamId": 6,
+      "xg_events_expected": 79
+    },
+    {
+      "date": "2026-10-18",
+      "gameId": 2026020136,
+      "jersey": 55,
+      "last_period_type": "REG",
+      "match": "CAR@CGY",
+      "pins": {
+        "lineage_sha256": "90cc632da82bc39fbec73b34d81ab8f5d090465bb99bb445ddca10d4e3cb31fe",
+        "pbp_sha256": "3cc75685c06dd1e05dc30dc5ed240b9fd3070b82c8d616fdeb612692eef3b684",
+        "raw_sha256": "13172870400377130481f883af2fb9115c2a12d39bd9f4461c8acc7bc4980dc4",
+        "shift_key_sha256": "32b663e7abbb3a95fa203f1c8266012796400ed1e2dd0ab6bb44cc77e0771aac",
+        "shift_sha256": "2e59ee7aeb34abe48c3fc441a7d87d79e8535e92185c998e93dffebc57a39c95"
+      },
+      "playerId": 8478136,
+      "proposed_urls": [
+        "https://www.nhl.com/scores/htmlreports/20262027/TH020136.HTM",
+        "https://www.nhl.com/scores/htmlreports/20262027/TV020136.HTM"
+      ],
+      "roster_name": "Jake Middleton",
+      "source_archive": "batch-02.zip",
+      "source_archive_sha256": "34dd48069cfc5fb14e3a64645e049f233b2e1bacd3156261e4d2e92d2f361eab",
+      "source_name": "Jacob Middleton",
+      "teamId": 20,
+      "xg_events_expected": 106
+    }
+  ],
+  "requirements": [
+    "separate explicit approval first",
+    "original OS/package/source gates",
+    "full two-side HTML receipt/clock/ID/order comparison",
+    "all archived raw/lineage/event/feature/xG parity",
+    "unknown heading HOLD; do not broaden alias rules",
+    "strict raw gate unchanged",
+    "OT/SO cases separate parser and negative controls; no source fetch authorized"
+  ],
+  "scope": "PROPOSED_TEST_ONLY_NOT_AUTHORIZED"
+}
