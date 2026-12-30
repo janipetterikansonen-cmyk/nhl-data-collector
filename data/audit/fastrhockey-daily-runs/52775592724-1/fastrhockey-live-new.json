@@ -1,0 +1,511 @@
+{
+  "tests_passed": 6,
+  "part": 1,
+  "version": "1.0.0",
+  "games": [
+    {
+      "id": 2026020619,
+      "teams": [
+        {
+          "team": "MIN",
+          "xg": 2.2772,
+          "goals": 3,
+          "attempts": 36
+        },
+        {
+          "team": "VGK",
+          "xg": 1.569,
+          "goals": 3,
+          "attempts": 28
+        }
+      ],
+      "recovered": 2,
+      "official_sha256": "0651a50252796a246485b54b524b0226b6fef7d794997f32268a1e4aed9cde14",
+      "fast_attempts": 64,
+      "official_attempts": 64,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020620,
+      "teams": [
+        {
+          "team": "BUF",
+          "xg": 3.6146,
+          "goals": 2,
+          "attempts": 47
+        },
+        {
+          "team": "DET",
+          "xg": 2.7938,
+          "goals": 6,
+          "attempts": 36
+        }
+      ],
+      "recovered": 1,
+      "official_sha256": "9a4af8c866f9fac101c54d6f7eaba821a411a2ae4382dbd951d1700ba71565ce",
+      "fast_attempts": 83,
+      "official_attempts": 83,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020621,
+      "teams": [
+        {
+          "team": "FLA",
+          "xg": 3.5954,
+          "goals": 2,
+          "attempts": 57
+        },
+        {
+          "team": "NSH",
+          "xg": 2.2974,
+          "goals": 2,
+          "attempts": 42
+        }
+      ],
+      "recovered": 0,
+      "official_sha256": "6f22b04d0568b575febc1a8a996429f58c717febf0c51a6f53bfbc059912a069",
+      "fast_attempts": 99,
+      "official_attempts": 99,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020622,
+      "teams": [
+        {
+          "team": "EDM",
+          "xg": 2.9145,
+          "goals": 2,
+          "attempts": 34
+        },
+        {
+          "team": "WSH",
+          "xg": 5.2957,
+          "goals": 4,
+          "attempts": 52
+        }
+      ],
+      "recovered": 0,
+      "official_sha256": "9bd8092fdae33b0492df93b1f49183cdf18da696c3155397a0529861e69ed000",
+      "fast_attempts": 86,
+      "official_attempts": 86,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020623,
+      "teams": [
+        {
+          "team": "CAR",
+          "xg": 4.5891,
+          "goals": 6,
+          "attempts": 52
+        },
+        {
+          "team": "TBL",
+          "xg": 2.4592,
+          "goals": 2,
+          "attempts": 32
+        }
+      ],
+      "recovered": 2,
+      "official_sha256": "e92c2f441add859b839ff7ce4a9b0a8237ac56eed931c41f0b5f5032bd3a8239",
+      "fast_attempts": 84,
+      "official_attempts": 84,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020624,
+      "teams": [
+        {
+          "team": "SJS",
+          "xg": 2.4066,
+          "goals": 5,
+          "attempts": 32
+        },
+        {
+          "team": "WPG",
+          "xg": 4.0025,
+          "goals": 0,
+          "attempts": 53
+        }
+      ],
+      "recovered": 1,
+      "official_sha256": "ecb3da23c520cbd854974601d4effbd74efc6e7cc500ed467210106996406fba",
+      "fast_attempts": 85,
+      "official_attempts": 85,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020625,
+      "teams": [
+        {
+          "team": "LAK",
+          "xg": 3.0238,
+          "goals": 3,
+          "attempts": 39
+        },
+        {
+          "team": "VAN",
+          "xg": 2.5056,
+          "goals": 2,
+          "attempts": 29
+        }
+      ],
+      "recovered": 1,
+      "official_sha256": "2a1370e261b9382cf9ae8ef3664e0ba12d8f4b0964f6b14f340bf6ca3a74253a",
+      "fast_attempts": 68,
+      "official_attempts": 68,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020626,
+      "teams": [
+        {
+          "team": "CBJ",
+          "xg": 3.3063,
+          "goals": 4,
+          "attempts": 40
+        },
+        {
+          "team": "MTL",
+          "xg": 4.0304,
+          "goals": 3,
+          "attempts": 63
+        }
+      ],
+      "recovered": 0,
+      "official_sha256": "1fbfc890acf8cfc6f1186bdb8f5417f56f3b34a863ab0aed10702431e5642ef2",
+      "fast_attempts": 103,
+      "official_attempts": 103,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020627,
+      "teams": [
+        {
+          "team": "DAL",
+          "xg": 4.0164,
+          "goals": 2,
+          "attempts": 52
+        },
+        {
+          "team": "OTT",
+          "xg": 3.0276,
+          "goals": 5,
+          "attempts": 32
+        }
+      ],
+      "recovered": 0,
+      "official_sha256": "d45d4e22f452744e0be89a76f4e8997c5b136a4e3a045528886305af766b19e2",
+      "fast_attempts": 84,
+      "official_attempts": 84,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020628,
+      "teams": [
+        {
+          "team": "NSH",
+          "xg": 3.358,
+          "goals": 4,
+          "attempts": 52
+        },
+        {
+          "team": "TBL",
+          "xg": 1.516,
+          "goals": 4,
+          "attempts": 33
+        }
+      ],
+      "recovered": 2,
+      "official_sha256": "b49d2fb9135ea0a36626c67d7fa226ac98cf08155e801253fd77b6c31955d6be",
+      "fast_attempts": 85,
+      "official_attempts": 85,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020629,
+      "teams": [
+        {
+          "team": "DET",
+          "xg": 2.0478,
+          "goals": 4,
+          "attempts": 37
+        },
+        {
+          "team": "NYR",
+          "xg": 3.2739,
+          "goals": 5,
+          "attempts": 42
+        }
+      ],
+      "recovered": 1,
+      "official_sha256": "427e81784de6764bc452123f970425bf961b7eb2c91e4e5c4e888cc213320262",
+      "fast_attempts": 79,
+      "official_attempts": 79,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020630,
+      "teams": [
+        {
+          "team": "CAR",
+          "xg": 4.2702,
+          "goals": 7,
+          "attempts": 53
+        },
+        {
+          "team": "PIT",
+          "xg": 2.1196,
+          "goals": 4,
+          "attempts": 34
+        }
+      ],
+      "recovered": 1,
+      "official_sha256": "21769d7cabf14b8a32262101740f3facdb0069805f7d6e50b11c065e20fe219e",
+      "fast_attempts": 87,
+      "official_attempts": 87,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020631,
+      "teams": [
+        {
+          "team": "CHI",
+          "xg": 2.5602,
+          "goals": 2,
+          "attempts": 47
+        },
+        {
+          "team": "VGK",
+          "xg": 3.0441,
+          "goals": 5,
+          "attempts": 35
+        }
+      ],
+      "recovered": 0,
+      "official_sha256": "4e03e5bbffb6b4f775de87aee6d2e20b8e9e1b27280183dab862b0758bb9f4a6",
+      "fast_attempts": 82,
+      "official_attempts": 82,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020632,
+      "teams": [
+        {
+          "team": "CGY",
+          "xg": 3.0092,
+          "goals": 5,
+          "attempts": 39
+        },
+        {
+          "team": "SJS",
+          "xg": 2.8755,
+          "goals": 1,
+          "attempts": 37
+        }
+      ],
+      "recovered": 1,
+      "official_sha256": "d3c79138f137eaf57066a4f3e2c096c4cc1bba092b9ec07de11757ff5e37e462",
+      "fast_attempts": 76,
+      "official_attempts": 76,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020633,
+      "teams": [
+        {
+          "team": "COL",
+          "xg": 3.6284,
+          "goals": 5,
+          "attempts": 43
+        },
+        {
+          "team": "STL",
+          "xg": 1.8436,
+          "goals": 3,
+          "attempts": 35
+        }
+      ],
+      "recovered": 3,
+      "official_sha256": "be3dfdf354cd2349fea09ae1e21b744d68c30fe4c1195c61f7ce395c14f907ae",
+      "fast_attempts": 78,
+      "official_attempts": 78,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020634,
+      "teams": [
+        {
+          "team": "NJD",
+          "xg": 1.9088,
+          "goals": 2,
+          "attempts": 24
+        },
+        {
+          "team": "UTA",
+          "xg": 3.4349,
+          "goals": 5,
+          "attempts": 48
+        }
+      ],
+      "recovered": 1,
+      "official_sha256": "6c5027ef94ad308479350c6db17a38b6c703560f730cc1d39702f4dac2e8d534",
+      "fast_attempts": 72,
+      "official_attempts": 72,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020635,
+      "teams": [
+        {
+          "team": "PHI",
+          "xg": 2.5466,
+          "goals": 1,
+          "attempts": 45
+        },
+        {
+          "team": "SEA",
+          "xg": 3.7651,
+          "goals": 3,
+          "attempts": 44
+        }
+      ],
+      "recovered": 4,
+      "official_sha256": "d4580556f4cd211770cb79ecd1112abff1008ff2617dc30d8504ef7ff1cabac2",
+      "fast_attempts": 89,
+      "official_attempts": 89,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    },
+    {
+      "id": 2026020636,
+      "teams": [
+        {
+          "team": "ANA",
+          "xg": 2.8177,
+          "goals": 2,
+          "attempts": 45
+        },
+        {
+          "team": "TOR",
+          "xg": 4.1798,
+          "goals": 5,
+          "attempts": 44
+        }
+      ],
+      "recovered": 1,
+      "official_sha256": "306ed977e680c9af2d8ad9716b2661babd2265a2a70895e2d6ff2cfb5a634e26",
+      "fast_attempts": 89,
+      "official_attempts": 89,
+      "fast_only": [],
+      "official_only": [],
+      "missing_fast": 0,
+      "missing_official": 0,
+      "duplicate_fast": 0,
+      "duplicate_official": 0,
+      "eligible": true
+    }
+  ]
+}
