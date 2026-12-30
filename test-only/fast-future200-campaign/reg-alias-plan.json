@@ -1,0 +1,101 @@
+{
+  "accepted_new_snapshots": 0,
+  "expected_xg_events": 185,
+  "max_nhl_requests": 0,
+  "odds_papi_credits": 0,
+  "original_gate_unchanged": true,
+  "prior_archive_sha256": "88df72a4dcf4b8d022e3befc4a091a83a4e84f0672aa915424e6d93a1b7ba947",
+  "prior_artifact": 18218292053,
+  "prior_run": 52696919288,
+  "production_approved": false,
+  "requirements": [
+    "separate approval",
+    "temporary exact game/side/team/jersey/playerID/HTML heading/source/roster/SHA exception only in diagnostic adapter",
+    "original strict parser must remain HOLD",
+    "all shift keys and order compare exact",
+    "only bound raw display differences allowed; original strict raw HOLD",
+    "all xG/feature/lineage/event exact; any mismatch HOLD",
+    "no further source calls"
+  ],
+  "rows": [
+    {
+      "archived_shift_names": [
+        "William Borgen"
+      ],
+      "expected_xg_events": 79,
+      "gameId": 2026020132,
+      "html_heading": "17 BORGEN, WILLIAM",
+      "html_sha256": "afc3acff4d5c575a5160ab942478994b8a45f83e5cfce0bc1c5528fa9af254fc",
+      "input_pins": {
+        "away.headers": "7df95cf8178454e1acce0a3510c7376ec397fb76c95d4cc5a5daeae98a6b3fba",
+        "away.raw": "afc3acff4d5c575a5160ab942478994b8a45f83e5cfce0bc1c5528fa9af254fc",
+        "away.receipt.json": "14443fa053330018e7b0a509211ff589db3ee0b61749e9d2ad7710a0af58a9ab",
+        "direct-lineage.json": "b59484b07c36fc0b32dd854340f6b2c807eaa166c342f92b784bfecb6fc44289",
+        "fast-events.json": "212ae92a77ace582eba66f967c3b7b28541fcb2a4aaf2aba82f96db3e48d3896",
+        "fast-raw.json": "cc4389da8b28b307fc3fb31afbac8d542320bb71f39b9064986405173c7a92dc",
+        "fast-shift-source.json": "29dce31b19e0b089ca301f305a1eca5f6f4e97526e7b585e8d74cf808fb1a70f",
+        "home.headers": "48f9c591c628456512ca39ed51d6cb6f1a26b6e8e88e475021c7337c9b72ee58",
+        "home.raw": "560247b8345da48303fe8b461033432e0e2495b059bf08d2bf72e605bcb0d2f2",
+        "home.receipt.json": "cd295fefdc3e588aa3898735662c353ff421ea8e71c3f7f97144f062df0e9dc4",
+        "pbp.json": "ec1e2eae0d2910894e19c5b0b4e46ef4e03e0e9b9d217e1490456ac95a2abaee"
+      },
+      "jersey": 17,
+      "playerId": 8478840,
+      "roster_first": {
+        "cs": "William",
+        "de": "William",
+        "default": "Will",
+        "es": "William",
+        "fi": "William",
+        "sk": "William",
+        "sv": "William"
+      },
+      "roster_last": {
+        "default": "Borgen"
+      },
+      "shift_rows": 24,
+      "side": "away",
+      "teamId": 6
+    },
+    {
+      "archived_shift_names": [
+        "Jacob Middleton"
+      ],
+      "expected_xg_events": 106,
+      "gameId": 2026020136,
+      "html_heading": "55 MIDDLETON, JACOB",
+      "html_sha256": "c0f653114e8e5354360b489dd481ddcc65429a2a239c621b8d467b51dfcd33c0",
+      "input_pins": {
+        "away.headers": "dbc4f13ce937d3e30e67fd0780c7e37b34f6313a7f6c91b4c2f3b9704913e54b",
+        "away.raw": "81253e41a056a2069c78b75fc6ef2559ec2bad3c8463881a37d2098bb68f90e9",
+        "away.receipt.json": "18a8c3c1fe706bb4e0405a8475785ab9ba0333cf9f44d348ad960d65d135c1f0",
+        "direct-lineage.json": "90cc632da82bc39fbec73b34d81ab8f5d090465bb99bb445ddca10d4e3cb31fe",
+        "fast-events.json": "8abbe48f8345998b379128fb8600b0f972ca6660907611e63e1e27879e793096",
+        "fast-raw.json": "13172870400377130481f883af2fb9115c2a12d39bd9f4461c8acc7bc4980dc4",
+        "fast-shift-source.json": "2e59ee7aeb34abe48c3fc441a7d87d79e8535e92185c998e93dffebc57a39c95",
+        "home.headers": "54b1d3b904d4c40d4604512e54134fd38b1b822d46aab0bb05ef31ea4f70c3b7",
+        "home.raw": "c0f653114e8e5354360b489dd481ddcc65429a2a239c621b8d467b51dfcd33c0",
+        "home.receipt.json": "d13c7af41634bdcd80199f9c340957a613c1a7b1cc1fb7497586e14e8360d29b",
+        "pbp.json": "3cc75685c06dd1e05dc30dc5ed240b9fd3070b82c8d616fdeb612692eef3b684"
+      },
+      "jersey": 55,
+      "playerId": 8478136,
+      "roster_first": {
+        "cs": "Jacob",
+        "de": "Jacob",
+        "default": "Jake",
+        "es": "Jacob",
+        "fi": "Jacob",
+        "sk": "Jacob",
+        "sv": "Jacob"
+      },
+      "roster_last": {
+        "default": "Middleton"
+      },
+      "shift_rows": 22,
+      "side": "home",
+      "teamId": 20
+    }
+  ],
+  "scope": "PROPOSED_TEST_ONLY_NOT_AUTHORIZED"
+}
