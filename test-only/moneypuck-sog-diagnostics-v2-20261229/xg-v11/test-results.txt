@@ -1,0 +1,12 @@
+test_actual_cohorts (__main__.Tests.test_actual_cohorts) ... ok
+test_block_not_missing_unblocked (__main__.Tests.test_block_not_missing_unblocked) ... ok
+test_endpoint_conflict (__main__.Tests.test_endpoint_conflict) ... ok
+test_equal_counts_missing_miss (__main__.Tests.test_equal_counts_missing_miss) ... ok
+test_exact_shadow (__main__.Tests.test_exact_shadow) ... ok
+test_immutable (__main__.Tests.test_immutable) ... ok
+test_near_never_promoted (__main__.Tests.test_near_never_promoted) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.003s
+
+OK
