@@ -1,0 +1,2092 @@
+{
+  "scope": "TEST_ONLY",
+  "source_receipts": [
+    {
+      "sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+      "bytes": 8349442,
+      "status": 200,
+      "utc": "2026-12-29T06:30:50.208462+00:00",
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+    },
+    {
+      "sha256": "7b0aa3c99818ad9ccf5015a61d26833ac44276777a83e2acd0c935102afe76ee",
+      "bytes": 8432071,
+      "status": 200,
+      "utc": "2026-12-30T06:09:03+00:00",
+      "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+    }
+  ],
+  "whole_season_shot_type_fill_counts": [
+    {
+      "known_or_nonblank": 51473,
+      "blank": 597
+    },
+    {
+      "known_or_nonblank": 51982,
+      "blank": 603
+    }
+  ],
+  "totals": {
+    "reg_attempts": 742,
+    "ot_attempts": 17,
+    "reg_class_conflicts": 13,
+    "verified_successor_feature_conflicts": 2,
+    "reg_shot_type_gaps": 8,
+    "reg_union_exposed_rows": 23,
+    "games_reg_shadow_sog_matches_nhl": 9,
+    "raw_rows_all_124_fields_unchanged": 759
+  },
+  "shot_type_comparison": {
+    "AGREE": 751,
+    "MP_TYPE_BLANK": 8
+  },
+  "reg_exposure_xg": {
+    "observed_outcome_label_conflict": "0.59024",
+    "previous_event_model_feature_conflict": "0.09843",
+    "shot_type_evidence_gap": "1.06787",
+    "union": "1.75654"
+  },
+  "games": {
+    "2026020445": {
+      "raw_rows_sha256": "8df4fac434dbecad871bf0a1a138d82545dcfce3a9e3ae5569001402c02fc0d3",
+      "source_versions_agree": true,
+      "source_receipts": [
+        {
+          "sha256": "a06930d808cf5056b6b07c17c00a54b7f3790178f1b31fcae1a8bc7d5ecb1cc2",
+          "bytes": 10702,
+          "status": 200,
+          "utc": "2026-12-29T06:31:17.139455+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020445/landing",
+          "game": 2026020445,
+          "kind": "landing"
+        },
+        {
+          "sha256": "60eb1c08fc7ad34f38508609d17c7487adb35110916ee57d02aef244a8c68c1e",
+          "bytes": 135635,
+          "status": 200,
+          "utc": "2026-12-29T06:31:16.918394+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020445/play-by-play",
+          "game": 2026020445,
+          "kind": "play-by-play"
+        },
+        {
+          "sha256": "a06930d808cf5056b6b07c17c00a54b7f3790178f1b31fcae1a8bc7d5ecb1cc2",
+          "bytes": 10702,
+          "status": 200,
+          "utc": "2026-12-30T06:10:24+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020445/landing",
+          "game": 2026020445,
+          "kind": "landing"
+        },
+        {
+          "sha256": "60eb1c08fc7ad34f38508609d17c7487adb35110916ee57d02aef244a8c68c1e",
+          "bytes": 135635,
+          "status": 200,
+          "utc": "2026-12-30T06:10:24+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020445/play-by-play",
+          "game": 2026020445,
+          "kind": "play-by-play"
+        }
+      ],
+      "teams": [
+        "MTL",
+        "TBL"
+      ],
+      "reg_attempts": 70,
+      "ot_attempts": 0,
+      "published_reg_xg": {
+        "MTL": "2.13395",
+        "TBL": "3.10669"
+      },
+      "shadow_sum_frozen_published_reg_xg": {
+        "MTL": "2.13395",
+        "TBL": "3.10669"
+      },
+      "fixed_score_arithmetic_delta": {
+        "MTL": "0",
+        "TBL": "0"
+      },
+      "sog": {
+        "MTL": {
+          "mp_reg": 23,
+          "shadow_reg_with_official_class": 22,
+          "nhl_reg": 22,
+          "reg_shadow_matches_nhl": true
+        },
+        "TBL": {
+          "mp_reg": 19,
+          "shadow_reg_with_official_class": 19,
+          "nhl_reg": 19,
+          "reg_shadow_matches_nhl": true
+        }
+      },
+      "class_conflicts": [
+        {
+          "id": 25,
+          "official_id": 102,
+          "period": 1,
+          "team": "MTL",
+          "mp_class": "SHOT",
+          "nhl_class": "MISS",
+          "observed_shotWasOnGoal": 1,
+          "shadow_shotWasOnGoal": 0,
+          "published_xg": "0.07454",
+          "shotType": "WRIST",
+          "previous_context": {
+            "lastEventCategory": "MISS",
+            "lastEventTeam": "HOME",
+            "timeSinceLastEvent": "19",
+            "lastEventxCord": "-84",
+            "lastEventyCord": "11",
+            "shotRebound": "0",
+            "shotAngle": "-56.309932474",
+            "shotDistance": "21.6333076528",
+            "shotGeneratedRebound": "0"
+          },
+          "corrected_xg": null
+        }
+      ],
+      "successor_checks": [
+        {
+          "status": "VERIFIED_PREDECESSOR_FEATURE_CONFLICT",
+          "checks": {
+            "same_period": true,
+            "mp_consecutive_id": true,
+            "nhl_adjacent": true,
+            "prior_category": true,
+            "prior_team": true,
+            "prior_coords": true,
+            "prior_time": true
+          },
+          "intervening_official_events": [],
+          "successor_id": 26,
+          "successor_official_id": 106,
+          "successor_period": 1,
+          "successor_team": "MTL",
+          "successor_published_xg": "0.07167",
+          "observed_previous_category": "SHOT",
+          "official_candidate_previous_category": "MISS",
+          "shot_rebound_observed": "0",
+          "previous_event_context": {
+            "lastEventTeam": "HOME",
+            "lastEventxCord": "-77",
+            "lastEventyCord": "18",
+            "timeSinceLastEvent": "36",
+            "distanceFromLastEvent": "19.2353840617",
+            "speedFromLastEvent": "0.534316223935",
+            "shotAnglePlusRebound": "30.4889404998",
+            "shotAnglePlusReboundSpeed": "0.846915013884",
+            "shotAngleReboundRoyalRoad": "0"
+          },
+          "recomputed_xg": null,
+          "prior_id": 25,
+          "prior_official_id": 102
+        }
+      ],
+      "shot_type_gaps": [],
+      "shot_type_counts": {
+        "AGREE": 70
+      },
+      "regulation_exposure": [
+        {
+          "id": 25,
+          "team": "MTL",
+          "published_xg": "0.07454",
+          "reasons": [
+            "observed_outcome_label_conflict"
+          ]
+        },
+        {
+          "id": 26,
+          "team": "MTL",
+          "published_xg": "0.07167",
+          "reasons": [
+            "previous_event_model_feature_conflict"
+          ]
+        }
+      ],
+      "reg_exposure_by_reason": {
+        "observed_outcome_label_conflict": "0.07454",
+        "previous_event_model_feature_conflict": "0.07167"
+      },
+      "reg_exposure_union_xg": "0.14621",
+      "corrected_xg": null,
+      "status": "HOLD_TEST_ONLY",
+      "production_approved": false
+    },
+    "2026020447": {
+      "raw_rows_sha256": "bdc332dff710087c48175aa84f84169cbc6ccc0bc024c3c30400ff178c507f26",
+      "source_versions_agree": true,
+      "source_receipts": [
+        {
+          "sha256": "fe0379f5bd58e7725151aae69fc2220dfce6367b8b210641932a040cd5400675",
+          "bytes": 20064,
+          "status": 200,
+          "utc": "2026-12-29T06:31:20.489762+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020447/landing",
+          "game": 2026020447,
+          "kind": "landing"
+        },
+        {
+          "sha256": "b4fcac3278c2a272b22117c34c5810630ad93d2fbd1a9f487345a75b67c6eb91",
+          "bytes": 146068,
+          "status": 200,
+          "utc": "2026-12-29T06:31:20.472486+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020447/play-by-play",
+          "game": 2026020447,
+          "kind": "play-by-play"
+        },
+        {
+          "sha256": "fe0379f5bd58e7725151aae69fc2220dfce6367b8b210641932a040cd5400675",
+          "bytes": 20064,
+          "status": 200,
+          "utc": "2026-12-30T06:10:24+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020447/landing",
+          "game": 2026020447,
+          "kind": "landing"
+        },
+        {
+          "sha256": "b4fcac3278c2a272b22117c34c5810630ad93d2fbd1a9f487345a75b67c6eb91",
+          "bytes": 146068,
+          "status": 200,
+          "utc": "2026-12-30T06:10:24+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020447/play-by-play",
+          "game": 2026020447,
+          "kind": "play-by-play"
+        }
+      ],
+      "teams": [
+        "UTA",
+        "WPG"
+      ],
+      "reg_attempts": 88,
+      "ot_attempts": 9,
+      "published_reg_xg": {
+        "UTA": "3.94824",
+        "WPG": "2.89084"
+      },
+      "shadow_sum_frozen_published_reg_xg": {
+        "UTA": "3.94824",
+        "WPG": "2.89084"
+      },
+      "fixed_score_arithmetic_delta": {
+        "UTA": "0",
+        "WPG": "0"
+      },
+      "sog": {
+        "UTA": {
+          "mp_reg": 33,
+          "shadow_reg_with_official_class": 34,
+          "mp_ot": 5,
+          "shadow_ot_matched_only": 5,
+          "nhl_reg": 34,
+          "nhl_ot": 5,
+          "reg_shadow_matches_nhl": true
+        },
+        "WPG": {
+          "mp_reg": 26,
+          "shadow_reg_with_official_class": 27,
+          "mp_ot": 4,
+          "shadow_ot_matched_only": 4,
+          "nhl_reg": 27,
+          "nhl_ot": 5,
+          "reg_shadow_matches_nhl": true
+        }
+      },
+      "class_conflicts": [
+        {
+          "id": 213,
+          "official_id": 785,
+          "period": 2,
+          "team": "WPG",
+          "mp_class": "MISS",
+          "nhl_class": "SHOT",
+          "observed_shotWasOnGoal": 0,
+          "shadow_shotWasOnGoal": 1,
+          "published_xg": "0.04178",
+          "shotType": "SNAP",
+          "previous_context": {
+            "lastEventCategory": "FAC",
+            "lastEventTeam": "AWAY",
+            "timeSinceLastEvent": "18",
+            "lastEventxCord": "-69",
+            "lastEventyCord": "22",
+            "shotRebound": "0",
+            "shotAngle": "-42.7974018382",
+            "shotDistance": "36.7967389859",
+            "shotGeneratedRebound": "0"
+          },
+          "corrected_xg": null
+        },
+        {
+          "id": 293,
+          "official_id": 984,
+          "period": 3,
+          "team": "UTA",
+          "mp_class": "MISS",
+          "nhl_class": "SHOT",
+          "observed_shotWasOnGoal": 0,
+          "shadow_shotWasOnGoal": 1,
+          "published_xg": "0.00942",
+          "shotType": "BACK",
+          "previous_context": {
+            "lastEventCategory": "BLOCK",
+            "lastEventTeam": "HOME",
+            "timeSinceLastEvent": "1",
+            "lastEventxCord": "66",
+            "lastEventyCord": "-20",
+            "shotRebound": "0",
+            "shotAngle": "-75.9637565321",
+            "shotDistance": "8.24621125124",
+            "shotGeneratedRebound": "1"
+          },
+          "corrected_xg": null
+        }
+      ],
+      "successor_checks": [
+        {
+          "status": "INTERVENING_OFFICIAL_EVENTS_NO_DIRECT_LINK_PROVED",
+          "checks": {
+            "same_period": true,
+            "mp_consecutive_id": false,
+            "nhl_adjacent": false,
+            "prior_category": false,
+            "prior_team": true,
+            "prior_coords": false,
+            "prior_time": false
+          },
+          "intervening_official_events": [
+            {
+              "id": 805,
+              "type": "hit"
+            }
+          ],
+          "successor_id": 215,
+          "successor_official_id": 307,
+          "successor_period": 2,
+          "successor_team": "WPG",
+          "successor_published_xg": "0.09798",
+          "observed_previous_category": "HIT",
+          "official_candidate_previous_category": null,
+          "shot_rebound_observed": "0",
+          "previous_event_context": {
+            "lastEventTeam": "AWAY",
+            "lastEventxCord": "98",
+            "lastEventyCord": "-1",
+            "timeSinceLastEvent": "9",
+            "distanceFromLastEvent": "35.0142828",
+            "speedFromLastEvent": "3.89047586667",
+            "shotAnglePlusRebound": "0.0",
+            "shotAnglePlusReboundSpeed": "0.0",
+            "shotAngleReboundRoyalRoad": "0"
+          },
+          "recomputed_xg": null,
+          "prior_id": 213,
+          "prior_official_id": 785
+        },
+        {
+          "status": "VERIFIED_PREDECESSOR_FEATURE_CONFLICT",
+          "checks": {
+            "same_period": true,
+            "mp_consecutive_id": true,
+            "nhl_adjacent": true,
+            "prior_category": true,
+            "prior_team": true,
+            "prior_coords": true,
+            "prior_time": true
+          },
+          "intervening_official_events": [],
+          "successor_id": 294,
+          "successor_official_id": 254,
+          "successor_period": 3,
+          "successor_team": "UTA",
+          "successor_published_xg": "0.02676",
+          "observed_previous_category": "MISS",
+          "official_candidate_previous_category": "SHOT",
+          "shot_rebound_observed": "1",
+          "previous_event_context": {
+            "lastEventTeam": "HOME",
+            "lastEventxCord": "87",
+            "lastEventyCord": "-8",
+            "timeSinceLastEvent": "1",
+            "distanceFromLastEvent": "4.24264068712",
+            "speedFromLastEvent": "4.24264068712",
+            "shotAnglePlusRebound": "2.72631099391",
+            "shotAnglePlusReboundSpeed": "2.72631099391",
+            "shotAngleReboundRoyalRoad": "0"
+          },
+          "recomputed_xg": null,
+          "prior_id": 293,
+          "prior_official_id": 984
+        }
+      ],
+      "shot_type_gaps": [
+        {
+          "id": 23,
+          "official_id": 103,
+          "period": 1,
+          "team": "UTA",
+          "mp_type": "",
+          "nhl_type": "bat",
+          "status": "MP_TYPE_BLANK",
+          "published_xg": "0.18236",
+          "corrected_xg": null
+        }
+      ],
+      "shot_type_counts": {
+        "AGREE": 96,
+        "MP_TYPE_BLANK": 1
+      },
+      "regulation_exposure": [
+        {
+          "id": 23,
+          "team": "UTA",
+          "published_xg": "0.18236",
+          "reasons": [
+            "shot_type_evidence_gap"
+          ]
+        },
+        {
+          "id": 213,
+          "team": "WPG",
+          "published_xg": "0.04178",
+          "reasons": [
+            "observed_outcome_label_conflict"
+          ]
+        },
+        {
+          "id": 293,
+          "team": "UTA",
+          "published_xg": "0.00942",
+          "reasons": [
+            "observed_outcome_label_conflict"
+          ]
+        },
+        {
+          "id": 294,
+          "team": "UTA",
+          "published_xg": "0.02676",
+          "reasons": [
+            "previous_event_model_feature_conflict"
+          ]
+        }
+      ],
+      "reg_exposure_by_reason": {
+        "observed_outcome_label_conflict": "0.0512",
+        "previous_event_model_feature_conflict": "0.02676",
+        "shot_type_evidence_gap": "0.18236"
+      },
+      "reg_exposure_union_xg": "0.26032",
+      "corrected_xg": null,
+      "status": "HOLD_TEST_ONLY",
+      "production_approved": false
+    },
+    "2026020450": {
+      "raw_rows_sha256": "f3061d662926b45a4f1d83b19d15fad7a5b118bdbc133308c5b36bd92bad593f",
+      "source_versions_agree": true,
+      "source_receipts": [
+        {
+          "sha256": "39c73c5d5efacb4b61dde49183ac58a8e2b67975f9b0c34318da0b15c00bc3db",
+          "bytes": 8310,
+          "status": 200,
+          "utc": "2026-12-29T06:31:23.797398+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020450/landing",
+          "game": 2026020450,
+          "kind": "landing"
+        },
+        {
+          "sha256": "7d2f4fb648532520ee28263a08ee11906a80eec770e51989c4d55cc9f3568e92",
+          "bytes": 117079,
+          "status": 200,
+          "utc": "2026-12-29T06:31:23.837424+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020450/play-by-play",
+          "game": 2026020450,
+          "kind": "play-by-play"
+        },
+        {
+          "sha256": "39c73c5d5efacb4b61dde49183ac58a8e2b67975f9b0c34318da0b15c00bc3db",
+          "bytes": 8310,
+          "status": 200,
+          "utc": "2026-12-30T06:10:26+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020450/landing",
+          "game": 2026020450,
+          "kind": "landing"
+        },
+        {
+          "sha256": "7d2f4fb648532520ee28263a08ee11906a80eec770e51989c4d55cc9f3568e92",
+          "bytes": 117079,
+          "status": 200,
+          "utc": "2026-12-30T06:10:25+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020450/play-by-play",
+          "game": 2026020450,
+          "kind": "play-by-play"
+        }
+      ],
+      "teams": [
+        "DET",
+        "COL"
+      ],
+      "reg_attempts": 85,
+      "ot_attempts": 0,
+      "published_reg_xg": {
+        "DET": "1.99737",
+        "COL": "3.68404"
+      },
+      "shadow_sum_frozen_published_reg_xg": {
+        "DET": "1.99737",
+        "COL": "3.68404"
+      },
+      "fixed_score_arithmetic_delta": {
+        "DET": "0",
+        "COL": "0"
+      },
+      "sog": {
+        "DET": {
+          "mp_reg": 31,
+          "shadow_reg_with_official_class": 32,
+          "nhl_reg": 32,
+          "reg_shadow_matches_nhl": true
+        },
+        "COL": {
+          "mp_reg": 25,
+          "shadow_reg_with_official_class": 26,
+          "nhl_reg": 26,
+          "reg_shadow_matches_nhl": true
+        }
+      },
+      "class_conflicts": [
+        {
+          "id": 57,
+          "official_id": 153,
+          "period": 1,
+          "team": "DET",
+          "mp_class": "MISS",
+          "nhl_class": "SHOT",
+          "observed_shotWasOnGoal": 0,
+          "shadow_shotWasOnGoal": 1,
+          "published_xg": "0.00498",
+          "shotType": "SLAP",
+          "previous_context": {
+            "lastEventCategory": "HIT",
+            "lastEventTeam": "HOME",
+            "timeSinceLastEvent": "4",
+            "lastEventxCord": "-55",
+            "lastEventyCord": "-40",
+            "shotRebound": "0",
+            "shotAngle": "-33.9297974221",
+            "shotDistance": "66.2872536767",
+            "shotGeneratedRebound": "0"
+          },
+          "corrected_xg": null
+        },
+        {
+          "id": 250,
+          "official_id": 921,
+          "period": 3,
+          "team": "COL",
+          "mp_class": "MISS",
+          "nhl_class": "SHOT",
+          "observed_shotWasOnGoal": 0,
+          "shadow_shotWasOnGoal": 1,
+          "published_xg": "0.15471",
+          "shotType": "SNAP",
+          "previous_context": {
+            "lastEventCategory": "HIT",
+            "lastEventTeam": "HOME",
+            "timeSinceLastEvent": "22",
+            "lastEventxCord": "-63",
+            "lastEventyCord": "40",
+            "shotRebound": "0",
+            "shotAngle": "-26.5650511771",
+            "shotDistance": "22.360679775",
+            "shotGeneratedRebound": "0"
+          },
+          "corrected_xg": null
+        }
+      ],
+      "successor_checks": [
+        {
+          "status": "INTERVENING_OFFICIAL_EVENTS_NO_DIRECT_LINK_PROVED",
+          "checks": {
+            "same_period": true,
+            "mp_consecutive_id": false,
+            "nhl_adjacent": false,
+            "prior_category": false,
+            "prior_team": true,
+            "prior_coords": false,
+            "prior_time": false
+          },
+          "intervening_official_events": [
+            {
+              "id": 12,
+              "type": "stoppage"
+            },
+            {
+              "id": 236,
+              "type": "faceoff"
+            },
+            {
+              "id": 241,
+              "type": "blocked-shot"
+            },
+            {
+              "id": 244,
+              "type": "giveaway"
+            },
+            {
+              "id": 255,
+              "type": "giveaway"
+            },
+            {
+              "id": 281,
+              "type": "hit"
+            },
+            {
+              "id": 295,
+              "type": "hit"
+            }
+          ],
+          "successor_id": 65,
+          "successor_official_id": 302,
+          "successor_period": 1,
+          "successor_team": "COL",
+          "successor_published_xg": "0.1238",
+          "observed_previous_category": "HIT",
+          "official_candidate_previous_category": null,
+          "shot_rebound_observed": "0",
+          "previous_event_context": {
+            "lastEventTeam": "HOME",
+            "lastEventxCord": "20",
+            "lastEventyCord": "39",
+            "timeSinceLastEvent": "52",
+            "distanceFromLastEvent": "54.4885309033",
+            "speedFromLastEvent": "1.04785636353",
+            "shotAnglePlusRebound": "0.0",
+            "shotAnglePlusReboundSpeed": "0.0",
+            "shotAngleReboundRoyalRoad": "0"
+          },
+          "recomputed_xg": null,
+          "prior_id": 57,
+          "prior_official_id": 153
+        },
+        {
+          "status": "INTERVENING_OFFICIAL_EVENTS_NO_DIRECT_LINK_PROVED",
+          "checks": {
+            "same_period": true,
+            "mp_consecutive_id": false,
+            "nhl_adjacent": false,
+            "prior_category": false,
+            "prior_team": false,
+            "prior_coords": false,
+            "prior_time": false
+          },
+          "intervening_official_events": [
+            {
+              "id": 40,
+              "type": "stoppage"
+            },
+            {
+              "id": 922,
+              "type": "faceoff"
+            }
+          ],
+          "successor_id": 253,
+          "successor_official_id": 927,
+          "successor_period": 3,
+          "successor_team": "COL",
+          "successor_published_xg": "0.0107",
+          "observed_previous_category": "FAC",
+          "official_candidate_previous_category": null,
+          "shot_rebound_observed": "0",
+          "previous_event_context": {
+            "lastEventTeam": "HOME",
+            "lastEventxCord": "69",
+            "lastEventyCord": "-22",
+            "timeSinceLastEvent": "11",
+            "distanceFromLastEvent": "74.7060907825",
+            "speedFromLastEvent": "6.79146279841",
+            "shotAnglePlusRebound": "0.0",
+            "shotAnglePlusReboundSpeed": "0.0",
+            "shotAngleReboundRoyalRoad": "0"
+          },
+          "recomputed_xg": null,
+          "prior_id": 250,
+          "prior_official_id": 921
+        }
+      ],
+      "shot_type_gaps": [
+        {
+          "id": 117,
+          "official_id": 155,
+          "period": 2,
+          "team": "DET",
+          "mp_type": "",
+          "nhl_type": "poke",
+          "status": "MP_TYPE_BLANK",
+          "published_xg": "0.02073",
+          "corrected_xg": null
+        },
+        {
+          "id": 225,
+          "official_id": 159,
+          "period": 3,
+          "team": "DET",
+          "mp_type": "",
+          "nhl_type": "poke",
+          "status": "MP_TYPE_BLANK",
+          "published_xg": "0.05848",
+          "corrected_xg": null
+        }
+      ],
+      "shot_type_counts": {
+        "AGREE": 83,
+        "MP_TYPE_BLANK": 2
+      },
+      "regulation_exposure": [
+        {
+          "id": 57,
+          "team": "DET",
+          "published_xg": "0.00498",
+          "reasons": [
+            "observed_outcome_label_conflict"
+          ]
+        },
+        {
+          "id": 117,
+          "team": "DET",
+          "published_xg": "0.02073",
+          "reasons": [
+            "shot_type_evidence_gap"
+          ]
+        },
+        {
+          "id": 225,
+          "team": "DET",
+          "published_xg": "0.05848",
+          "reasons": [
+            "shot_type_evidence_gap"
+          ]
+        },
+        {
+          "id": 250,
+          "team": "COL",
+          "published_xg": "0.15471",
+          "reasons": [
+            "observed_outcome_label_conflict"
+          ]
+        }
+      ],
+      "reg_exposure_by_reason": {
+        "observed_outcome_label_conflict": "0.15969",
+        "shot_type_evidence_gap": "0.07921"
+      },
+      "reg_exposure_union_xg": "0.2389",
+      "corrected_xg": null,
+      "status": "HOLD_TEST_ONLY",
+      "production_approved": false
+    },
+    "2026020451": {
+      "raw_rows_sha256": "a3d7b3ae097d4869bdf20a415365fdca9e916f9787604839fb5a1da6c7831399",
+      "source_versions_agree": true,
+      "source_receipts": [
+        {
+          "sha256": "fa801efdd7cc8352d82134b7f1dac410cb54584ddbdcb091ffe636674ff57f9e",
+          "bytes": 20839,
+          "status": 200,
+          "utc": "2026-12-29T06:31:23.829884+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020451/landing",
+          "game": 2026020451,
+          "kind": "landing"
+        },
+        {
+          "sha256": "8bcca92520d0d20f2c4f2117f01eda78b22751eed2f7e47d61ff7e80b3bef9b6",
+          "bytes": 139528,
+          "status": 200,
+          "utc": "2026-12-29T06:31:23.764024+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020451/play-by-play",
+          "game": 2026020451,
+          "kind": "play-by-play"
+        },
+        {
+          "sha256": "fa801efdd7cc8352d82134b7f1dac410cb54584ddbdcb091ffe636674ff57f9e",
+          "bytes": 20839,
+          "status": 200,
+          "utc": "2026-12-30T06:10:26+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020451/landing",
+          "game": 2026020451,
+          "kind": "landing"
+        },
+        {
+          "sha256": "8bcca92520d0d20f2c4f2117f01eda78b22751eed2f7e47d61ff7e80b3bef9b6",
+          "bytes": 139528,
+          "status": 200,
+          "utc": "2026-12-30T06:10:25+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020451/play-by-play",
+          "game": 2026020451,
+          "kind": "play-by-play"
+        }
+      ],
+      "teams": [
+        "NYR",
+        "SJS"
+      ],
+      "reg_attempts": 81,
+      "ot_attempts": 0,
+      "published_reg_xg": {
+        "NYR": "3.33511",
+        "SJS": "3.39272"
+      },
+      "shadow_sum_frozen_published_reg_xg": {
+        "NYR": "3.33511",
+        "SJS": "3.39272"
+      },
+      "fixed_score_arithmetic_delta": {
+        "NYR": "0",
+        "SJS": "0"
+      },
+      "sog": {
+        "NYR": {
+          "mp_reg": 28,
+          "shadow_reg_with_official_class": 30,
+          "nhl_reg": 30,
+          "reg_shadow_matches_nhl": true
+        },
+        "SJS": {
+          "mp_reg": 24,
+          "shadow_reg_with_official_class": 25,
+          "nhl_reg": 25,
+          "reg_shadow_matches_nhl": true
+        }
+      },
+      "class_conflicts": [
+        {
+          "id": 109,
+          "official_id": 407,
+          "period": 1,
+          "team": "NYR",
+          "mp_class": "MISS",
+          "nhl_class": "SHOT",
+          "observed_shotWasOnGoal": 0,
+          "shadow_shotWasOnGoal": 1,
+          "published_xg": "0.04273",
+          "shotType": "WRIST",
+          "previous_context": {
+            "lastEventCategory": "MISS",
+            "lastEventTeam": "HOME",
+            "timeSinceLastEvent": "4",
+            "lastEventxCord": "-88",
+            "lastEventyCord": "5",
+            "shotRebound": "0",
+            "shotAngle": "-37.1847064532",
+            "shotDistance": "36.4005494464",
+            "shotGeneratedRebound": "0"
+          },
+          "corrected_xg": null
+        },
+        {
+          "id": 175,
+          "official_id": 618,
+          "period": 2,
+          "team": "NYR",
+          "mp_class": "MISS",
+          "nhl_class": "SHOT",
+          "observed_shotWasOnGoal": 0,
+          "shadow_shotWasOnGoal": 1,
+          "published_xg": "0.03192",
+          "shotType": "WRIST",
+          "previous_context": {
+            "lastEventCategory": "BLOCK",
+            "lastEventTeam": "HOME",
+            "timeSinceLastEvent": "5",
+            "lastEventxCord": "68",
+            "lastEventyCord": "14",
+            "shotRebound": "0",
+            "shotAngle": "-14.0362434679",
+            "shotDistance": "49.4772675074",
+            "shotGeneratedRebound": "0"
+          },
+          "corrected_xg": null
+        },
+        {
+          "id": 257,
+          "official_id": 872,
+          "period": 3,
+          "team": "SJS",
+          "mp_class": "MISS",
+          "nhl_class": "SHOT",
+          "observed_shotWasOnGoal": 0,
+          "shadow_shotWasOnGoal": 1,
+          "published_xg": "0.0222",
+          "shotType": "SNAP",
+          "previous_context": {
+            "lastEventCategory": "HIT",
+            "lastEventTeam": "HOME",
+            "timeSinceLastEvent": "8",
+            "lastEventxCord": "68",
+            "lastEventyCord": "40",
+            "shotRebound": "0",
+            "shotAngle": "27.5528115767",
+            "shotDistance": "51.8844870843",
+            "shotGeneratedRebound": "0"
+          },
+          "corrected_xg": null
+        }
+      ],
+      "successor_checks": [
+        {
+          "status": "INTERVENING_OFFICIAL_EVENTS_NO_DIRECT_LINK_PROVED",
+          "checks": {
+            "same_period": true,
+            "mp_consecutive_id": false,
+            "nhl_adjacent": false,
+            "prior_category": false,
+            "prior_team": false,
+            "prior_coords": false,
+            "prior_time": false
+          },
+          "intervening_official_events": [
+            {
+              "id": 432,
+              "type": "hit"
+            }
+          ],
+          "successor_id": 111,
+          "successor_official_id": 408,
+          "successor_period": 1,
+          "successor_team": "SJS",
+          "successor_published_xg": "0.07486",
+          "observed_previous_category": "HIT",
+          "official_candidate_previous_category": null,
+          "shot_rebound_observed": "0",
+          "previous_event_context": {
+            "lastEventTeam": "AWAY",
+            "lastEventxCord": "-87",
+            "lastEventyCord": "-36",
+            "timeSinceLastEvent": "8",
+            "distanceFromLastEvent": "168.237926759",
+            "speedFromLastEvent": "21.0297408448",
+            "shotAnglePlusRebound": "0.0",
+            "shotAnglePlusReboundSpeed": "0.0",
+            "shotAngleReboundRoyalRoad": "0"
+          },
+          "recomputed_xg": null,
+          "prior_id": 109,
+          "prior_official_id": 407
+        },
+        {
+          "status": "INTERVENING_OFFICIAL_EVENTS_NO_DIRECT_LINK_PROVED",
+          "checks": {
+            "same_period": true,
+            "mp_consecutive_id": false,
+            "nhl_adjacent": false,
+            "prior_category": false,
+            "prior_team": false,
+            "prior_coords": false,
+            "prior_time": false
+          },
+          "intervening_official_events": [
+            {
+              "id": 42,
+              "type": "stoppage"
+            },
+            {
+              "id": 619,
+              "type": "faceoff"
+            },
+            {
+              "id": 629,
+              "type": "hit"
+            }
+          ],
+          "successor_id": 179,
+          "successor_official_id": 624,
+          "successor_period": 2,
+          "successor_team": "NYR",
+          "successor_published_xg": "0.11266",
+          "observed_previous_category": "HIT",
+          "official_candidate_previous_category": null,
+          "shot_rebound_observed": "0",
+          "previous_event_context": {
+            "lastEventTeam": "AWAY",
+            "lastEventxCord": "97",
+            "lastEventyCord": "-9",
+            "timeSinceLastEvent": "5",
+            "distanceFromLastEvent": "40.7062648741",
+            "speedFromLastEvent": "8.14125297482",
+            "shotAnglePlusRebound": "0.0",
+            "shotAnglePlusReboundSpeed": "0.0",
+            "shotAngleReboundRoyalRoad": "0"
+          },
+          "recomputed_xg": null,
+          "prior_id": 175,
+          "prior_official_id": 618
+        },
+        {
+          "status": "INTERVENING_OFFICIAL_EVENTS_NO_DIRECT_LINK_PROVED",
+          "checks": {
+            "same_period": true,
+            "mp_consecutive_id": false,
+            "nhl_adjacent": false,
+            "prior_category": false,
+            "prior_team": false,
+            "prior_coords": false,
+            "prior_time": false
+          },
+          "intervening_official_events": [
+            {
+              "id": 874,
+              "type": "blocked-shot"
+            },
+            {
+              "id": 914,
+              "type": "hit"
+            },
+            {
+              "id": 918,
+              "type": "hit"
+            },
+            {
+              "id": 928,
+              "type": "hit"
+            },
+            {
+              "id": 935,
+              "type": "giveaway"
+            },
+            {
+              "id": 943,
+              "type": "giveaway"
+            },
+            {
+              "id": 936,
+              "type": "hit"
+            },
+            {
+              "id": 887,
+              "type": "blocked-shot"
+            }
+          ],
+          "successor_id": 266,
+          "successor_official_id": 889,
+          "successor_period": 3,
+          "successor_team": "SJS",
+          "successor_published_xg": "0.06334",
+          "observed_previous_category": "BLOCK",
+          "official_candidate_previous_category": null,
+          "shot_rebound_observed": "0",
+          "previous_event_context": {
+            "lastEventTeam": "HOME",
+            "lastEventxCord": "-65",
+            "lastEventyCord": "-5",
+            "timeSinceLastEvent": "11",
+            "distanceFromLastEvent": "135.944841756",
+            "speedFromLastEvent": "12.3586219778",
+            "shotAnglePlusRebound": "47.8624052261",
+            "shotAnglePlusReboundSpeed": "4.35112774783",
+            "shotAngleReboundRoyalRoad": "0"
+          },
+          "recomputed_xg": null,
+          "prior_id": 257,
+          "prior_official_id": 872
+        }
+      ],
+      "shot_type_gaps": [],
+      "shot_type_counts": {
+        "AGREE": 81
+      },
+      "regulation_exposure": [
+        {
+          "id": 109,
+          "team": "NYR",
+          "published_xg": "0.04273",
+          "reasons": [
+            "observed_outcome_label_conflict"
+          ]
+        },
+        {
+          "id": 175,
+          "team": "NYR",
+          "published_xg": "0.03192",
+          "reasons": [
+            "observed_outcome_label_conflict"
+          ]
+        },
+        {
+          "id": 257,
+          "team": "SJS",
+          "published_xg": "0.0222",
+          "reasons": [
+            "observed_outcome_label_conflict"
+          ]
+        }
+      ],
+      "reg_exposure_by_reason": {
+        "observed_outcome_label_conflict": "0.09685"
+      },
+      "reg_exposure_union_xg": "0.09685",
+      "corrected_xg": null,
+      "status": "HOLD_TEST_ONLY",
+      "production_approved": false
+    },
+    "2026020458": {
+      "raw_rows_sha256": "af2c9e723e22d0d27208f0c39e76e5bbbc801ec450a9a272484df45c375daddf",
+      "source_versions_agree": true,
+      "source_receipts": [
+        {
+          "sha256": "7e3faf4153e1b234295f999319eb495b2f8b56f310c2e3eed16aac5cfaa6118f",
+          "bytes": 12328,
+          "status": 200,
+          "utc": "2026-12-29T06:31:26.981349+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020458/landing",
+          "game": 2026020458,
+          "kind": "landing"
+        },
+        {
+          "sha256": "2380c2ce65a08a09e8ca1431a6a8c73703cfff5fb5f275f9ef5e9b6d435cbcbd",
+          "bytes": 131989,
+          "status": 200,
+          "utc": "2026-12-29T06:31:26.995370+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020458/play-by-play",
+          "game": 2026020458,
+          "kind": "play-by-play"
+        },
+        {
+          "sha256": "7e3faf4153e1b234295f999319eb495b2f8b56f310c2e3eed16aac5cfaa6118f",
+          "bytes": 12328,
+          "status": 200,
+          "utc": "2026-12-30T06:10:27+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020458/landing",
+          "game": 2026020458,
+          "kind": "landing"
+        },
+        {
+          "sha256": "2380c2ce65a08a09e8ca1431a6a8c73703cfff5fb5f275f9ef5e9b6d435cbcbd",
+          "bytes": 131989,
+          "status": 200,
+          "utc": "2026-12-30T06:10:27+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020458/play-by-play",
+          "game": 2026020458,
+          "kind": "play-by-play"
+        }
+      ],
+      "teams": [
+        "VGK",
+        "UTA"
+      ],
+      "reg_attempts": 92,
+      "ot_attempts": 0,
+      "published_reg_xg": {
+        "VGK": "3.63308",
+        "UTA": "2.44603"
+      },
+      "shadow_sum_frozen_published_reg_xg": {
+        "VGK": "3.63308",
+        "UTA": "2.44603"
+      },
+      "fixed_score_arithmetic_delta": {
+        "VGK": "0",
+        "UTA": "0"
+      },
+      "sog": {
+        "VGK": {
+          "mp_reg": 34,
+          "shadow_reg_with_official_class": 33,
+          "nhl_reg": 33,
+          "reg_shadow_matches_nhl": true
+        },
+        "UTA": {
+          "mp_reg": 23,
+          "shadow_reg_with_official_class": 23,
+          "nhl_reg": 23,
+          "reg_shadow_matches_nhl": true
+        }
+      },
+      "class_conflicts": [
+        {
+          "id": 129,
+          "official_id": 539,
+          "period": 2,
+          "team": "VGK",
+          "mp_class": "SHOT",
+          "nhl_class": "MISS",
+          "observed_shotWasOnGoal": 1,
+          "shadow_shotWasOnGoal": 0,
+          "published_xg": "0.00774",
+          "shotType": "SLAP",
+          "previous_context": {
+            "lastEventCategory": "FAC",
+            "lastEventTeam": "AWAY",
+            "timeSinceLastEvent": "19",
+            "lastEventxCord": "-69",
+            "lastEventyCord": "-22",
+            "shotRebound": "0",
+            "shotAngle": "10.0079798014",
+            "shotDistance": "86.3133825082",
+            "shotGeneratedRebound": "0"
+          },
+          "corrected_xg": null
+        }
+      ],
+      "successor_checks": [
+        {
+          "status": "INTERVENING_OFFICIAL_EVENTS_NO_DIRECT_LINK_PROVED",
+          "checks": {
+            "same_period": true,
+            "mp_consecutive_id": false,
+            "nhl_adjacent": false,
+            "prior_category": false,
+            "prior_team": false,
+            "prior_coords": false,
+            "prior_time": false
+          },
+          "intervening_official_events": [
+            {
+              "id": 609,
+              "type": "hit"
+            },
+            {
+              "id": 612,
+              "type": "hit"
+            },
+            {
+              "id": 614,
+              "type": "hit"
+            },
+            {
+              "id": 615,
+              "type": "hit"
+            },
+            {
+              "id": 610,
+              "type": "giveaway"
+            }
+          ],
+          "successor_id": 135,
+          "successor_official_id": 605,
+          "successor_period": 2,
+          "successor_team": "VGK",
+          "successor_published_xg": "0.07646",
+          "observed_previous_category": "GIVE",
+          "official_candidate_previous_category": null,
+          "shot_rebound_observed": "0",
+          "previous_event_context": {
+            "lastEventTeam": "AWAY",
+            "lastEventxCord": "-25",
+            "lastEventyCord": "28",
+            "timeSinceLastEvent": "6",
+            "distanceFromLastEvent": "102.703456612",
+            "speedFromLastEvent": "17.1172427686",
+            "shotAnglePlusRebound": "0.0",
+            "shotAnglePlusReboundSpeed": "0.0",
+            "shotAngleReboundRoyalRoad": "0"
+          },
+          "recomputed_xg": null,
+          "prior_id": 129,
+          "prior_official_id": 539
+        }
+      ],
+      "shot_type_gaps": [
+        {
+          "id": 275,
+          "official_id": 946,
+          "period": 3,
+          "team": "VGK",
+          "mp_type": "",
+          "nhl_type": "poke",
+          "status": "MP_TYPE_BLANK",
+          "published_xg": "0.01496",
+          "corrected_xg": null
+        }
+      ],
+      "shot_type_counts": {
+        "AGREE": 91,
+        "MP_TYPE_BLANK": 1
+      },
+      "regulation_exposure": [
+        {
+          "id": 129,
+          "team": "VGK",
+          "published_xg": "0.00774",
+          "reasons": [
+            "observed_outcome_label_conflict"
+          ]
+        },
+        {
+          "id": 275,
+          "team": "VGK",
+          "published_xg": "0.01496",
+          "reasons": [
+            "shot_type_evidence_gap"
+          ]
+        }
+      ],
+      "reg_exposure_by_reason": {
+        "observed_outcome_label_conflict": "0.00774",
+        "shot_type_evidence_gap": "0.01496"
+      },
+      "reg_exposure_union_xg": "0.0227",
+      "corrected_xg": null,
+      "status": "HOLD_TEST_ONLY",
+      "production_approved": false
+    },
+    "2026020459": {
+      "raw_rows_sha256": "61914a2b0a47ca66cce0b30a0cce433c92a022b058792de96a2459c6a203741d",
+      "source_versions_agree": true,
+      "source_receipts": [
+        {
+          "sha256": "d38d0586ffbb848de46943c2724c81ce4d78ab425f6a7b7311d6e4e9f4ba4c4d",
+          "bytes": 12751,
+          "status": 200,
+          "utc": "2026-12-29T06:31:29.733215+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020459/landing",
+          "game": 2026020459,
+          "kind": "landing"
+        },
+        {
+          "sha256": "66d946f746df3526fe7b1359fe968eb76f6c31cf0b620d49a2058a219163f019",
+          "bytes": 140846,
+          "status": 200,
+          "utc": "2026-12-29T06:31:29.732207+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020459/play-by-play",
+          "game": 2026020459,
+          "kind": "play-by-play"
+        },
+        {
+          "sha256": "d38d0586ffbb848de46943c2724c81ce4d78ab425f6a7b7311d6e4e9f4ba4c4d",
+          "bytes": 12751,
+          "status": 200,
+          "utc": "2026-12-30T06:10:27+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020459/landing",
+          "game": 2026020459,
+          "kind": "landing"
+        },
+        {
+          "sha256": "66d946f746df3526fe7b1359fe968eb76f6c31cf0b620d49a2058a219163f019",
+          "bytes": 140846,
+          "status": 200,
+          "utc": "2026-12-30T06:10:27+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020459/play-by-play",
+          "game": 2026020459,
+          "kind": "play-by-play"
+        }
+      ],
+      "teams": [
+        "LAK",
+        "MIN"
+      ],
+      "reg_attempts": 82,
+      "ot_attempts": 0,
+      "published_reg_xg": {
+        "LAK": "1.71611",
+        "MIN": "4.48619"
+      },
+      "shadow_sum_frozen_published_reg_xg": {
+        "LAK": "1.71611",
+        "MIN": "4.48619"
+      },
+      "fixed_score_arithmetic_delta": {
+        "LAK": "0",
+        "MIN": "0"
+      },
+      "sog": {
+        "LAK": {
+          "mp_reg": 23,
+          "shadow_reg_with_official_class": 23,
+          "nhl_reg": 23,
+          "reg_shadow_matches_nhl": true
+        },
+        "MIN": {
+          "mp_reg": 30,
+          "shadow_reg_with_official_class": 29,
+          "nhl_reg": 29,
+          "reg_shadow_matches_nhl": true
+        }
+      },
+      "class_conflicts": [
+        {
+          "id": 211,
+          "official_id": 722,
+          "period": 2,
+          "team": "MIN",
+          "mp_class": "SHOT",
+          "nhl_class": "MISS",
+          "observed_shotWasOnGoal": 1,
+          "shadow_shotWasOnGoal": 0,
+          "published_xg": "0.00941",
+          "shotType": "WRIST",
+          "previous_context": {
+            "lastEventCategory": "FAC",
+            "lastEventTeam": "AWAY",
+            "timeSinceLastEvent": "13",
+            "lastEventxCord": "20",
+            "lastEventyCord": "22",
+            "shotRebound": "0",
+            "shotAngle": "67.619864948",
+            "shotDistance": "36.7695526217",
+            "shotGeneratedRebound": "0"
+          },
+          "corrected_xg": null
+        }
+      ],
+      "successor_checks": [
+        {
+          "status": "INTERVENING_OFFICIAL_EVENTS_NO_DIRECT_LINK_PROVED",
+          "checks": {
+            "same_period": true,
+            "mp_consecutive_id": false,
+            "nhl_adjacent": false,
+            "prior_category": false,
+            "prior_team": true,
+            "prior_coords": false,
+            "prior_time": false
+          },
+          "intervening_official_events": [
+            {
+              "id": 723,
+              "type": "blocked-shot"
+            }
+          ],
+          "successor_id": 213,
+          "successor_official_id": 727,
+          "successor_period": 2,
+          "successor_team": "MIN",
+          "successor_published_xg": "0.12827",
+          "observed_previous_category": "BLOCK",
+          "official_candidate_previous_category": null,
+          "shot_rebound_observed": "0",
+          "previous_event_context": {
+            "lastEventTeam": "AWAY",
+            "lastEventxCord": "-63",
+            "lastEventyCord": "-23",
+            "timeSinceLastEvent": "26",
+            "distanceFromLastEvent": "43.3243580449",
+            "speedFromLastEvent": "1.66632146326",
+            "shotAnglePlusRebound": "0.0",
+            "shotAnglePlusReboundSpeed": "0.0",
+            "shotAngleReboundRoyalRoad": "0"
+          },
+          "recomputed_xg": null,
+          "prior_id": 211,
+          "prior_official_id": 722
+        }
+      ],
+      "shot_type_gaps": [],
+      "shot_type_counts": {
+        "AGREE": 82
+      },
+      "regulation_exposure": [
+        {
+          "id": 211,
+          "team": "MIN",
+          "published_xg": "0.00941",
+          "reasons": [
+            "observed_outcome_label_conflict"
+          ]
+        }
+      ],
+      "reg_exposure_by_reason": {
+        "observed_outcome_label_conflict": "0.00941"
+      },
+      "reg_exposure_union_xg": "0.00941",
+      "corrected_xg": null,
+      "status": "HOLD_TEST_ONLY",
+      "production_approved": false
+    },
+    "2026020528": {
+      "raw_rows_sha256": "1e295d807e972821278e2bc27a004b4b00c30df603e99732eee1d3f5345d6078",
+      "source_versions_agree": true,
+      "source_receipts": [
+        {
+          "sha256": "2bbc3fd55230520df834d6fce77d0ba6da450de66e59b17f2777ca2859346fa9",
+          "bytes": 8675,
+          "status": 200,
+          "utc": "2026-12-29T06:31:45.515730+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020528/landing",
+          "game": 2026020528,
+          "kind": "landing"
+        },
+        {
+          "sha256": "df1551bf7d98d79c1c85cc1993318385ffb6d37eb15d5a08df6a75175cf27588",
+          "bytes": 127462,
+          "status": 200,
+          "utc": "2026-12-29T06:31:45.328058+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020528/play-by-play",
+          "game": 2026020528,
+          "kind": "play-by-play"
+        },
+        {
+          "sha256": "2bbc3fd55230520df834d6fce77d0ba6da450de66e59b17f2777ca2859346fa9",
+          "bytes": 8675,
+          "status": 200,
+          "utc": "2026-12-30T06:10:30+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020528/landing",
+          "game": 2026020528,
+          "kind": "landing"
+        },
+        {
+          "sha256": "df1551bf7d98d79c1c85cc1993318385ffb6d37eb15d5a08df6a75175cf27588",
+          "bytes": 127462,
+          "status": 200,
+          "utc": "2026-12-30T06:10:30+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020528/play-by-play",
+          "game": 2026020528,
+          "kind": "play-by-play"
+        }
+      ],
+      "teams": [
+        "NYR",
+        "CBJ"
+      ],
+      "reg_attempts": 83,
+      "ot_attempts": 0,
+      "published_reg_xg": {
+        "NYR": "2.45533",
+        "CBJ": "2.48908"
+      },
+      "shadow_sum_frozen_published_reg_xg": {
+        "NYR": "2.45533",
+        "CBJ": "2.48908"
+      },
+      "fixed_score_arithmetic_delta": {
+        "NYR": "0",
+        "CBJ": "0"
+      },
+      "sog": {
+        "NYR": {
+          "mp_reg": 32,
+          "shadow_reg_with_official_class": 32,
+          "nhl_reg": 32,
+          "reg_shadow_matches_nhl": true
+        },
+        "CBJ": {
+          "mp_reg": 22,
+          "shadow_reg_with_official_class": 23,
+          "nhl_reg": 23,
+          "reg_shadow_matches_nhl": true
+        }
+      },
+      "class_conflicts": [
+        {
+          "id": 221,
+          "official_id": 811,
+          "period": 3,
+          "team": "CBJ",
+          "mp_class": "MISS",
+          "nhl_class": "SHOT",
+          "observed_shotWasOnGoal": 0,
+          "shadow_shotWasOnGoal": 1,
+          "published_xg": "0.04326",
+          "shotType": "SNAP",
+          "previous_context": {
+            "lastEventCategory": "SHOT",
+            "lastEventTeam": "AWAY",
+            "timeSinceLastEvent": "1",
+            "lastEventxCord": "83",
+            "lastEventyCord": "-9",
+            "shotRebound": "1",
+            "shotAngle": "-71.5650511771",
+            "shotDistance": "6.32455532034",
+            "shotGeneratedRebound": "0"
+          },
+          "corrected_xg": null
+        }
+      ],
+      "successor_checks": [
+        {
+          "status": "INTERVENING_OFFICIAL_EVENTS_NO_DIRECT_LINK_PROVED",
+          "checks": {
+            "same_period": true,
+            "mp_consecutive_id": false,
+            "nhl_adjacent": false,
+            "prior_category": false,
+            "prior_team": false,
+            "prior_coords": false,
+            "prior_time": false
+          },
+          "intervening_official_events": [
+            {
+              "id": 812,
+              "type": "blocked-shot"
+            },
+            {
+              "id": 830,
+              "type": "hit"
+            }
+          ],
+          "successor_id": 224,
+          "successor_official_id": 825,
+          "successor_period": 3,
+          "successor_team": "NYR",
+          "successor_published_xg": "0.00672",
+          "observed_previous_category": "HIT",
+          "official_candidate_previous_category": null,
+          "shot_rebound_observed": "0",
+          "previous_event_context": {
+            "lastEventTeam": "HOME",
+            "lastEventxCord": "73",
+            "lastEventyCord": "39",
+            "timeSinceLastEvent": "24",
+            "distanceFromLastEvent": "154.828937864",
+            "speedFromLastEvent": "6.45120574432",
+            "shotAnglePlusRebound": "0.0",
+            "shotAnglePlusReboundSpeed": "0.0",
+            "shotAngleReboundRoyalRoad": "0"
+          },
+          "recomputed_xg": null,
+          "prior_id": 221,
+          "prior_official_id": 811
+        }
+      ],
+      "shot_type_gaps": [
+        {
+          "id": 286,
+          "official_id": 966,
+          "period": 3,
+          "team": "NYR",
+          "mp_type": "",
+          "nhl_type": "between-legs",
+          "status": "MP_TYPE_BLANK",
+          "published_xg": "0.03188",
+          "corrected_xg": null
+        }
+      ],
+      "shot_type_counts": {
+        "AGREE": 82,
+        "MP_TYPE_BLANK": 1
+      },
+      "regulation_exposure": [
+        {
+          "id": 221,
+          "team": "CBJ",
+          "published_xg": "0.04326",
+          "reasons": [
+            "observed_outcome_label_conflict"
+          ]
+        },
+        {
+          "id": 286,
+          "team": "NYR",
+          "published_xg": "0.03188",
+          "reasons": [
+            "shot_type_evidence_gap"
+          ]
+        }
+      ],
+      "reg_exposure_by_reason": {
+        "observed_outcome_label_conflict": "0.04326",
+        "shot_type_evidence_gap": "0.03188"
+      },
+      "reg_exposure_union_xg": "0.07514",
+      "corrected_xg": null,
+      "status": "HOLD_TEST_ONLY",
+      "production_approved": false
+    },
+    "2026020540": {
+      "raw_rows_sha256": "ed37bf742cb91b49e0e88de52c3d1492dd48966bc82934472e7645bcc1b02024",
+      "source_versions_agree": true,
+      "source_receipts": [
+        {
+          "sha256": "918d54f1da58890082f047d76a157d06fa35e7dcaad69f545436adf122f99b14",
+          "bytes": 18418,
+          "status": 200,
+          "utc": "2026-12-29T06:31:48.337451+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020540/landing",
+          "game": 2026020540,
+          "kind": "landing"
+        },
+        {
+          "sha256": "25b480fdd03242fa01d2d38a81da2c794e025ad3a68a7c6849c8372153446910",
+          "bytes": 135627,
+          "status": 200,
+          "utc": "2026-12-29T06:31:48.291112+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020540/play-by-play",
+          "game": 2026020540,
+          "kind": "play-by-play"
+        },
+        {
+          "sha256": "918d54f1da58890082f047d76a157d06fa35e7dcaad69f545436adf122f99b14",
+          "bytes": 18418,
+          "status": 200,
+          "utc": "2026-12-30T06:10:30+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020540/landing",
+          "game": 2026020540,
+          "kind": "landing"
+        },
+        {
+          "sha256": "25b480fdd03242fa01d2d38a81da2c794e025ad3a68a7c6849c8372153446910",
+          "bytes": 135627,
+          "status": 200,
+          "utc": "2026-12-30T06:10:30+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020540/play-by-play",
+          "game": 2026020540,
+          "kind": "play-by-play"
+        }
+      ],
+      "teams": [
+        "PIT",
+        "TBL"
+      ],
+      "reg_attempts": 72,
+      "ot_attempts": 0,
+      "published_reg_xg": {
+        "PIT": "3.13365",
+        "TBL": "2.61866"
+      },
+      "shadow_sum_frozen_published_reg_xg": {
+        "PIT": "3.13365",
+        "TBL": "2.61866"
+      },
+      "fixed_score_arithmetic_delta": {
+        "PIT": "0",
+        "TBL": "0"
+      },
+      "sog": {
+        "PIT": {
+          "mp_reg": 23,
+          "shadow_reg_with_official_class": 24,
+          "nhl_reg": 24,
+          "reg_shadow_matches_nhl": true
+        },
+        "TBL": {
+          "mp_reg": 23,
+          "shadow_reg_with_official_class": 23,
+          "nhl_reg": 23,
+          "reg_shadow_matches_nhl": true
+        }
+      },
+      "class_conflicts": [
+        {
+          "id": 133,
+          "official_id": 572,
+          "period": 2,
+          "team": "PIT",
+          "mp_class": "MISS",
+          "nhl_class": "SHOT",
+          "observed_shotWasOnGoal": 0,
+          "shadow_shotWasOnGoal": 1,
+          "published_xg": "0.14118",
+          "shotType": "WRIST",
+          "previous_context": {
+            "lastEventCategory": "HIT",
+            "lastEventTeam": "AWAY",
+            "timeSinceLastEvent": "9",
+            "lastEventxCord": "98",
+            "lastEventyCord": "0",
+            "shotRebound": "0",
+            "shotAngle": "-12.5288077092",
+            "shotDistance": "27.6586333719",
+            "shotGeneratedRebound": "0"
+          },
+          "corrected_xg": null
+        }
+      ],
+      "successor_checks": [
+        {
+          "status": "INTERVENING_OFFICIAL_EVENTS_NO_DIRECT_LINK_PROVED",
+          "checks": {
+            "same_period": true,
+            "mp_consecutive_id": false,
+            "nhl_adjacent": false,
+            "prior_category": false,
+            "prior_team": false,
+            "prior_coords": false,
+            "prior_time": false
+          },
+          "intervening_official_events": [
+            {
+              "id": 822,
+              "type": "hit"
+            }
+          ],
+          "successor_id": 135,
+          "successor_official_id": 574,
+          "successor_period": 2,
+          "successor_team": "PIT",
+          "successor_published_xg": "0.0886",
+          "observed_previous_category": "HIT",
+          "official_candidate_previous_category": null,
+          "shot_rebound_observed": "0",
+          "previous_event_context": {
+            "lastEventTeam": "AWAY",
+            "lastEventxCord": "-78",
+            "lastEventyCord": "-38",
+            "timeSinceLastEvent": "17",
+            "distanceFromLastEvent": "43.7378554573",
+            "speedFromLastEvent": "2.5728150269",
+            "shotAnglePlusRebound": "0.0",
+            "shotAnglePlusReboundSpeed": "0.0",
+            "shotAngleReboundRoyalRoad": "0"
+          },
+          "recomputed_xg": null,
+          "prior_id": 133,
+          "prior_official_id": 572
+        }
+      ],
+      "shot_type_gaps": [
+        {
+          "id": 113,
+          "official_id": 498,
+          "period": 2,
+          "team": "TBL",
+          "mp_type": "",
+          "nhl_type": "poke",
+          "status": "MP_TYPE_BLANK",
+          "published_xg": "0.18014",
+          "corrected_xg": null
+        }
+      ],
+      "shot_type_counts": {
+        "AGREE": 71,
+        "MP_TYPE_BLANK": 1
+      },
+      "regulation_exposure": [
+        {
+          "id": 113,
+          "team": "TBL",
+          "published_xg": "0.18014",
+          "reasons": [
+            "shot_type_evidence_gap"
+          ]
+        },
+        {
+          "id": 133,
+          "team": "PIT",
+          "published_xg": "0.14118",
+          "reasons": [
+            "observed_outcome_label_conflict"
+          ]
+        }
+      ],
+      "reg_exposure_by_reason": {
+        "observed_outcome_label_conflict": "0.14118",
+        "shot_type_evidence_gap": "0.18014"
+      },
+      "reg_exposure_union_xg": "0.32132",
+      "corrected_xg": null,
+      "status": "HOLD_TEST_ONLY",
+      "production_approved": false
+    },
+    "2026020542": {
+      "raw_rows_sha256": "4a42ae8f07ddbf689038ce6402b6fd73bae9a7246a407c6a045b65a411fa01f3",
+      "source_versions_agree": true,
+      "source_receipts": [
+        {
+          "sha256": "6ca9e39a4e0afa56746ee17c369cf366e721c9d00248f2d46e162020c3545a6b",
+          "bytes": 9404,
+          "status": 200,
+          "utc": "2026-12-29T06:31:51.241097+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020542/landing",
+          "game": 2026020542,
+          "kind": "landing"
+        },
+        {
+          "sha256": "595f7eb0fe886b12b368b0ae5e568659efcc3483b22de7ce0aa05a5b47b74672",
+          "bytes": 125339,
+          "status": 200,
+          "utc": "2026-12-29T06:31:51.111832+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020542/play-by-play",
+          "game": 2026020542,
+          "kind": "play-by-play"
+        },
+        {
+          "sha256": "6ca9e39a4e0afa56746ee17c369cf366e721c9d00248f2d46e162020c3545a6b",
+          "bytes": 9404,
+          "status": 200,
+          "utc": "2026-12-30T06:10:32+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020542/landing",
+          "game": 2026020542,
+          "kind": "landing"
+        },
+        {
+          "sha256": "595f7eb0fe886b12b368b0ae5e568659efcc3483b22de7ce0aa05a5b47b74672",
+          "bytes": 125339,
+          "status": 200,
+          "utc": "2026-12-30T06:10:32+00:00",
+          "url": "https://api-web.nhle.com/v1/gamecenter/2026020542/play-by-play",
+          "game": 2026020542,
+          "kind": "play-by-play"
+        }
+      ],
+      "teams": [
+        "STL",
+        "WPG"
+      ],
+      "reg_attempts": 89,
+      "ot_attempts": 8,
+      "published_reg_xg": {
+        "STL": "2.64563",
+        "WPG": "2.71616"
+      },
+      "shadow_sum_frozen_published_reg_xg": {
+        "STL": "2.64563",
+        "WPG": "2.71616"
+      },
+      "fixed_score_arithmetic_delta": {
+        "STL": "0",
+        "WPG": "0"
+      },
+      "sog": {
+        "STL": {
+          "mp_reg": 31,
+          "shadow_reg_with_official_class": 31,
+          "mp_ot": 3,
+          "shadow_ot_matched_only": 3,
+          "nhl_reg": 31,
+          "nhl_ot": 4,
+          "reg_shadow_matches_nhl": true
+        },
+        "WPG": {
+          "mp_reg": 30,
+          "shadow_reg_with_official_class": 31,
+          "mp_ot": 2,
+          "shadow_ot_matched_only": 2,
+          "nhl_reg": 31,
+          "nhl_ot": 2,
+          "reg_shadow_matches_nhl": true
+        }
+      },
+      "class_conflicts": [
+        {
+          "id": 153,
+          "official_id": 681,
+          "period": 2,
+          "team": "WPG",
+          "mp_class": "MISS",
+          "nhl_class": "SHOT",
+          "observed_shotWasOnGoal": 0,
+          "shadow_shotWasOnGoal": 1,
+          "published_xg": "0.00637",
+          "shotType": "SNAP",
+          "previous_context": {
+            "lastEventCategory": "HIT",
+            "lastEventTeam": "AWAY",
+            "timeSinceLastEvent": "50",
+            "lastEventxCord": "-92",
+            "lastEventyCord": "32",
+            "shotRebound": "0",
+            "shotAngle": "55.0079798014",
+            "shotDistance": "48.8262224629",
+            "shotGeneratedRebound": "0"
+          },
+          "corrected_xg": null
+        }
+      ],
+      "successor_checks": [
+        {
+          "status": "INTERVENING_OFFICIAL_EVENTS_NO_DIRECT_LINK_PROVED",
+          "checks": {
+            "same_period": true,
+            "mp_consecutive_id": false,
+            "nhl_adjacent": false,
+            "prior_category": false,
+            "prior_team": false,
+            "prior_coords": false,
+            "prior_time": false
+          },
+          "intervening_official_events": [
+            {
+              "id": 26,
+              "type": "stoppage"
+            },
+            {
+              "id": 685,
+              "type": "stoppage"
+            },
+            {
+              "id": 682,
+              "type": "faceoff"
+            }
+          ],
+          "successor_id": 157,
+          "successor_official_id": 690,
+          "successor_period": 2,
+          "successor_team": "WPG",
+          "successor_published_xg": "0.14778",
+          "observed_previous_category": "FAC",
+          "official_candidate_previous_category": null,
+          "shot_rebound_observed": "0",
+          "previous_event_context": {
+            "lastEventTeam": "HOME",
+            "lastEventxCord": "69",
+            "lastEventyCord": "22",
+            "timeSinceLastEvent": "51",
+            "distanceFromLastEvent": "37.8549864615",
+            "speedFromLastEvent": "0.7422546365",
+            "shotAnglePlusRebound": "0.0",
+            "shotAnglePlusReboundSpeed": "0.0",
+            "shotAngleReboundRoyalRoad": "0"
+          },
+          "recomputed_xg": null,
+          "prior_id": 153,
+          "prior_official_id": 681
+        }
+      ],
+      "shot_type_gaps": [
+        {
+          "id": 91,
+          "official_id": 419,
+          "period": 1,
+          "team": "STL",
+          "mp_type": "",
+          "nhl_type": "bat",
+          "status": "MP_TYPE_BLANK",
+          "published_xg": "0.00437",
+          "corrected_xg": null
+        },
+        {
+          "id": 231,
+          "official_id": 154,
+          "period": 3,
+          "team": "WPG",
+          "mp_type": "",
+          "nhl_type": "bat",
+          "status": "MP_TYPE_BLANK",
+          "published_xg": "0.57495",
+          "corrected_xg": null
+        }
+      ],
+      "shot_type_counts": {
+        "AGREE": 95,
+        "MP_TYPE_BLANK": 2
+      },
+      "regulation_exposure": [
+        {
+          "id": 91,
+          "team": "STL",
+          "published_xg": "0.00437",
+          "reasons": [
+            "shot_type_evidence_gap"
+          ]
+        },
+        {
+          "id": 153,
+          "team": "WPG",
+          "published_xg": "0.00637",
+          "reasons": [
+            "observed_outcome_label_conflict"
+          ]
+        },
+        {
+          "id": 231,
+          "team": "WPG",
+          "published_xg": "0.57495",
+          "reasons": [
+            "shot_type_evidence_gap"
+          ]
+        }
+      ],
+      "reg_exposure_by_reason": {
+        "observed_outcome_label_conflict": "0.00637",
+        "shot_type_evidence_gap": "0.57932"
+      },
+      "reg_exposure_union_xg": "0.58569",
+      "corrected_xg": null,
+      "status": "HOLD_TEST_ONLY",
+      "production_approved": false
+    }
+  },
+  "corrected_xg": null,
+  "new_accepted": 0,
+  "production_approved": false,
+  "odds_papi_credits": 0
+}

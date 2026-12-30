@@ -1,0 +1,25 @@
+test_actual_regression (__main__.Tests.test_actual_regression) ... ok
+test_away_team (__main__.Tests.test_away_team) ... ok
+test_blank_type (__main__.Tests.test_blank_type) ... ok
+test_both_missing (__main__.Tests.test_both_missing) ... ok
+test_does_not_mutate (__main__.Tests.test_does_not_mutate) ... ok
+test_intervening (__main__.Tests.test_intervening) ... ok
+test_known_types (__main__.Tests.test_known_types) ... ok
+test_missing_official (__main__.Tests.test_missing_official) ... ok
+test_nonconsecutive_mp_id (__main__.Tests.test_nonconsecutive_mp_id) ... ok
+test_official_reverse (__main__.Tests.test_official_reverse) ... ok
+test_period_boundary (__main__.Tests.test_period_boundary) ... ok
+test_sog (__main__.Tests.test_sog) ... ok
+test_successor (__main__.Tests.test_successor) ... ok
+test_type_conflict (__main__.Tests.test_type_conflict) ... ok
+test_unknown_type (__main__.Tests.test_unknown_type) ... ok
+test_wrong_coordinates (__main__.Tests.test_wrong_coordinates) ... ok
+test_wrong_previous_class (__main__.Tests.test_wrong_previous_class) ... ok
+test_wrong_sog (__main__.Tests.test_wrong_sog) ... ok
+test_wrong_team (__main__.Tests.test_wrong_team) ... ok
+test_wrong_time (__main__.Tests.test_wrong_time) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.002s
+
+OK
