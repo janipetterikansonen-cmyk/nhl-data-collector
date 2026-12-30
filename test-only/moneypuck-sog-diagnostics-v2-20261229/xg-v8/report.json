@@ -1,0 +1,2456 @@
+{
+  "scope": "TEST_ONLY",
+  "old_source": {
+    "sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+    "bytes": 8349442,
+    "status": 200,
+    "utc": "2026-12-29T06:30:50.208462+00:00",
+    "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+  },
+  "new_source": {
+    "sha256": "7b0aa3c99818ad9ccf5015a61d26833ac44276777a83e2acd0c935102afe76ee",
+    "bytes": 8432071,
+    "status": 200,
+    "utc": "2026-12-30T06:09:03+00:00",
+    "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+  },
+  "season_before_rows": 52070,
+  "season_after_rows": 52585,
+  "season_before_games": 624,
+  "season_after_games": 630,
+  "season_row_categories": {
+    "unchanged": 51564,
+    "shotid_only": 506,
+    "added": 515
+  },
+  "global_shotid_repeats": [
+    506,
+    446
+  ],
+  "historical_games": 34,
+  "historical_comparisons": 393,
+  "historical_official_revision_games": 8,
+  "historical_official_revision_transitions": 9,
+  "historical_prior_gate_games": 6,
+  "historical_initially_missing_revision_games": 2,
+  "target_34_mp_unchanged": 34,
+  "control_7_mp_unchanged": 7,
+  "nine_latest_unchanged": 9,
+  "morning_target_differences": [
+    {
+      "game": 2026020531,
+      "morning": [
+        23,
+        20
+      ],
+      "target": [
+        21,
+        18
+      ]
+    },
+    {
+      "game": 2026020542,
+      "morning": [
+        35,
+        33
+      ],
+      "target": [
+        35,
+        32
+      ]
+    },
+    {
+      "game": 2026020554,
+      "morning": [
+        14,
+        45
+      ],
+      "target": [
+        14,
+        46
+      ]
+    }
+  ],
+  "exact_historical_target_mp_available": false,
+  "new_accepted": 0,
+  "production_approved": false,
+  "odds_papi_credits": 0,
+  "historical": {
+    "2026020431": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        29,
+        35
+      ],
+      "observations": 18,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020432": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        25,
+        31
+      ],
+      "observations": 18,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020435": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        21,
+        32
+      ],
+      "observations": 18,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020437": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        33,
+        23
+      ],
+      "observations": 18,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020438": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        25,
+        31
+      ],
+      "observations": 18,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020439": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        21,
+        22
+      ],
+      "observations": 18,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020440": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        24,
+        40
+      ],
+      "observations": 18,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020445": {
+      "revisions": [
+        {
+          "before": "2026-12-03T11:13:06Z",
+          "after": "2026-12-04T06:27:58Z",
+          "sog_before": [
+            23,
+            19
+          ],
+          "sog_after": [
+            22,
+            19
+          ],
+          "mp_status_before": "verified",
+          "mp_status_after": "rejected",
+          "prior_gate_evidenced": true
+        }
+      ],
+      "first_mp_status": "verified",
+      "last_sog": [
+        22,
+        19
+      ],
+      "observations": 18,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "OFFICIAL_SOG_REVISION_OBSERVED",
+        "HISTORICAL_SOG_GATE_TRANSITION_EVIDENCED",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020447": {
+      "revisions": [
+        {
+          "before": "2026-12-03T11:13:06Z",
+          "after": "2026-12-04T06:27:58Z",
+          "sog_before": [
+            38,
+            30
+          ],
+          "sog_after": [
+            39,
+            32
+          ],
+          "mp_status_before": "verified",
+          "mp_status_after": "rejected",
+          "prior_gate_evidenced": true
+        }
+      ],
+      "first_mp_status": "verified",
+      "last_sog": [
+        39,
+        32
+      ],
+      "observations": 18,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "OFFICIAL_SOG_REVISION_OBSERVED",
+        "HISTORICAL_SOG_GATE_TRANSITION_EVIDENCED",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020449": {
+      "revisions": [
+        {
+          "before": "2026-12-04T06:27:58Z",
+          "after": "2026-12-05T06:20:38Z",
+          "sog_before": [
+            26,
+            21
+          ],
+          "sog_after": [
+            26,
+            22
+          ],
+          "mp_status_before": "verified",
+          "mp_status_after": "rejected",
+          "prior_gate_evidenced": true
+        }
+      ],
+      "first_mp_status": "verified",
+      "last_sog": [
+        26,
+        22
+      ],
+      "observations": 17,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "OFFICIAL_SOG_REVISION_OBSERVED",
+        "HISTORICAL_SOG_GATE_TRANSITION_EVIDENCED",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020450": {
+      "revisions": [
+        {
+          "before": "2026-12-04T06:27:58Z",
+          "after": "2026-12-05T06:20:38Z",
+          "sog_before": [
+            31,
+            25
+          ],
+          "sog_after": [
+            32,
+            25
+          ],
+          "mp_status_before": "verified",
+          "mp_status_after": "rejected",
+          "prior_gate_evidenced": true
+        },
+        {
+          "before": "2026-12-05T06:20:38Z",
+          "after": "2026-12-05T20:32:52Z",
+          "sog_before": [
+            32,
+            25
+          ],
+          "sog_after": [
+            32,
+            26
+          ],
+          "mp_status_before": "rejected",
+          "mp_status_after": "rejected",
+          "prior_gate_evidenced": false
+        }
+      ],
+      "first_mp_status": "verified",
+      "last_sog": [
+        32,
+        26
+      ],
+      "observations": 17,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "OFFICIAL_SOG_REVISION_OBSERVED",
+        "HISTORICAL_SOG_GATE_TRANSITION_EVIDENCED",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020451": {
+      "revisions": [
+        {
+          "before": "2026-12-04T06:27:58Z",
+          "after": "2026-12-05T06:20:38Z",
+          "sog_before": [
+            28,
+            24
+          ],
+          "sog_after": [
+            30,
+            25
+          ],
+          "mp_status_before": "verified",
+          "mp_status_after": "rejected",
+          "prior_gate_evidenced": true
+        }
+      ],
+      "first_mp_status": "verified",
+      "last_sog": [
+        30,
+        25
+      ],
+      "observations": 17,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "OFFICIAL_SOG_REVISION_OBSERVED",
+        "HISTORICAL_SOG_GATE_TRANSITION_EVIDENCED",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020452": {
+      "revisions": [
+        {
+          "before": "2026-12-04T06:27:58Z",
+          "after": "2026-12-05T06:20:38Z",
+          "sog_before": [
+            36,
+            21
+          ],
+          "sog_after": [
+            36,
+            22
+          ],
+          "mp_status_before": "verified",
+          "mp_status_after": "rejected",
+          "prior_gate_evidenced": true
+        }
+      ],
+      "first_mp_status": "verified",
+      "last_sog": [
+        36,
+        22
+      ],
+      "observations": 17,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "OFFICIAL_SOG_REVISION_OBSERVED",
+        "HISTORICAL_SOG_GATE_TRANSITION_EVIDENCED",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020458": {
+      "revisions": [
+        {
+          "before": "2026-12-04T06:27:58Z",
+          "after": "2026-12-05T06:20:38Z",
+          "sog_before": [
+            34,
+            23
+          ],
+          "sog_after": [
+            33,
+            23
+          ],
+          "mp_status_before": "missing",
+          "mp_status_after": "rejected",
+          "prior_gate_evidenced": false
+        }
+      ],
+      "first_mp_status": "missing",
+      "last_sog": [
+        33,
+        23
+      ],
+      "observations": 17,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "OFFICIAL_SOG_REVISION_OBSERVED",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020459": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        23,
+        29
+      ],
+      "observations": 16,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020462": {
+      "revisions": [
+        {
+          "before": "2026-12-05T06:20:38Z",
+          "after": "2026-12-05T20:32:52Z",
+          "sog_before": [
+            25,
+            19
+          ],
+          "sog_after": [
+            26,
+            19
+          ],
+          "mp_status_before": "missing",
+          "mp_status_after": "rejected",
+          "prior_gate_evidenced": false
+        }
+      ],
+      "first_mp_status": "missing",
+      "last_sog": [
+        26,
+        19
+      ],
+      "observations": 16,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "OFFICIAL_SOG_REVISION_OBSERVED",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020490": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        42,
+        14
+      ],
+      "observations": 14,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020491": {
+      "revisions": [],
+      "first_mp_status": "missing",
+      "last_sog": [
+        16,
+        45
+      ],
+      "observations": 14,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020502": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        35,
+        30
+      ],
+      "observations": 12,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020517": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        36,
+        21
+      ],
+      "observations": 11,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020519": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        23,
+        35
+      ],
+      "observations": 10,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020527": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        36,
+        16
+      ],
+      "observations": 9,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020528": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        32,
+        23
+      ],
+      "observations": 9,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020529": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        25,
+        33
+      ],
+      "observations": 9,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020530": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        18,
+        31
+      ],
+      "observations": 9,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020531": {
+      "revisions": [],
+      "first_mp_status": "missing",
+      "last_sog": [
+        21,
+        18
+      ],
+      "observations": 9,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020533": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        20,
+        21
+      ],
+      "observations": 8,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020540": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        24,
+        23
+      ],
+      "observations": 7,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020542": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        35,
+        32
+      ],
+      "observations": 7,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020547": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        30,
+        27
+      ],
+      "observations": 6,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020554": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        14,
+        46
+      ],
+      "observations": 5,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020565": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        35,
+        34
+      ],
+      "observations": 4,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020572": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        31,
+        37
+      ],
+      "observations": 3,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020588": {
+      "revisions": [],
+      "first_mp_status": "rejected",
+      "last_sog": [
+        21,
+        32
+      ],
+      "observations": 2,
+      "labels": [
+        "RAW_MP_REVISION_UNAVAILABLE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS",
+        "HISTORICAL_AGGREGATE_EVIDENCE_NOT_RAW_ROW_PROOF"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    }
+  },
+  "nine": {
+    "2026020445": {
+      "official": {
+        "landing": {
+          "before": [
+            22,
+            19
+          ],
+          "after": [
+            22,
+            19
+          ],
+          "sog_changed": false,
+          "raw_hash_changed": false,
+          "semantic_payload_changed": false
+        },
+        "play-by-play": {
+          "before": [
+            22,
+            19
+          ],
+          "after": [
+            22,
+            19
+          ],
+          "sog_changed": false,
+          "raw_hash_changed": false,
+          "semantic_payload_changed": false
+        }
+      },
+      "moneypuck": {
+        "counts": {
+          "unchanged": 70
+        },
+        "regulation_counts": {
+          "unchanged": 70
+        },
+        "ot_counts": {},
+        "before": {
+          "teams": [
+            "MTL",
+            "TBL"
+          ],
+          "regulation_xg": [
+            "2.13395",
+            "3.10669"
+          ],
+          "regulation_attempts": [
+            33,
+            37
+          ],
+          "regulation_sog": [
+            23,
+            19
+          ],
+          "ot_sog": [
+            0,
+            0
+          ],
+          "full_sog": [
+            23,
+            19
+          ],
+          "rows": 70
+        },
+        "after": {
+          "teams": [
+            "MTL",
+            "TBL"
+          ],
+          "regulation_xg": [
+            "2.13395",
+            "3.10669"
+          ],
+          "regulation_attempts": [
+            33,
+            37
+          ],
+          "regulation_sog": [
+            23,
+            19
+          ],
+          "ot_sog": [
+            0,
+            0
+          ],
+          "full_sog": [
+            23,
+            19
+          ],
+          "rows": 70
+        },
+        "labels": [
+          "NO_OBSERVED_MP_ROW_CHANGE"
+        ],
+        "corrected_xg": null
+      },
+      "target_afternoon_sog": [
+        22,
+        19
+      ],
+      "fresh_official_differs_from_target": false,
+      "labels": [
+        "NO_OBSERVED_MP_ROW_CHANGE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020447": {
+      "official": {
+        "landing": {
+          "before": [
+            39,
+            32
+          ],
+          "after": [
+            39,
+            32
+          ],
+          "sog_changed": false,
+          "raw_hash_changed": false,
+          "semantic_payload_changed": false
+        },
+        "play-by-play": {
+          "before": [
+            39,
+            32
+          ],
+          "after": [
+            39,
+            32
+          ],
+          "sog_changed": false,
+          "raw_hash_changed": false,
+          "semantic_payload_changed": false
+        }
+      },
+      "moneypuck": {
+        "counts": {
+          "unchanged": 97
+        },
+        "regulation_counts": {
+          "unchanged": 88
+        },
+        "ot_counts": {
+          "unchanged": 9
+        },
+        "before": {
+          "teams": [
+            "UTA",
+            "WPG"
+          ],
+          "regulation_xg": [
+            "3.94824",
+            "2.89084"
+          ],
+          "regulation_attempts": [
+            52,
+            36
+          ],
+          "regulation_sog": [
+            33,
+            26
+          ],
+          "ot_sog": [
+            5,
+            4
+          ],
+          "full_sog": [
+            38,
+            30
+          ],
+          "rows": 97
+        },
+        "after": {
+          "teams": [
+            "UTA",
+            "WPG"
+          ],
+          "regulation_xg": [
+            "3.94824",
+            "2.89084"
+          ],
+          "regulation_attempts": [
+            52,
+            36
+          ],
+          "regulation_sog": [
+            33,
+            26
+          ],
+          "ot_sog": [
+            5,
+            4
+          ],
+          "full_sog": [
+            38,
+            30
+          ],
+          "rows": 97
+        },
+        "labels": [
+          "NO_OBSERVED_MP_ROW_CHANGE"
+        ],
+        "corrected_xg": null
+      },
+      "target_afternoon_sog": [
+        39,
+        32
+      ],
+      "fresh_official_differs_from_target": false,
+      "labels": [
+        "NO_OBSERVED_MP_ROW_CHANGE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020450": {
+      "official": {
+        "landing": {
+          "before": [
+            32,
+            26
+          ],
+          "after": [
+            32,
+            26
+          ],
+          "sog_changed": false,
+          "raw_hash_changed": false,
+          "semantic_payload_changed": false
+        },
+        "play-by-play": {
+          "before": [
+            32,
+            26
+          ],
+          "after": [
+            32,
+            26
+          ],
+          "sog_changed": false,
+          "raw_hash_changed": false,
+          "semantic_payload_changed": false
+        }
+      },
+      "moneypuck": {
+        "counts": {
+          "unchanged": 85
+        },
+        "regulation_counts": {
+          "unchanged": 85
+        },
+        "ot_counts": {},
+        "before": {
+          "teams": [
+            "DET",
+            "COL"
+          ],
+          "regulation_xg": [
+            "1.99737",
+            "3.68404"
+          ],
+          "regulation_attempts": [
+            44,
+            41
+          ],
+          "regulation_sog": [
+            31,
+            25
+          ],
+          "ot_sog": [
+            0,
+            0
+          ],
+          "full_sog": [
+            31,
+            25
+          ],
+          "rows": 85
+        },
+        "after": {
+          "teams": [
+            "DET",
+            "COL"
+          ],
+          "regulation_xg": [
+            "1.99737",
+            "3.68404"
+          ],
+          "regulation_attempts": [
+            44,
+            41
+          ],
+          "regulation_sog": [
+            31,
+            25
+          ],
+          "ot_sog": [
+            0,
+            0
+          ],
+          "full_sog": [
+            31,
+            25
+          ],
+          "rows": 85
+        },
+        "labels": [
+          "NO_OBSERVED_MP_ROW_CHANGE"
+        ],
+        "corrected_xg": null
+      },
+      "target_afternoon_sog": [
+        32,
+        26
+      ],
+      "fresh_official_differs_from_target": false,
+      "labels": [
+        "NO_OBSERVED_MP_ROW_CHANGE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020451": {
+      "official": {
+        "landing": {
+          "before": [
+            30,
+            25
+          ],
+          "after": [
+            30,
+            25
+          ],
+          "sog_changed": false,
+          "raw_hash_changed": false,
+          "semantic_payload_changed": false
+        },
+        "play-by-play": {
+          "before": [
+            30,
+            25
+          ],
+          "after": [
+            30,
+            25
+          ],
+          "sog_changed": false,
+          "raw_hash_changed": false,
+          "semantic_payload_changed": false
+        }
+      },
+      "moneypuck": {
+        "counts": {
+          "unchanged": 81
+        },
+        "regulation_counts": {
+          "unchanged": 81
+        },
+        "ot_counts": {},
+        "before": {
+          "teams": [
+            "NYR",
+            "SJS"
+          ],
+          "regulation_xg": [
+            "3.33511",
+            "3.39272"
+          ],
+          "regulation_attempts": [
+            42,
+            39
+          ],
+          "regulation_sog": [
+            28,
+            24
+          ],
+          "ot_sog": [
+            0,
+            0
+          ],
+          "full_sog": [
+            28,
+            24
+          ],
+          "rows": 81
+        },
+        "after": {
+          "teams": [
+            "NYR",
+            "SJS"
+          ],
+          "regulation_xg": [
+            "3.33511",
+            "3.39272"
+          ],
+          "regulation_attempts": [
+            42,
+            39
+          ],
+          "regulation_sog": [
+            28,
+            24
+          ],
+          "ot_sog": [
+            0,
+            0
+          ],
+          "full_sog": [
+            28,
+            24
+          ],
+          "rows": 81
+        },
+        "labels": [
+          "NO_OBSERVED_MP_ROW_CHANGE"
+        ],
+        "corrected_xg": null
+      },
+      "target_afternoon_sog": [
+        30,
+        25
+      ],
+      "fresh_official_differs_from_target": false,
+      "labels": [
+        "NO_OBSERVED_MP_ROW_CHANGE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020458": {
+      "official": {
+        "landing": {
+          "before": [
+            33,
+            23
+          ],
+          "after": [
+            33,
+            23
+          ],
+          "sog_changed": false,
+          "raw_hash_changed": false,
+          "semantic_payload_changed": false
+        },
+        "play-by-play": {
+          "before": [
+            33,
+            23
+          ],
+          "after": [
+            33,
+            23
+          ],
+          "sog_changed": false,
+          "raw_hash_changed": false,
+          "semantic_payload_changed": false
+        }
+      },
+      "moneypuck": {
+        "counts": {
+          "unchanged": 92
+        },
+        "regulation_counts": {
+          "unchanged": 92
+        },
+        "ot_counts": {},
+        "before": {
+          "teams": [
+            "VGK",
+            "UTA"
+          ],
+          "regulation_xg": [
+            "3.63308",
+            "2.44603"
+          ],
+          "regulation_attempts": [
+            50,
+            42
+          ],
+          "regulation_sog": [
+            34,
+            23
+          ],
+          "ot_sog": [
+            0,
+            0
+          ],
+          "full_sog": [
+            34,
+            23
+          ],
+          "rows": 92
+        },
+        "after": {
+          "teams": [
+            "VGK",
+            "UTA"
+          ],
+          "regulation_xg": [
+            "3.63308",
+            "2.44603"
+          ],
+          "regulation_attempts": [
+            50,
+            42
+          ],
+          "regulation_sog": [
+            34,
+            23
+          ],
+          "ot_sog": [
+            0,
+            0
+          ],
+          "full_sog": [
+            34,
+            23
+          ],
+          "rows": 92
+        },
+        "labels": [
+          "NO_OBSERVED_MP_ROW_CHANGE"
+        ],
+        "corrected_xg": null
+      },
+      "target_afternoon_sog": [
+        33,
+        23
+      ],
+      "fresh_official_differs_from_target": false,
+      "labels": [
+        "NO_OBSERVED_MP_ROW_CHANGE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020459": {
+      "official": {
+        "landing": {
+          "before": [
+            23,
+            29
+          ],
+          "after": [
+            23,
+            29
+          ],
+          "sog_changed": false,
+          "raw_hash_changed": false,
+          "semantic_payload_changed": false
+        },
+        "play-by-play": {
+          "before": [
+            23,
+            29
+          ],
+          "after": [
+            23,
+            29
+          ],
+          "sog_changed": false,
+          "raw_hash_changed": false,
+          "semantic_payload_changed": false
+        }
+      },
+      "moneypuck": {
+        "counts": {
+          "unchanged": 82
+        },
+        "regulation_counts": {
+          "unchanged": 82
+        },
+        "ot_counts": {},
+        "before": {
+          "teams": [
+            "LAK",
+            "MIN"
+          ],
+          "regulation_xg": [
+            "1.71611",
+            "4.48619"
+          ],
+          "regulation_attempts": [
+            36,
+            46
+          ],
+          "regulation_sog": [
+            23,
+            30
+          ],
+          "ot_sog": [
+            0,
+            0
+          ],
+          "full_sog": [
+            23,
+            30
+          ],
+          "rows": 82
+        },
+        "after": {
+          "teams": [
+            "LAK",
+            "MIN"
+          ],
+          "regulation_xg": [
+            "1.71611",
+            "4.48619"
+          ],
+          "regulation_attempts": [
+            36,
+            46
+          ],
+          "regulation_sog": [
+            23,
+            30
+          ],
+          "ot_sog": [
+            0,
+            0
+          ],
+          "full_sog": [
+            23,
+            30
+          ],
+          "rows": 82
+        },
+        "labels": [
+          "NO_OBSERVED_MP_ROW_CHANGE"
+        ],
+        "corrected_xg": null
+      },
+      "target_afternoon_sog": [
+        23,
+        29
+      ],
+      "fresh_official_differs_from_target": false,
+      "labels": [
+        "NO_OBSERVED_MP_ROW_CHANGE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020528": {
+      "official": {
+        "landing": {
+          "before": [
+            32,
+            23
+          ],
+          "after": [
+            32,
+            23
+          ],
+          "sog_changed": false,
+          "raw_hash_changed": false,
+          "semantic_payload_changed": false
+        },
+        "play-by-play": {
+          "before": [
+            32,
+            23
+          ],
+          "after": [
+            32,
+            23
+          ],
+          "sog_changed": false,
+          "raw_hash_changed": false,
+          "semantic_payload_changed": false
+        }
+      },
+      "moneypuck": {
+        "counts": {
+          "unchanged": 83
+        },
+        "regulation_counts": {
+          "unchanged": 83
+        },
+        "ot_counts": {},
+        "before": {
+          "teams": [
+            "NYR",
+            "CBJ"
+          ],
+          "regulation_xg": [
+            "2.45533",
+            "2.48908"
+          ],
+          "regulation_attempts": [
+            46,
+            37
+          ],
+          "regulation_sog": [
+            32,
+            22
+          ],
+          "ot_sog": [
+            0,
+            0
+          ],
+          "full_sog": [
+            32,
+            22
+          ],
+          "rows": 83
+        },
+        "after": {
+          "teams": [
+            "NYR",
+            "CBJ"
+          ],
+          "regulation_xg": [
+            "2.45533",
+            "2.48908"
+          ],
+          "regulation_attempts": [
+            46,
+            37
+          ],
+          "regulation_sog": [
+            32,
+            22
+          ],
+          "ot_sog": [
+            0,
+            0
+          ],
+          "full_sog": [
+            32,
+            22
+          ],
+          "rows": 83
+        },
+        "labels": [
+          "NO_OBSERVED_MP_ROW_CHANGE"
+        ],
+        "corrected_xg": null
+      },
+      "target_afternoon_sog": [
+        32,
+        23
+      ],
+      "fresh_official_differs_from_target": false,
+      "labels": [
+        "NO_OBSERVED_MP_ROW_CHANGE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020540": {
+      "official": {
+        "landing": {
+          "before": [
+            24,
+            23
+          ],
+          "after": [
+            24,
+            23
+          ],
+          "sog_changed": false,
+          "raw_hash_changed": false,
+          "semantic_payload_changed": false
+        },
+        "play-by-play": {
+          "before": [
+            24,
+            23
+          ],
+          "after": [
+            24,
+            23
+          ],
+          "sog_changed": false,
+          "raw_hash_changed": false,
+          "semantic_payload_changed": false
+        }
+      },
+      "moneypuck": {
+        "counts": {
+          "unchanged": 72
+        },
+        "regulation_counts": {
+          "unchanged": 72
+        },
+        "ot_counts": {},
+        "before": {
+          "teams": [
+            "PIT",
+            "TBL"
+          ],
+          "regulation_xg": [
+            "3.13365",
+            "2.61866"
+          ],
+          "regulation_attempts": [
+            34,
+            38
+          ],
+          "regulation_sog": [
+            23,
+            23
+          ],
+          "ot_sog": [
+            0,
+            0
+          ],
+          "full_sog": [
+            23,
+            23
+          ],
+          "rows": 72
+        },
+        "after": {
+          "teams": [
+            "PIT",
+            "TBL"
+          ],
+          "regulation_xg": [
+            "3.13365",
+            "2.61866"
+          ],
+          "regulation_attempts": [
+            34,
+            38
+          ],
+          "regulation_sog": [
+            23,
+            23
+          ],
+          "ot_sog": [
+            0,
+            0
+          ],
+          "full_sog": [
+            23,
+            23
+          ],
+          "rows": 72
+        },
+        "labels": [
+          "NO_OBSERVED_MP_ROW_CHANGE"
+        ],
+        "corrected_xg": null
+      },
+      "target_afternoon_sog": [
+        24,
+        23
+      ],
+      "fresh_official_differs_from_target": false,
+      "labels": [
+        "NO_OBSERVED_MP_ROW_CHANGE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    },
+    "2026020542": {
+      "official": {
+        "landing": {
+          "before": [
+            35,
+            33
+          ],
+          "after": [
+            35,
+            33
+          ],
+          "sog_changed": false,
+          "raw_hash_changed": false,
+          "semantic_payload_changed": false
+        },
+        "play-by-play": {
+          "before": [
+            35,
+            33
+          ],
+          "after": [
+            35,
+            33
+          ],
+          "sog_changed": false,
+          "raw_hash_changed": false,
+          "semantic_payload_changed": false
+        }
+      },
+      "moneypuck": {
+        "counts": {
+          "unchanged": 97
+        },
+        "regulation_counts": {
+          "unchanged": 89
+        },
+        "ot_counts": {
+          "unchanged": 8
+        },
+        "before": {
+          "teams": [
+            "STL",
+            "WPG"
+          ],
+          "regulation_xg": [
+            "2.64563",
+            "2.71616"
+          ],
+          "regulation_attempts": [
+            44,
+            45
+          ],
+          "regulation_sog": [
+            31,
+            30
+          ],
+          "ot_sog": [
+            3,
+            2
+          ],
+          "full_sog": [
+            34,
+            32
+          ],
+          "rows": 97
+        },
+        "after": {
+          "teams": [
+            "STL",
+            "WPG"
+          ],
+          "regulation_xg": [
+            "2.64563",
+            "2.71616"
+          ],
+          "regulation_attempts": [
+            44,
+            45
+          ],
+          "regulation_sog": [
+            31,
+            30
+          ],
+          "ot_sog": [
+            3,
+            2
+          ],
+          "full_sog": [
+            34,
+            32
+          ],
+          "rows": 97
+        },
+        "labels": [
+          "NO_OBSERVED_MP_ROW_CHANGE"
+        ],
+        "corrected_xg": null
+      },
+      "target_afternoon_sog": [
+        35,
+        32
+      ],
+      "fresh_official_differs_from_target": true,
+      "labels": [
+        "NO_OBSERVED_MP_ROW_CHANGE",
+        "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS"
+      ],
+      "status": "HOLD_TEST_ONLY",
+      "corrected_xg": null,
+      "production_approved": false
+    }
+  },
+  "changed_mp_games": {
+    "2026020619": {
+      "counts": {
+        "shotid_only": 65
+      },
+      "regulation_counts": {
+        "shotid_only": 64
+      },
+      "ot_counts": {
+        "shotid_only": 1
+      },
+      "before": {
+        "teams": [
+          "MIN",
+          "VGK"
+        ],
+        "regulation_xg": [
+          "2.28969",
+          "1.44322"
+        ],
+        "regulation_attempts": [
+          36,
+          28
+        ],
+        "regulation_sog": [
+          27,
+          20
+        ],
+        "ot_sog": [
+          1,
+          0
+        ],
+        "full_sog": [
+          28,
+          20
+        ],
+        "rows": 65
+      },
+      "after": {
+        "teams": [
+          "MIN",
+          "VGK"
+        ],
+        "regulation_xg": [
+          "2.28969",
+          "1.44322"
+        ],
+        "regulation_attempts": [
+          36,
+          28
+        ],
+        "regulation_sog": [
+          27,
+          20
+        ],
+        "ot_sog": [
+          1,
+          0
+        ],
+        "full_sog": [
+          28,
+          20
+        ],
+        "rows": 65
+      },
+      "labels": [
+        "SHOTID_REASSIGNED_WITH_OTHER_FIELDS_IDENTICAL"
+      ],
+      "corrected_xg": null
+    },
+    "2026020620": {
+      "counts": {
+        "shotid_only": 83
+      },
+      "regulation_counts": {
+        "shotid_only": 83
+      },
+      "ot_counts": {},
+      "before": {
+        "teams": [
+          "BUF",
+          "DET"
+        ],
+        "regulation_xg": [
+          "3.6371",
+          "2.63534"
+        ],
+        "regulation_attempts": [
+          47,
+          36
+        ],
+        "regulation_sog": [
+          29,
+          25
+        ],
+        "ot_sog": [
+          0,
+          0
+        ],
+        "full_sog": [
+          29,
+          25
+        ],
+        "rows": 83
+      },
+      "after": {
+        "teams": [
+          "BUF",
+          "DET"
+        ],
+        "regulation_xg": [
+          "3.6371",
+          "2.63534"
+        ],
+        "regulation_attempts": [
+          47,
+          36
+        ],
+        "regulation_sog": [
+          29,
+          25
+        ],
+        "ot_sog": [
+          0,
+          0
+        ],
+        "full_sog": [
+          29,
+          25
+        ],
+        "rows": 83
+      },
+      "labels": [
+        "SHOTID_REASSIGNED_WITH_OTHER_FIELDS_IDENTICAL"
+      ],
+      "corrected_xg": null
+    },
+    "2026020621": {
+      "counts": {
+        "shotid_only": 105
+      },
+      "regulation_counts": {
+        "shotid_only": 99
+      },
+      "ot_counts": {
+        "shotid_only": 6
+      },
+      "before": {
+        "teams": [
+          "FLA",
+          "NSH"
+        ],
+        "regulation_xg": [
+          "3.37899",
+          "2.58564"
+        ],
+        "regulation_attempts": [
+          57,
+          42
+        ],
+        "regulation_sog": [
+          43,
+          30
+        ],
+        "ot_sog": [
+          1,
+          2
+        ],
+        "full_sog": [
+          44,
+          32
+        ],
+        "rows": 105
+      },
+      "after": {
+        "teams": [
+          "FLA",
+          "NSH"
+        ],
+        "regulation_xg": [
+          "3.37899",
+          "2.58564"
+        ],
+        "regulation_attempts": [
+          57,
+          42
+        ],
+        "regulation_sog": [
+          43,
+          30
+        ],
+        "ot_sog": [
+          1,
+          2
+        ],
+        "full_sog": [
+          44,
+          32
+        ],
+        "rows": 105
+      },
+      "labels": [
+        "SHOTID_REASSIGNED_WITH_OTHER_FIELDS_IDENTICAL"
+      ],
+      "corrected_xg": null
+    },
+    "2026020622": {
+      "counts": {
+        "shotid_only": 85
+      },
+      "regulation_counts": {
+        "shotid_only": 85
+      },
+      "ot_counts": {},
+      "before": {
+        "teams": [
+          "WSH",
+          "EDM"
+        ],
+        "regulation_xg": [
+          "5.01122",
+          "2.88389"
+        ],
+        "regulation_attempts": [
+          51,
+          34
+        ],
+        "regulation_sog": [
+          30,
+          24
+        ],
+        "ot_sog": [
+          0,
+          0
+        ],
+        "full_sog": [
+          30,
+          24
+        ],
+        "rows": 85
+      },
+      "after": {
+        "teams": [
+          "WSH",
+          "EDM"
+        ],
+        "regulation_xg": [
+          "5.01122",
+          "2.88389"
+        ],
+        "regulation_attempts": [
+          51,
+          34
+        ],
+        "regulation_sog": [
+          30,
+          24
+        ],
+        "ot_sog": [
+          0,
+          0
+        ],
+        "full_sog": [
+          30,
+          24
+        ],
+        "rows": 85
+      },
+      "labels": [
+        "SHOTID_REASSIGNED_WITH_OTHER_FIELDS_IDENTICAL"
+      ],
+      "corrected_xg": null
+    },
+    "2026020623": {
+      "counts": {
+        "shotid_only": 83
+      },
+      "regulation_counts": {
+        "shotid_only": 83
+      },
+      "ot_counts": {},
+      "before": {
+        "teams": [
+          "CAR",
+          "TBL"
+        ],
+        "regulation_xg": [
+          "4.41864",
+          "2.76431"
+        ],
+        "regulation_attempts": [
+          51,
+          32
+        ],
+        "regulation_sog": [
+          31,
+          17
+        ],
+        "ot_sog": [
+          0,
+          0
+        ],
+        "full_sog": [
+          31,
+          17
+        ],
+        "rows": 83
+      },
+      "after": {
+        "teams": [
+          "CAR",
+          "TBL"
+        ],
+        "regulation_xg": [
+          "4.41864",
+          "2.76431"
+        ],
+        "regulation_attempts": [
+          51,
+          32
+        ],
+        "regulation_sog": [
+          31,
+          17
+        ],
+        "ot_sog": [
+          0,
+          0
+        ],
+        "full_sog": [
+          31,
+          17
+        ],
+        "rows": 83
+      },
+      "labels": [
+        "SHOTID_REASSIGNED_WITH_OTHER_FIELDS_IDENTICAL"
+      ],
+      "corrected_xg": null
+    },
+    "2026020624": {
+      "counts": {
+        "shotid_only": 85
+      },
+      "regulation_counts": {
+        "shotid_only": 85
+      },
+      "ot_counts": {},
+      "before": {
+        "teams": [
+          "WPG",
+          "SJS"
+        ],
+        "regulation_xg": [
+          "3.99832",
+          "2.52894"
+        ],
+        "regulation_attempts": [
+          53,
+          32
+        ],
+        "regulation_sog": [
+          29,
+          19
+        ],
+        "ot_sog": [
+          0,
+          0
+        ],
+        "full_sog": [
+          29,
+          19
+        ],
+        "rows": 85
+      },
+      "after": {
+        "teams": [
+          "WPG",
+          "SJS"
+        ],
+        "regulation_xg": [
+          "3.99832",
+          "2.52894"
+        ],
+        "regulation_attempts": [
+          53,
+          32
+        ],
+        "regulation_sog": [
+          29,
+          19
+        ],
+        "ot_sog": [
+          0,
+          0
+        ],
+        "full_sog": [
+          29,
+          19
+        ],
+        "rows": 85
+      },
+      "labels": [
+        "SHOTID_REASSIGNED_WITH_OTHER_FIELDS_IDENTICAL"
+      ],
+      "corrected_xg": null
+    },
+    "2026020625": {
+      "counts": {
+        "added": 69
+      },
+      "regulation_counts": {
+        "added": 69
+      },
+      "ot_counts": {},
+      "before": null,
+      "after": {
+        "teams": [
+          "VAN",
+          "LAK"
+        ],
+        "regulation_xg": [
+          "2.38304",
+          "3.23105"
+        ],
+        "regulation_attempts": [
+          30,
+          39
+        ],
+        "regulation_sog": [
+          18,
+          27
+        ],
+        "ot_sog": [
+          0,
+          0
+        ],
+        "full_sog": [
+          18,
+          27
+        ],
+        "rows": 69
+      },
+      "labels": [
+        "SOURCE_GAME_MISSING_ON_ONE_SIDE",
+        "ROW_COVERAGE_OR_IDENTITY_CHANGE"
+      ],
+      "corrected_xg": null
+    },
+    "2026020626": {
+      "counts": {
+        "added": 103
+      },
+      "regulation_counts": {
+        "added": 103
+      },
+      "ot_counts": {},
+      "before": null,
+      "after": {
+        "teams": [
+          "MTL",
+          "CBJ"
+        ],
+        "regulation_xg": [
+          "4.15026",
+          "3.33059"
+        ],
+        "regulation_attempts": [
+          63,
+          40
+        ],
+        "regulation_sog": [
+          38,
+          27
+        ],
+        "ot_sog": [
+          0,
+          0
+        ],
+        "full_sog": [
+          38,
+          27
+        ],
+        "rows": 103
+      },
+      "labels": [
+        "SOURCE_GAME_MISSING_ON_ONE_SIDE",
+        "ROW_COVERAGE_OR_IDENTITY_CHANGE"
+      ],
+      "corrected_xg": null
+    },
+    "2026020627": {
+      "counts": {
+        "added": 84
+      },
+      "regulation_counts": {
+        "added": 84
+      },
+      "ot_counts": {},
+      "before": null,
+      "after": {
+        "teams": [
+          "OTT",
+          "DAL"
+        ],
+        "regulation_xg": [
+          "2.85063",
+          "4.19574"
+        ],
+        "regulation_attempts": [
+          32,
+          52
+        ],
+        "regulation_sog": [
+          25,
+          27
+        ],
+        "ot_sog": [
+          0,
+          0
+        ],
+        "full_sog": [
+          25,
+          27
+        ],
+        "rows": 84
+      },
+      "labels": [
+        "SOURCE_GAME_MISSING_ON_ONE_SIDE",
+        "ROW_COVERAGE_OR_IDENTITY_CHANGE"
+      ],
+      "corrected_xg": null
+    },
+    "2026020628": {
+      "counts": {
+        "added": 93
+      },
+      "regulation_counts": {
+        "added": 86
+      },
+      "ot_counts": {
+        "added": 7
+      },
+      "before": null,
+      "after": {
+        "teams": [
+          "TBL",
+          "NSH"
+        ],
+        "regulation_xg": [
+          "1.66856",
+          "3.60921"
+        ],
+        "regulation_attempts": [
+          33,
+          53
+        ],
+        "regulation_sog": [
+          24,
+          37
+        ],
+        "ot_sog": [
+          5,
+          0
+        ],
+        "full_sog": [
+          29,
+          37
+        ],
+        "rows": 93
+      },
+      "labels": [
+        "SOURCE_GAME_MISSING_ON_ONE_SIDE",
+        "ROW_COVERAGE_OR_IDENTITY_CHANGE"
+      ],
+      "corrected_xg": null
+    },
+    "2026020629": {
+      "counts": {
+        "added": 79
+      },
+      "regulation_counts": {
+        "added": 79
+      },
+      "ot_counts": {},
+      "before": null,
+      "after": {
+        "teams": [
+          "NYR",
+          "DET"
+        ],
+        "regulation_xg": [
+          "3.42912",
+          "1.910253"
+        ],
+        "regulation_attempts": [
+          42,
+          37
+        ],
+        "regulation_sog": [
+          26,
+          26
+        ],
+        "ot_sog": [
+          0,
+          0
+        ],
+        "full_sog": [
+          26,
+          26
+        ],
+        "rows": 79
+      },
+      "labels": [
+        "SOURCE_GAME_MISSING_ON_ONE_SIDE",
+        "ROW_COVERAGE_OR_IDENTITY_CHANGE"
+      ],
+      "corrected_xg": null
+    },
+    "2026020630": {
+      "counts": {
+        "added": 87
+      },
+      "regulation_counts": {
+        "added": 87
+      },
+      "ot_counts": {},
+      "before": null,
+      "after": {
+        "teams": [
+          "PIT",
+          "CAR"
+        ],
+        "regulation_xg": [
+          "2.28845",
+          "4.11217"
+        ],
+        "regulation_attempts": [
+          34,
+          53
+        ],
+        "regulation_sog": [
+          21,
+          31
+        ],
+        "ot_sog": [
+          0,
+          0
+        ],
+        "full_sog": [
+          21,
+          31
+        ],
+        "rows": 87
+      },
+      "labels": [
+        "SOURCE_GAME_MISSING_ON_ONE_SIDE",
+        "ROW_COVERAGE_OR_IDENTITY_CHANGE"
+      ],
+      "corrected_xg": null
+    }
+  }
+}

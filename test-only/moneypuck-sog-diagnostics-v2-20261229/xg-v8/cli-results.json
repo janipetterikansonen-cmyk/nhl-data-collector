@@ -1,0 +1,29 @@
+{
+  "scope": "TEST_ONLY",
+  "before_receipt": {
+    "sha256": "03f522f4087d2d30e3ab2a164afff98ac3058750df09cf54cdd56f0973ce7d23",
+    "bytes": 8349442,
+    "status": 200,
+    "utc": "2026-12-29T06:30:50.208462+00:00",
+    "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+  },
+  "after_receipt": {
+    "sha256": "7b0aa3c99818ad9ccf5015a61d26833ac44276777a83e2acd0c935102afe76ee",
+    "bytes": 8432071,
+    "status": 200,
+    "utc": "2026-12-30T06:09:03+00:00",
+    "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip"
+  },
+  "diagnostic_label_counts": {
+    "NO_OBSERVED_MP_ROW_CHANGE": 618,
+    "NHL_REVISION_UNAVAILABLE": 621,
+    "INCOMPLETE_NHL_ENDPOINT_PAIR": 621,
+    "NO_OFFICIAL_SOG_REVISION_IN_COMPARED_VERSIONS": 9,
+    "SHOTID_REASSIGNED_WITH_OTHER_FIELDS_IDENTICAL": 6,
+    "SOURCE_GAME_MISSING_ON_ONE_SIDE": 6,
+    "ROW_COVERAGE_OR_IDENTITY_CHANGE": 6
+  },
+  "new_accepted": 0,
+  "production_approved": false,
+  "odds_papi_credits": 0
+}

@@ -1,0 +1,32 @@
+test_ambiguous (__main__.Tests.test_ambiguous) ... ok
+test_class (__main__.Tests.test_class) ... ok
+test_cli_mixed_sources (__main__.Tests.test_cli_mixed_sources) ... ok
+test_coordinate_conflict (__main__.Tests.test_coordinate_conflict) ... ok
+test_equal (__main__.Tests.test_equal) ... ok
+test_goal_class (__main__.Tests.test_goal_class) ... ok
+test_history_no_raw (__main__.Tests.test_history_no_raw) ... ok
+test_http (__main__.Tests.test_http) ... ok
+test_invalid_xg (__main__.Tests.test_invalid_xg) ... ok
+test_missing_evidence (__main__.Tests.test_missing_evidence) ... ok
+test_missing_game (__main__.Tests.test_missing_game) ... ok
+test_missing_identity (__main__.Tests.test_missing_identity) ... ok
+test_nhl_only_metadata (__main__.Tests.test_nhl_only_metadata) ... ok
+test_nhl_sog_change (__main__.Tests.test_nhl_sog_change) ... ok
+test_nhl_wrong_game (__main__.Tests.test_nhl_wrong_game) ... ok
+test_nhl_wrong_state (__main__.Tests.test_nhl_wrong_state) ... ok
+test_offsets (__main__.Tests.test_offsets) ... ok
+test_ot (__main__.Tests.test_ot) ... ok
+test_real_regression (__main__.Tests.test_real_regression) ... ok
+test_renumber (__main__.Tests.test_renumber) ... ok
+test_repeated_shot_id (__main__.Tests.test_repeated_shot_id) ... ok
+test_same_time (__main__.Tests.test_same_time) ... ok
+test_sha (__main__.Tests.test_sha) ... ok
+test_shootout_rejected (__main__.Tests.test_shootout_rejected) ... ok
+test_size (__main__.Tests.test_size) ... ok
+test_time (__main__.Tests.test_time) ... ok
+test_xg (__main__.Tests.test_xg) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.011s
+
+OK
