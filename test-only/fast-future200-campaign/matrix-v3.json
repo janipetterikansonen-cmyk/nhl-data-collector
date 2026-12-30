@@ -1,0 +1,3763 @@
+{
+  "accepted_new_snapshots": 0,
+  "aggregate_replays": [
+    {
+      "archive": "stage13-run.zip",
+      "gameId": 2026020086,
+      "max_abs_xg_error": 0,
+      "xg_events": 78
+    },
+    {
+      "archive": "stage15-run.zip",
+      "gameId": 2026020093,
+      "max_abs_xg_error": 0,
+      "xg_events": 87
+    },
+    {
+      "archive": "stage13-run.zip",
+      "gameId": 2026020106,
+      "max_abs_xg_error": 0,
+      "xg_events": 90
+    },
+    {
+      "archive": "stage13-run.zip",
+      "gameId": 2026020113,
+      "max_abs_xg_error": 0,
+      "xg_events": 72
+    },
+    {
+      "archive": "stage18-run.zip",
+      "gameId": 2026020118,
+      "max_abs_xg_error": 0,
+      "xg_events": 90
+    },
+    {
+      "archive": "stage20-run.zip",
+      "gameId": 2026020120,
+      "max_abs_xg_error": 0,
+      "xg_events": 87
+    },
+    {
+      "archive": "stage15-run.zip",
+      "gameId": 2026020121,
+      "max_abs_xg_error": 0,
+      "xg_events": 89
+    },
+    {
+      "archive": "stage17-run.zip",
+      "gameId": 2026020122,
+      "max_abs_xg_error": 0,
+      "xg_events": 90
+    },
+    {
+      "archive": "stage22-run.zip",
+      "gameId": 2026020123,
+      "max_abs_xg_error": 0,
+      "xg_events": 83
+    },
+    {
+      "archive": "stage20-run.zip",
+      "gameId": 2026020124,
+      "max_abs_xg_error": 0,
+      "xg_events": 90
+    },
+    {
+      "archive": "stage13-run.zip",
+      "gameId": 2026020128,
+      "max_abs_xg_error": 0,
+      "xg_events": 75
+    },
+    {
+      "archive": "stage23-run.zip",
+      "gameId": 2026020132,
+      "max_abs_xg_error": 0,
+      "xg_events": 79
+    },
+    {
+      "archive": "stage23-run.zip",
+      "gameId": 2026020136,
+      "max_abs_xg_error": 0,
+      "xg_events": 106
+    },
+    {
+      "archive": "stage15-run.zip",
+      "gameId": 2026020144,
+      "max_abs_xg_error": 0,
+      "xg_events": 81
+    },
+    {
+      "archive": "stage17-run.zip",
+      "gameId": 2026020150,
+      "max_abs_xg_error": 0,
+      "xg_events": 92
+    },
+    {
+      "archive": "stage20-run.zip",
+      "gameId": 2026020151,
+      "max_abs_xg_error": 0,
+      "xg_events": 87
+    },
+    {
+      "archive": "adapter-run.zip",
+      "gameId": 2026020152,
+      "max_abs_xg_error": 0,
+      "xg_events": 79
+    },
+    {
+      "archive": "adapter-run.zip",
+      "gameId": 2026020153,
+      "max_abs_xg_error": 0,
+      "xg_events": 64
+    }
+  ],
+  "archives": [
+    {
+      "manifest_members": 383,
+      "name": "batch-01.zip",
+      "sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15"
+    },
+    {
+      "manifest_members": 315,
+      "name": "batch-02.zip",
+      "sha256": "34dd48069cfc5fb14e3a64645e049f233b2e1bacd3156261e4d2e92d2f361eab"
+    },
+    {
+      "manifest_members": 113,
+      "name": "adapter-run.zip",
+      "sha256": "9dc64d4d64f0af82962961a7dc9cbd09895238584f2ba054f2fdf910c6d3a71a"
+    },
+    {
+      "manifest_members": 215,
+      "name": "stage13-run.zip",
+      "sha256": "a6ab11f338ef2cdd21954a333cf2e8dd9350348777cbef13ae9be6ba061eaf54"
+    },
+    {
+      "manifest_members": 81,
+      "name": "stage15-run.zip",
+      "sha256": "155d7261a57b3406a40e6e415159d4924da436b89d0399925cbf141c7ad8982c"
+    },
+    {
+      "manifest_members": 73,
+      "name": "stage17-run.zip",
+      "sha256": "855d49fa238cf02bb1e0943fce05315207b7fb42a51ef92f8d7fcc949e9e922a"
+    },
+    {
+      "manifest_members": 34,
+      "name": "stage18-run.zip",
+      "sha256": "21bfc64703f27ce8d3ef5ee6629e7c82383d89f464a254d3018cecebd9593ce8"
+    },
+    {
+      "manifest_members": 55,
+      "name": "stage19-run.zip",
+      "sha256": "465a29a7cd95c4063f96650b47ee90a4b5fc24f2321be346a2e1808b8e10300c"
+    },
+    {
+      "manifest_members": 81,
+      "name": "stage20-run.zip",
+      "sha256": "ba0e86f0eb90e83f6288dbd7d8e018cb261b8527b7f13d2db586d043332088a7"
+    },
+    {
+      "manifest_members": 66,
+      "name": "stage22-run.zip",
+      "sha256": "88df72a4dcf4b8d022e3befc4a091a83a4e84f0672aa915424e6d93a1b7ba947"
+    },
+    {
+      "manifest_members": 58,
+      "name": "stage23-run.zip",
+      "sha256": "30b4e7de69248ac0049fd7b593d2f2e532cbb14693e7685a9c0f127392349084"
+    }
+  ],
+  "corpus_games": 45,
+  "entries": [
+    {
+      "archive": "batch-01.zip",
+      "archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "away": "WSH",
+      "change_refs": {
+        "off": 25,
+        "on": 25
+      },
+      "classification": "diacritic_presentation",
+      "date": "2026-10-13",
+      "evidence_tier": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+      "gameId": 2026020093,
+      "hold_reason": null,
+      "home": "CAR",
+      "html_xg_proof": {
+        "game_proof_sha256": "c608754eb2e4459bd368f503bcce52e9356bccb44665eaa021ea4c08b1637b7e",
+        "html_heading": "42 FEHERVARY, MARTIN",
+        "html_sha256": "69f520f52f4e8f99e2b9bc1ca1465bb60b0eb891c143d7776ab45991dd3bedc6",
+        "html_side": "away",
+        "html_target_shift_rows": 25,
+        "status": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+        "strict_raw_gate": "HOLD",
+        "target_change_refs": 50,
+        "xg_events_game": 87
+      },
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 42,
+      "last_period_type": "REG",
+      "lineage_sha256": "936049fa42785aaac6f4138fa6dcc6f595aa41c9165d4f4337140a04a71731ac",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "HOLD",
+      "original_evidence_tier": "HTML_REPLAY_EXACT_DIAGNOSTIC",
+      "overtime_shifts": 0,
+      "pbp_sha256": "c54b12bc345ef03c2f49d9ffe01255e1c6a9d346889ee048d0e4a8e7d99e9449",
+      "playerId": 8480796,
+      "position": "D",
+      "production_approved": false,
+      "raw_sha256": "78700d0a66f681a14b0d67164139f63d78cea126ff04fb33b0bec6c9784a9a30",
+      "regulation_shifts": 25,
+      "roster_name": "Martin Fehérváry",
+      "season": 20262027,
+      "shift_key_sha256": "93336f4e1c905b4f903dc120a7a4457958817980f761618852c8f5348253b544",
+      "shift_sha256": "75833dc56c4438085317feee1d7eb5c89cc3ae80b9f3326193b64a945b8fbc38",
+      "shifts": 25,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 204325,
+          "member": "2026020093/direct-lineage.json",
+          "sha256": "936049fa42785aaac6f4138fa6dcc6f595aa41c9165d4f4337140a04a71731ac"
+        },
+        "fast-events.json": {
+          "bytes": 15578,
+          "member": "2026020093/fast-events.json",
+          "sha256": "66e7eb5d3b187cba6aba6a829d5d46b082ee0f6695dfe823bcd8c223db3954a8"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 137328,
+          "member": "2026020093/fast-pbp-source.json",
+          "sha256": "c54b12bc345ef03c2f49d9ffe01255e1c6a9d346889ee048d0e4a8e7d99e9449"
+        },
+        "fast-raw.json": {
+          "bytes": 1573536,
+          "member": "2026020093/fast-raw.json",
+          "sha256": "78700d0a66f681a14b0d67164139f63d78cea126ff04fb33b0bec6c9784a9a30"
+        },
+        "fast-shift-source.json": {
+          "bytes": 253997,
+          "member": "2026020093/fast-shift-source.json",
+          "sha256": "75833dc56c4438085317feee1d7eb5c89cc3ae80b9f3326193b64a945b8fbc38"
+        },
+        "official-after.json": {
+          "bytes": 137328,
+          "member": "2026020093/official-after.json",
+          "sha256": "c54b12bc345ef03c2f49d9ffe01255e1c6a9d346889ee048d0e4a8e7d99e9449"
+        },
+        "official-before.json": {
+          "bytes": 137328,
+          "member": "2026020093/official-before.json",
+          "sha256": "c54b12bc345ef03c2f49d9ffe01255e1c6a9d346889ee048d0e4a8e7d99e9449"
+        },
+        "receipt.json": {
+          "bytes": 2751,
+          "member": "2026020093/receipt.json",
+          "sha256": "2c4bb7674e5bd5f9035c898d209b732b67a6e8bc0414b9662b65d02068306166"
+        },
+        "snapshot-verification.json": {
+          "bytes": 857,
+          "member": "2026020093/snapshot-verification.json",
+          "sha256": "a791706ad3a531a23750a3e2e208e17a68f5095ef26ca3e18b200e8472e05ca3"
+        }
+      },
+      "source_name": "Martin Fehervary",
+      "strict_raw_gate": "HOLD",
+      "teamId": 15
+    },
+    {
+      "archive": "batch-01.zip",
+      "archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "away": "SEA",
+      "change_refs": {
+        "off": 19,
+        "on": 19
+      },
+      "classification": "first_name_variant",
+      "date": "2026-10-13",
+      "evidence_tier": "ARCHIVED_SOURCE_ONLY_HOLD",
+      "gameId": 2026020094,
+      "hold_reason": "OT_SO_ADAPTER_NOT_VALIDATED_AND_NO_SAME_GAME_HTML_REPLAY",
+      "home": "PHI",
+      "html_xg_proof": null,
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 89,
+      "last_period_type": "SO",
+      "lineage_sha256": "d742842a07cc3e4ca9c47fce8738dd87053dc7c065810c95d1672751bec5e364",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "UNCHANGED",
+      "original_evidence_tier": "ARCHIVED_SOURCE_ONLY",
+      "overtime_shifts": 0,
+      "pbp_sha256": "b5a4b1ecb58d0820d3fe22ecd63620b9e6a686cd535d54f84b451626f9bd5001",
+      "playerId": 8477919,
+      "position": "C",
+      "production_approved": false,
+      "raw_sha256": "c3445ce5a84db945da7c6ece9b3d366935e4b53179efe151434416153c6bc556",
+      "regulation_shifts": 19,
+      "roster_name": "Frederick Gaudreau",
+      "season": 20262027,
+      "shift_key_sha256": "0179a149fcef2949ce4756f2935753f9d25dcbf75a77fdce8713e9bb7f126732",
+      "shift_sha256": "9e5bcda237cf0b70108987fded62ae7918735816c01362bf78aa21a60114fce7",
+      "shifts": 19,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 235215,
+          "member": "2026020094/direct-lineage.json",
+          "sha256": "d742842a07cc3e4ca9c47fce8738dd87053dc7c065810c95d1672751bec5e364"
+        },
+        "fast-events.json": {
+          "bytes": 12878,
+          "member": "2026020094/fast-events.json",
+          "sha256": "166b2d89802a409e71678d6cd1032367cda9f2db0910bcff7ff266ccca02e57a"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 141180,
+          "member": "2026020094/fast-pbp-source.json",
+          "sha256": "b5a4b1ecb58d0820d3fe22ecd63620b9e6a686cd535d54f84b451626f9bd5001"
+        },
+        "fast-raw.json": {
+          "bytes": 1793010,
+          "member": "2026020094/fast-raw.json",
+          "sha256": "c3445ce5a84db945da7c6ece9b3d366935e4b53179efe151434416153c6bc556"
+        },
+        "fast-shift-source.json": {
+          "bytes": 285817,
+          "member": "2026020094/fast-shift-source.json",
+          "sha256": "9e5bcda237cf0b70108987fded62ae7918735816c01362bf78aa21a60114fce7"
+        },
+        "official-after.json": {
+          "bytes": 141180,
+          "member": "2026020094/official-after.json",
+          "sha256": "b5a4b1ecb58d0820d3fe22ecd63620b9e6a686cd535d54f84b451626f9bd5001"
+        },
+        "official-before.json": {
+          "bytes": 141180,
+          "member": "2026020094/official-before.json",
+          "sha256": "b5a4b1ecb58d0820d3fe22ecd63620b9e6a686cd535d54f84b451626f9bd5001"
+        },
+        "receipt.json": {
+          "bytes": 2745,
+          "member": "2026020094/receipt.json",
+          "sha256": "c795fdecb96585cdb8fa35849575bc62ae33da34ab92d9b004c81084aa5304e7"
+        },
+        "snapshot-verification.json": {
+          "bytes": 852,
+          "member": "2026020094/snapshot-verification.json",
+          "sha256": "27f7519f80e2e2f2060698254a34ee4dff7348bad9f14bdcc78c249198911eeb"
+        }
+      },
+      "source_name": "Freddy Gaudreau",
+      "strict_raw_gate": "HOLD_OR_UNCHANGED",
+      "teamId": 55
+    },
+    {
+      "archive": "batch-01.zip",
+      "archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "away": "MTL",
+      "change_refs": {
+        "off": 21,
+        "on": 21
+      },
+      "classification": "diacritic_presentation",
+      "date": "2026-10-14",
+      "evidence_tier": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+      "gameId": 2026020106,
+      "hold_reason": null,
+      "home": "WSH",
+      "html_xg_proof": {
+        "game_proof_sha256": "31a5b722a83750c468ef8bdf10bb72a24f1e0d7bc467ce553d7c6ea897c09d32",
+        "html_heading": "42 FEHERVARY, MARTIN",
+        "html_sha256": "bcc714b3567a4035fb326b8058fa473c447c9eb88f2590a5a5d470aac3c99f66",
+        "html_side": "home",
+        "html_target_shift_rows": 21,
+        "status": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+        "strict_raw_gate": "HOLD",
+        "target_change_refs": 42,
+        "xg_events_game": 90
+      },
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 42,
+      "last_period_type": "REG",
+      "lineage_sha256": "ee05d6d416d8ed5d7092d8c995d92ebbc18d49eb38b2960d6206e6ba5e04bd4d",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "HOLD",
+      "original_evidence_tier": "HTML_REPLAY_EXACT_DIAGNOSTIC",
+      "overtime_shifts": 0,
+      "pbp_sha256": "f793db5af392e2ca99ceaa7642e5c021d325eaef39c73635da5662a32b7a560e",
+      "playerId": 8480796,
+      "position": "D",
+      "production_approved": false,
+      "raw_sha256": "e85fc1b6d3aa281098769b42440d697ce2a272cc34e89c991261a7a2f8c57d8d",
+      "regulation_shifts": 21,
+      "roster_name": "Martin Fehérváry",
+      "season": 20262027,
+      "shift_key_sha256": "507a2581a4dabc509e607a0ba499d5a3bd6e7271a9a7c3b3bf7b3da40ff208bb",
+      "shift_sha256": "8d2c76e8738498e27cc475180eab4993a3111e66f15e8085cb74bf0985ea35b7",
+      "shifts": 21,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 203564,
+          "member": "2026020106/direct-lineage.json",
+          "sha256": "ee05d6d416d8ed5d7092d8c995d92ebbc18d49eb38b2960d6206e6ba5e04bd4d"
+        },
+        "fast-events.json": {
+          "bytes": 16166,
+          "member": "2026020106/fast-events.json",
+          "sha256": "1f53e7dda70e91d893f83b2df2bfaa5cc6fb1b37acd6a0dc22cc708addb08c79"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 126365,
+          "member": "2026020106/fast-pbp-source.json",
+          "sha256": "f793db5af392e2ca99ceaa7642e5c021d325eaef39c73635da5662a32b7a560e"
+        },
+        "fast-raw.json": {
+          "bytes": 1558406,
+          "member": "2026020106/fast-raw.json",
+          "sha256": "e85fc1b6d3aa281098769b42440d697ce2a272cc34e89c991261a7a2f8c57d8d"
+        },
+        "fast-shift-source.json": {
+          "bytes": 248814,
+          "member": "2026020106/fast-shift-source.json",
+          "sha256": "8d2c76e8738498e27cc475180eab4993a3111e66f15e8085cb74bf0985ea35b7"
+        },
+        "official-after.json": {
+          "bytes": 126365,
+          "member": "2026020106/official-after.json",
+          "sha256": "f793db5af392e2ca99ceaa7642e5c021d325eaef39c73635da5662a32b7a560e"
+        },
+        "official-before.json": {
+          "bytes": 126365,
+          "member": "2026020106/official-before.json",
+          "sha256": "f793db5af392e2ca99ceaa7642e5c021d325eaef39c73635da5662a32b7a560e"
+        },
+        "receipt.json": {
+          "bytes": 2745,
+          "member": "2026020106/receipt.json",
+          "sha256": "141d1d5d71d1862e3b0a43284e7180b4308fe5f560346e2e1949c2c4330db685"
+        },
+        "snapshot-verification.json": {
+          "bytes": 851,
+          "member": "2026020106/snapshot-verification.json",
+          "sha256": "fa4cad345c55310968bb9f1acb0042282ca6c994fb5ae06e7b77cf809f4c51be"
+        }
+      },
+      "source_name": "Martin Fehervary",
+      "strict_raw_gate": "HOLD",
+      "teamId": 15
+    },
+    {
+      "archive": "batch-01.zip",
+      "archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "away": "SEA",
+      "change_refs": {
+        "off": 23,
+        "on": 23
+      },
+      "classification": "first_name_variant",
+      "date": "2026-10-15",
+      "evidence_tier": "ARCHIVED_SOURCE_ONLY_HOLD",
+      "gameId": 2026020111,
+      "hold_reason": "OT_SO_ADAPTER_NOT_VALIDATED_AND_NO_SAME_GAME_HTML_REPLAY",
+      "home": "TBL",
+      "html_xg_proof": null,
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 89,
+      "last_period_type": "OT",
+      "lineage_sha256": "7306f0cee553f5bd2d650754e6a4471c623b1a0a75596713017448d4ed7a62c6",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "UNCHANGED",
+      "original_evidence_tier": "ARCHIVED_SOURCE_ONLY",
+      "overtime_shifts": 0,
+      "pbp_sha256": "6600eb7576e2357b046a231d11df3e4b65efbe66c95a69ad50aa03685b37affd",
+      "playerId": 8477919,
+      "position": "C",
+      "production_approved": false,
+      "raw_sha256": "c1fd50201d729031e7dc499fe4ed729adb004462b84c4ebbadb87f0c41b4c017",
+      "regulation_shifts": 23,
+      "roster_name": "Frederick Gaudreau",
+      "season": 20262027,
+      "shift_key_sha256": "83ddbeb084f7d08755311ac8d49ca43b884b6060eeef6bb778d54ba23023c884",
+      "shift_sha256": "df37b97fedd33bd1c3d199227604e4044db58d72791580b65e2ea430b42be769",
+      "shifts": 23,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 208694,
+          "member": "2026020111/direct-lineage.json",
+          "sha256": "7306f0cee553f5bd2d650754e6a4471c623b1a0a75596713017448d4ed7a62c6"
+        },
+        "fast-events.json": {
+          "bytes": 15184,
+          "member": "2026020111/fast-events.json",
+          "sha256": "df0035cea0bec52aad926c4afa4de6ef7992d7fe00d336e4c8e3e76177fcaf47"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 132047,
+          "member": "2026020111/fast-pbp-source.json",
+          "sha256": "6600eb7576e2357b046a231d11df3e4b65efbe66c95a69ad50aa03685b37affd"
+        },
+        "fast-raw.json": {
+          "bytes": 1606469,
+          "member": "2026020111/fast-raw.json",
+          "sha256": "c1fd50201d729031e7dc499fe4ed729adb004462b84c4ebbadb87f0c41b4c017"
+        },
+        "fast-shift-source.json": {
+          "bytes": 279206,
+          "member": "2026020111/fast-shift-source.json",
+          "sha256": "df37b97fedd33bd1c3d199227604e4044db58d72791580b65e2ea430b42be769"
+        },
+        "official-after.json": {
+          "bytes": 132047,
+          "member": "2026020111/official-after.json",
+          "sha256": "6600eb7576e2357b046a231d11df3e4b65efbe66c95a69ad50aa03685b37affd"
+        },
+        "official-before.json": {
+          "bytes": 132047,
+          "member": "2026020111/official-before.json",
+          "sha256": "6600eb7576e2357b046a231d11df3e4b65efbe66c95a69ad50aa03685b37affd"
+        },
+        "receipt.json": {
+          "bytes": 2745,
+          "member": "2026020111/receipt.json",
+          "sha256": "9f2fd5c7067d2f0aefa2b29c807667c82540b7491e9323754a092aa9292cb37e"
+        },
+        "snapshot-verification.json": {
+          "bytes": 853,
+          "member": "2026020111/snapshot-verification.json",
+          "sha256": "decea374d382d03f12055c1735850e5e9f7d3b71282e9cc67d181f562d89e889"
+        }
+      },
+      "source_name": "Freddy Gaudreau",
+      "strict_raw_gate": "HOLD_OR_UNCHANGED",
+      "teamId": 55
+    },
+    {
+      "archive": "batch-01.zip",
+      "archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "away": "SEA",
+      "change_refs": {
+        "off": 16,
+        "on": 16
+      },
+      "classification": "first_name_variant",
+      "date": "2026-10-15",
+      "evidence_tier": "ARCHIVED_SOURCE_ONLY_HOLD",
+      "gameId": 2026020111,
+      "hold_reason": "OT_SO_ADAPTER_NOT_VALIDATED_AND_NO_SAME_GAME_HTML_REPLAY",
+      "home": "TBL",
+      "html_xg_proof": null,
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 25,
+      "last_period_type": "OT",
+      "lineage_sha256": "7306f0cee553f5bd2d650754e6a4471c623b1a0a75596713017448d4ed7a62c6",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "UNCHANGED",
+      "original_evidence_tier": "ARCHIVED_SOURCE_ONLY",
+      "overtime_shifts": 0,
+      "pbp_sha256": "6600eb7576e2357b046a231d11df3e4b65efbe66c95a69ad50aa03685b37affd",
+      "playerId": 8479705,
+      "position": "L",
+      "production_approved": false,
+      "raw_sha256": "c1fd50201d729031e7dc499fe4ed729adb004462b84c4ebbadb87f0c41b4c017",
+      "regulation_shifts": 16,
+      "roster_name": "Jeffrey Viel",
+      "season": 20262027,
+      "shift_key_sha256": "9998182bc253c040079c2ef9731f46082fdbf035f3a63cea018519829a54d40e",
+      "shift_sha256": "df37b97fedd33bd1c3d199227604e4044db58d72791580b65e2ea430b42be769",
+      "shifts": 16,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 208694,
+          "member": "2026020111/direct-lineage.json",
+          "sha256": "7306f0cee553f5bd2d650754e6a4471c623b1a0a75596713017448d4ed7a62c6"
+        },
+        "fast-events.json": {
+          "bytes": 15184,
+          "member": "2026020111/fast-events.json",
+          "sha256": "df0035cea0bec52aad926c4afa4de6ef7992d7fe00d336e4c8e3e76177fcaf47"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 132047,
+          "member": "2026020111/fast-pbp-source.json",
+          "sha256": "6600eb7576e2357b046a231d11df3e4b65efbe66c95a69ad50aa03685b37affd"
+        },
+        "fast-raw.json": {
+          "bytes": 1606469,
+          "member": "2026020111/fast-raw.json",
+          "sha256": "c1fd50201d729031e7dc499fe4ed729adb004462b84c4ebbadb87f0c41b4c017"
+        },
+        "fast-shift-source.json": {
+          "bytes": 279206,
+          "member": "2026020111/fast-shift-source.json",
+          "sha256": "df37b97fedd33bd1c3d199227604e4044db58d72791580b65e2ea430b42be769"
+        },
+        "official-after.json": {
+          "bytes": 132047,
+          "member": "2026020111/official-after.json",
+          "sha256": "6600eb7576e2357b046a231d11df3e4b65efbe66c95a69ad50aa03685b37affd"
+        },
+        "official-before.json": {
+          "bytes": 132047,
+          "member": "2026020111/official-before.json",
+          "sha256": "6600eb7576e2357b046a231d11df3e4b65efbe66c95a69ad50aa03685b37affd"
+        },
+        "receipt.json": {
+          "bytes": 2745,
+          "member": "2026020111/receipt.json",
+          "sha256": "9f2fd5c7067d2f0aefa2b29c807667c82540b7491e9323754a092aa9292cb37e"
+        },
+        "snapshot-verification.json": {
+          "bytes": 853,
+          "member": "2026020111/snapshot-verification.json",
+          "sha256": "decea374d382d03f12055c1735850e5e9f7d3b71282e9cc67d181f562d89e889"
+        }
+      },
+      "source_name": "Jeff Viel",
+      "strict_raw_gate": "HOLD_OR_UNCHANGED",
+      "teamId": 14
+    },
+    {
+      "archive": "batch-01.zip",
+      "archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "away": "VAN",
+      "change_refs": {
+        "off": 4,
+        "on": 4
+      },
+      "classification": "diacritic_presentation",
+      "date": "2026-10-15",
+      "evidence_tier": "ARCHIVED_SOURCE_ONLY_HOLD",
+      "gameId": 2026020112,
+      "hold_reason": "OT_SO_ADAPTER_NOT_VALIDATED_AND_NO_SAME_GAME_HTML_REPLAY",
+      "home": "FLA",
+      "html_xg_proof": null,
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 31,
+      "last_period_type": "OT",
+      "lineage_sha256": "17d35c8e4d4687f0ea0a387171f6169f400a7a548da41a325c9c4757ed07ff62",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "UNCHANGED",
+      "original_evidence_tier": "ARCHIVED_SOURCE_ONLY",
+      "overtime_shifts": 1,
+      "pbp_sha256": "f91c527814246322b1ef42c5d84ceb6229147908cf29f4dee349f0858f370492",
+      "playerId": 8482447,
+      "position": "G",
+      "production_approved": false,
+      "raw_sha256": "0e0caadba7e94736f0498eac30d80d751bcc7d67b1c12d9b13b04ac6a7f216bf",
+      "regulation_shifts": 3,
+      "roster_name": "Leevi Meriläinen",
+      "season": 20262027,
+      "shift_key_sha256": "dc4eaeb52ca3f33ee364c6c64cecfc2de35b78bbb00187d8ceded4b94a4ac468",
+      "shift_sha256": "9835f6071107084a95ebed8382d05a11487058802591c207ecf9c5a8598680de",
+      "shifts": 4,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 214445,
+          "member": "2026020112/direct-lineage.json",
+          "sha256": "17d35c8e4d4687f0ea0a387171f6169f400a7a548da41a325c9c4757ed07ff62"
+        },
+        "fast-events.json": {
+          "bytes": 14481,
+          "member": "2026020112/fast-events.json",
+          "sha256": "3b477226ddd0e07db5b3ee7a5769fcd08941e5f70944935f8eddd4651f1e04e5"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 129196,
+          "member": "2026020112/fast-pbp-source.json",
+          "sha256": "f91c527814246322b1ef42c5d84ceb6229147908cf29f4dee349f0858f370492"
+        },
+        "fast-raw.json": {
+          "bytes": 1643106,
+          "member": "2026020112/fast-raw.json",
+          "sha256": "0e0caadba7e94736f0498eac30d80d751bcc7d67b1c12d9b13b04ac6a7f216bf"
+        },
+        "fast-shift-source.json": {
+          "bytes": 272649,
+          "member": "2026020112/fast-shift-source.json",
+          "sha256": "9835f6071107084a95ebed8382d05a11487058802591c207ecf9c5a8598680de"
+        },
+        "official-after.json": {
+          "bytes": 129196,
+          "member": "2026020112/official-after.json",
+          "sha256": "f91c527814246322b1ef42c5d84ceb6229147908cf29f4dee349f0858f370492"
+        },
+        "official-before.json": {
+          "bytes": 129196,
+          "member": "2026020112/official-before.json",
+          "sha256": "f91c527814246322b1ef42c5d84ceb6229147908cf29f4dee349f0858f370492"
+        },
+        "receipt.json": {
+          "bytes": 2745,
+          "member": "2026020112/receipt.json",
+          "sha256": "0364036669c1696c9700b07add94193c9bfc1b55a4dd1f56ace66f998ab77913"
+        },
+        "snapshot-verification.json": {
+          "bytes": 852,
+          "member": "2026020112/snapshot-verification.json",
+          "sha256": "2235ff4347742fa2b4ec8d2fb0395a176377e3e3d9921104b6dbc96aebf5e75e"
+        }
+      },
+      "source_name": "Leevi Merilainen",
+      "strict_raw_gate": "HOLD_OR_UNCHANGED",
+      "teamId": 23
+    },
+    {
+      "archive": "batch-01.zip",
+      "archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "away": "VAN",
+      "change_refs": {
+        "off": 19,
+        "on": 19
+      },
+      "classification": "diacritic_presentation",
+      "date": "2026-10-15",
+      "evidence_tier": "ARCHIVED_SOURCE_ONLY_HOLD",
+      "gameId": 2026020112,
+      "hold_reason": "OT_SO_ADAPTER_NOT_VALIDATED_AND_NO_SAME_GAME_HTML_REPLAY",
+      "home": "FLA",
+      "html_xg_proof": null,
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 88,
+      "last_period_type": "OT",
+      "lineage_sha256": "17d35c8e4d4687f0ea0a387171f6169f400a7a548da41a325c9c4757ed07ff62",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "UNCHANGED",
+      "original_evidence_tier": "ARCHIVED_SOURCE_ONLY",
+      "overtime_shifts": 0,
+      "pbp_sha256": "f91c527814246322b1ef42c5d84ceb6229147908cf29f4dee349f0858f370492",
+      "playerId": 8483476,
+      "position": "R",
+      "production_approved": false,
+      "raw_sha256": "0e0caadba7e94736f0498eac30d80d751bcc7d67b1c12d9b13b04ac6a7f216bf",
+      "regulation_shifts": 19,
+      "roster_name": "Jonathan Lekkerimäki",
+      "season": 20262027,
+      "shift_key_sha256": "1670fead57c57e0c333314e726bf4c4e778faa2a8ba631bb48895e201e0f986c",
+      "shift_sha256": "9835f6071107084a95ebed8382d05a11487058802591c207ecf9c5a8598680de",
+      "shifts": 19,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 214445,
+          "member": "2026020112/direct-lineage.json",
+          "sha256": "17d35c8e4d4687f0ea0a387171f6169f400a7a548da41a325c9c4757ed07ff62"
+        },
+        "fast-events.json": {
+          "bytes": 14481,
+          "member": "2026020112/fast-events.json",
+          "sha256": "3b477226ddd0e07db5b3ee7a5769fcd08941e5f70944935f8eddd4651f1e04e5"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 129196,
+          "member": "2026020112/fast-pbp-source.json",
+          "sha256": "f91c527814246322b1ef42c5d84ceb6229147908cf29f4dee349f0858f370492"
+        },
+        "fast-raw.json": {
+          "bytes": 1643106,
+          "member": "2026020112/fast-raw.json",
+          "sha256": "0e0caadba7e94736f0498eac30d80d751bcc7d67b1c12d9b13b04ac6a7f216bf"
+        },
+        "fast-shift-source.json": {
+          "bytes": 272649,
+          "member": "2026020112/fast-shift-source.json",
+          "sha256": "9835f6071107084a95ebed8382d05a11487058802591c207ecf9c5a8598680de"
+        },
+        "official-after.json": {
+          "bytes": 129196,
+          "member": "2026020112/official-after.json",
+          "sha256": "f91c527814246322b1ef42c5d84ceb6229147908cf29f4dee349f0858f370492"
+        },
+        "official-before.json": {
+          "bytes": 129196,
+          "member": "2026020112/official-before.json",
+          "sha256": "f91c527814246322b1ef42c5d84ceb6229147908cf29f4dee349f0858f370492"
+        },
+        "receipt.json": {
+          "bytes": 2745,
+          "member": "2026020112/receipt.json",
+          "sha256": "0364036669c1696c9700b07add94193c9bfc1b55a4dd1f56ace66f998ab77913"
+        },
+        "snapshot-verification.json": {
+          "bytes": 852,
+          "member": "2026020112/snapshot-verification.json",
+          "sha256": "2235ff4347742fa2b4ec8d2fb0395a176377e3e3d9921104b6dbc96aebf5e75e"
+        }
+      },
+      "source_name": "Jonathan Lekkerimaki",
+      "strict_raw_gate": "HOLD_OR_UNCHANGED",
+      "teamId": 23
+    },
+    {
+      "archive": "batch-01.zip",
+      "archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "away": "WPG",
+      "change_refs": {
+        "off": 17,
+        "on": 17
+      },
+      "classification": "mixed_encoding_and_presentation",
+      "date": "2026-10-15",
+      "evidence_tier": "ARCHIVED_SOURCE_ONLY_HOLD",
+      "gameId": 2026020114,
+      "hold_reason": "OT_SO_ADAPTER_NOT_VALIDATED_AND_NO_SAME_GAME_HTML_REPLAY",
+      "home": "CHI",
+      "html_xg_proof": null,
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 27,
+      "last_period_type": "OT",
+      "lineage_sha256": "61fd96235a2594336ed6ff005d0a70eb35323cd8a6729004a89425e1ab46503f",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "UNCHANGED",
+      "original_evidence_tier": "ARCHIVED_SOURCE_ONLY",
+      "overtime_shifts": 0,
+      "pbp_sha256": "4d47ac6e94f300763acb2a5c3ba9d917b274b3e30bd3205f181beb878ffa6ccb",
+      "playerId": 8482765,
+      "position": "R",
+      "production_approved": false,
+      "raw_sha256": "36cd52772e6e3441468c5134f25e2d542d2bb135e0c5dd66fb329492062fd52d",
+      "regulation_shifts": 17,
+      "roster_name": "Isak Rosen",
+      "season": 20262027,
+      "shift_key_sha256": "6670f15ee1aad6f1b68ec688c436cfe914affe0e9dbd10e3bc0124c6ed1eb290",
+      "shift_sha256": "63ff505a193b86f23d8d9c796d157e9df1d18a5ddf4c9c719f8e0d80b10305b3",
+      "shifts": 17,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 221536,
+          "member": "2026020114/direct-lineage.json",
+          "sha256": "61fd96235a2594336ed6ff005d0a70eb35323cd8a6729004a89425e1ab46503f"
+        },
+        "fast-events.json": {
+          "bytes": 15176,
+          "member": "2026020114/fast-events.json",
+          "sha256": "f955c2c42ce6cce647be9409948d1921fed5e25fd4056cec7b9f7f45665dbfa5"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 139968,
+          "member": "2026020114/fast-pbp-source.json",
+          "sha256": "4d47ac6e94f300763acb2a5c3ba9d917b274b3e30bd3205f181beb878ffa6ccb"
+        },
+        "fast-raw.json": {
+          "bytes": 1688000,
+          "member": "2026020114/fast-raw.json",
+          "sha256": "36cd52772e6e3441468c5134f25e2d542d2bb135e0c5dd66fb329492062fd52d"
+        },
+        "fast-shift-source.json": {
+          "bytes": 268344,
+          "member": "2026020114/fast-shift-source.json",
+          "sha256": "63ff505a193b86f23d8d9c796d157e9df1d18a5ddf4c9c719f8e0d80b10305b3"
+        },
+        "official-after.json": {
+          "bytes": 139968,
+          "member": "2026020114/official-after.json",
+          "sha256": "4d47ac6e94f300763acb2a5c3ba9d917b274b3e30bd3205f181beb878ffa6ccb"
+        },
+        "official-before.json": {
+          "bytes": 139968,
+          "member": "2026020114/official-before.json",
+          "sha256": "4d47ac6e94f300763acb2a5c3ba9d917b274b3e30bd3205f181beb878ffa6ccb"
+        },
+        "receipt.json": {
+          "bytes": 2745,
+          "member": "2026020114/receipt.json",
+          "sha256": "ac53a64a353bb14ab2cfb492e75c4d7cf87ed4b3949f74c9b996cc81242c252d"
+        },
+        "snapshot-verification.json": {
+          "bytes": 852,
+          "member": "2026020114/snapshot-verification.json",
+          "sha256": "e924bebafca73ea07b1f9d2a92265f797db0a9ed16ae454318fcc90e8f30d52f"
+        }
+      },
+      "source_name": "Isak RosÃ©n",
+      "strict_raw_gate": "HOLD_OR_UNCHANGED",
+      "teamId": 52
+    },
+    {
+      "archive": "batch-01.zip",
+      "archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "away": "CGY",
+      "change_refs": {
+        "off": 24,
+        "on": 24
+      },
+      "classification": "first_name_variant",
+      "date": "2026-10-15",
+      "evidence_tier": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+      "gameId": 2026020118,
+      "hold_reason": null,
+      "home": "VGK",
+      "html_xg_proof": {
+        "game_proof_sha256": "048eafa21e82ee8a376de8283dfd65ca32aa9714e59a5f464c7f9034a2275a30",
+        "html_heading": "55 MIDDLETON, JACOB",
+        "html_sha256": "ad8331e608c55f680415f2bc65658f924bccffe054e0b7582796af4076132b86",
+        "html_side": "away",
+        "html_target_shift_rows": 24,
+        "status": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+        "strict_raw_gate": "HOLD",
+        "target_change_refs": 48,
+        "xg_events_game": 90
+      },
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 55,
+      "last_period_type": "REG",
+      "lineage_sha256": "c4c06bbb4a9e89a293bf7ea3a68e764d247dc19b633fcb0b477d4a94915b80ea",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "UNCHANGED",
+      "original_evidence_tier": "ARCHIVED_SOURCE_ONLY",
+      "overtime_shifts": 0,
+      "pbp_sha256": "a4a7ced70fa495736fc9f2e8c7621dc60382419994ea9568be2e58ff814b2104",
+      "playerId": 8478136,
+      "position": "D",
+      "production_approved": false,
+      "raw_sha256": "3a471322b1a2b936898fbccc33b510700d664e7d5c8030827170032ecc69a76c",
+      "regulation_shifts": 24,
+      "roster_name": "Jake Middleton",
+      "season": 20262027,
+      "shift_key_sha256": "5a84919e292a40d7349a0efa3d3d33408f9f4725404295de6e50a67f9f7cc33c",
+      "shift_sha256": "830f1037b317e6431899481a2d65d05c9fd9903d767c5fac88a8ddd047e70299",
+      "shifts": 24,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 214807,
+          "member": "2026020118/direct-lineage.json",
+          "sha256": "c4c06bbb4a9e89a293bf7ea3a68e764d247dc19b633fcb0b477d4a94915b80ea"
+        },
+        "fast-events.json": {
+          "bytes": 16100,
+          "member": "2026020118/fast-events.json",
+          "sha256": "3699999fedfd5401136dc3807e26323bb859af9e008eb12628d676fb95d00c70"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 137139,
+          "member": "2026020118/fast-pbp-source.json",
+          "sha256": "a4a7ced70fa495736fc9f2e8c7621dc60382419994ea9568be2e58ff814b2104"
+        },
+        "fast-raw.json": {
+          "bytes": 1637801,
+          "member": "2026020118/fast-raw.json",
+          "sha256": "3a471322b1a2b936898fbccc33b510700d664e7d5c8030827170032ecc69a76c"
+        },
+        "fast-shift-source.json": {
+          "bytes": 268254,
+          "member": "2026020118/fast-shift-source.json",
+          "sha256": "830f1037b317e6431899481a2d65d05c9fd9903d767c5fac88a8ddd047e70299"
+        },
+        "official-after.json": {
+          "bytes": 137139,
+          "member": "2026020118/official-after.json",
+          "sha256": "a4a7ced70fa495736fc9f2e8c7621dc60382419994ea9568be2e58ff814b2104"
+        },
+        "official-before.json": {
+          "bytes": 137139,
+          "member": "2026020118/official-before.json",
+          "sha256": "a4a7ced70fa495736fc9f2e8c7621dc60382419994ea9568be2e58ff814b2104"
+        },
+        "receipt.json": {
+          "bytes": 2745,
+          "member": "2026020118/receipt.json",
+          "sha256": "a0fd02e5ffffd1331a7412d1dad741c772a822c0f6f9ef27b594471186578bbf"
+        },
+        "snapshot-verification.json": {
+          "bytes": 852,
+          "member": "2026020118/snapshot-verification.json",
+          "sha256": "cfc65e6aa0e80e214efbd8ba89ec34399a04c7e4b241e947afed0f7ebba7598b"
+        }
+      },
+      "source_name": "Jacob Middleton",
+      "strict_raw_gate": "HOLD",
+      "teamId": 20
+    },
+    {
+      "archive": "batch-01.zip",
+      "archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "away": "CGY",
+      "change_refs": {
+        "off": 14,
+        "on": 14
+      },
+      "classification": "spelling_variant",
+      "date": "2026-10-15",
+      "evidence_tier": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+      "gameId": 2026020118,
+      "hold_reason": null,
+      "home": "VGK",
+      "html_xg_proof": {
+        "game_proof_sha256": "048eafa21e82ee8a376de8283dfd65ca32aa9714e59a5f464c7f9034a2275a30",
+        "html_heading": "72 TSYPLAKOV, MAKSIM",
+        "html_sha256": "ad8331e608c55f680415f2bc65658f924bccffe054e0b7582796af4076132b86",
+        "html_side": "away",
+        "html_target_shift_rows": 14,
+        "status": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+        "strict_raw_gate": "HOLD",
+        "target_change_refs": 28,
+        "xg_events_game": 90
+      },
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 72,
+      "last_period_type": "REG",
+      "lineage_sha256": "c4c06bbb4a9e89a293bf7ea3a68e764d247dc19b633fcb0b477d4a94915b80ea",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "UNCHANGED",
+      "original_evidence_tier": "ARCHIVED_SOURCE_ONLY",
+      "overtime_shifts": 0,
+      "pbp_sha256": "a4a7ced70fa495736fc9f2e8c7621dc60382419994ea9568be2e58ff814b2104",
+      "playerId": 8484958,
+      "position": "R",
+      "production_approved": false,
+      "raw_sha256": "3a471322b1a2b936898fbccc33b510700d664e7d5c8030827170032ecc69a76c",
+      "regulation_shifts": 14,
+      "roster_name": "Maxim Tsyplakov",
+      "season": 20262027,
+      "shift_key_sha256": "f05bea56dc10aba813f4b2c5b9ad51046bc31dae111984df024d91ab785bcbb5",
+      "shift_sha256": "830f1037b317e6431899481a2d65d05c9fd9903d767c5fac88a8ddd047e70299",
+      "shifts": 14,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 214807,
+          "member": "2026020118/direct-lineage.json",
+          "sha256": "c4c06bbb4a9e89a293bf7ea3a68e764d247dc19b633fcb0b477d4a94915b80ea"
+        },
+        "fast-events.json": {
+          "bytes": 16100,
+          "member": "2026020118/fast-events.json",
+          "sha256": "3699999fedfd5401136dc3807e26323bb859af9e008eb12628d676fb95d00c70"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 137139,
+          "member": "2026020118/fast-pbp-source.json",
+          "sha256": "a4a7ced70fa495736fc9f2e8c7621dc60382419994ea9568be2e58ff814b2104"
+        },
+        "fast-raw.json": {
+          "bytes": 1637801,
+          "member": "2026020118/fast-raw.json",
+          "sha256": "3a471322b1a2b936898fbccc33b510700d664e7d5c8030827170032ecc69a76c"
+        },
+        "fast-shift-source.json": {
+          "bytes": 268254,
+          "member": "2026020118/fast-shift-source.json",
+          "sha256": "830f1037b317e6431899481a2d65d05c9fd9903d767c5fac88a8ddd047e70299"
+        },
+        "official-after.json": {
+          "bytes": 137139,
+          "member": "2026020118/official-after.json",
+          "sha256": "a4a7ced70fa495736fc9f2e8c7621dc60382419994ea9568be2e58ff814b2104"
+        },
+        "official-before.json": {
+          "bytes": 137139,
+          "member": "2026020118/official-before.json",
+          "sha256": "a4a7ced70fa495736fc9f2e8c7621dc60382419994ea9568be2e58ff814b2104"
+        },
+        "receipt.json": {
+          "bytes": 2745,
+          "member": "2026020118/receipt.json",
+          "sha256": "a0fd02e5ffffd1331a7412d1dad741c772a822c0f6f9ef27b594471186578bbf"
+        },
+        "snapshot-verification.json": {
+          "bytes": 852,
+          "member": "2026020118/snapshot-verification.json",
+          "sha256": "cfc65e6aa0e80e214efbd8ba89ec34399a04c7e4b241e947afed0f7ebba7598b"
+        }
+      },
+      "source_name": "Maksim Tsyplakov",
+      "strict_raw_gate": "HOLD",
+      "teamId": 20
+    },
+    {
+      "archive": "batch-01.zip",
+      "archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "away": "BOS",
+      "change_refs": {
+        "off": 25,
+        "on": 25
+      },
+      "classification": "first_name_variant",
+      "date": "2026-10-16",
+      "evidence_tier": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+      "gameId": 2026020120,
+      "hold_reason": null,
+      "home": "ANA",
+      "html_xg_proof": {
+        "game_proof_sha256": "f82546b9e42f982ddb8a00aa098543442acc0c348b35f9c12ecd1d5518da1733",
+        "html_heading": "17 BORGEN, WILLIAM",
+        "html_sha256": "73701c485f778b05534cbcb8513f66be7a5f2d679300669a649d8acfd5881757",
+        "html_side": "away",
+        "html_target_shift_rows": 25,
+        "status": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+        "strict_raw_gate": "HOLD",
+        "target_change_refs": 50,
+        "xg_events_game": 87
+      },
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 17,
+      "last_period_type": "REG",
+      "lineage_sha256": "389c386d4f86f1dacd51a82172c72ea537d9fd4896836058b3a03f8946b70acf",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "UNCHANGED",
+      "original_evidence_tier": "ARCHIVED_SOURCE_ONLY",
+      "overtime_shifts": 0,
+      "pbp_sha256": "cd745c8f3812f2ae42e6ec424b6f6e709154f10f8743f4ab28c8ec9e362997b7",
+      "playerId": 8478840,
+      "position": "D",
+      "production_approved": false,
+      "raw_sha256": "99c40f1e136e5392a4c33df3c9e5ef3b0b275d651655a6112b8947ff21cce591",
+      "regulation_shifts": 25,
+      "roster_name": "Will Borgen",
+      "season": 20262027,
+      "shift_key_sha256": "4e27fc324a9ef4d04c73c6a936755df73c4da63a0258d2864171496d6697e239",
+      "shift_sha256": "8c735cc756f2a33f8dd36893360b03c9ae0abca9f4ca2eb89c2f8cf5b2c83804",
+      "shifts": 25,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 204175,
+          "member": "2026020120/direct-lineage.json",
+          "sha256": "389c386d4f86f1dacd51a82172c72ea537d9fd4896836058b3a03f8946b70acf"
+        },
+        "fast-events.json": {
+          "bytes": 15636,
+          "member": "2026020120/fast-events.json",
+          "sha256": "1a1fc1b984b17585aec9acb2dc7a3d953a9b16f60f5fb7c2a20e57b5485a9126"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 126700,
+          "member": "2026020120/fast-pbp-source.json",
+          "sha256": "cd745c8f3812f2ae42e6ec424b6f6e709154f10f8743f4ab28c8ec9e362997b7"
+        },
+        "fast-raw.json": {
+          "bytes": 1569428,
+          "member": "2026020120/fast-raw.json",
+          "sha256": "99c40f1e136e5392a4c33df3c9e5ef3b0b275d651655a6112b8947ff21cce591"
+        },
+        "fast-shift-source.json": {
+          "bytes": 265545,
+          "member": "2026020120/fast-shift-source.json",
+          "sha256": "8c735cc756f2a33f8dd36893360b03c9ae0abca9f4ca2eb89c2f8cf5b2c83804"
+        },
+        "official-after.json": {
+          "bytes": 126700,
+          "member": "2026020120/official-after.json",
+          "sha256": "cd745c8f3812f2ae42e6ec424b6f6e709154f10f8743f4ab28c8ec9e362997b7"
+        },
+        "official-before.json": {
+          "bytes": 126700,
+          "member": "2026020120/official-before.json",
+          "sha256": "cd745c8f3812f2ae42e6ec424b6f6e709154f10f8743f4ab28c8ec9e362997b7"
+        },
+        "receipt.json": {
+          "bytes": 2745,
+          "member": "2026020120/receipt.json",
+          "sha256": "b998a5a7096ee0022be7fbad0b628914b26f3320a26a5d25e871009627d1478a"
+        },
+        "snapshot-verification.json": {
+          "bytes": 852,
+          "member": "2026020120/snapshot-verification.json",
+          "sha256": "389bb704cedf123385aeaf4950938b6cbc96423a91bf81af6b2c40b34e19f49b"
+        }
+      },
+      "source_name": "William Borgen",
+      "strict_raw_gate": "HOLD",
+      "teamId": 6
+    },
+    {
+      "archive": "batch-01.zip",
+      "archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "away": "NJD",
+      "change_refs": {
+        "off": 20,
+        "on": 20
+      },
+      "classification": "diacritic_presentation",
+      "date": "2026-10-17",
+      "evidence_tier": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+      "gameId": 2026020121,
+      "hold_reason": null,
+      "home": "WSH",
+      "html_xg_proof": {
+        "game_proof_sha256": "8058c0aa8fbd3a8145f5f4d2f57753265e44170f9ef92968611d26ed4635abd3",
+        "html_heading": "42 FEHERVARY, MARTIN",
+        "html_sha256": "f07dc1e32ddae2c3068a95230610c58c64db7621d8c89f0245cc60bad735462b",
+        "html_side": "home",
+        "html_target_shift_rows": 20,
+        "status": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+        "strict_raw_gate": "HOLD",
+        "target_change_refs": 40,
+        "xg_events_game": 89
+      },
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 42,
+      "last_period_type": "REG",
+      "lineage_sha256": "065f3147183d770467f9a458338c238d04788e8cdaf739037ee32a5219b63947",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "HOLD",
+      "original_evidence_tier": "HTML_REPLAY_EXACT_DIAGNOSTIC",
+      "overtime_shifts": 0,
+      "pbp_sha256": "7ed0f2ee91e12008367b9f14435c07f4cd47a040e7434c11a17c501aa9ddd3e4",
+      "playerId": 8480796,
+      "position": "D",
+      "production_approved": false,
+      "raw_sha256": "f8ba7b032ed9e5e1d6ce3e806c26e9a9140dc35a14760d37fca60a211a89a936",
+      "regulation_shifts": 20,
+      "roster_name": "Martin Fehérváry",
+      "season": 20262027,
+      "shift_key_sha256": "8815100c43284f864b77ddfd5c330877319cc449605aa14af1ca0d819f92ad9c",
+      "shift_sha256": "bc9b39289969fd730d7086b41507397b93427940c7bc2e7f897dc08e9b4c45a7",
+      "shifts": 20,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 213645,
+          "member": "2026020121/direct-lineage.json",
+          "sha256": "065f3147183d770467f9a458338c238d04788e8cdaf739037ee32a5219b63947"
+        },
+        "fast-events.json": {
+          "bytes": 15909,
+          "member": "2026020121/fast-events.json",
+          "sha256": "9fddc1aca7f99ede707b19ac3bfee9b11e4833170332bef5aa39d374376839f4"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 133957,
+          "member": "2026020121/fast-pbp-source.json",
+          "sha256": "7ed0f2ee91e12008367b9f14435c07f4cd47a040e7434c11a17c501aa9ddd3e4"
+        },
+        "fast-raw.json": {
+          "bytes": 1637529,
+          "member": "2026020121/fast-raw.json",
+          "sha256": "f8ba7b032ed9e5e1d6ce3e806c26e9a9140dc35a14760d37fca60a211a89a936"
+        },
+        "fast-shift-source.json": {
+          "bytes": 260489,
+          "member": "2026020121/fast-shift-source.json",
+          "sha256": "bc9b39289969fd730d7086b41507397b93427940c7bc2e7f897dc08e9b4c45a7"
+        },
+        "official-after.json": {
+          "bytes": 133957,
+          "member": "2026020121/official-after.json",
+          "sha256": "7ed0f2ee91e12008367b9f14435c07f4cd47a040e7434c11a17c501aa9ddd3e4"
+        },
+        "official-before.json": {
+          "bytes": 133957,
+          "member": "2026020121/official-before.json",
+          "sha256": "7ed0f2ee91e12008367b9f14435c07f4cd47a040e7434c11a17c501aa9ddd3e4"
+        },
+        "receipt.json": {
+          "bytes": 2745,
+          "member": "2026020121/receipt.json",
+          "sha256": "5417df740bc89630331080df8f17f4c30143e8af387bee3c8ecf63725816f63d"
+        },
+        "snapshot-verification.json": {
+          "bytes": 851,
+          "member": "2026020121/snapshot-verification.json",
+          "sha256": "c16356113adb19a04399c8bacc37b63b207456e5c3d701a7793fc9374fe2c60d"
+        }
+      },
+      "source_name": "Martin Fehervary",
+      "strict_raw_gate": "HOLD",
+      "teamId": 15
+    },
+    {
+      "archive": "batch-01.zip",
+      "archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "away": "CAR",
+      "change_refs": {
+        "off": 19,
+        "on": 19
+      },
+      "classification": "mixed_encoding_and_presentation",
+      "date": "2026-10-17",
+      "evidence_tier": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+      "gameId": 2026020122,
+      "hold_reason": null,
+      "home": "WPG",
+      "html_xg_proof": {
+        "game_proof_sha256": "9c9fac17a177e925e2dd8331708484207d10d3d7203a7518e74b2642a38e466f",
+        "html_heading": "27 ROSÉN, ISAK",
+        "html_sha256": "e745ebb1a0f9017841a658b0e9f020c7205be74cc28f555c63c0dd443758f479",
+        "html_side": "home",
+        "html_target_shift_rows": 19,
+        "status": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+        "strict_raw_gate": "HOLD",
+        "target_change_refs": 38,
+        "xg_events_game": 90
+      },
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 27,
+      "last_period_type": "REG",
+      "lineage_sha256": "a9eb2a633a9a5776efa53ee4de73f48d287a4b83d3b9aaa0fab73961fdaf7da7",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "UNCHANGED",
+      "original_evidence_tier": "ARCHIVED_SOURCE_ONLY",
+      "overtime_shifts": 0,
+      "pbp_sha256": "32f82a70801f75c81d419828d23132c204f304bf0c7ff85307e88fd3bb0597de",
+      "playerId": 8482765,
+      "position": "R",
+      "production_approved": false,
+      "raw_sha256": "6e5ff36dbaf9732602800720d508a6fe451c7571c720606ba6369c9b906823b7",
+      "regulation_shifts": 19,
+      "roster_name": "Isak Rosen",
+      "season": 20262027,
+      "shift_key_sha256": "abcfaa4c72890d602468d72b134177671d5da281434342de3fdb8a118e7ed677",
+      "shift_sha256": "238acac2f7bb3cc124a49e8f85d6e3ef30d7fa75740069cec09eebcedad0f97d",
+      "shifts": 19,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 212873,
+          "member": "2026020122/direct-lineage.json",
+          "sha256": "a9eb2a633a9a5776efa53ee4de73f48d287a4b83d3b9aaa0fab73961fdaf7da7"
+        },
+        "fast-events.json": {
+          "bytes": 16147,
+          "member": "2026020122/fast-events.json",
+          "sha256": "a6c816f8d8ef43f24325ed2017fda4d02b39a45499e04ac96cd1a9043d5f60bd"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 139495,
+          "member": "2026020122/fast-pbp-source.json",
+          "sha256": "32f82a70801f75c81d419828d23132c204f304bf0c7ff85307e88fd3bb0597de"
+        },
+        "fast-raw.json": {
+          "bytes": 1636272,
+          "member": "2026020122/fast-raw.json",
+          "sha256": "6e5ff36dbaf9732602800720d508a6fe451c7571c720606ba6369c9b906823b7"
+        },
+        "fast-shift-source.json": {
+          "bytes": 261503,
+          "member": "2026020122/fast-shift-source.json",
+          "sha256": "238acac2f7bb3cc124a49e8f85d6e3ef30d7fa75740069cec09eebcedad0f97d"
+        },
+        "official-after.json": {
+          "bytes": 139495,
+          "member": "2026020122/official-after.json",
+          "sha256": "32f82a70801f75c81d419828d23132c204f304bf0c7ff85307e88fd3bb0597de"
+        },
+        "official-before.json": {
+          "bytes": 139495,
+          "member": "2026020122/official-before.json",
+          "sha256": "32f82a70801f75c81d419828d23132c204f304bf0c7ff85307e88fd3bb0597de"
+        },
+        "receipt.json": {
+          "bytes": 2746,
+          "member": "2026020122/receipt.json",
+          "sha256": "77eaff2c69c74910dbf4cf0fa2fd7b03809b7f43721496f15ad61d12cde221db"
+        },
+        "snapshot-verification.json": {
+          "bytes": 852,
+          "member": "2026020122/snapshot-verification.json",
+          "sha256": "4f45af155a3a33ed1496f95a4a115abf33ef2d78fb2c91491ea5c30c1a6d1240"
+        }
+      },
+      "source_name": "Isak RosÃ©n",
+      "strict_raw_gate": "HOLD",
+      "teamId": 52
+    },
+    {
+      "archive": "batch-01.zip",
+      "archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "away": "VAN",
+      "change_refs": {
+        "off": 15,
+        "on": 15
+      },
+      "classification": "diacritic_presentation",
+      "date": "2026-10-17",
+      "evidence_tier": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+      "gameId": 2026020123,
+      "hold_reason": null,
+      "home": "TBL",
+      "html_xg_proof": {
+        "game_proof_sha256": "97a129b1fb06ebc8bc26a24a7ba42b2a202db59c679188420b4acf7420fe9582",
+        "html_heading": "88 LEKKERIMAKI, JONATHAN",
+        "html_sha256": "83e2976ce45fcfe2be540c56711efb9f24c4efc7e082c60d3cc35a2248350c30",
+        "html_side": "away",
+        "html_target_shift_rows": 15,
+        "status": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+        "strict_raw_gate": "HOLD",
+        "target_change_refs": 30,
+        "xg_events_game": 83
+      },
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 88,
+      "last_period_type": "REG",
+      "lineage_sha256": "9f477faa4fa3de64211915044a32dac36eb0d7e2ac75c46a5e39d815bb63fc20",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "UNCHANGED",
+      "original_evidence_tier": "ARCHIVED_SOURCE_ONLY",
+      "overtime_shifts": 0,
+      "pbp_sha256": "a0615490dd198fe2c5ae7382258be9ab61015d0f2a4e88509dd3d8abf1a5034e",
+      "playerId": 8483476,
+      "position": "R",
+      "production_approved": false,
+      "raw_sha256": "86cac68a3117162a82cf709e7048fe435e4275ebf0eaa0366adf0a2ad14f049a",
+      "regulation_shifts": 15,
+      "roster_name": "Jonathan Lekkerimäki",
+      "season": 20262027,
+      "shift_key_sha256": "8258aa937921faa49713e02eac712eb2e9de09f32a112e724ac6863fc8f68604",
+      "shift_sha256": "aae4bbfa890ae9e77dbf93963d7d6ee4942c1823a4b1249c1cab9e7a3fed0c73",
+      "shifts": 15,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 198475,
+          "member": "2026020123/direct-lineage.json",
+          "sha256": "9f477faa4fa3de64211915044a32dac36eb0d7e2ac75c46a5e39d815bb63fc20"
+        },
+        "fast-events.json": {
+          "bytes": 14901,
+          "member": "2026020123/fast-events.json",
+          "sha256": "0a105e7e9d86a11be229a4e198a76f0dcfe54bf054c51e68a08c59ef881cc178"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 124829,
+          "member": "2026020123/fast-pbp-source.json",
+          "sha256": "a0615490dd198fe2c5ae7382258be9ab61015d0f2a4e88509dd3d8abf1a5034e"
+        },
+        "fast-raw.json": {
+          "bytes": 1528478,
+          "member": "2026020123/fast-raw.json",
+          "sha256": "86cac68a3117162a82cf709e7048fe435e4275ebf0eaa0366adf0a2ad14f049a"
+        },
+        "fast-shift-source.json": {
+          "bytes": 262341,
+          "member": "2026020123/fast-shift-source.json",
+          "sha256": "aae4bbfa890ae9e77dbf93963d7d6ee4942c1823a4b1249c1cab9e7a3fed0c73"
+        },
+        "official-after.json": {
+          "bytes": 124829,
+          "member": "2026020123/official-after.json",
+          "sha256": "a0615490dd198fe2c5ae7382258be9ab61015d0f2a4e88509dd3d8abf1a5034e"
+        },
+        "official-before.json": {
+          "bytes": 124829,
+          "member": "2026020123/official-before.json",
+          "sha256": "a0615490dd198fe2c5ae7382258be9ab61015d0f2a4e88509dd3d8abf1a5034e"
+        },
+        "receipt.json": {
+          "bytes": 2752,
+          "member": "2026020123/receipt.json",
+          "sha256": "24d936ea50b480183f83f3d543ed25dc28635e8b68d1f3fc50e4833f5d0eef9a"
+        },
+        "snapshot-verification.json": {
+          "bytes": 858,
+          "member": "2026020123/snapshot-verification.json",
+          "sha256": "a549f9c313e005e4927b6f92d84c788f2d07dd953bb1b47acb022052e8192eb0"
+        }
+      },
+      "source_name": "Jonathan Lekkerimaki",
+      "strict_raw_gate": "HOLD",
+      "teamId": 23
+    },
+    {
+      "archive": "batch-01.zip",
+      "archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "away": "SEA",
+      "change_refs": {
+        "off": 20,
+        "on": 20
+      },
+      "classification": "first_name_variant",
+      "date": "2026-10-17",
+      "evidence_tier": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+      "gameId": 2026020124,
+      "hold_reason": null,
+      "home": "FLA",
+      "html_xg_proof": {
+        "game_proof_sha256": "7cd8d41b832c923355c96afe6f64da09f17ff3ce1b434ec62952400ad62f9f20",
+        "html_heading": "89 GAUDREAU, FREDDY",
+        "html_sha256": "70727a952040849bb71cdb883ba09eec2435b5b9fafc697f2061b56662c77c02",
+        "html_side": "away",
+        "html_target_shift_rows": 20,
+        "status": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+        "strict_raw_gate": "HOLD",
+        "target_change_refs": 40,
+        "xg_events_game": 90
+      },
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 89,
+      "last_period_type": "REG",
+      "lineage_sha256": "abc4ad0eab019f95bbf8b6df4688128fde4c8cc2add18a7cd7a28d619852b401",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "UNCHANGED",
+      "original_evidence_tier": "ARCHIVED_SOURCE_ONLY",
+      "overtime_shifts": 0,
+      "pbp_sha256": "465ace08a756a50e85e7e19eac384ea819843af3a60424a3536f6503336aa680",
+      "playerId": 8477919,
+      "position": "C",
+      "production_approved": false,
+      "raw_sha256": "acbab57dedf47ca612c043e9c7ed47d46e05f656b34e7b2a226454965f4ee50e",
+      "regulation_shifts": 20,
+      "roster_name": "Frederick Gaudreau",
+      "season": 20262027,
+      "shift_key_sha256": "b3052e21c02f4d426e01bd5accbba28e9c3a3ec3b0da901570b0e2a0dafc4504",
+      "shift_sha256": "32462f8bf5ec5c0848b284d6c82ab047fdf17a4c8fa7a3348e463a76ae0e97b4",
+      "shifts": 20,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 206997,
+          "member": "2026020124/direct-lineage.json",
+          "sha256": "abc4ad0eab019f95bbf8b6df4688128fde4c8cc2add18a7cd7a28d619852b401"
+        },
+        "fast-events.json": {
+          "bytes": 16145,
+          "member": "2026020124/fast-events.json",
+          "sha256": "e160d8caa46f966270bbb404693cb53bf74661659c363922b5071543516b5221"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 137772,
+          "member": "2026020124/fast-pbp-source.json",
+          "sha256": "465ace08a756a50e85e7e19eac384ea819843af3a60424a3536f6503336aa680"
+        },
+        "fast-raw.json": {
+          "bytes": 1584645,
+          "member": "2026020124/fast-raw.json",
+          "sha256": "acbab57dedf47ca612c043e9c7ed47d46e05f656b34e7b2a226454965f4ee50e"
+        },
+        "fast-shift-source.json": {
+          "bytes": 255534,
+          "member": "2026020124/fast-shift-source.json",
+          "sha256": "32462f8bf5ec5c0848b284d6c82ab047fdf17a4c8fa7a3348e463a76ae0e97b4"
+        },
+        "official-after.json": {
+          "bytes": 137772,
+          "member": "2026020124/official-after.json",
+          "sha256": "465ace08a756a50e85e7e19eac384ea819843af3a60424a3536f6503336aa680"
+        },
+        "official-before.json": {
+          "bytes": 137772,
+          "member": "2026020124/official-before.json",
+          "sha256": "465ace08a756a50e85e7e19eac384ea819843af3a60424a3536f6503336aa680"
+        },
+        "receipt.json": {
+          "bytes": 2751,
+          "member": "2026020124/receipt.json",
+          "sha256": "30022c7f8451fdea345075b24ad575a0943a50afa3a8948ed02b7daeb1291523"
+        },
+        "snapshot-verification.json": {
+          "bytes": 858,
+          "member": "2026020124/snapshot-verification.json",
+          "sha256": "9ddc224a13880f20c1a203d58979afa4eafa69d6854f3df21a47380f44f44747"
+        }
+      },
+      "source_name": "Freddy Gaudreau",
+      "strict_raw_gate": "HOLD",
+      "teamId": 55
+    },
+    {
+      "archive": "batch-02.zip",
+      "archive_sha256": "34dd48069cfc5fb14e3a64645e049f233b2e1bacd3156261e4d2e92d2f361eab",
+      "away": "BOS",
+      "change_refs": {
+        "off": 24,
+        "on": 24
+      },
+      "classification": "first_name_variant",
+      "date": "2026-10-17",
+      "evidence_tier": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+      "gameId": 2026020132,
+      "hold_reason": null,
+      "home": "LAK",
+      "html_xg_proof": {
+        "game_proof_sha256": "ef0a6c28879888a7e6451c433ccd0ecb010f3b3aa89f35a3c40c93bda0b14dcc",
+        "html_heading": "17 BORGEN, WILLIAM",
+        "html_sha256": "afc3acff4d5c575a5160ab942478994b8a45f83e5cfce0bc1c5528fa9af254fc",
+        "html_side": "away",
+        "html_target_shift_rows": 24,
+        "status": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+        "strict_raw_gate": "HOLD",
+        "target_change_refs": 48,
+        "xg_events_game": 79
+      },
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 17,
+      "last_period_type": "REG",
+      "lineage_sha256": "b59484b07c36fc0b32dd854340f6b2c807eaa166c342f92b784bfecb6fc44289",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "UNCHANGED",
+      "original_evidence_tier": "ARCHIVED_SOURCE_ONLY",
+      "overtime_shifts": 0,
+      "pbp_sha256": "ec1e2eae0d2910894e19c5b0b4e46ef4e03e0e9b9d217e1490456ac95a2abaee",
+      "playerId": 8478840,
+      "position": "D",
+      "production_approved": false,
+      "raw_sha256": "cc4389da8b28b307fc3fb31afbac8d542320bb71f39b9064986405173c7a92dc",
+      "regulation_shifts": 24,
+      "roster_name": "Will Borgen",
+      "season": 20262027,
+      "shift_key_sha256": "6cb5c92d51bb5a3a321c8c16421b0ac3f3c679318dea8c37fa5e54529e1e4a6b",
+      "shift_sha256": "29dce31b19e0b089ca301f305a1eca5f6f4e97526e7b585e8d74cf808fb1a70f",
+      "shifts": 24,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 210018,
+          "member": "2026020132/direct-lineage.json",
+          "sha256": "b59484b07c36fc0b32dd854340f6b2c807eaa166c342f92b784bfecb6fc44289"
+        },
+        "fast-events.json": {
+          "bytes": 14179,
+          "member": "2026020132/fast-events.json",
+          "sha256": "212ae92a77ace582eba66f967c3b7b28541fcb2a4aaf2aba82f96db3e48d3896"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 144378,
+          "member": "2026020132/fast-pbp-source.json",
+          "sha256": "ec1e2eae0d2910894e19c5b0b4e46ef4e03e0e9b9d217e1490456ac95a2abaee"
+        },
+        "fast-raw.json": {
+          "bytes": 1611900,
+          "member": "2026020132/fast-raw.json",
+          "sha256": "cc4389da8b28b307fc3fb31afbac8d542320bb71f39b9064986405173c7a92dc"
+        },
+        "fast-shift-source.json": {
+          "bytes": 259475,
+          "member": "2026020132/fast-shift-source.json",
+          "sha256": "29dce31b19e0b089ca301f305a1eca5f6f4e97526e7b585e8d74cf808fb1a70f"
+        },
+        "official-after.json": {
+          "bytes": 144378,
+          "member": "2026020132/official-after.json",
+          "sha256": "ec1e2eae0d2910894e19c5b0b4e46ef4e03e0e9b9d217e1490456ac95a2abaee"
+        },
+        "official-before.json": {
+          "bytes": 144378,
+          "member": "2026020132/official-before.json",
+          "sha256": "ec1e2eae0d2910894e19c5b0b4e46ef4e03e0e9b9d217e1490456ac95a2abaee"
+        },
+        "receipt.json": {
+          "bytes": 2751,
+          "member": "2026020132/receipt.json",
+          "sha256": "259d244c216e99ed17501651e084de8ed5aa54c51575c3459cb2262048f998db"
+        },
+        "snapshot-verification.json": {
+          "bytes": 858,
+          "member": "2026020132/snapshot-verification.json",
+          "sha256": "8d678808befeb7c661a14801374c51b0695d2b472884c50d14587749da674a88"
+        }
+      },
+      "source_name": "William Borgen",
+      "strict_raw_gate": "HOLD",
+      "teamId": 6
+    },
+    {
+      "archive": "batch-02.zip",
+      "archive_sha256": "34dd48069cfc5fb14e3a64645e049f233b2e1bacd3156261e4d2e92d2f361eab",
+      "away": "CAR",
+      "change_refs": {
+        "off": 22,
+        "on": 22
+      },
+      "classification": "first_name_variant",
+      "date": "2026-10-18",
+      "evidence_tier": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+      "gameId": 2026020136,
+      "hold_reason": null,
+      "home": "CGY",
+      "html_xg_proof": {
+        "game_proof_sha256": "7189f93a9c0a2f13c290bf49015777791550f54b761c31a442ccf0c7dcb7b4bb",
+        "html_heading": "55 MIDDLETON, JACOB",
+        "html_sha256": "c0f653114e8e5354360b489dd481ddcc65429a2a239c621b8d467b51dfcd33c0",
+        "html_side": "home",
+        "html_target_shift_rows": 22,
+        "status": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+        "strict_raw_gate": "HOLD",
+        "target_change_refs": 44,
+        "xg_events_game": 106
+      },
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 55,
+      "last_period_type": "REG",
+      "lineage_sha256": "90cc632da82bc39fbec73b34d81ab8f5d090465bb99bb445ddca10d4e3cb31fe",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "UNCHANGED",
+      "original_evidence_tier": "ARCHIVED_SOURCE_ONLY",
+      "overtime_shifts": 0,
+      "pbp_sha256": "3cc75685c06dd1e05dc30dc5ed240b9fd3070b82c8d616fdeb612692eef3b684",
+      "playerId": 8478136,
+      "position": "D",
+      "production_approved": false,
+      "raw_sha256": "13172870400377130481f883af2fb9115c2a12d39bd9f4461c8acc7bc4980dc4",
+      "regulation_shifts": 22,
+      "roster_name": "Jake Middleton",
+      "season": 20262027,
+      "shift_key_sha256": "32b663e7abbb3a95fa203f1c8266012796400ed1e2dd0ab6bb44cc77e0771aac",
+      "shift_sha256": "2e59ee7aeb34abe48c3fc441a7d87d79e8535e92185c998e93dffebc57a39c95",
+      "shifts": 22,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 207613,
+          "member": "2026020136/direct-lineage.json",
+          "sha256": "90cc632da82bc39fbec73b34d81ab8f5d090465bb99bb445ddca10d4e3cb31fe"
+        },
+        "fast-events.json": {
+          "bytes": 18992,
+          "member": "2026020136/fast-events.json",
+          "sha256": "8abbe48f8345998b379128fb8600b0f972ca6660907611e63e1e27879e793096"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 134687,
+          "member": "2026020136/fast-pbp-source.json",
+          "sha256": "3cc75685c06dd1e05dc30dc5ed240b9fd3070b82c8d616fdeb612692eef3b684"
+        },
+        "fast-raw.json": {
+          "bytes": 1597201,
+          "member": "2026020136/fast-raw.json",
+          "sha256": "13172870400377130481f883af2fb9115c2a12d39bd9f4461c8acc7bc4980dc4"
+        },
+        "fast-shift-source.json": {
+          "bytes": 257538,
+          "member": "2026020136/fast-shift-source.json",
+          "sha256": "2e59ee7aeb34abe48c3fc441a7d87d79e8535e92185c998e93dffebc57a39c95"
+        },
+        "official-after.json": {
+          "bytes": 134687,
+          "member": "2026020136/official-after.json",
+          "sha256": "3cc75685c06dd1e05dc30dc5ed240b9fd3070b82c8d616fdeb612692eef3b684"
+        },
+        "official-before.json": {
+          "bytes": 134687,
+          "member": "2026020136/official-before.json",
+          "sha256": "3cc75685c06dd1e05dc30dc5ed240b9fd3070b82c8d616fdeb612692eef3b684"
+        },
+        "receipt.json": {
+          "bytes": 2745,
+          "member": "2026020136/receipt.json",
+          "sha256": "fa98addecae52690f225bb2e6aa11031e1b216b7a66a75b7ebfd49cb6a9192bb"
+        },
+        "snapshot-verification.json": {
+          "bytes": 853,
+          "member": "2026020136/snapshot-verification.json",
+          "sha256": "7c7650fecbfece4d238b0b473f4fc6be492c978729047ae25ae1f8ec9d64eb2a"
+        }
+      },
+      "source_name": "Jacob Middleton",
+      "strict_raw_gate": "HOLD",
+      "teamId": 20
+    },
+    {
+      "archive": "batch-02.zip",
+      "archive_sha256": "34dd48069cfc5fb14e3a64645e049f233b2e1bacd3156261e4d2e92d2f361eab",
+      "away": "LAK",
+      "change_refs": {
+        "off": 24,
+        "on": 24
+      },
+      "classification": "diacritic_presentation",
+      "date": "2026-10-20",
+      "evidence_tier": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+      "gameId": 2026020144,
+      "hold_reason": null,
+      "home": "WSH",
+      "html_xg_proof": {
+        "game_proof_sha256": "80dcae35a694c225c7c3b9b4b00cf7630d81d9b72e964e176a2743b9c0107d58",
+        "html_heading": "42 FEHERVARY, MARTIN",
+        "html_sha256": "afc20b0cca75a28ad2fe210e448303dac7db1e9668f956bfd4d27fb8a08eab0a",
+        "html_side": "home",
+        "html_target_shift_rows": 24,
+        "status": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+        "strict_raw_gate": "HOLD",
+        "target_change_refs": 48,
+        "xg_events_game": 81
+      },
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 42,
+      "last_period_type": "REG",
+      "lineage_sha256": "08caebbcd9d8e2ead459ecaf3dc5ea05385ff3577151fc8c577333b99ce21ed1",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "HOLD",
+      "original_evidence_tier": "HTML_REPLAY_EXACT_DIAGNOSTIC",
+      "overtime_shifts": 0,
+      "pbp_sha256": "03e9b915583a0ef4c7ddda20dc8b055da251f2c72cb0b6d9a21ffade3a3892d9",
+      "playerId": 8480796,
+      "position": "D",
+      "production_approved": false,
+      "raw_sha256": "4b066a87ff790063e2a91fdd41e973a8f50844f405d02fe046a0d651d71367af",
+      "regulation_shifts": 24,
+      "roster_name": "Martin Fehérváry",
+      "season": 20262027,
+      "shift_key_sha256": "5651030306e87b16a8930f81e3919e21219e1ca7ce6271c66f36d2adb33ba58c",
+      "shift_sha256": "dbb04bb216730409fce658e73c24f2b13ecd0bf7180c65e8aed2f58103fb0eff",
+      "shifts": 24,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 222448,
+          "member": "2026020144/direct-lineage.json",
+          "sha256": "08caebbcd9d8e2ead459ecaf3dc5ea05385ff3577151fc8c577333b99ce21ed1"
+        },
+        "fast-events.json": {
+          "bytes": 14445,
+          "member": "2026020144/fast-events.json",
+          "sha256": "bfe412e9de2a0b78fd9ad3a3b584a7bdbdb36afb3c0d3e0c0593a01ef8d1793e"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 132656,
+          "member": "2026020144/fast-pbp-source.json",
+          "sha256": "03e9b915583a0ef4c7ddda20dc8b055da251f2c72cb0b6d9a21ffade3a3892d9"
+        },
+        "fast-raw.json": {
+          "bytes": 1699629,
+          "member": "2026020144/fast-raw.json",
+          "sha256": "4b066a87ff790063e2a91fdd41e973a8f50844f405d02fe046a0d651d71367af"
+        },
+        "fast-shift-source.json": {
+          "bytes": 265252,
+          "member": "2026020144/fast-shift-source.json",
+          "sha256": "dbb04bb216730409fce658e73c24f2b13ecd0bf7180c65e8aed2f58103fb0eff"
+        },
+        "official-after.json": {
+          "bytes": 132656,
+          "member": "2026020144/official-after.json",
+          "sha256": "03e9b915583a0ef4c7ddda20dc8b055da251f2c72cb0b6d9a21ffade3a3892d9"
+        },
+        "official-before.json": {
+          "bytes": 132656,
+          "member": "2026020144/official-before.json",
+          "sha256": "03e9b915583a0ef4c7ddda20dc8b055da251f2c72cb0b6d9a21ffade3a3892d9"
+        },
+        "receipt.json": {
+          "bytes": 2751,
+          "member": "2026020144/receipt.json",
+          "sha256": "04edcc7fc5383ed6e1d01d3d6cf832480351b9ab172fc5258f30413a5fff3ca1"
+        },
+        "snapshot-verification.json": {
+          "bytes": 858,
+          "member": "2026020144/snapshot-verification.json",
+          "sha256": "6b2c92556dfa1b563d2e30020be3e705ca9cbdabbf68be4ddf1757836cc01508"
+        }
+      },
+      "source_name": "Martin Fehervary",
+      "strict_raw_gate": "HOLD",
+      "teamId": 15
+    },
+    {
+      "archive": "batch-02.zip",
+      "archive_sha256": "34dd48069cfc5fb14e3a64645e049f233b2e1bacd3156261e4d2e92d2f361eab",
+      "away": "BOS",
+      "change_refs": {
+        "off": 23,
+        "on": 23
+      },
+      "classification": "first_name_variant",
+      "date": "2026-10-20",
+      "evidence_tier": "ARCHIVED_SOURCE_ONLY_HOLD",
+      "gameId": 2026020147,
+      "hold_reason": "OT_SO_ADAPTER_NOT_VALIDATED_AND_NO_SAME_GAME_HTML_REPLAY",
+      "home": "DAL",
+      "html_xg_proof": null,
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 17,
+      "last_period_type": "OT",
+      "lineage_sha256": "e2e1d68f31cbdb65fd764d01f7c655cc12163becdd99ff5c22147389ce1c39e8",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "UNCHANGED",
+      "original_evidence_tier": "ARCHIVED_SOURCE_ONLY",
+      "overtime_shifts": 0,
+      "pbp_sha256": "4d0261b9db83f36141af82e167cc66c5c70314ed0468232afd72bec84ce1fbb3",
+      "playerId": 8478840,
+      "position": "D",
+      "production_approved": false,
+      "raw_sha256": "47ead20476673cb3fdb50f40fffbf8691eee0007ea118efa6abd301603b08877",
+      "regulation_shifts": 23,
+      "roster_name": "Will Borgen",
+      "season": 20262027,
+      "shift_key_sha256": "ce2edd37f690b654456eee79c39ab7f1f7486040e29a013fad0976c3ebd714c4",
+      "shift_sha256": "bf7074b023aabff428b4c4c1128ac3fb79621912311fe4006321783c26bcbeae",
+      "shifts": 23,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 206776,
+          "member": "2026020147/direct-lineage.json",
+          "sha256": "e2e1d68f31cbdb65fd764d01f7c655cc12163becdd99ff5c22147389ce1c39e8"
+        },
+        "fast-events.json": {
+          "bytes": 11641,
+          "member": "2026020147/fast-events.json",
+          "sha256": "11e24b41bd20a6efffb5cf228886625a643dbd4df340b05adda123e0f6772a90"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 121416,
+          "member": "2026020147/fast-pbp-source.json",
+          "sha256": "4d0261b9db83f36141af82e167cc66c5c70314ed0468232afd72bec84ce1fbb3"
+        },
+        "fast-raw.json": {
+          "bytes": 1580102,
+          "member": "2026020147/fast-raw.json",
+          "sha256": "47ead20476673cb3fdb50f40fffbf8691eee0007ea118efa6abd301603b08877"
+        },
+        "fast-shift-source.json": {
+          "bytes": 247096,
+          "member": "2026020147/fast-shift-source.json",
+          "sha256": "bf7074b023aabff428b4c4c1128ac3fb79621912311fe4006321783c26bcbeae"
+        },
+        "official-after.json": {
+          "bytes": 121416,
+          "member": "2026020147/official-after.json",
+          "sha256": "4d0261b9db83f36141af82e167cc66c5c70314ed0468232afd72bec84ce1fbb3"
+        },
+        "official-before.json": {
+          "bytes": 121416,
+          "member": "2026020147/official-before.json",
+          "sha256": "4d0261b9db83f36141af82e167cc66c5c70314ed0468232afd72bec84ce1fbb3"
+        },
+        "receipt.json": {
+          "bytes": 2751,
+          "member": "2026020147/receipt.json",
+          "sha256": "a3cef0c641cd565be4df0f30c76cd65860034a05c0a2f2d421c55ac98005f9e7"
+        },
+        "snapshot-verification.json": {
+          "bytes": 858,
+          "member": "2026020147/snapshot-verification.json",
+          "sha256": "ca9a6a7d90b70dc3b761720b45d6643f917af85e7049a532b6de4ce4d30f75b2"
+        }
+      },
+      "source_name": "William Borgen",
+      "strict_raw_gate": "HOLD_OR_UNCHANGED",
+      "teamId": 6
+    },
+    {
+      "archive": "batch-02.zip",
+      "archive_sha256": "34dd48069cfc5fb14e3a64645e049f233b2e1bacd3156261e4d2e92d2f361eab",
+      "away": "DET",
+      "change_refs": {
+        "off": 17,
+        "on": 17
+      },
+      "classification": "first_name_variant",
+      "date": "2026-10-20",
+      "evidence_tier": "ARCHIVED_SOURCE_ONLY_HOLD",
+      "gameId": 2026020149,
+      "hold_reason": "OT_SO_ADAPTER_NOT_VALIDATED_AND_NO_SAME_GAME_HTML_REPLAY",
+      "home": "SEA",
+      "html_xg_proof": null,
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 89,
+      "last_period_type": "SO",
+      "lineage_sha256": "acb384aa9f29d608aaf7c275be00cc4a33f6c7d8783c878365d3885b6afd1b73",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "UNCHANGED",
+      "original_evidence_tier": "ARCHIVED_SOURCE_ONLY",
+      "overtime_shifts": 0,
+      "pbp_sha256": "f43ad929827481176545dd23a228d228539445b631596aa4dd572ae50f34946d",
+      "playerId": 8477919,
+      "position": "C",
+      "production_approved": false,
+      "raw_sha256": "e44ca7bf86bd664783d2a5b8b2dfa23ce928c54831733e18b01d5011ae1d3b2f",
+      "regulation_shifts": 17,
+      "roster_name": "Frederick Gaudreau",
+      "season": 20262027,
+      "shift_key_sha256": "6891937947f083dc6952e7af9138f219cb7df62969e532719e918d0490614d28",
+      "shift_sha256": "b87b9297fcac17a85a2433919e42ad25ac4d2004d80304c2f19951dfe6204b59",
+      "shifts": 17,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 232767,
+          "member": "2026020149/direct-lineage.json",
+          "sha256": "acb384aa9f29d608aaf7c275be00cc4a33f6c7d8783c878365d3885b6afd1b73"
+        },
+        "fast-events.json": {
+          "bytes": 15465,
+          "member": "2026020149/fast-events.json",
+          "sha256": "4e3c05450f72fdf3ac4159a039cdba9b689d3e0c3207f59112129a741213a57e"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 145913,
+          "member": "2026020149/fast-pbp-source.json",
+          "sha256": "f43ad929827481176545dd23a228d228539445b631596aa4dd572ae50f34946d"
+        },
+        "fast-raw.json": {
+          "bytes": 1786596,
+          "member": "2026020149/fast-raw.json",
+          "sha256": "e44ca7bf86bd664783d2a5b8b2dfa23ce928c54831733e18b01d5011ae1d3b2f"
+        },
+        "fast-shift-source.json": {
+          "bytes": 283457,
+          "member": "2026020149/fast-shift-source.json",
+          "sha256": "b87b9297fcac17a85a2433919e42ad25ac4d2004d80304c2f19951dfe6204b59"
+        },
+        "official-after.json": {
+          "bytes": 145913,
+          "member": "2026020149/official-after.json",
+          "sha256": "f43ad929827481176545dd23a228d228539445b631596aa4dd572ae50f34946d"
+        },
+        "official-before.json": {
+          "bytes": 145913,
+          "member": "2026020149/official-before.json",
+          "sha256": "f43ad929827481176545dd23a228d228539445b631596aa4dd572ae50f34946d"
+        },
+        "receipt.json": {
+          "bytes": 2751,
+          "member": "2026020149/receipt.json",
+          "sha256": "fb19170b9d9c96ec307fb08e3491bcfee4cab2118c1881bc8054eb39d44ce3b0"
+        },
+        "snapshot-verification.json": {
+          "bytes": 859,
+          "member": "2026020149/snapshot-verification.json",
+          "sha256": "121b31594ee8e1f4d6afacdff80bbde4aaa917d23bdf36d792128cfcd6673b4c"
+        }
+      },
+      "source_name": "Freddy Gaudreau",
+      "strict_raw_gate": "HOLD_OR_UNCHANGED",
+      "teamId": 55
+    },
+    {
+      "archive": "batch-02.zip",
+      "archive_sha256": "34dd48069cfc5fb14e3a64645e049f233b2e1bacd3156261e4d2e92d2f361eab",
+      "away": "CAR",
+      "change_refs": {
+        "off": 15,
+        "on": 15
+      },
+      "classification": "diacritic_presentation",
+      "date": "2026-10-20",
+      "evidence_tier": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+      "gameId": 2026020150,
+      "hold_reason": null,
+      "home": "VAN",
+      "html_xg_proof": {
+        "game_proof_sha256": "b056fdc0246590bc1b12c839ce9a81ce8b7db302d5e2ba842ac433e089638103",
+        "html_heading": "8 VALIMAKI, JUUSO",
+        "html_sha256": "3117b9fdcb485b2991f4362076415974333fe8f1a9c9bf5574a4cf3d198df8c6",
+        "html_side": "away",
+        "html_target_shift_rows": 15,
+        "status": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+        "strict_raw_gate": "HOLD",
+        "target_change_refs": 30,
+        "xg_events_game": 92
+      },
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 8,
+      "last_period_type": "REG",
+      "lineage_sha256": "4d3b830c521d46e6d673d32ccbdbe1b44d98a9b889ed833b00b2ef2042426fc2",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "UNCHANGED",
+      "original_evidence_tier": "ARCHIVED_SOURCE_ONLY",
+      "overtime_shifts": 0,
+      "pbp_sha256": "84e5d01b3be80d8d6a52607b7f2d416f0a3cd9af625fe04c6a077e339b3c6f37",
+      "playerId": 8479976,
+      "position": "D",
+      "production_approved": false,
+      "raw_sha256": "ffbbee1286f9065e0bcec53ad92c6f472f4f355830cd89f328dd441a4b882383",
+      "regulation_shifts": 15,
+      "roster_name": "Juuso Välimäki",
+      "season": 20262027,
+      "shift_key_sha256": "fafc3902767baa498c2c18b9b2b7941f753505e0aad0ad64260b7ebf389b6c5e",
+      "shift_sha256": "e2ab01973ffd89a1b243572e1db6592d65a67a4adb16522cc2fb83f6732a27ae",
+      "shifts": 15,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 195032,
+          "member": "2026020150/direct-lineage.json",
+          "sha256": "4d3b830c521d46e6d673d32ccbdbe1b44d98a9b889ed833b00b2ef2042426fc2"
+        },
+        "fast-events.json": {
+          "bytes": 16472,
+          "member": "2026020150/fast-events.json",
+          "sha256": "8f151831b8201e73894653e78585d590f7362d4f401533ae3ec3b1db918f5ace"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 130924,
+          "member": "2026020150/fast-pbp-source.json",
+          "sha256": "84e5d01b3be80d8d6a52607b7f2d416f0a3cd9af625fe04c6a077e339b3c6f37"
+        },
+        "fast-raw.json": {
+          "bytes": 1509636,
+          "member": "2026020150/fast-raw.json",
+          "sha256": "ffbbee1286f9065e0bcec53ad92c6f472f4f355830cd89f328dd441a4b882383"
+        },
+        "fast-shift-source.json": {
+          "bytes": 253383,
+          "member": "2026020150/fast-shift-source.json",
+          "sha256": "e2ab01973ffd89a1b243572e1db6592d65a67a4adb16522cc2fb83f6732a27ae"
+        },
+        "official-after.json": {
+          "bytes": 130924,
+          "member": "2026020150/official-after.json",
+          "sha256": "84e5d01b3be80d8d6a52607b7f2d416f0a3cd9af625fe04c6a077e339b3c6f37"
+        },
+        "official-before.json": {
+          "bytes": 130924,
+          "member": "2026020150/official-before.json",
+          "sha256": "84e5d01b3be80d8d6a52607b7f2d416f0a3cd9af625fe04c6a077e339b3c6f37"
+        },
+        "receipt.json": {
+          "bytes": 2751,
+          "member": "2026020150/receipt.json",
+          "sha256": "0a5aa14da70a0d21ef2bfab954d91b107edf5339698908af150a154069f9dd97"
+        },
+        "snapshot-verification.json": {
+          "bytes": 857,
+          "member": "2026020150/snapshot-verification.json",
+          "sha256": "40c13425a6068d69855ce101fc22925406254ded59f32a967b0bb7b087ffc8f1"
+        }
+      },
+      "source_name": "Juuso Valimaki",
+      "strict_raw_gate": "HOLD",
+      "teamId": 12
+    },
+    {
+      "archive": "batch-02.zip",
+      "archive_sha256": "34dd48069cfc5fb14e3a64645e049f233b2e1bacd3156261e4d2e92d2f361eab",
+      "away": "CAR",
+      "change_refs": {
+        "off": 4,
+        "on": 4
+      },
+      "classification": "diacritic_presentation",
+      "date": "2026-10-20",
+      "evidence_tier": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+      "gameId": 2026020150,
+      "hold_reason": null,
+      "home": "VAN",
+      "html_xg_proof": {
+        "game_proof_sha256": "b056fdc0246590bc1b12c839ce9a81ce8b7db302d5e2ba842ac433e089638103",
+        "html_heading": "31 MERILAINEN, LEEVI",
+        "html_sha256": "e5c6a1cb93e14b5a2fa49d4210c938e1859e330307fabd21af850d570187a0ad",
+        "html_side": "home",
+        "html_target_shift_rows": 4,
+        "status": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+        "strict_raw_gate": "HOLD",
+        "target_change_refs": 8,
+        "xg_events_game": 92
+      },
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 31,
+      "last_period_type": "REG",
+      "lineage_sha256": "4d3b830c521d46e6d673d32ccbdbe1b44d98a9b889ed833b00b2ef2042426fc2",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "UNCHANGED",
+      "original_evidence_tier": "ARCHIVED_SOURCE_ONLY",
+      "overtime_shifts": 0,
+      "pbp_sha256": "84e5d01b3be80d8d6a52607b7f2d416f0a3cd9af625fe04c6a077e339b3c6f37",
+      "playerId": 8482447,
+      "position": "G",
+      "production_approved": false,
+      "raw_sha256": "ffbbee1286f9065e0bcec53ad92c6f472f4f355830cd89f328dd441a4b882383",
+      "regulation_shifts": 4,
+      "roster_name": "Leevi Meriläinen",
+      "season": 20262027,
+      "shift_key_sha256": "254d07d4578622724d55d6f7526ed65e40e6acc30ead60afcb027e5d99d02883",
+      "shift_sha256": "e2ab01973ffd89a1b243572e1db6592d65a67a4adb16522cc2fb83f6732a27ae",
+      "shifts": 4,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 195032,
+          "member": "2026020150/direct-lineage.json",
+          "sha256": "4d3b830c521d46e6d673d32ccbdbe1b44d98a9b889ed833b00b2ef2042426fc2"
+        },
+        "fast-events.json": {
+          "bytes": 16472,
+          "member": "2026020150/fast-events.json",
+          "sha256": "8f151831b8201e73894653e78585d590f7362d4f401533ae3ec3b1db918f5ace"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 130924,
+          "member": "2026020150/fast-pbp-source.json",
+          "sha256": "84e5d01b3be80d8d6a52607b7f2d416f0a3cd9af625fe04c6a077e339b3c6f37"
+        },
+        "fast-raw.json": {
+          "bytes": 1509636,
+          "member": "2026020150/fast-raw.json",
+          "sha256": "ffbbee1286f9065e0bcec53ad92c6f472f4f355830cd89f328dd441a4b882383"
+        },
+        "fast-shift-source.json": {
+          "bytes": 253383,
+          "member": "2026020150/fast-shift-source.json",
+          "sha256": "e2ab01973ffd89a1b243572e1db6592d65a67a4adb16522cc2fb83f6732a27ae"
+        },
+        "official-after.json": {
+          "bytes": 130924,
+          "member": "2026020150/official-after.json",
+          "sha256": "84e5d01b3be80d8d6a52607b7f2d416f0a3cd9af625fe04c6a077e339b3c6f37"
+        },
+        "official-before.json": {
+          "bytes": 130924,
+          "member": "2026020150/official-before.json",
+          "sha256": "84e5d01b3be80d8d6a52607b7f2d416f0a3cd9af625fe04c6a077e339b3c6f37"
+        },
+        "receipt.json": {
+          "bytes": 2751,
+          "member": "2026020150/receipt.json",
+          "sha256": "0a5aa14da70a0d21ef2bfab954d91b107edf5339698908af150a154069f9dd97"
+        },
+        "snapshot-verification.json": {
+          "bytes": 857,
+          "member": "2026020150/snapshot-verification.json",
+          "sha256": "40c13425a6068d69855ce101fc22925406254ded59f32a967b0bb7b087ffc8f1"
+        }
+      },
+      "source_name": "Leevi Merilainen",
+      "strict_raw_gate": "HOLD",
+      "teamId": 23
+    },
+    {
+      "archive": "batch-02.zip",
+      "archive_sha256": "34dd48069cfc5fb14e3a64645e049f233b2e1bacd3156261e4d2e92d2f361eab",
+      "away": "CAR",
+      "change_refs": {
+        "off": 20,
+        "on": 20
+      },
+      "classification": "diacritic_presentation",
+      "date": "2026-10-20",
+      "evidence_tier": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+      "gameId": 2026020150,
+      "hold_reason": null,
+      "home": "VAN",
+      "html_xg_proof": {
+        "game_proof_sha256": "b056fdc0246590bc1b12c839ce9a81ce8b7db302d5e2ba842ac433e089638103",
+        "html_heading": "88 LEKKERIMAKI, JONATHAN",
+        "html_sha256": "e5c6a1cb93e14b5a2fa49d4210c938e1859e330307fabd21af850d570187a0ad",
+        "html_side": "home",
+        "html_target_shift_rows": 20,
+        "status": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+        "strict_raw_gate": "HOLD",
+        "target_change_refs": 40,
+        "xg_events_game": 92
+      },
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 88,
+      "last_period_type": "REG",
+      "lineage_sha256": "4d3b830c521d46e6d673d32ccbdbe1b44d98a9b889ed833b00b2ef2042426fc2",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "UNCHANGED",
+      "original_evidence_tier": "ARCHIVED_SOURCE_ONLY",
+      "overtime_shifts": 0,
+      "pbp_sha256": "84e5d01b3be80d8d6a52607b7f2d416f0a3cd9af625fe04c6a077e339b3c6f37",
+      "playerId": 8483476,
+      "position": "R",
+      "production_approved": false,
+      "raw_sha256": "ffbbee1286f9065e0bcec53ad92c6f472f4f355830cd89f328dd441a4b882383",
+      "regulation_shifts": 20,
+      "roster_name": "Jonathan Lekkerimäki",
+      "season": 20262027,
+      "shift_key_sha256": "18806ba4d9a86c80e83863b55bd0cccdf086f04c618e4a498ce23f14dc8023f5",
+      "shift_sha256": "e2ab01973ffd89a1b243572e1db6592d65a67a4adb16522cc2fb83f6732a27ae",
+      "shifts": 20,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 195032,
+          "member": "2026020150/direct-lineage.json",
+          "sha256": "4d3b830c521d46e6d673d32ccbdbe1b44d98a9b889ed833b00b2ef2042426fc2"
+        },
+        "fast-events.json": {
+          "bytes": 16472,
+          "member": "2026020150/fast-events.json",
+          "sha256": "8f151831b8201e73894653e78585d590f7362d4f401533ae3ec3b1db918f5ace"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 130924,
+          "member": "2026020150/fast-pbp-source.json",
+          "sha256": "84e5d01b3be80d8d6a52607b7f2d416f0a3cd9af625fe04c6a077e339b3c6f37"
+        },
+        "fast-raw.json": {
+          "bytes": 1509636,
+          "member": "2026020150/fast-raw.json",
+          "sha256": "ffbbee1286f9065e0bcec53ad92c6f472f4f355830cd89f328dd441a4b882383"
+        },
+        "fast-shift-source.json": {
+          "bytes": 253383,
+          "member": "2026020150/fast-shift-source.json",
+          "sha256": "e2ab01973ffd89a1b243572e1db6592d65a67a4adb16522cc2fb83f6732a27ae"
+        },
+        "official-after.json": {
+          "bytes": 130924,
+          "member": "2026020150/official-after.json",
+          "sha256": "84e5d01b3be80d8d6a52607b7f2d416f0a3cd9af625fe04c6a077e339b3c6f37"
+        },
+        "official-before.json": {
+          "bytes": 130924,
+          "member": "2026020150/official-before.json",
+          "sha256": "84e5d01b3be80d8d6a52607b7f2d416f0a3cd9af625fe04c6a077e339b3c6f37"
+        },
+        "receipt.json": {
+          "bytes": 2751,
+          "member": "2026020150/receipt.json",
+          "sha256": "0a5aa14da70a0d21ef2bfab954d91b107edf5339698908af150a154069f9dd97"
+        },
+        "snapshot-verification.json": {
+          "bytes": 857,
+          "member": "2026020150/snapshot-verification.json",
+          "sha256": "40c13425a6068d69855ce101fc22925406254ded59f32a967b0bb7b087ffc8f1"
+        }
+      },
+      "source_name": "Jonathan Lekkerimaki",
+      "strict_raw_gate": "HOLD",
+      "teamId": 23
+    },
+    {
+      "archive": "batch-02.zip",
+      "archive_sha256": "34dd48069cfc5fb14e3a64645e049f233b2e1bacd3156261e4d2e92d2f361eab",
+      "away": "TBL",
+      "change_refs": {
+        "off": 18,
+        "on": 18
+      },
+      "classification": "first_name_variant",
+      "date": "2026-10-20",
+      "evidence_tier": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+      "gameId": 2026020151,
+      "hold_reason": null,
+      "home": "VGK",
+      "html_xg_proof": {
+        "game_proof_sha256": "0645e066fa6f6d282d5f4e73e7dc876521fcb78119e9d1d7c542040ded802dc3",
+        "html_heading": "25 VIEL, JEFF",
+        "html_sha256": "3365e4abb0b39d12eee170b34ec087e201be2a7af98feeb52537c17500e3dede",
+        "html_side": "away",
+        "html_target_shift_rows": 18,
+        "status": "HTML_REPLAY_EXACT_DIAGNOSTIC_ONLY",
+        "strict_raw_gate": "HOLD",
+        "target_change_refs": 36,
+        "xg_events_game": 87
+      },
+      "identity_check": "ARCHIVED_ID_TEAM_JERSEY_CLOCK_EXACT",
+      "jersey": 25,
+      "last_period_type": "REG",
+      "lineage_sha256": "68f8362d19a92b9e3691ed52ce7cdf4d69b4e1781762c4759345f5cb6e03851c",
+      "live_use_allowed": false,
+      "original_entry_strict_raw_gate": "UNCHANGED",
+      "original_evidence_tier": "ARCHIVED_SOURCE_ONLY",
+      "overtime_shifts": 0,
+      "pbp_sha256": "a29a59493fae671fed0eef7cb1e91ba2add1ccf6d7b437d7c77e1ca5ed2d2000",
+      "playerId": 8479705,
+      "position": "L",
+      "production_approved": false,
+      "raw_sha256": "68aae52ddb09d403f046758644f157c190139d329e2d78db9ecc90dae48a3912",
+      "regulation_shifts": 18,
+      "roster_name": "Jeffrey Viel",
+      "season": 20262027,
+      "shift_key_sha256": "d3fb28307bfbbc410969b0037b398cd6fb6b2e3dad3e041e34bafdb5bdf88ac9",
+      "shift_sha256": "5cec7a2eb5553e017d795de38f943cdb148522cc386d495cae01dbff20c5340d",
+      "shifts": 18,
+      "source_evidence": {
+        "direct-lineage.json": {
+          "bytes": 213458,
+          "member": "2026020151/direct-lineage.json",
+          "sha256": "68f8362d19a92b9e3691ed52ce7cdf4d69b4e1781762c4759345f5cb6e03851c"
+        },
+        "fast-events.json": {
+          "bytes": 15572,
+          "member": "2026020151/fast-events.json",
+          "sha256": "394c21160114a0b5e59336e706d194c002dfb3c31e09da3cbc38ca61957e8f59"
+        },
+        "fast-pbp-source.json": {
+          "bytes": 132872,
+          "member": "2026020151/fast-pbp-source.json",
+          "sha256": "a29a59493fae671fed0eef7cb1e91ba2add1ccf6d7b437d7c77e1ca5ed2d2000"
+        },
+        "fast-raw.json": {
+          "bytes": 1636837,
+          "member": "2026020151/fast-raw.json",
+          "sha256": "68aae52ddb09d403f046758644f157c190139d329e2d78db9ecc90dae48a3912"
+        },
+        "fast-shift-source.json": {
+          "bytes": 268809,
+          "member": "2026020151/fast-shift-source.json",
+          "sha256": "5cec7a2eb5553e017d795de38f943cdb148522cc386d495cae01dbff20c5340d"
+        },
+        "official-after.json": {
+          "bytes": 132872,
+          "member": "2026020151/official-after.json",
+          "sha256": "a29a59493fae671fed0eef7cb1e91ba2add1ccf6d7b437d7c77e1ca5ed2d2000"
+        },
+        "official-before.json": {
+          "bytes": 132872,
+          "member": "2026020151/official-before.json",
+          "sha256": "a29a59493fae671fed0eef7cb1e91ba2add1ccf6d7b437d7c77e1ca5ed2d2000"
+        },
+        "receipt.json": {
+          "bytes": 2751,
+          "member": "2026020151/receipt.json",
+          "sha256": "28ad34f66dd4b9a581680529225864cae0a59f34ac046eeb1ccdaf85b84a70c4"
+        },
+        "snapshot-verification.json": {
+          "bytes": 857,
+          "member": "2026020151/snapshot-verification.json",
+          "sha256": "2cc4d64bb1c935dd520abff948cadb96f853f7ae8c8de6519d33f8b1313cdc03"
+        }
+      },
+      "source_name": "Jeff Viel",
+      "strict_raw_gate": "HOLD",
+      "teamId": 14
+    }
+  ],
+  "game_proofs": [
+    {
+      "all_shift_rows": 702,
+      "archive": "stage15-run.zip",
+      "archive_sha256": "155d7261a57b3406a40e6e415159d4924da436b89d0399925cbf141c7ad8982c",
+      "baseline_raw_lineage_events_exact": true,
+      "both_html": {
+        "away": {
+          "header": {
+            "bytes": 599,
+            "member": "2026020093/away.headers",
+            "sha256": "1b92f2b41c7f226bae657444aecd558c9276320dd802fcdc260dc69f6134f6a0"
+          },
+          "html": {
+            "bytes": 208665,
+            "member": "2026020093/away.raw",
+            "sha256": "69f520f52f4e8f99e2b9bc1ca1465bb60b0eb891c143d7776ab45991dd3bedc6"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020093/away.receipt.json",
+            "sha256": "30d4e169d8f1f2d23523c118ec8a2cfc1ea052d0761e2ea9c9bc7e6b58ebb414"
+          }
+        },
+        "home": {
+          "header": {
+            "bytes": 599,
+            "member": "2026020093/home.headers",
+            "sha256": "6e571501f0040e6606857f931453b3b53ee325442f4cb885297960b7876f6f48"
+          },
+          "html": {
+            "bytes": 205161,
+            "member": "2026020093/home.raw",
+            "sha256": "e0952aaf53853427d5cf80d78063c4dc5ff78a224f4bf136f25e7f201802e243"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020093/home.receipt.json",
+            "sha256": "cf4c6dde71539e74069a31b7ccbdd6cff18170a46ac38e66c83fd95b9744659d"
+          }
+        }
+      },
+      "derived_shifts": {
+        "bytes": 359769,
+        "member": "2026020093/derived-shifts.json",
+        "sha256": "7a9f55a25f1c72fa0e82aeeeb3396466300b1f5056159183b17db25e1249f2b4"
+      },
+      "gameId": 2026020093,
+      "html_lineage_features_events_exact": true,
+      "max_abs_xg_error": 0.0,
+      "nonshift_rows": 6,
+      "proof_sha256": "c608754eb2e4459bd368f503bcce52e9356bccb44665eaa021ea4c08b1637b7e",
+      "raw_changed_rows": 50,
+      "replay": {
+        "archived-json": {
+          "direct-lineage.json": {
+            "bytes": 204325,
+            "member": "replay/2026020093-archived-json/direct-lineage.json",
+            "sha256": "936049fa42785aaac6f4138fa6dcc6f595aa41c9165d4f4337140a04a71731ac"
+          },
+          "fast-events.json": {
+            "bytes": 15578,
+            "member": "replay/2026020093-archived-json/fast-events.json",
+            "sha256": "66e7eb5d3b187cba6aba6a829d5d46b082ee0f6695dfe823bcd8c223db3954a8"
+          },
+          "fast-raw.json": {
+            "bytes": 1573536,
+            "member": "replay/2026020093-archived-json/fast-raw.json",
+            "sha256": "78700d0a66f681a14b0d67164139f63d78cea126ff04fb33b0bec6c9784a9a30"
+          },
+          "features.json": {
+            "bytes": 61375,
+            "member": "replay/2026020093-archived-json/features.json",
+            "sha256": "a2118850d318ee800acccec86813a830ef6d2757857204538ad7f7d39674481d"
+          }
+        },
+        "html-derived": {
+          "direct-lineage.json": {
+            "bytes": 204325,
+            "member": "replay/2026020093-html-derived/direct-lineage.json",
+            "sha256": "936049fa42785aaac6f4138fa6dcc6f595aa41c9165d4f4337140a04a71731ac"
+          },
+          "fast-events.json": {
+            "bytes": 15578,
+            "member": "replay/2026020093-html-derived/fast-events.json",
+            "sha256": "66e7eb5d3b187cba6aba6a829d5d46b082ee0f6695dfe823bcd8c223db3954a8"
+          },
+          "fast-raw.json": {
+            "bytes": 1573736,
+            "member": "replay/2026020093-html-derived/fast-raw.json",
+            "sha256": "182a7a7d2ecbf76f4dbacbca5e170c56247d0cae1a832db79c949e362429dc52"
+          },
+          "features.json": {
+            "bytes": 61375,
+            "member": "replay/2026020093-html-derived/features.json",
+            "sha256": "a2118850d318ee800acccec86813a830ef6d2757857204538ad7f7d39674481d"
+          }
+        }
+      },
+      "reversible_tokens": {},
+      "strict_raw_gate": "HOLD",
+      "xg_events": 87
+    },
+    {
+      "all_shift_rows": 685,
+      "archive": "stage13-run.zip",
+      "archive_sha256": "a6ab11f338ef2cdd21954a333cf2e8dd9350348777cbef13ae9be6ba061eaf54",
+      "baseline_raw_lineage_events_exact": true,
+      "both_html": {
+        "away": {
+          "header": {
+            "bytes": 599,
+            "member": "2026020106/away.headers",
+            "sha256": "1db8f214cf979e7315caf1da96eed1b9a8386933e6777e7a467dbc2aa34dd620"
+          },
+          "html": {
+            "bytes": 205885,
+            "member": "2026020106/away.raw",
+            "sha256": "438eb97734c7c9f69098ffe1b23fef96e3f474dbe4c80d5bd6c486af3dcbb522"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020106/away.receipt.json",
+            "sha256": "1cd26ac7681ea53c75c32e36c0331c56f53288407bdf3796ffaf661336df0a53"
+          }
+        },
+        "home": {
+          "header": {
+            "bytes": 599,
+            "member": "2026020106/home.headers",
+            "sha256": "5a58be03c3f8767b89001c8b25dbf020a1ce008b42884a83ac7d94af921b2b94"
+          },
+          "html": {
+            "bytes": 201582,
+            "member": "2026020106/home.raw",
+            "sha256": "bcc714b3567a4035fb326b8058fa473c447c9eb88f2590a5a5d470aac3c99f66"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020106/home.receipt.json",
+            "sha256": "a0f09eab9170a5cb41a5b60272cb5532b227068d81a9ac81a2d9d96c03ca1c37"
+          }
+        }
+      },
+      "derived_shifts": {
+        "bytes": 350295,
+        "member": "2026020106/derived-shifts.json",
+        "sha256": "2cbf9561d1a101bff80df3d7e3b793e8eec2139615ab3b2a5cd422510454a0da"
+      },
+      "gameId": 2026020106,
+      "html_lineage_features_events_exact": true,
+      "max_abs_xg_error": 0.0,
+      "nonshift_rows": 9,
+      "proof_sha256": "31a5b722a83750c468ef8bdf10bb72a24f1e0d7bc467ce553d7c6ea897c09d32",
+      "raw_changed_rows": 82,
+      "replay": {
+        "archived-json": {
+          "direct-lineage.json": {
+            "bytes": 203564,
+            "member": "replay/2026020106-archived-json/direct-lineage.json",
+            "sha256": "ee05d6d416d8ed5d7092d8c995d92ebbc18d49eb38b2960d6206e6ba5e04bd4d"
+          },
+          "fast-events.json": {
+            "bytes": 16166,
+            "member": "replay/2026020106-archived-json/fast-events.json",
+            "sha256": "1f53e7dda70e91d893f83b2df2bfaa5cc6fb1b37acd6a0dc22cc708addb08c79"
+          },
+          "fast-raw.json": {
+            "bytes": 1558406,
+            "member": "replay/2026020106-archived-json/fast-raw.json",
+            "sha256": "e85fc1b6d3aa281098769b42440d697ce2a272cc34e89c991261a7a2f8c57d8d"
+          },
+          "features.json": {
+            "bytes": 63538,
+            "member": "replay/2026020106-archived-json/features.json",
+            "sha256": "d4fcfdf0f325db7660bf774683e82904dc2040624c7ffa439ec658aeaca0f39f"
+          }
+        },
+        "html-derived": {
+          "direct-lineage.json": {
+            "bytes": 203564,
+            "member": "replay/2026020106-html-derived/direct-lineage.json",
+            "sha256": "ee05d6d416d8ed5d7092d8c995d92ebbc18d49eb38b2960d6206e6ba5e04bd4d"
+          },
+          "fast-events.json": {
+            "bytes": 16166,
+            "member": "replay/2026020106-html-derived/fast-events.json",
+            "sha256": "1f53e7dda70e91d893f83b2df2bfaa5cc6fb1b37acd6a0dc22cc708addb08c79"
+          },
+          "fast-raw.json": {
+            "bytes": 1558414,
+            "member": "replay/2026020106-html-derived/fast-raw.json",
+            "sha256": "2e87418e6b489c63b0d2ee3eaa16f81782f2d2c8af1eae5f278e4e2526c7dbae"
+          },
+          "features.json": {
+            "bytes": 63538,
+            "member": "replay/2026020106-html-derived/features.json",
+            "sha256": "d4fcfdf0f325db7660bf774683e82904dc2040624c7ffa439ec658aeaca0f39f"
+          }
+        }
+      },
+      "reversible_tokens": {
+        "8483515": 40
+      },
+      "strict_raw_gate": "HOLD",
+      "xg_events": 90
+    },
+    {
+      "all_shift_rows": 746,
+      "archive": "stage18-run.zip",
+      "archive_sha256": "21bfc64703f27ce8d3ef5ee6629e7c82383d89f464a254d3018cecebd9593ce8",
+      "baseline_raw_lineage_events_exact": true,
+      "both_html": {
+        "away": {
+          "header": {
+            "bytes": 599,
+            "member": "2026020118/away.headers",
+            "sha256": "534ca882122a6781eeddd232b82ac5e80a4a6fe1d9262d8544e39d66e54aba8f"
+          },
+          "html": {
+            "bytes": 218767,
+            "member": "2026020118/away.raw",
+            "sha256": "ad8331e608c55f680415f2bc65658f924bccffe054e0b7582796af4076132b86"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020118/away.receipt.json",
+            "sha256": "4998b1d4a6989f3056cdba39db53a51af0224f4357519235dbe3c02c86d5d2c6"
+          }
+        },
+        "home": {
+          "header": {
+            "bytes": 599,
+            "member": "2026020118/home.headers",
+            "sha256": "3d2a5732e55300c4f59dca72e0ba15f74a1040523958e9cd4b5046b00e1c5a58"
+          },
+          "html": {
+            "bytes": 212482,
+            "member": "2026020118/home.raw",
+            "sha256": "d9f7bba828c12e13f30f126ad6a5ef8969952d83608a6d072ee883044d860c42"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020118/home.receipt.json",
+            "sha256": "38f0fa77e5855ba2be5475210abb526763eee2159c57417f659a0a06e869a277"
+          }
+        }
+      },
+      "derived_shifts": {
+        "bytes": 380115,
+        "member": "2026020118/derived-shifts.json",
+        "sha256": "4e79e67b0098b62556f248839a5f0deb87dcb53c005317e8e8da8d551ab8798d"
+      },
+      "gameId": 2026020118,
+      "html_lineage_features_events_exact": true,
+      "max_abs_xg_error": 0.0,
+      "nonshift_rows": 8,
+      "proof_sha256": "048eafa21e82ee8a376de8283dfd65ca32aa9714e59a5f464c7f9034a2275a30",
+      "raw_changed_rows": 71,
+      "replay": {
+        "archived-json": {
+          "direct-lineage.json": {
+            "bytes": 214807,
+            "member": "replay/2026020118-archived-json/direct-lineage.json",
+            "sha256": "c4c06bbb4a9e89a293bf7ea3a68e764d247dc19b633fcb0b477d4a94915b80ea"
+          },
+          "fast-events.json": {
+            "bytes": 16100,
+            "member": "replay/2026020118-archived-json/fast-events.json",
+            "sha256": "3699999fedfd5401136dc3807e26323bb859af9e008eb12628d676fb95d00c70"
+          },
+          "fast-raw.json": {
+            "bytes": 1637801,
+            "member": "replay/2026020118-archived-json/fast-raw.json",
+            "sha256": "3a471322b1a2b936898fbccc33b510700d664e7d5c8030827170032ecc69a76c"
+          },
+          "features.json": {
+            "bytes": 63482,
+            "member": "replay/2026020118-archived-json/features.json",
+            "sha256": "565bc5d8f16e82fca96baa29562ec63ce28d8e890ef04542396971fcd0b808e6"
+          }
+        },
+        "html-derived": {
+          "direct-lineage.json": {
+            "bytes": 214807,
+            "member": "replay/2026020118-html-derived/direct-lineage.json",
+            "sha256": "c4c06bbb4a9e89a293bf7ea3a68e764d247dc19b633fcb0b477d4a94915b80ea"
+          },
+          "fast-events.json": {
+            "bytes": 16100,
+            "member": "replay/2026020118-html-derived/fast-events.json",
+            "sha256": "3699999fedfd5401136dc3807e26323bb859af9e008eb12628d676fb95d00c70"
+          },
+          "fast-raw.json": {
+            "bytes": 1637649,
+            "member": "replay/2026020118-html-derived/fast-raw.json",
+            "sha256": "ca82ca8960ef55b80898d1b880cd62051078c9e11283609beea12f3d145075dc"
+          },
+          "features.json": {
+            "bytes": 63482,
+            "member": "replay/2026020118-html-derived/features.json",
+            "sha256": "565bc5d8f16e82fca96baa29562ec63ce28d8e890ef04542396971fcd0b808e6"
+          }
+        }
+      },
+      "reversible_tokens": {},
+      "strict_raw_gate": "HOLD",
+      "xg_events": 90
+    },
+    {
+      "all_shift_rows": 749,
+      "archive": "stage20-run.zip",
+      "archive_sha256": "ba0e86f0eb90e83f6288dbd7d8e018cb261b8527b7f13d2db586d043332088a7",
+      "baseline_raw_lineage_events_exact": true,
+      "both_html": {
+        "away": {
+          "header": {
+            "bytes": 599,
+            "member": "2026020120/away.headers",
+            "sha256": "364efb611f415686cd0c92ba38909ab3c5d514315595ed7820df45f67a78c9b9"
+          },
+          "html": {
+            "bytes": 216417,
+            "member": "2026020120/away.raw",
+            "sha256": "73701c485f778b05534cbcb8513f66be7a5f2d679300669a649d8acfd5881757"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020120/away.receipt.json",
+            "sha256": "85aac8522ad1ac65e57a42031f81f9e4a60ae1370b378dea5441b0093ca7311f"
+          }
+        },
+        "home": {
+          "header": {
+            "bytes": 599,
+            "member": "2026020120/home.headers",
+            "sha256": "5f2f22aeb974f31065e4f56fa9007738230e17ed43b05c11a8f5fd2dbf8ea6f5"
+          },
+          "html": {
+            "bytes": 216000,
+            "member": "2026020120/home.raw",
+            "sha256": "f251a5a308bc21925acc8280585880cd9da42f2666f5268bb27e46733592fe26"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020120/home.receipt.json",
+            "sha256": "1f034e14da49225eff76de745f30cc12c5f6031a33791fd4af02d8f212e37515"
+          }
+        }
+      },
+      "derived_shifts": {
+        "bytes": 378605,
+        "member": "2026020120/derived-shifts.json",
+        "sha256": "79aca6bc32e296e6eb3096cc7c78e6111313d725064016f6bf6381a044ba482b"
+      },
+      "gameId": 2026020120,
+      "html_lineage_features_events_exact": true,
+      "max_abs_xg_error": 0.0,
+      "nonshift_rows": 6,
+      "proof_sha256": "f82546b9e42f982ddb8a00aa098543442acc0c348b35f9c12ecd1d5518da1733",
+      "raw_changed_rows": 50,
+      "replay": {
+        "archived-json": {
+          "direct-lineage.json": {
+            "bytes": 204175,
+            "member": "replay/2026020120-archived-json/direct-lineage.json",
+            "sha256": "389c386d4f86f1dacd51a82172c72ea537d9fd4896836058b3a03f8946b70acf"
+          },
+          "fast-events.json": {
+            "bytes": 15636,
+            "member": "replay/2026020120-archived-json/fast-events.json",
+            "sha256": "1a1fc1b984b17585aec9acb2dc7a3d953a9b16f60f5fb7c2a20e57b5485a9126"
+          },
+          "fast-raw.json": {
+            "bytes": 1569428,
+            "member": "replay/2026020120-archived-json/fast-raw.json",
+            "sha256": "99c40f1e136e5392a4c33df3c9e5ef3b0b275d651655a6112b8947ff21cce591"
+          },
+          "features.json": {
+            "bytes": 61405,
+            "member": "replay/2026020120-archived-json/features.json",
+            "sha256": "af555d532f013b9301f7d90e1bc4227bcf59906e30e1706a46afdbfd56cffcfc"
+          }
+        },
+        "html-derived": {
+          "direct-lineage.json": {
+            "bytes": 204175,
+            "member": "replay/2026020120-html-derived/direct-lineage.json",
+            "sha256": "389c386d4f86f1dacd51a82172c72ea537d9fd4896836058b3a03f8946b70acf"
+          },
+          "fast-events.json": {
+            "bytes": 15636,
+            "member": "replay/2026020120-html-derived/fast-events.json",
+            "sha256": "1a1fc1b984b17585aec9acb2dc7a3d953a9b16f60f5fb7c2a20e57b5485a9126"
+          },
+          "fast-raw.json": {
+            "bytes": 1569128,
+            "member": "replay/2026020120-html-derived/fast-raw.json",
+            "sha256": "cb79ab0cbb1b8949ae46c2fcd450d8b1d96aa62545fdbbdc9c901bce4fdec137"
+          },
+          "features.json": {
+            "bytes": 61405,
+            "member": "replay/2026020120-html-derived/features.json",
+            "sha256": "af555d532f013b9301f7d90e1bc4227bcf59906e30e1706a46afdbfd56cffcfc"
+          }
+        }
+      },
+      "reversible_tokens": {},
+      "strict_raw_gate": "HOLD",
+      "xg_events": 87
+    },
+    {
+      "all_shift_rows": 724,
+      "archive": "stage15-run.zip",
+      "archive_sha256": "155d7261a57b3406a40e6e415159d4924da436b89d0399925cbf141c7ad8982c",
+      "baseline_raw_lineage_events_exact": true,
+      "both_html": {
+        "away": {
+          "header": {
+            "bytes": 599,
+            "member": "2026020121/away.headers",
+            "sha256": "66a3fa6c5b96278433166c9deaf851eb401cb8d629793ccff28a4996874d3875"
+          },
+          "html": {
+            "bytes": 212593,
+            "member": "2026020121/away.raw",
+            "sha256": "7a8cd1158eecdc954fbbedc6903a30bcc8f5812d8059415cb52959e59bf85bb0"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020121/away.receipt.json",
+            "sha256": "45a4ffa1ac68bfa78cefe9d45f859b42fc8955bfa7a8f2558a68a99ae18172cc"
+          }
+        },
+        "home": {
+          "header": {
+            "bytes": 599,
+            "member": "2026020121/home.headers",
+            "sha256": "690b89625a53cb9ac5319cf1ac05b423093a8312eb9792acf91893fab9774b6d"
+          },
+          "html": {
+            "bytes": 210254,
+            "member": "2026020121/home.raw",
+            "sha256": "f07dc1e32ddae2c3068a95230610c58c64db7621d8c89f0245cc60bad735462b"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020121/home.receipt.json",
+            "sha256": "9ad3b5488b0d2d2aada186ff29792e79eb06a93a8fe49376fe32daadd5b603bf"
+          }
+        }
+      },
+      "derived_shifts": {
+        "bytes": 369737,
+        "member": "2026020121/derived-shifts.json",
+        "sha256": "8a50e574d2d9c36ad70f691e0df63fbc2f524c10b720a8bafa115c408787cf03"
+      },
+      "gameId": 2026020121,
+      "html_lineage_features_events_exact": true,
+      "max_abs_xg_error": 0.0,
+      "nonshift_rows": 6,
+      "proof_sha256": "8058c0aa8fbd3a8145f5f4d2f57753265e44170f9ef92968611d26ed4635abd3",
+      "raw_changed_rows": 40,
+      "replay": {
+        "archived-json": {
+          "direct-lineage.json": {
+            "bytes": 213645,
+            "member": "replay/2026020121-archived-json/direct-lineage.json",
+            "sha256": "065f3147183d770467f9a458338c238d04788e8cdaf739037ee32a5219b63947"
+          },
+          "fast-events.json": {
+            "bytes": 15909,
+            "member": "replay/2026020121-archived-json/fast-events.json",
+            "sha256": "9fddc1aca7f99ede707b19ac3bfee9b11e4833170332bef5aa39d374376839f4"
+          },
+          "fast-raw.json": {
+            "bytes": 1637529,
+            "member": "replay/2026020121-archived-json/fast-raw.json",
+            "sha256": "f8ba7b032ed9e5e1d6ce3e806c26e9a9140dc35a14760d37fca60a211a89a936"
+          },
+          "features.json": {
+            "bytes": 62784,
+            "member": "replay/2026020121-archived-json/features.json",
+            "sha256": "852fe0b3ce716b53679b7f9336fe8da4bd9c3025e7360e81c93809cb626c3c10"
+          }
+        },
+        "html-derived": {
+          "direct-lineage.json": {
+            "bytes": 213645,
+            "member": "replay/2026020121-html-derived/direct-lineage.json",
+            "sha256": "065f3147183d770467f9a458338c238d04788e8cdaf739037ee32a5219b63947"
+          },
+          "fast-events.json": {
+            "bytes": 15909,
+            "member": "replay/2026020121-html-derived/fast-events.json",
+            "sha256": "9fddc1aca7f99ede707b19ac3bfee9b11e4833170332bef5aa39d374376839f4"
+          },
+          "fast-raw.json": {
+            "bytes": 1637689,
+            "member": "replay/2026020121-html-derived/fast-raw.json",
+            "sha256": "8eaa1e80591bc17a4a78b9a33e7ed5cacd9dc5d35a6d4ce1ad050d0d16945f1c"
+          },
+          "features.json": {
+            "bytes": 62784,
+            "member": "replay/2026020121-html-derived/features.json",
+            "sha256": "852fe0b3ce716b53679b7f9336fe8da4bd9c3025e7360e81c93809cb626c3c10"
+          }
+        }
+      },
+      "reversible_tokens": {},
+      "strict_raw_gate": "HOLD",
+      "xg_events": 89
+    },
+    {
+      "all_shift_rows": 731,
+      "archive": "stage17-run.zip",
+      "archive_sha256": "855d49fa238cf02bb1e0943fce05315207b7fb42a51ef92f8d7fcc949e9e922a",
+      "baseline_raw_lineage_events_exact": true,
+      "both_html": {
+        "away": {
+          "header": {
+            "bytes": 598,
+            "member": "2026020122/away.headers",
+            "sha256": "ddd342f7f413c8e5b9800e851a85ce33ea743c9df6037356aaeba64231f601f7"
+          },
+          "html": {
+            "bytes": 216598,
+            "member": "2026020122/away.raw",
+            "sha256": "3e9194c395eaf90f0f5de82edde15ef2d4535488d66134d2e99c91ad31f59112"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020122/away.receipt.json",
+            "sha256": "eec761e420fe1bdcc7277f514a70cf3d3736e4285a14f68794bc13190da81784"
+          }
+        },
+        "home": {
+          "header": {
+            "bytes": 599,
+            "member": "2026020122/home.headers",
+            "sha256": "73f49072feec984d9c5c84837db37fe9bf7ede8d2ca4a5ef15b5d089e15fa454"
+          },
+          "html": {
+            "bytes": 209125,
+            "member": "2026020122/home.raw",
+            "sha256": "e745ebb1a0f9017841a658b0e9f020c7205be74cc28f555c63c0dd443758f479"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020122/home.receipt.json",
+            "sha256": "e0bb847bff72897ffbcdf04bd348bb71a9e770e09bd020f1dadd6501ecb11358"
+          }
+        }
+      },
+      "derived_shifts": {
+        "bytes": 372167,
+        "member": "2026020122/derived-shifts.json",
+        "sha256": "29b1443557ea9ab532f7d134232f8bff7d406ea3f88fa86baecf072e08abb537"
+      },
+      "gameId": 2026020122,
+      "html_lineage_features_events_exact": true,
+      "max_abs_xg_error": 0.0,
+      "nonshift_rows": 5,
+      "proof_sha256": "9c9fac17a177e925e2dd8331708484207d10d3d7203a7518e74b2642a38e466f",
+      "raw_changed_rows": 92,
+      "replay": {
+        "archived-json": {
+          "direct-lineage.json": {
+            "bytes": 212873,
+            "member": "replay/2026020122-archived-json/direct-lineage.json",
+            "sha256": "a9eb2a633a9a5776efa53ee4de73f48d287a4b83d3b9aaa0fab73961fdaf7da7"
+          },
+          "fast-events.json": {
+            "bytes": 16147,
+            "member": "replay/2026020122-archived-json/fast-events.json",
+            "sha256": "a6c816f8d8ef43f24325ed2017fda4d02b39a45499e04ac96cd1a9043d5f60bd"
+          },
+          "fast-raw.json": {
+            "bytes": 1636272,
+            "member": "replay/2026020122-archived-json/fast-raw.json",
+            "sha256": "6e5ff36dbaf9732602800720d508a6fe451c7571c720606ba6369c9b906823b7"
+          },
+          "features.json": {
+            "bytes": 63518,
+            "member": "replay/2026020122-archived-json/features.json",
+            "sha256": "0851b9b620dc1f08a8c31c4bf7d714ba095bf3c251207e8fffb0e7b0f191e86c"
+          }
+        },
+        "html-derived": {
+          "direct-lineage.json": {
+            "bytes": 212873,
+            "member": "replay/2026020122-html-derived/direct-lineage.json",
+            "sha256": "a9eb2a633a9a5776efa53ee4de73f48d287a4b83d3b9aaa0fab73961fdaf7da7"
+          },
+          "fast-events.json": {
+            "bytes": 16147,
+            "member": "replay/2026020122-html-derived/fast-events.json",
+            "sha256": "a6c816f8d8ef43f24325ed2017fda4d02b39a45499e04ac96cd1a9043d5f60bd"
+          },
+          "fast-raw.json": {
+            "bytes": 1635804,
+            "member": "replay/2026020122-html-derived/fast-raw.json",
+            "sha256": "5b3cca05794f0c54c83af35073e57f232c50b50c1aa44576a46a1c375927f82e"
+          },
+          "features.json": {
+            "bytes": 63518,
+            "member": "replay/2026020122-html-derived/features.json",
+            "sha256": "0851b9b620dc1f08a8c31c4bf7d714ba095bf3c251207e8fffb0e7b0f191e86c"
+          }
+        }
+      },
+      "reversible_tokens": {
+        "8484392": 26,
+        "8486025": 34
+      },
+      "strict_raw_gate": "HOLD",
+      "xg_events": 90
+    },
+    {
+      "all_shift_rows": 728,
+      "archive": "stage22-run.zip",
+      "archive_sha256": "88df72a4dcf4b8d022e3befc4a091a83a4e84f0672aa915424e6d93a1b7ba947",
+      "baseline_raw_lineage_events_exact": true,
+      "both_html": {
+        "away": {
+          "header": {
+            "bytes": 598,
+            "member": "2026020123/away.headers",
+            "sha256": "7d0fca6ca2770e859180551f4d9cadd382fe21c30e61074dddc7807cd430b012"
+          },
+          "html": {
+            "bytes": 213864,
+            "member": "2026020123/away.raw",
+            "sha256": "83e2976ce45fcfe2be540c56711efb9f24c4efc7e082c60d3cc35a2248350c30"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020123/away.receipt.json",
+            "sha256": "eaa6ce7260cdbac783dff3b814e85ae66f11fad00031998fe1d79c9f5fbaaab2"
+          }
+        },
+        "home": {
+          "header": {
+            "bytes": 599,
+            "member": "2026020123/home.headers",
+            "sha256": "31150a8915a2a52e2a389ce32143963cfb516c2c0443bfb2c32fed12ac874354"
+          },
+          "html": {
+            "bytes": 210724,
+            "member": "2026020123/home.raw",
+            "sha256": "e0c59cc364b2dc6d951a1bb3349480b54775352ffdd2b9ff31133eecfaa8b699"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020123/home.receipt.json",
+            "sha256": "99a39d7f78a3c24a4078b0e198ece1e251f26e7b8a07893f46c4a386e3dea2f5"
+          }
+        }
+      },
+      "derived_shifts": {
+        "bytes": 372114,
+        "member": "2026020123/derived-shifts.json",
+        "sha256": "a3788d5a66ab636b95449a0b43d21fe83de216fb388ee318353a73cf0322a407"
+      },
+      "gameId": 2026020123,
+      "html_lineage_features_events_exact": true,
+      "max_abs_xg_error": 0.0,
+      "nonshift_rows": 6,
+      "proof_sha256": "97a129b1fb06ebc8bc26a24a7ba42b2a202db59c679188420b4acf7420fe9582",
+      "raw_changed_rows": 30,
+      "replay": {
+        "archived-json": {
+          "direct-lineage.json": {
+            "bytes": 198475,
+            "member": "replay/2026020123-archived-json/direct-lineage.json",
+            "sha256": "9f477faa4fa3de64211915044a32dac36eb0d7e2ac75c46a5e39d815bb63fc20"
+          },
+          "fast-events.json": {
+            "bytes": 14901,
+            "member": "replay/2026020123-archived-json/fast-events.json",
+            "sha256": "0a105e7e9d86a11be229a4e198a76f0dcfe54bf054c51e68a08c59ef881cc178"
+          },
+          "fast-raw.json": {
+            "bytes": 1528478,
+            "member": "replay/2026020123-archived-json/fast-raw.json",
+            "sha256": "86cac68a3117162a82cf709e7048fe435e4275ebf0eaa0366adf0a2ad14f049a"
+          },
+          "features.json": {
+            "bytes": 58584,
+            "member": "replay/2026020123-archived-json/features.json",
+            "sha256": "09bbb780f509d542e685f61e079acef0754bf5ae49336876a21a37902323aebf"
+          }
+        },
+        "html-derived": {
+          "direct-lineage.json": {
+            "bytes": 198475,
+            "member": "replay/2026020123-html-derived/direct-lineage.json",
+            "sha256": "9f477faa4fa3de64211915044a32dac36eb0d7e2ac75c46a5e39d815bb63fc20"
+          },
+          "fast-events.json": {
+            "bytes": 14901,
+            "member": "replay/2026020123-html-derived/fast-events.json",
+            "sha256": "0a105e7e9d86a11be229a4e198a76f0dcfe54bf054c51e68a08c59ef881cc178"
+          },
+          "fast-raw.json": {
+            "bytes": 1528538,
+            "member": "replay/2026020123-html-derived/fast-raw.json",
+            "sha256": "e54307d5868339a956a4b18e3c47768e6ec575156f89a383f57adb834a66c651"
+          },
+          "features.json": {
+            "bytes": 58584,
+            "member": "replay/2026020123-html-derived/features.json",
+            "sha256": "09bbb780f509d542e685f61e079acef0754bf5ae49336876a21a37902323aebf"
+          }
+        }
+      },
+      "reversible_tokens": {},
+      "strict_raw_gate": "HOLD",
+      "xg_events": 83
+    },
+    {
+      "all_shift_rows": 711,
+      "archive": "stage20-run.zip",
+      "archive_sha256": "ba0e86f0eb90e83f6288dbd7d8e018cb261b8527b7f13d2db586d043332088a7",
+      "baseline_raw_lineage_events_exact": true,
+      "both_html": {
+        "away": {
+          "header": {
+            "bytes": 599,
+            "member": "2026020124/away.headers",
+            "sha256": "5642fd9cf935c5def5e68e0db4d897bdb054014b6cdf342d12f9e33e81723d6f"
+          },
+          "html": {
+            "bytes": 212448,
+            "member": "2026020124/away.raw",
+            "sha256": "70727a952040849bb71cdb883ba09eec2435b5b9fafc697f2061b56662c77c02"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020124/away.receipt.json",
+            "sha256": "d2407e337bcb7143bc6d0af97e2687cc23226aa4e3fcea594e14fdf802f548fb"
+          }
+        },
+        "home": {
+          "header": {
+            "bytes": 599,
+            "member": "2026020124/home.headers",
+            "sha256": "2c3a4138b7d8f15afaa031c7361a8a6a53f773d627d896b59ff97c50f512e434"
+          },
+          "html": {
+            "bytes": 205057,
+            "member": "2026020124/home.raw",
+            "sha256": "86543c7cee2c317d577cb741cbf3e6d874274c4622a5e7e49b8285bd8dec83de"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020124/home.receipt.json",
+            "sha256": "facb00649684ea36507c8eba4489886426d64392f3a031bf735f809e0f925621"
+          }
+        }
+      },
+      "derived_shifts": {
+        "bytes": 360966,
+        "member": "2026020124/derived-shifts.json",
+        "sha256": "05611ea81e69b940045fc5592e3abe51beded903121aac56a12b2ae6101779a4"
+      },
+      "gameId": 2026020124,
+      "html_lineage_features_events_exact": true,
+      "max_abs_xg_error": 0.0,
+      "nonshift_rows": 11,
+      "proof_sha256": "7cd8d41b832c923355c96afe6f64da09f17ff3ce1b434ec62952400ad62f9f20",
+      "raw_changed_rows": 40,
+      "replay": {
+        "archived-json": {
+          "direct-lineage.json": {
+            "bytes": 206997,
+            "member": "replay/2026020124-archived-json/direct-lineage.json",
+            "sha256": "abc4ad0eab019f95bbf8b6df4688128fde4c8cc2add18a7cd7a28d619852b401"
+          },
+          "fast-events.json": {
+            "bytes": 16145,
+            "member": "replay/2026020124-archived-json/fast-events.json",
+            "sha256": "e160d8caa46f966270bbb404693cb53bf74661659c363922b5071543516b5221"
+          },
+          "fast-raw.json": {
+            "bytes": 1584645,
+            "member": "replay/2026020124-archived-json/fast-raw.json",
+            "sha256": "acbab57dedf47ca612c043e9c7ed47d46e05f656b34e7b2a226454965f4ee50e"
+          },
+          "features.json": {
+            "bytes": 63531,
+            "member": "replay/2026020124-archived-json/features.json",
+            "sha256": "82818712c0a17aaa3b47dc2fb618c3df3eabcfbc902b27a21fd4e6e10faa7e07"
+          }
+        },
+        "html-derived": {
+          "direct-lineage.json": {
+            "bytes": 206997,
+            "member": "replay/2026020124-html-derived/direct-lineage.json",
+            "sha256": "abc4ad0eab019f95bbf8b6df4688128fde4c8cc2add18a7cd7a28d619852b401"
+          },
+          "fast-events.json": {
+            "bytes": 16145,
+            "member": "replay/2026020124-html-derived/fast-events.json",
+            "sha256": "e160d8caa46f966270bbb404693cb53bf74661659c363922b5071543516b5221"
+          },
+          "fast-raw.json": {
+            "bytes": 1584885,
+            "member": "replay/2026020124-html-derived/fast-raw.json",
+            "sha256": "f6a0b479a961db7d073b639b15ed8c5a20ffd556efee2f7581ec7ee18ebc3777"
+          },
+          "features.json": {
+            "bytes": 63531,
+            "member": "replay/2026020124-html-derived/features.json",
+            "sha256": "82818712c0a17aaa3b47dc2fb618c3df3eabcfbc902b27a21fd4e6e10faa7e07"
+          }
+        }
+      },
+      "reversible_tokens": {},
+      "strict_raw_gate": "HOLD",
+      "xg_events": 90
+    },
+    {
+      "all_shift_rows": 729,
+      "archive": "stage23-run.zip",
+      "archive_sha256": "30b4e7de69248ac0049fd7b593d2f2e532cbb14693e7685a9c0f127392349084",
+      "baseline_raw_lineage_events_exact": true,
+      "both_html": {
+        "away": {
+          "header": {
+            "bytes": 599,
+            "member": "2026020132/away.headers",
+            "sha256": "7df95cf8178454e1acce0a3510c7376ec397fb76c95d4cc5a5daeae98a6b3fba"
+          },
+          "html": {
+            "bytes": 213008,
+            "member": "2026020132/away.raw",
+            "sha256": "afc3acff4d5c575a5160ab942478994b8a45f83e5cfce0bc1c5528fa9af254fc"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020132/away.receipt.json",
+            "sha256": "14443fa053330018e7b0a509211ff589db3ee0b61749e9d2ad7710a0af58a9ab"
+          }
+        },
+        "home": {
+          "header": {
+            "bytes": 599,
+            "member": "2026020132/home.headers",
+            "sha256": "48f9c591c628456512ca39ed51d6cb6f1a26b6e8e88e475021c7337c9b72ee58"
+          },
+          "html": {
+            "bytes": 211814,
+            "member": "2026020132/home.raw",
+            "sha256": "560247b8345da48303fe8b461033432e0e2495b059bf08d2bf72e605bcb0d2f2"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020132/home.receipt.json",
+            "sha256": "cd295fefdc3e588aa3898735662c353ff421ea8e71c3f7f97144f062df0e9dc4"
+          }
+        }
+      },
+      "derived_shifts": {
+        "bytes": 369821,
+        "member": "2026020132/derived-shifts.json",
+        "sha256": "2ed5335784bf2731be43f1b396cf0dc16bd1b1449364c748247a1fef816c228c"
+      },
+      "gameId": 2026020132,
+      "html_lineage_features_events_exact": true,
+      "max_abs_xg_error": 0.0,
+      "nonshift_rows": 5,
+      "proof_sha256": "ef0a6c28879888a7e6451c433ccd0ecb010f3b3aa89f35a3c40c93bda0b14dcc",
+      "raw_changed_rows": 48,
+      "replay": {
+        "archived-json": {
+          "direct-lineage.json": {
+            "bytes": 210018,
+            "member": "replay/2026020132-archived-json/direct-lineage.json",
+            "sha256": "b59484b07c36fc0b32dd854340f6b2c807eaa166c342f92b784bfecb6fc44289"
+          },
+          "fast-events.json": {
+            "bytes": 14179,
+            "member": "replay/2026020132-archived-json/fast-events.json",
+            "sha256": "212ae92a77ace582eba66f967c3b7b28541fcb2a4aaf2aba82f96db3e48d3896"
+          },
+          "fast-raw.json": {
+            "bytes": 1611900,
+            "member": "replay/2026020132-archived-json/fast-raw.json",
+            "sha256": "cc4389da8b28b307fc3fb31afbac8d542320bb71f39b9064986405173c7a92dc"
+          },
+          "features.json": {
+            "bytes": 55749,
+            "member": "replay/2026020132-archived-json/features.json",
+            "sha256": "5c3c69790a48bd1fef4aa0519e7be81da2e0e11ad9b2c74109a4a3f0d4048e15"
+          }
+        },
+        "html-derived": {
+          "direct-lineage.json": {
+            "bytes": 210018,
+            "member": "replay/2026020132-html-derived/direct-lineage.json",
+            "sha256": "b59484b07c36fc0b32dd854340f6b2c807eaa166c342f92b784bfecb6fc44289"
+          },
+          "fast-events.json": {
+            "bytes": 14179,
+            "member": "replay/2026020132-html-derived/fast-events.json",
+            "sha256": "212ae92a77ace582eba66f967c3b7b28541fcb2a4aaf2aba82f96db3e48d3896"
+          },
+          "fast-raw.json": {
+            "bytes": 1611612,
+            "member": "replay/2026020132-html-derived/fast-raw.json",
+            "sha256": "f75a78372000973bd8f89c18ce3fa3ff310e94abef1971c8814942090dd72cab"
+          },
+          "features.json": {
+            "bytes": 55749,
+            "member": "replay/2026020132-html-derived/features.json",
+            "sha256": "5c3c69790a48bd1fef4aa0519e7be81da2e0e11ad9b2c74109a4a3f0d4048e15"
+          }
+        }
+      },
+      "reversible_tokens": {},
+      "strict_raw_gate": "HOLD",
+      "xg_events": 79
+    },
+    {
+      "all_shift_rows": 718,
+      "archive": "stage23-run.zip",
+      "archive_sha256": "30b4e7de69248ac0049fd7b593d2f2e532cbb14693e7685a9c0f127392349084",
+      "baseline_raw_lineage_events_exact": true,
+      "both_html": {
+        "away": {
+          "header": {
+            "bytes": 599,
+            "member": "2026020136/away.headers",
+            "sha256": "dbc4f13ce937d3e30e67fd0780c7e37b34f6313a7f6c91b4c2f3b9704913e54b"
+          },
+          "html": {
+            "bytes": 208733,
+            "member": "2026020136/away.raw",
+            "sha256": "81253e41a056a2069c78b75fc6ef2559ec2bad3c8463881a37d2098bb68f90e9"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020136/away.receipt.json",
+            "sha256": "18a8c3c1fe706bb4e0405a8475785ab9ba0333cf9f44d348ad960d65d135c1f0"
+          }
+        },
+        "home": {
+          "header": {
+            "bytes": 599,
+            "member": "2026020136/home.headers",
+            "sha256": "54b1d3b904d4c40d4604512e54134fd38b1b822d46aab0bb05ef31ea4f70c3b7"
+          },
+          "html": {
+            "bytes": 211841,
+            "member": "2026020136/home.raw",
+            "sha256": "c0f653114e8e5354360b489dd481ddcc65429a2a239c621b8d467b51dfcd33c0"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020136/home.receipt.json",
+            "sha256": "d13c7af41634bdcd80199f9c340957a613c1a7b1cc1fb7497586e14e8360d29b"
+          }
+        }
+      },
+      "derived_shifts": {
+        "bytes": 366162,
+        "member": "2026020136/derived-shifts.json",
+        "sha256": "a1850c2aa467a396b9b0638b6bfeb310514c75baff8e963b1f2c52676aa6431c"
+      },
+      "gameId": 2026020136,
+      "html_lineage_features_events_exact": true,
+      "max_abs_xg_error": 0.0,
+      "nonshift_rows": 5,
+      "proof_sha256": "7189f93a9c0a2f13c290bf49015777791550f54b761c31a442ccf0c7dcb7b4bb",
+      "raw_changed_rows": 78,
+      "replay": {
+        "archived-json": {
+          "direct-lineage.json": {
+            "bytes": 207613,
+            "member": "replay/2026020136-archived-json/direct-lineage.json",
+            "sha256": "90cc632da82bc39fbec73b34d81ab8f5d090465bb99bb445ddca10d4e3cb31fe"
+          },
+          "fast-events.json": {
+            "bytes": 18992,
+            "member": "replay/2026020136-archived-json/fast-events.json",
+            "sha256": "8abbe48f8345998b379128fb8600b0f972ca6660907611e63e1e27879e793096"
+          },
+          "fast-raw.json": {
+            "bytes": 1597201,
+            "member": "replay/2026020136-archived-json/fast-raw.json",
+            "sha256": "13172870400377130481f883af2fb9115c2a12d39bd9f4461c8acc7bc4980dc4"
+          },
+          "features.json": {
+            "bytes": 74816,
+            "member": "replay/2026020136-archived-json/features.json",
+            "sha256": "3c9707d9c0292a0e26b775f886656c31c1d2f94e9bbd5002dc0e62b5736b802a"
+          }
+        },
+        "html-derived": {
+          "direct-lineage.json": {
+            "bytes": 207613,
+            "member": "replay/2026020136-html-derived/direct-lineage.json",
+            "sha256": "90cc632da82bc39fbec73b34d81ab8f5d090465bb99bb445ddca10d4e3cb31fe"
+          },
+          "fast-events.json": {
+            "bytes": 18992,
+            "member": "replay/2026020136-html-derived/fast-events.json",
+            "sha256": "8abbe48f8345998b379128fb8600b0f972ca6660907611e63e1e27879e793096"
+          },
+          "fast-raw.json": {
+            "bytes": 1596977,
+            "member": "replay/2026020136-html-derived/fast-raw.json",
+            "sha256": "432ecf62239f9d4c77b06116cf3b60427c73c82efbec694c1c0eae71c3176c13"
+          },
+          "features.json": {
+            "bytes": 74816,
+            "member": "replay/2026020136-html-derived/features.json",
+            "sha256": "3c9707d9c0292a0e26b775f886656c31c1d2f94e9bbd5002dc0e62b5736b802a"
+          }
+        }
+      },
+      "reversible_tokens": {
+        "8484392": 34
+      },
+      "strict_raw_gate": "HOLD",
+      "xg_events": 106
+    },
+    {
+      "all_shift_rows": 736,
+      "archive": "stage15-run.zip",
+      "archive_sha256": "155d7261a57b3406a40e6e415159d4924da436b89d0399925cbf141c7ad8982c",
+      "baseline_raw_lineage_events_exact": true,
+      "both_html": {
+        "away": {
+          "header": {
+            "bytes": 599,
+            "member": "2026020144/away.headers",
+            "sha256": "7aedd1601b8fa09e8f19673f01ba455b86102d418a1ea1e4f419b119a4935252"
+          },
+          "html": {
+            "bytes": 212115,
+            "member": "2026020144/away.raw",
+            "sha256": "85af6d262ddd84e82c0ad37173c44bc16a9670d36fd08857315cec6db2fafa6e"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020144/away.receipt.json",
+            "sha256": "cfb742796c173e7d859d87e41b30f6e7a4fd5d5b1f7227e75a31d20356fc41bf"
+          }
+        },
+        "home": {
+          "header": {
+            "bytes": 599,
+            "member": "2026020144/home.headers",
+            "sha256": "782d2c98475c9de547e37f8aa94646c43f5e3f35d3db2b5e603d7a3421b0605b"
+          },
+          "html": {
+            "bytes": 214495,
+            "member": "2026020144/home.raw",
+            "sha256": "afc20b0cca75a28ad2fe210e448303dac7db1e9668f956bfd4d27fb8a08eab0a"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020144/home.receipt.json",
+            "sha256": "5ae889a34c31aacc61dd4b2c50889cc51b9796bdd4bbaa79c11f08544aa6ad21"
+          }
+        }
+      },
+      "derived_shifts": {
+        "bytes": 375953,
+        "member": "2026020144/derived-shifts.json",
+        "sha256": "fd56074c58e23f957dae82417f88b763053b06676f55de5252cccc776367b0e8"
+      },
+      "gameId": 2026020144,
+      "html_lineage_features_events_exact": true,
+      "max_abs_xg_error": 0.0,
+      "nonshift_rows": 7,
+      "proof_sha256": "80dcae35a694c225c7c3b9b4b00cf7630d81d9b72e964e176a2743b9c0107d58",
+      "raw_changed_rows": 48,
+      "replay": {
+        "archived-json": {
+          "direct-lineage.json": {
+            "bytes": 222448,
+            "member": "replay/2026020144-archived-json/direct-lineage.json",
+            "sha256": "08caebbcd9d8e2ead459ecaf3dc5ea05385ff3577151fc8c577333b99ce21ed1"
+          },
+          "fast-events.json": {
+            "bytes": 14445,
+            "member": "replay/2026020144-archived-json/fast-events.json",
+            "sha256": "bfe412e9de2a0b78fd9ad3a3b584a7bdbdb36afb3c0d3e0c0593a01ef8d1793e"
+          },
+          "fast-raw.json": {
+            "bytes": 1699629,
+            "member": "replay/2026020144-archived-json/fast-raw.json",
+            "sha256": "4b066a87ff790063e2a91fdd41e973a8f50844f405d02fe046a0d651d71367af"
+          },
+          "features.json": {
+            "bytes": 57174,
+            "member": "replay/2026020144-archived-json/features.json",
+            "sha256": "b978dbc19710cce9e23cd26a2a69893e7c621700ac0a2e3ba954990a37234720"
+          }
+        },
+        "html-derived": {
+          "direct-lineage.json": {
+            "bytes": 222448,
+            "member": "replay/2026020144-html-derived/direct-lineage.json",
+            "sha256": "08caebbcd9d8e2ead459ecaf3dc5ea05385ff3577151fc8c577333b99ce21ed1"
+          },
+          "fast-events.json": {
+            "bytes": 14445,
+            "member": "replay/2026020144-html-derived/fast-events.json",
+            "sha256": "bfe412e9de2a0b78fd9ad3a3b584a7bdbdb36afb3c0d3e0c0593a01ef8d1793e"
+          },
+          "fast-raw.json": {
+            "bytes": 1699821,
+            "member": "replay/2026020144-html-derived/fast-raw.json",
+            "sha256": "0d7a99fd97c245c8c60428ce30aa709d4c819afed809af90b3b3e6e6991c6b9b"
+          },
+          "features.json": {
+            "bytes": 57174,
+            "member": "replay/2026020144-html-derived/features.json",
+            "sha256": "b978dbc19710cce9e23cd26a2a69893e7c621700ac0a2e3ba954990a37234720"
+          }
+        }
+      },
+      "reversible_tokens": {},
+      "strict_raw_gate": "HOLD",
+      "xg_events": 81
+    },
+    {
+      "all_shift_rows": 699,
+      "archive": "stage17-run.zip",
+      "archive_sha256": "855d49fa238cf02bb1e0943fce05315207b7fb42a51ef92f8d7fcc949e9e922a",
+      "baseline_raw_lineage_events_exact": true,
+      "both_html": {
+        "away": {
+          "header": {
+            "bytes": 598,
+            "member": "2026020150/away.headers",
+            "sha256": "784e622d2c572df53f7d0cc82fe234a71e9a23a8047b2aa3b30ec0141b3bfd40"
+          },
+          "html": {
+            "bytes": 204313,
+            "member": "2026020150/away.raw",
+            "sha256": "3117b9fdcb485b2991f4362076415974333fe8f1a9c9bf5574a4cf3d198df8c6"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020150/away.receipt.json",
+            "sha256": "9eabea0bd9d4adac23edd65aa289d568d0d6db42960ef9f842cae290163437ab"
+          }
+        },
+        "home": {
+          "header": {
+            "bytes": 598,
+            "member": "2026020150/home.headers",
+            "sha256": "76753b94b42a81f71e14e8e2b16dc60a9061b26efe98cc927ae462a49a2b65d4"
+          },
+          "html": {
+            "bytes": 208580,
+            "member": "2026020150/home.raw",
+            "sha256": "e5c6a1cb93e14b5a2fa49d4210c938e1859e330307fabd21af850d570187a0ad"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020150/home.receipt.json",
+            "sha256": "5416ede84a44b6fc591b54b49d52f4a36119f6404556b7d09b0f52c943550cab"
+          }
+        }
+      },
+      "derived_shifts": {
+        "bytes": 357640,
+        "member": "2026020150/derived-shifts.json",
+        "sha256": "8c666d1d7ff24b993ae312fd92d3b479ce24f857435e93e9a7d98f1fe4ed982b"
+      },
+      "gameId": 2026020150,
+      "html_lineage_features_events_exact": true,
+      "max_abs_xg_error": 0.0,
+      "nonshift_rows": 9,
+      "proof_sha256": "b056fdc0246590bc1b12c839ce9a81ce8b7db302d5e2ba842ac433e089638103",
+      "raw_changed_rows": 101,
+      "replay": {
+        "archived-json": {
+          "direct-lineage.json": {
+            "bytes": 195032,
+            "member": "replay/2026020150-archived-json/direct-lineage.json",
+            "sha256": "4d3b830c521d46e6d673d32ccbdbe1b44d98a9b889ed833b00b2ef2042426fc2"
+          },
+          "fast-events.json": {
+            "bytes": 16472,
+            "member": "replay/2026020150-archived-json/fast-events.json",
+            "sha256": "8f151831b8201e73894653e78585d590f7362d4f401533ae3ec3b1db918f5ace"
+          },
+          "fast-raw.json": {
+            "bytes": 1509636,
+            "member": "replay/2026020150-archived-json/fast-raw.json",
+            "sha256": "ffbbee1286f9065e0bcec53ad92c6f472f4f355830cd89f328dd441a4b882383"
+          },
+          "features.json": {
+            "bytes": 64909,
+            "member": "replay/2026020150-archived-json/features.json",
+            "sha256": "e8b4b94dd562de0c62bac6fddbe7a8ee0da9a83adc4cfb2b37b1eb5bd809fb53"
+          }
+        },
+        "html-derived": {
+          "direct-lineage.json": {
+            "bytes": 195032,
+            "member": "replay/2026020150-html-derived/direct-lineage.json",
+            "sha256": "4d3b830c521d46e6d673d32ccbdbe1b44d98a9b889ed833b00b2ef2042426fc2"
+          },
+          "fast-events.json": {
+            "bytes": 16472,
+            "member": "replay/2026020150-html-derived/fast-events.json",
+            "sha256": "8f151831b8201e73894653e78585d590f7362d4f401533ae3ec3b1db918f5ace"
+          },
+          "fast-raw.json": {
+            "bytes": 1509724,
+            "member": "replay/2026020150-html-derived/fast-raw.json",
+            "sha256": "12c4658de092bc22b76cc30a131c34664b1ef7385839ec624015bfeb3b3f42fb"
+          },
+          "features.json": {
+            "bytes": 64909,
+            "member": "replay/2026020150-html-derived/features.json",
+            "sha256": "e8b4b94dd562de0c62bac6fddbe7a8ee0da9a83adc4cfb2b37b1eb5bd809fb53"
+          }
+        }
+      },
+      "reversible_tokens": {
+        "8484392": 32
+      },
+      "strict_raw_gate": "HOLD",
+      "xg_events": 92
+    },
+    {
+      "all_shift_rows": 742,
+      "archive": "stage20-run.zip",
+      "archive_sha256": "ba0e86f0eb90e83f6288dbd7d8e018cb261b8527b7f13d2db586d043332088a7",
+      "baseline_raw_lineage_events_exact": true,
+      "both_html": {
+        "away": {
+          "header": {
+            "bytes": 599,
+            "member": "2026020151/away.headers",
+            "sha256": "6c611676f1c1ffc17f33d2023aaf990e248b1528a2e496659da2e53a889cf572"
+          },
+          "html": {
+            "bytes": 223084,
+            "member": "2026020151/away.raw",
+            "sha256": "3365e4abb0b39d12eee170b34ec087e201be2a7af98feeb52537c17500e3dede"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020151/away.receipt.json",
+            "sha256": "cfeab4ac9c062a3ebff0009e25bcd1d05cc45c20a1734a3381a0f7560087be85"
+          }
+        },
+        "home": {
+          "header": {
+            "bytes": 598,
+            "member": "2026020151/home.headers",
+            "sha256": "f6eaa3030ef38fef2191726df0eb8c1aaf95b7252e2c1f268169c68e2dae2990"
+          },
+          "html": {
+            "bytes": 206277,
+            "member": "2026020151/home.raw",
+            "sha256": "8b6e842063c5893d22c8b00d5033551d8effbdcf774fe9de7a4ea420507235dc"
+          },
+          "receipt": {
+            "bytes": 599,
+            "member": "2026020151/home.receipt.json",
+            "sha256": "6053987ad22021fb6fe13b6738fc000ce79ebf3e6c841ea6a46bc292392a0e2e"
+          }
+        }
+      },
+      "derived_shifts": {
+        "bytes": 380176,
+        "member": "2026020151/derived-shifts.json",
+        "sha256": "79e477f9a34adc482745afedcc8629135a93ec980e48f41b05accf6c007d875d"
+      },
+      "gameId": 2026020151,
+      "html_lineage_features_events_exact": true,
+      "max_abs_xg_error": 0.0,
+      "nonshift_rows": 8,
+      "proof_sha256": "0645e066fa6f6d282d5f4e73e7dc876521fcb78119e9d1d7c542040ded802dc3",
+      "raw_changed_rows": 36,
+      "replay": {
+        "archived-json": {
+          "direct-lineage.json": {
+            "bytes": 213458,
+            "member": "replay/2026020151-archived-json/direct-lineage.json",
+            "sha256": "68f8362d19a92b9e3691ed52ce7cdf4d69b4e1781762c4759345f5cb6e03851c"
+          },
+          "fast-events.json": {
+            "bytes": 15572,
+            "member": "replay/2026020151-archived-json/fast-events.json",
+            "sha256": "394c21160114a0b5e59336e706d194c002dfb3c31e09da3cbc38ca61957e8f59"
+          },
+          "fast-raw.json": {
+            "bytes": 1636837,
+            "member": "replay/2026020151-archived-json/fast-raw.json",
+            "sha256": "68aae52ddb09d403f046758644f157c190139d329e2d78db9ecc90dae48a3912"
+          },
+          "features.json": {
+            "bytes": 61381,
+            "member": "replay/2026020151-archived-json/features.json",
+            "sha256": "d4927ed5df4855604e65aab16ab4afe1afd129e5297b3eb57bd07b512e7c7eb8"
+          }
+        },
+        "html-derived": {
+          "direct-lineage.json": {
+            "bytes": 213458,
+            "member": "replay/2026020151-html-derived/direct-lineage.json",
+            "sha256": "68f8362d19a92b9e3691ed52ce7cdf4d69b4e1781762c4759345f5cb6e03851c"
+          },
+          "fast-events.json": {
+            "bytes": 15572,
+            "member": "replay/2026020151-html-derived/fast-events.json",
+            "sha256": "394c21160114a0b5e59336e706d194c002dfb3c31e09da3cbc38ca61957e8f59"
+          },
+          "fast-raw.json": {
+            "bytes": 1637053,
+            "member": "replay/2026020151-html-derived/fast-raw.json",
+            "sha256": "0cd31b0b27a921b9c07d674b4426efa1081f5c0b33fab906089941f44957c634"
+          },
+          "features.json": {
+            "bytes": 61381,
+            "member": "replay/2026020151-html-derived/features.json",
+            "sha256": "d4927ed5df4855604e65aab16ab4afe1afd129e5297b3eb57bd07b512e7c7eb8"
+          }
+        }
+      },
+      "reversible_tokens": {},
+      "strict_raw_gate": "HOLD",
+      "xg_events": 87
+    }
+  ],
+  "live_use_allowed": false,
+  "nhl_calls": 0,
+  "odds_papi_credits": 0,
+  "original_gate_unchanged": true,
+  "original_map_sha256": "30de328dd5d67aef815cbef00a9f0aede1acca1e807ebe0d0178265ebe45ca9d",
+  "prior_matrix_sha256": "043fdc09234957551a5e3e50d72ad353354f1a31000e7af9a5b7343c55d6fb21",
+  "production_approved": false,
+  "real_locks": 0,
+  "schema": "TEST_ONLY_GAME_BOUND_EVIDENCE_MATRIX_V3",
+  "scope": "TEST_ONLY",
+  "supplemental_not_map_entries": [
+    {
+      "gameId": 2026020154,
+      "html_sha256": "8409d0ef9b535919a0fdd04a203238779f0da51ddc4a0c1e93adfd3981b0728c",
+      "jersey": 17,
+      "playerId": 8478840,
+      "previous_group": "hold",
+      "reason": "empty shift JSON; cannot compare raw or xG",
+      "roster_name": "Will Borgen",
+      "source_heading": "17 BORGEN, WILLIAM",
+      "source_shift_rows": 0,
+      "status": "HTML_HEADING_ONLY_NOT_ENROLLED",
+      "teamId": 6
+    },
+    {
+      "gameId": 2026020357,
+      "html_sha256": "5979927e4dc0760df1b103914c2256c75fa1792b68139ee4cd6f8ec309aa8edd",
+      "jersey": 89,
+      "playerId": 8477919,
+      "previous_group": "untouched",
+      "reason": "empty shift JSON; cannot compare raw or xG",
+      "roster_name": "Frederick Gaudreau",
+      "source_heading": "89 GAUDREAU, FREDDY",
+      "source_shift_rows": 0,
+      "status": "HTML_HEADING_ONLY_NOT_ENROLLED",
+      "teamId": 55
+    },
+    {
+      "gameId": 2026020120,
+      "heading": "18 GREER, ANTHONY-JOHN (AJ)",
+      "html_sha256": "f251a5a308bc21925acc8280585880cd9da42f2666f5268bb27e46733592fe26",
+      "jersey": 18,
+      "playerId": 8478421,
+      "raw_name": "A.J. Greer",
+      "shift_rows": 15,
+      "status": "HTML_ONLY_NOT_A_MAP_ENTRY",
+      "teamId": 24,
+      "unchanged_change_refs": {
+        "off": 15,
+        "on": 15
+      }
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "accepted_new_snapshots": 0,
+  "approval_required": true,
+  "approved_nhl_requests": 0,
+  "approved_odds_papi_credits": 0,
+  "audit_sha256": "a664134b166f36fe845103761e7f535c6ecc577760097d6ad63becfe2f960404",
+  "games": [
+    {
+      "all_shift_rows": 798,
+      "archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "archived_regulation_xg_events": 72,
+      "gameId": 2026020094,
+      "last_period_type": "SO",
+      "match": "SEA@PHI",
+      "ot_played_seconds": 300,
+      "ot_shift_rows": 35,
+      "proposed_urls": [
+        {
+          "side": "home",
+          "url": "https://www.nhl.com/scores/htmlreports/20262027/TH020094.HTM"
+        },
+        {
+          "side": "away",
+          "url": "https://www.nhl.com/scores/htmlreports/20262027/TV020094.HTM"
+        }
+      ],
+      "source_pins": {
+        "direct-lineage.json": "d742842a07cc3e4ca9c47fce8738dd87053dc7c065810c95d1672751bec5e364",
+        "fast-events.json": "166b2d89802a409e71678d6cd1032367cda9f2db0910bcff7ff266ccca02e57a",
+        "fast-pbp-source.json": "b5a4b1ecb58d0820d3fe22ecd63620b9e6a686cd535d54f84b451626f9bd5001",
+        "fast-raw.json": "c3445ce5a84db945da7c6ece9b3d366935e4b53179efe151434416153c6bc556",
+        "fast-shift-source.json": "9e5bcda237cf0b70108987fded62ae7918735816c01362bf78aa21a60114fce7"
+      },
+      "targets": [
+        {
+          "change_refs": {
+            "off": 19,
+            "on": 19
+          },
+          "jersey": 89,
+          "overtime_shifts": 0,
+          "playerId": 8477919,
+          "regulation_shifts": 19,
+          "roster_name": "Frederick Gaudreau",
+          "source_name": "Freddy Gaudreau",
+          "teamId": 55
+        }
+      ]
+    },
+    {
+      "all_shift_rows": 762,
+      "archive_sha256": "ee400ddce85f93ba84ff8c1d48482553546c49fb415b1f477e8f8683dc592e15",
+      "archived_regulation_xg_events": 81,
+      "gameId": 2026020112,
+      "last_period_type": "OT",
+      "match": "VAN@FLA",
+      "ot_played_seconds": 143,
+      "ot_shift_rows": 20,
+      "proposed_urls": [
+        {
+          "side": "home",
+          "url": "https://www.nhl.com/scores/htmlreports/20262027/TH020112.HTM"
+        },
+        {
+          "side": "away",
+          "url": "https://www.nhl.com/scores/htmlreports/20262027/TV020112.HTM"
+        }
+      ],
+      "source_pins": {
+        "direct-lineage.json": "17d35c8e4d4687f0ea0a387171f6169f400a7a548da41a325c9c4757ed07ff62",
+        "fast-events.json": "3b477226ddd0e07db5b3ee7a5769fcd08941e5f70944935f8eddd4651f1e04e5",
+        "fast-pbp-source.json": "f91c527814246322b1ef42c5d84ceb6229147908cf29f4dee349f0858f370492",
+        "fast-raw.json": "0e0caadba7e94736f0498eac30d80d751bcc7d67b1c12d9b13b04ac6a7f216bf",
+        "fast-shift-source.json": "9835f6071107084a95ebed8382d05a11487058802591c207ecf9c5a8598680de"
+      },
+      "targets": [
+        {
+          "change_refs": {
+            "off": 4,
+            "on": 4
+          },
+          "jersey": 31,
+          "overtime_shifts": 1,
+          "playerId": 8482447,
+          "regulation_shifts": 3,
+          "roster_name": "Leevi Meriläinen",
+          "source_name": "Leevi Merilainen",
+          "teamId": 23
+        },
+        {
+          "change_refs": {
+            "off": 19,
+            "on": 19
+          },
+          "jersey": 88,
+          "overtime_shifts": 0,
+          "playerId": 8483476,
+          "regulation_shifts": 19,
+          "roster_name": "Jonathan Lekkerimäki",
+          "source_name": "Jonathan Lekkerimaki",
+          "teamId": 23
+        }
+      ]
+    }
+  ],
+  "matrix_sha256": "0b492f6e3801c064dad9cc4bcb56a413b056aae8e5c412c5085b1d928b19b12e",
+  "no_new_aliases": true,
+  "no_pbp_or_shift_api": true,
+  "no_raw_remapping": true,
+  "no_retries": true,
+  "no_xg_replay_until_real_structure_verified": true,
+  "original_gate_unchanged": true,
+  "production_approved": false,
+  "proposed_max_nhl_requests": 4,
+  "proposed_odds_papi_credits": 0,
+  "real_locks": 0,
+  "remaining_after_pilot": [
+    2026020111,
+    2026020114,
+    2026020147,
+    2026020149
+  ],
+  "replay_requirements_after_structure": [
+    "exact baseline raw/lineage/event replay from archive",
+    "whole-game shift key and order equality including period 4",
+    "no period 5 shifts; no OT/SO xG",
+    "same-game exact source and proof hashes",
+    "unapproved names or changed fields HOLD",
+    "no production or map promotion without independent evidence"
+  ],
+  "schema": "PROPOSED_OT_SO_TWO_GAME_HTML_DIAGNOSTIC_V1",
+  "scope": "PROPOSED_TEST_ONLY_NOT_AUTHORIZED",
+  "stop_on_first_transport_integrity_failure": true
+}
