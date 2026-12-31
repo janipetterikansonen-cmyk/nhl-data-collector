@@ -1,0 +1,17 @@
+test_actual_contract (__main__.Tests.test_actual_contract) ... ok
+test_archive_sha (__main__.Tests.test_archive_sha) ... ok
+test_clean_stays_hold (__main__.Tests.test_clean_stays_hold) ... ok
+test_controls_preserved (__main__.Tests.test_controls_preserved) ... ok
+test_coverage_priority (__main__.Tests.test_coverage_priority) ... ok
+test_duplicate_history (__main__.Tests.test_duplicate_history) ... ok
+test_endpoint_priority (__main__.Tests.test_endpoint_priority) ... ok
+test_feature_gap (__main__.Tests.test_feature_gap) ... ok
+test_label_only (__main__.Tests.test_label_only) ... ok
+test_ot_separate (__main__.Tests.test_ot_separate) ... ok
+test_output_guard (__main__.Tests.test_output_guard) ... ok
+test_unresolved_sog (__main__.Tests.test_unresolved_sog) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.006s
+
+OK

@@ -1,0 +1,2534 @@
+{
+  "schema": "NHL-MP-DIAGNOSTIC-SIDECAR-TEST-ONLY-v1",
+  "scope": "TEST_ONLY",
+  "production_ingestion_allowed": false,
+  "source_original_artifact_sha256": "6cf6bc7289cca90a6350b2814f6b841f99a3640b2dd296f08ebc3a76286249f1",
+  "source_fresh_archive_sha256": "5f68e9ef19789d129946284780619df32fb81e4bf09668c002f8416a9b943299",
+  "items": [
+    {
+      "game": 2026020431,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909702",
+        "archived_record_sha": "74784bdb4a87140486128dab65d7e15310a261d832c94abaff68dba3c30807e3",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "BLOCK_CLASS_HYPOTHESIS",
+        "MP_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW"
+      ],
+      "regulation_shadow_counts": {
+        "NYR": {
+          "mp_original_reg": 30,
+          "nhl_event_reg": 29,
+          "test_only_label_shadow_reg": 30,
+          "unresolved_reg_delta": 1,
+          "nhl_landing_full": 29,
+          "nhl_pbp_header_full": 29,
+          "nhl_pbp_counted_full": 29
+        },
+        "CAR": {
+          "mp_original_reg": 35,
+          "nhl_event_reg": 35,
+          "test_only_label_shadow_reg": 35,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 35,
+          "nhl_pbp_header_full": 35,
+          "nhl_pbp_counted_full": 35
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "NYR": "3.00039",
+        "CAR": "5.08278"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.05429",
+      "exposure_counts": {
+        "unmatched_mp": 1
+      },
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "2999618d617ad7f5227945f9bb4795706d28c0e05d9bd91bbe6f2660790e1b71",
+        "nhl_pbp_sha256": "6d9b93a99b24a8ce0cef8a19492a701a0cb0c8e5b0f46a51f951e7edd8a0dcbb"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "677f7da7b8d55bcbc4ad99e95c3085f92499b250b1df40cf36945619e499ed73"
+    },
+    {
+      "game": 2026020432,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909704",
+        "archived_record_sha": "a0a866a1b52233544975ee987d748d2b283336b3485b9d125e8e22473ad494d7",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "MP_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE"
+      ],
+      "regulation_shadow_counts": {
+        "PIT": {
+          "mp_original_reg": 25,
+          "nhl_event_reg": 25,
+          "test_only_label_shadow_reg": 25,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 25,
+          "nhl_pbp_header_full": 25,
+          "nhl_pbp_counted_full": 25
+        },
+        "CBJ": {
+          "mp_original_reg": 30,
+          "nhl_event_reg": 31,
+          "test_only_label_shadow_reg": 31,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 31,
+          "nhl_pbp_header_full": 31,
+          "nhl_pbp_counted_full": 31
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "PIT": "4.65192",
+        "CBJ": "2.73497"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.02892",
+      "exposure_counts": {
+        "unmatched_mp": 1,
+        "exact_shot_miss_conflict": 1
+      },
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "fb7c258da5cb8b7db0bf0c3a054e1b25fcc66a73be54ca1a89ba20b97a3e3da5",
+        "nhl_pbp_sha256": "230dc729dee554d17d92ef98bfa891d7a1336f897b13e2d07ad42af89c7930e3"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "44ff3afaf8b9ebb5513d25b2df3b34ac1340c56ae64ac168d465ddaa4521bebd"
+    },
+    {
+      "game": 2026020435,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909710",
+        "archived_record_sha": "e5f40db0f570af8644b6679f46ab88b98571ecabb52d13e8f21681f9eab3e5c1",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "BLOCK_CLASS_HYPOTHESIS",
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "MP_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE"
+      ],
+      "regulation_shadow_counts": {
+        "UTA": {
+          "mp_original_reg": 17,
+          "nhl_event_reg": 17,
+          "test_only_label_shadow_reg": 17,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 21,
+          "nhl_pbp_header_full": 21,
+          "nhl_pbp_counted_full": 21
+        },
+        "MTL": {
+          "mp_original_reg": 29,
+          "nhl_event_reg": 30,
+          "test_only_label_shadow_reg": 30,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 32,
+          "nhl_pbp_header_full": 32,
+          "nhl_pbp_counted_full": 32
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "UTA": "2.0145",
+        "MTL": "3.20103"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.41286",
+      "exposure_counts": {
+        "exact_shot_miss_conflict": 1,
+        "unmatched_mp": 1
+      },
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "42448ccbb731dfe8bc68b740bb9c252d9f0d33f317c7ce40e1e775560874a558",
+        "nhl_pbp_sha256": "58b650245ad26580813b4a72ac73a5a00391d4a79e6e629818285d3130c38fbd"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "29a0a467bd40c4b273ac146fbc3766ff31ec79b6f44327a8ce4da34c5e917c8e"
+    },
+    {
+      "game": 2026020437,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909716",
+        "archived_record_sha": "3bd2ac1f82d095d6f2f16ffa80156d4e89886277b7152496a85295f2411ab0a7",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "BLOCK_CLASS_HYPOTHESIS",
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "MP_UNMATCHED_REG_EVENT",
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW"
+      ],
+      "regulation_shadow_counts": {
+        "NJD": {
+          "mp_original_reg": 34,
+          "nhl_event_reg": 33,
+          "test_only_label_shadow_reg": 33,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 33,
+          "nhl_pbp_header_full": 33,
+          "nhl_pbp_counted_full": 33
+        },
+        "SJS": {
+          "mp_original_reg": 22,
+          "nhl_event_reg": 23,
+          "test_only_label_shadow_reg": 22,
+          "unresolved_reg_delta": -1,
+          "nhl_landing_full": 23,
+          "nhl_pbp_header_full": 23,
+          "nhl_pbp_counted_full": 23
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "NJD": "4.3493",
+        "SJS": "3.4539"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.24868",
+      "exposure_counts": {
+        "unmatched_mp": 2,
+        "exact_shot_miss_conflict": 1
+      },
+      "unresolved_event_ids": [
+        159,
+        1141
+      ],
+      "identity_hypothesis_nhl_ids": [
+        159
+      ],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "f0ed76caf593f291fc5a8f6e4834cedfb1353c67ec3f52a6f0048dd6ac24fb50",
+        "nhl_pbp_sha256": "31041efa100e3e798ff368b608cb772d7856d75f135e3f9b863613cf16651271"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "71e9bf0a7a6376edb7b974a23349a956abc2ed7d6004ba721e6194db3fb6bcb2"
+    },
+    {
+      "game": 2026020438,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909718",
+        "archived_record_sha": "6430fbec855fa4a3fc9ae295cea8a7ec85bdfb28692cd147b51fd8f2d0b23760",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "NHL_UNMATCHED_REG_EVENT",
+        "PREDECESSOR_FEATURE_DIFFERENCE",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW"
+      ],
+      "regulation_shadow_counts": {
+        "NYI": {
+          "mp_original_reg": 24,
+          "nhl_event_reg": 25,
+          "test_only_label_shadow_reg": 24,
+          "unresolved_reg_delta": -1,
+          "nhl_landing_full": 25,
+          "nhl_pbp_header_full": 25,
+          "nhl_pbp_counted_full": 25
+        },
+        "FLA": {
+          "mp_original_reg": 29,
+          "nhl_event_reg": 31,
+          "test_only_label_shadow_reg": 31,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 31,
+          "nhl_pbp_header_full": 31,
+          "nhl_pbp_counted_full": 31
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "NYI": "2.89446",
+        "FLA": "3.34568"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.18563",
+      "exposure_counts": {
+        "exact_shot_miss_conflict": 2,
+        "verified_previous_event_conflict": 2
+      },
+      "unresolved_event_ids": [
+        861
+      ],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "9f08155ff22301be14c5a66b147265f7ef4a6ebe5de6d5f4c352172089288580",
+        "nhl_pbp_sha256": "670d3be4b9e6f32a3df1e516c608f654bad7f0bc8e1ba19409d491e0c1f3b104"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "9b8c1baae2262da1777f7300a7b1c20dff178cd5c9ae8a9e959a6e0a2c7dbe93"
+    },
+    {
+      "game": 2026020439,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909720",
+        "archived_record_sha": "71c111c0a9c01b67dee9f38bb3690ce8db743aa5f88d6ceaefc5d0d0dacead78",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "BLOCK_CLASS_HYPOTHESIS",
+        "MP_UNMATCHED_REG_EVENT",
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW"
+      ],
+      "regulation_shadow_counts": {
+        "WSH": {
+          "mp_original_reg": 21,
+          "nhl_event_reg": 21,
+          "test_only_label_shadow_reg": 21,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 21,
+          "nhl_pbp_header_full": 21,
+          "nhl_pbp_counted_full": 21
+        },
+        "VAN": {
+          "mp_original_reg": 23,
+          "nhl_event_reg": 22,
+          "test_only_label_shadow_reg": 23,
+          "unresolved_reg_delta": 1,
+          "nhl_landing_full": 22,
+          "nhl_pbp_header_full": 22,
+          "nhl_pbp_counted_full": 22
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "WSH": "3.31587",
+        "VAN": "1.97664"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.01295",
+      "exposure_counts": {
+        "unmatched_mp": 1
+      },
+      "unresolved_event_ids": [
+        868
+      ],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "2f3425681ad5dd5d9b3a568bf3fa5b14078cabcfdfeedffd681f9dfcfe5df3e4",
+        "nhl_pbp_sha256": "0d84b7472df156daea513fe8e9e6b671cf93704753ef42917248d6a8e3351543"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "93f56fdb5254e65892fee0bfdb925b8a3a49d892d790aa5bc2a9a3b4cc40b680"
+    },
+    {
+      "game": 2026020440,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909722",
+        "archived_record_sha": "c2993f9be21546d368c91aa04f13a4dcfd47d565b7ae0a2ea209cbb517e3c5a2",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "BLOCK_CLASS_HYPOTHESIS",
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "MP_UNMATCHED_REG_EVENT",
+        "PREDECESSOR_FEATURE_DIFFERENCE",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "regulation_shadow_counts": {
+        "BOS": {
+          "mp_original_reg": 23,
+          "nhl_event_reg": 24,
+          "test_only_label_shadow_reg": 24,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 24,
+          "nhl_pbp_header_full": 24,
+          "nhl_pbp_counted_full": 24
+        },
+        "COL": {
+          "mp_original_reg": 40,
+          "nhl_event_reg": 40,
+          "test_only_label_shadow_reg": 40,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 40,
+          "nhl_pbp_header_full": 40,
+          "nhl_pbp_counted_full": 40
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "BOS": "1.86511",
+        "COL": "6.49847"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.51739",
+      "exposure_counts": {
+        "shot_type_gap": 1,
+        "exact_shot_miss_conflict": 1,
+        "verified_previous_event_conflict": 1,
+        "unmatched_mp": 1
+      },
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "cac4322f04701e84f8631ae7d4c91a38dc9d20ae50fbbf9bb632bf13ce8ff6cf",
+        "nhl_pbp_sha256": "20481a78c500db7a22906d8fd81fca520a77e8830eea7290b56c1f01a5ae9887"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "73059eaedcbe01551530c7030e625a626516cd2b8698e6b84b3871d948986900"
+    },
+    {
+      "game": 2026020445,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909732",
+        "archived_record_sha": "6793fd6d8ed25898741ad2ab0e5ff843a081f6a17dcb44e69ba9cdf0bc26a62e",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_STRUCTURAL_LABEL_SHADOW_ONLY",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "PREDECESSOR_FEATURE_DIFFERENCE"
+      ],
+      "regulation_shadow_counts": {
+        "MTL": {
+          "mp_original_reg": 23,
+          "nhl_event_reg": 22,
+          "test_only_label_shadow_reg": 22,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 22,
+          "nhl_pbp_header_full": 22,
+          "nhl_pbp_counted_full": 22
+        },
+        "TBL": {
+          "mp_original_reg": 19,
+          "nhl_event_reg": 19,
+          "test_only_label_shadow_reg": 19,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 19,
+          "nhl_pbp_header_full": 19,
+          "nhl_pbp_counted_full": 19
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "MTL": "2.13395",
+        "TBL": "3.10669"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.14621",
+      "exposure_counts": {
+        "exact_shot_miss_conflict": 1,
+        "verified_previous_event_conflict": 1
+      },
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "a06930d808cf5056b6b07c17c00a54b7f3790178f1b31fcae1a8bc7d5ecb1cc2",
+        "nhl_pbp_sha256": "60eb1c08fc7ad34f38508609d17c7487adb35110916ee57d02aef244a8c68c1e"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "2efe551491f2a8b3b09457a4d21bb254a7526850a83768467e52a8c0573a0bd5"
+    },
+    {
+      "game": 2026020447,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909736",
+        "archived_record_sha": "da0a2964e09720a87bcdea56e740acdb12b8be6841cc29e5d7282d75e22ae37b",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_STRUCTURAL_LABEL_SHADOW_ONLY",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "OT_EVENT_DIFFERENCE",
+        "PREDECESSOR_FEATURE_DIFFERENCE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "regulation_shadow_counts": {
+        "UTA": {
+          "mp_original_reg": 33,
+          "nhl_event_reg": 34,
+          "test_only_label_shadow_reg": 34,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 39,
+          "nhl_pbp_header_full": 39,
+          "nhl_pbp_counted_full": 39
+        },
+        "WPG": {
+          "mp_original_reg": 26,
+          "nhl_event_reg": 27,
+          "test_only_label_shadow_reg": 27,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 32,
+          "nhl_pbp_header_full": 32,
+          "nhl_pbp_counted_full": 32
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "UTA": "3.94824",
+        "WPG": "2.89084"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.26032",
+      "exposure_counts": {
+        "shot_type_gap": 1,
+        "exact_shot_miss_conflict": 2,
+        "verified_previous_event_conflict": 1
+      },
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "fe0379f5bd58e7725151aae69fc2220dfce6367b8b210641932a040cd5400675",
+        "nhl_pbp_sha256": "b4fcac3278c2a272b22117c34c5810630ad93d2fbd1a9f487345a75b67c6eb91"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "55c88844515cc85f5ba1b0300b483be418b28b413d4d4c2d0a2bc576042416af"
+    },
+    {
+      "game": 2026020449,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909740",
+        "archived_record_sha": "4f41a99627a74dc978729f4eb713d7aa7243c7b445668b7a5251b51f28b934fc",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "MP_UNMATCHED_REG_EVENT",
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE"
+      ],
+      "regulation_shadow_counts": {
+        "OTT": {
+          "mp_original_reg": 26,
+          "nhl_event_reg": 26,
+          "test_only_label_shadow_reg": 26,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 26,
+          "nhl_pbp_header_full": 26,
+          "nhl_pbp_counted_full": 26
+        },
+        "NJD": {
+          "mp_original_reg": 21,
+          "nhl_event_reg": 22,
+          "test_only_label_shadow_reg": 22,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 22,
+          "nhl_pbp_header_full": 22,
+          "nhl_pbp_counted_full": 22
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "OTT": "2.40527",
+        "NJD": "3.10177"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.19712",
+      "exposure_counts": {
+        "unmatched_mp": 1,
+        "exact_shot_miss_conflict": 1
+      },
+      "unresolved_event_ids": [
+        341
+      ],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "dc15be4f079ccd82672ac552996cb772398b84837312050eaa0d498746d7cbba",
+        "nhl_pbp_sha256": "e3e6d0ed517da4076172f0dff8e08b269fdbb0b0440b8491639ea35163dcb5f2"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "2df5b45db2ea80b952c54aa9f4c284120e8cece4594b00ff898059cc29a50ea0"
+    },
+    {
+      "game": 2026020450,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909742",
+        "archived_record_sha": "78f98f246d8bdfe2a9c63d1833094998582943f39a987bee012b80d87d30c9c0",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_STRUCTURAL_LABEL_SHADOW_ONLY",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "regulation_shadow_counts": {
+        "DET": {
+          "mp_original_reg": 31,
+          "nhl_event_reg": 32,
+          "test_only_label_shadow_reg": 32,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 32,
+          "nhl_pbp_header_full": 32,
+          "nhl_pbp_counted_full": 32
+        },
+        "COL": {
+          "mp_original_reg": 25,
+          "nhl_event_reg": 26,
+          "test_only_label_shadow_reg": 26,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 26,
+          "nhl_pbp_header_full": 26,
+          "nhl_pbp_counted_full": 26
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "DET": "1.99737",
+        "COL": "3.68404"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.2389",
+      "exposure_counts": {
+        "exact_shot_miss_conflict": 2,
+        "shot_type_gap": 2
+      },
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "39c73c5d5efacb4b61dde49183ac58a8e2b67975f9b0c34318da0b15c00bc3db",
+        "nhl_pbp_sha256": "7d2f4fb648532520ee28263a08ee11906a80eec770e51989c4d55cc9f3568e92"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "e591620e49aef6f4a85d43861394e839bae2de2817b30b78f8a41f42f7d657bc"
+    },
+    {
+      "game": 2026020451,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909744",
+        "archived_record_sha": "c2c45970d8400290707f0c272c1dfd3f63058b28bb319f7d6698d9b0674c8c67",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_STRUCTURAL_LABEL_SHADOW_ONLY",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE"
+      ],
+      "regulation_shadow_counts": {
+        "NYR": {
+          "mp_original_reg": 28,
+          "nhl_event_reg": 30,
+          "test_only_label_shadow_reg": 30,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 30,
+          "nhl_pbp_header_full": 30,
+          "nhl_pbp_counted_full": 30
+        },
+        "SJS": {
+          "mp_original_reg": 24,
+          "nhl_event_reg": 25,
+          "test_only_label_shadow_reg": 25,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 25,
+          "nhl_pbp_header_full": 25,
+          "nhl_pbp_counted_full": 25
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "NYR": "3.33511",
+        "SJS": "3.39272"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.09685",
+      "exposure_counts": {
+        "exact_shot_miss_conflict": 3
+      },
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "fa801efdd7cc8352d82134b7f1dac410cb54584ddbdcb091ffe636674ff57f9e",
+        "nhl_pbp_sha256": "8bcca92520d0d20f2c4f2117f01eda78b22751eed2f7e47d61ff7e80b3bef9b6"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "ddda966dae3f9e81b860b1f439ae4c939a7a88171a3d24469ef624e7339bddde"
+    },
+    {
+      "game": 2026020452,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909746",
+        "archived_record_sha": "57263eb6d1b46790401b5852a5ddaf578afbc2214c8847e124e55c431227aa6d",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "MP_UNMATCHED_REG_EVENT",
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW"
+      ],
+      "regulation_shadow_counts": {
+        "PHI": {
+          "mp_original_reg": 36,
+          "nhl_event_reg": 36,
+          "test_only_label_shadow_reg": 36,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 36,
+          "nhl_pbp_header_full": 36,
+          "nhl_pbp_counted_full": 36
+        },
+        "NYI": {
+          "mp_original_reg": 21,
+          "nhl_event_reg": 22,
+          "test_only_label_shadow_reg": 21,
+          "unresolved_reg_delta": -1,
+          "nhl_landing_full": 22,
+          "nhl_pbp_header_full": 22,
+          "nhl_pbp_counted_full": 22
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "PHI": "4.44163",
+        "NYI": "2.10768"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.04175",
+      "exposure_counts": {
+        "unmatched_mp": 1
+      },
+      "unresolved_event_ids": [
+        1141
+      ],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "91545d362ab7ccdfc871f165cd6348b319f036b21e66b73b9cc5c7abae515b67",
+        "nhl_pbp_sha256": "c0faa38582f40e5b2c062249be01fdb0189c8c778e32325205f552782baaec12"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "1c07fb586040f9cd4217576682f5722a7951cfee47099fbd3ea8a70ffb6e7439"
+    },
+    {
+      "game": 2026020458,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909758",
+        "archived_record_sha": "f3a3765963b61c9d18d13fd68d6f6d6814bdd5761066597dd9da5a9089d14f33",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_STRUCTURAL_LABEL_SHADOW_ONLY",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "regulation_shadow_counts": {
+        "VGK": {
+          "mp_original_reg": 34,
+          "nhl_event_reg": 33,
+          "test_only_label_shadow_reg": 33,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 33,
+          "nhl_pbp_header_full": 33,
+          "nhl_pbp_counted_full": 33
+        },
+        "UTA": {
+          "mp_original_reg": 23,
+          "nhl_event_reg": 23,
+          "test_only_label_shadow_reg": 23,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 23,
+          "nhl_pbp_header_full": 23,
+          "nhl_pbp_counted_full": 23
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "VGK": "3.63308",
+        "UTA": "2.44603"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.0227",
+      "exposure_counts": {
+        "exact_shot_miss_conflict": 1,
+        "shot_type_gap": 1
+      },
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "7e3faf4153e1b234295f999319eb495b2f8b56f310c2e3eed16aac5cfaa6118f",
+        "nhl_pbp_sha256": "2380c2ce65a08a09e8ca1431a6a8c73703cfff5fb5f275f9ef5e9b6d435cbcbd"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "a5bf847c382745ea687d6272633827eb3452cdf2e6bc535b484265f7cf959ee9"
+    },
+    {
+      "game": 2026020459,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909760",
+        "archived_record_sha": "bbac2a582d346a5644df573417c61aa583d02d7df1187a3be9ab312a7a1325e6",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_STRUCTURAL_LABEL_SHADOW_ONLY",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE"
+      ],
+      "regulation_shadow_counts": {
+        "LAK": {
+          "mp_original_reg": 23,
+          "nhl_event_reg": 23,
+          "test_only_label_shadow_reg": 23,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 23,
+          "nhl_pbp_header_full": 23,
+          "nhl_pbp_counted_full": 23
+        },
+        "MIN": {
+          "mp_original_reg": 30,
+          "nhl_event_reg": 29,
+          "test_only_label_shadow_reg": 29,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 29,
+          "nhl_pbp_header_full": 29,
+          "nhl_pbp_counted_full": 29
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "LAK": "1.71611",
+        "MIN": "4.48619"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.00941",
+      "exposure_counts": {
+        "exact_shot_miss_conflict": 1
+      },
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "d38d0586ffbb848de46943c2724c81ce4d78ab425f6a7b7311d6e4e9f4ba4c4d",
+        "nhl_pbp_sha256": "66d946f746df3526fe7b1359fe968eb76f6c31cf0b620d49a2058a219163f019"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "143b2cd980267e6e71a25e750d140138d33ab8ce5e78bca8053a6393c9d5b990"
+    },
+    {
+      "game": 2026020462,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909766",
+        "archived_record_sha": "27c8c0404da0eb62adfeb778d595f1f16cffd2ff1a278df95af88da579ee8a0b",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "MP_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE"
+      ],
+      "regulation_shadow_counts": {
+        "VAN": {
+          "mp_original_reg": 25,
+          "nhl_event_reg": 26,
+          "test_only_label_shadow_reg": 26,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 26,
+          "nhl_pbp_header_full": 26,
+          "nhl_pbp_counted_full": 26
+        },
+        "BUF": {
+          "mp_original_reg": 19,
+          "nhl_event_reg": 19,
+          "test_only_label_shadow_reg": 19,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 19,
+          "nhl_pbp_header_full": 19,
+          "nhl_pbp_counted_full": 19
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "VAN": "3.30719",
+        "BUF": "2.34974"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.03718",
+      "exposure_counts": {
+        "unmatched_mp": 1,
+        "exact_shot_miss_conflict": 1
+      },
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "35b643f134f76e9323b799794cf3711d6a808c32acb2329f49a76ec227b205bf",
+        "nhl_pbp_sha256": "ed9db510e29355cd5d4b04c7deb89b77243bbe676a3bda6f72f76773e322ea3e"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "f154173919d4baea33999f85bc84fe26a595a7e77a63d86e3c2a28941418fb2c"
+    },
+    {
+      "game": 2026020490,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909822",
+        "archived_record_sha": "29762cac04c472b363364b604b418b466d7cac464c2e9068e81e15dbde807ec2",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_OFFICIAL_SOURCE_CONFLICT",
+      "reason_codes": [
+        "NHL_OFFICIAL_ENDPOINT_CONFLICT",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "regulation_shadow_counts": {
+        "CAR": {
+          "mp_original_reg": 43,
+          "nhl_event_reg": 43,
+          "test_only_label_shadow_reg": 43,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 42,
+          "nhl_pbp_header_full": 42,
+          "nhl_pbp_counted_full": 43
+        },
+        "NYR": {
+          "mp_original_reg": 14,
+          "nhl_event_reg": 14,
+          "test_only_label_shadow_reg": 14,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 14,
+          "nhl_pbp_header_full": 14,
+          "nhl_pbp_counted_full": 14
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "CAR": "6.80172",
+        "NYR": "1.31445"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.27156",
+      "exposure_counts": {
+        "shot_type_gap": 2
+      },
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "1fc490a73fb20965495fee90538ad373f4168b1f3589b74cd5e5fd2c5c39a60a",
+        "nhl_pbp_sha256": "9e8673a0385270af04f9947052e7c23c7ea7d09edee1c0e28fcfa3c10165a0e6"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "1670037d264fd371f8da4fd3e1fef93d2aa05910df7e04c3648465191e3e5499"
+    },
+    {
+      "game": 2026020491,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909824",
+        "archived_record_sha": "930ead906540298c074c609a3dc4df0d9cec6978eb9c856ea4c34fa0f0b28acf",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_OFFICIAL_SOURCE_CONFLICT",
+      "reason_codes": [
+        "NHL_OFFICIAL_ENDPOINT_CONFLICT",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "regulation_shadow_counts": {
+        "STL": {
+          "mp_original_reg": 17,
+          "nhl_event_reg": 17,
+          "test_only_label_shadow_reg": 17,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 16,
+          "nhl_pbp_header_full": 16,
+          "nhl_pbp_counted_full": 17
+        },
+        "COL": {
+          "mp_original_reg": 45,
+          "nhl_event_reg": 45,
+          "test_only_label_shadow_reg": 45,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 45,
+          "nhl_pbp_header_full": 45,
+          "nhl_pbp_counted_full": 45
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "STL": "2.65231",
+        "COL": "3.90509"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.88701",
+      "exposure_counts": {
+        "shot_type_gap": 3
+      },
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "10e959962f2438a31c8cabe7d0fac62feee01d322660ab74472ad36afcc4fd26",
+        "nhl_pbp_sha256": "c5fe42fce71650049208508aaa69012b7cf6bc3e63bebf9e59ec0a67556daf68"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "48ce284568df5b80604da22bf8cece7f33b1ea08bd6f5d6a1f17ca6b498345df"
+    },
+    {
+      "game": 2026020502,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909846",
+        "archived_record_sha": "f578cd7d4151db29c3d85167d83e6c810b6f676646e4079009a8bab01c1f81d5",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_OFFICIAL_SOURCE_CONFLICT",
+      "reason_codes": [
+        "NHL_OFFICIAL_ENDPOINT_CONFLICT",
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "regulation_shadow_counts": {
+        "TBL": {
+          "mp_original_reg": 35,
+          "nhl_event_reg": 35,
+          "test_only_label_shadow_reg": 35,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 35,
+          "nhl_pbp_header_full": 35,
+          "nhl_pbp_counted_full": 35
+        },
+        "BOS": {
+          "mp_original_reg": 31,
+          "nhl_event_reg": 31,
+          "test_only_label_shadow_reg": 31,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 30,
+          "nhl_pbp_header_full": 30,
+          "nhl_pbp_counted_full": 31
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "TBL": "4.11795",
+        "BOS": "2.69638"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.70633",
+      "exposure_counts": {
+        "shot_type_gap": 1
+      },
+      "unresolved_event_ids": [
+        157
+      ],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "13adea6a4e4b62ee03d362f266d7643f54dd536c9d354fa308edf138873302dd",
+        "nhl_pbp_sha256": "50c247caa263b3fe850838731d0bb3b871a27b6173bfb6923719a9bc94644681"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "76488c4d41d56ea36d46cd0c02103ece2b2cddf66832e21b4f6500401d43bec0"
+    },
+    {
+      "game": 2026020517,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909894",
+        "archived_record_sha": "a120b35588ea7e09ccb582f5f02a9d16162201f0524d813d6345f6bede0fbd85",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "MP_UNMATCHED_REG_EVENT",
+        "NHL_UNMATCHED_REG_EVENT",
+        "PREDECESSOR_FEATURE_DIFFERENCE",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "regulation_shadow_counts": {
+        "MIN": {
+          "mp_original_reg": 36,
+          "nhl_event_reg": 36,
+          "test_only_label_shadow_reg": 36,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 36,
+          "nhl_pbp_header_full": 36,
+          "nhl_pbp_counted_full": 36
+        },
+        "WPG": {
+          "mp_original_reg": 22,
+          "nhl_event_reg": 21,
+          "test_only_label_shadow_reg": 21,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 21,
+          "nhl_pbp_header_full": 21,
+          "nhl_pbp_counted_full": 21
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "MIN": "4.07119",
+        "WPG": "2.26034"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.28263",
+      "exposure_counts": {
+        "shot_type_gap": 2,
+        "unmatched_mp": 1,
+        "exact_shot_miss_conflict": 1,
+        "verified_previous_event_conflict": 1
+      },
+      "unresolved_event_ids": [
+        1002
+      ],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "04dc0d47fb6b1b6052d4e783aa15c7eb00e2fd4d40b7c144629952e7338bb633",
+        "nhl_pbp_sha256": "755f195eafef75a63c67529911d34799cd270e3ea3c13e8aac18e6b9127ca956"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "cf5922dc1e48a97a887fbc0608b672f316febbf23d3ac00e81519bc07be4bfd8"
+    },
+    {
+      "game": 2026020519,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909872",
+        "archived_record_sha": "e22dba42d65cde38adceddffbeaaa204504c2abb6eb4ff58238c50696ba71cfa",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW"
+      ],
+      "regulation_shadow_counts": {
+        "TOR": {
+          "mp_original_reg": 21,
+          "nhl_event_reg": 21,
+          "test_only_label_shadow_reg": 21,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 23,
+          "nhl_pbp_header_full": 23,
+          "nhl_pbp_counted_full": 23
+        },
+        "VGK": {
+          "mp_original_reg": 30,
+          "nhl_event_reg": 31,
+          "test_only_label_shadow_reg": 30,
+          "unresolved_reg_delta": -1,
+          "nhl_landing_full": 35,
+          "nhl_pbp_header_full": 35,
+          "nhl_pbp_counted_full": 35
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "TOR": "2.89312",
+        "VGK": "3.53668"
+      },
+      "diagnostic_exposed_xg_not_delta": "0",
+      "exposure_counts": {},
+      "unresolved_event_ids": [
+        758
+      ],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "db3b8ef246985284bf6202a452ff3472be4c41b8c55b0b376978f758d75604b2",
+        "nhl_pbp_sha256": "4b460b155e18ce7c5fbb334b3c399a430459b71669d5194b1b4ac3a910c1a6cc"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "253231536c945428252733790f2fedb6436738cc324eb1890a46df4c630f52f2"
+    },
+    {
+      "game": 2026020527,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909900",
+        "archived_record_sha": "511f3d50ff1af4f9c60ea6fa88c14089bed7d31c5b82ad1fc800420cc7c7026c",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "MP_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW"
+      ],
+      "regulation_shadow_counts": {
+        "CAR": {
+          "mp_original_reg": 36,
+          "nhl_event_reg": 36,
+          "test_only_label_shadow_reg": 36,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 36,
+          "nhl_pbp_header_full": 36,
+          "nhl_pbp_counted_full": 36
+        },
+        "BOS": {
+          "mp_original_reg": 17,
+          "nhl_event_reg": 16,
+          "test_only_label_shadow_reg": 17,
+          "unresolved_reg_delta": 1,
+          "nhl_landing_full": 16,
+          "nhl_pbp_header_full": 16,
+          "nhl_pbp_counted_full": 16
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "CAR": "3.86601",
+        "BOS": "1.77273"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.09859",
+      "exposure_counts": {
+        "unmatched_mp": 1
+      },
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "c199f24a714b50bfefc4162fab4b85e136addbd4b87c84e1570a36fec5dff102",
+        "nhl_pbp_sha256": "ef92c929fbe0b98e6b1eafc0643d259d5e8034cf3048ac1334ce83e472e952be"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "7e71930ee09fc34cec694611da9751f0b86f9f3ebf62db521f43539ea2987085"
+    },
+    {
+      "game": 2026020528,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909902",
+        "archived_record_sha": "fad300ca4d7c2b8d2a30f2fcb9effd4092d0f033af9f7d31efd33606ec66639f",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_STRUCTURAL_LABEL_SHADOW_ONLY",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "regulation_shadow_counts": {
+        "NYR": {
+          "mp_original_reg": 32,
+          "nhl_event_reg": 32,
+          "test_only_label_shadow_reg": 32,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 32,
+          "nhl_pbp_header_full": 32,
+          "nhl_pbp_counted_full": 32
+        },
+        "CBJ": {
+          "mp_original_reg": 22,
+          "nhl_event_reg": 23,
+          "test_only_label_shadow_reg": 23,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 23,
+          "nhl_pbp_header_full": 23,
+          "nhl_pbp_counted_full": 23
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "NYR": "2.45533",
+        "CBJ": "2.48908"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.07514",
+      "exposure_counts": {
+        "exact_shot_miss_conflict": 1,
+        "shot_type_gap": 1
+      },
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "2bbc3fd55230520df834d6fce77d0ba6da450de66e59b17f2777ca2859346fa9",
+        "nhl_pbp_sha256": "df1551bf7d98d79c1c85cc1993318385ffb6d37eb15d5a08df6a75175cf27588"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "d90eb20737f1c8c91fd75b7dbf8fef498a6ee7a90ac65071514f056820883301"
+    },
+    {
+      "game": 2026020529,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909896",
+        "archived_record_sha": "16570efbbdd184cc368066a0eda4dad1e37a75dae2be5a995110da13b8a03ec1",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_OFFICIAL_SOURCE_CONFLICT",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "MP_UNMATCHED_REG_EVENT",
+        "NHL_OFFICIAL_ENDPOINT_CONFLICT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "regulation_shadow_counts": {
+        "TOR": {
+          "mp_original_reg": 23,
+          "nhl_event_reg": 25,
+          "test_only_label_shadow_reg": 25,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 25,
+          "nhl_pbp_header_full": 25,
+          "nhl_pbp_counted_full": 25
+        },
+        "ANA": {
+          "mp_original_reg": 34,
+          "nhl_event_reg": 34,
+          "test_only_label_shadow_reg": 34,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 33,
+          "nhl_pbp_header_full": 33,
+          "nhl_pbp_counted_full": 34
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "TOR": "2.69828",
+        "ANA": "3.32729"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.31108",
+      "exposure_counts": {
+        "exact_shot_miss_conflict": 2,
+        "shot_type_gap": 2,
+        "unmatched_mp": 1
+      },
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "bf5c95cfff7e60dfc089cffcc9d3fe79b57fbc6c18e0d3aef8783e90c4cb2b55",
+        "nhl_pbp_sha256": "eacdb4b59444c59d5f00dbc1d19d16d1bc0c5d4407a68e34e72cff8ca29e30a6"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "1e7cebbfc4e099ef42066b3ee6213fcb21db1e4116bb4b8fbb26b6dded9aeb68"
+    },
+    {
+      "game": 2026020530,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909898",
+        "archived_record_sha": "819849913d61b95c8855c8c2d24d64f134453b990cd7f0f1dd414f5b5a3de2f8",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_OFFICIAL_SOURCE_CONFLICT",
+      "reason_codes": [
+        "NHL_OFFICIAL_ENDPOINT_CONFLICT",
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "regulation_shadow_counts": {
+        "STL": {
+          "mp_original_reg": 18,
+          "nhl_event_reg": 18,
+          "test_only_label_shadow_reg": 18,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 18,
+          "nhl_pbp_header_full": 18,
+          "nhl_pbp_counted_full": 18
+        },
+        "TBL": {
+          "mp_original_reg": 32,
+          "nhl_event_reg": 32,
+          "test_only_label_shadow_reg": 32,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 31,
+          "nhl_pbp_header_full": 31,
+          "nhl_pbp_counted_full": 32
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "STL": "2.78374",
+        "TBL": "2.87766"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.94449",
+      "exposure_counts": {
+        "shot_type_gap": 2
+      },
+      "unresolved_event_ids": [
+        1341
+      ],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "758fb17ef39723e0ea6766bd9cf42ca03b044345882dcb1b5ede56a71c409430",
+        "nhl_pbp_sha256": "05b9d2b8d400b3cb79e9878fafe4bf39fb98784fdd80bac748f1e0b961299b40"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "1452b2e9620e0ecb3425b167794a0edf92d741a95a95495b737b65bb4bb854ec"
+    },
+    {
+      "game": 2026020531,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909912",
+        "archived_record_sha": "315734989aa2726b80590f20694fc9ff922fce0812d30cbe78940495c935cf7c",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "MP_UNMATCHED_REG_EVENT",
+        "NHL_UNMATCHED_REG_EVENT",
+        "PREDECESSOR_FEATURE_DIFFERENCE",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW"
+      ],
+      "regulation_shadow_counts": {
+        "OTT": {
+          "mp_original_reg": 21,
+          "nhl_event_reg": 23,
+          "test_only_label_shadow_reg": 22,
+          "unresolved_reg_delta": -1,
+          "nhl_landing_full": 23,
+          "nhl_pbp_header_full": 23,
+          "nhl_pbp_counted_full": 23
+        },
+        "BUF": {
+          "mp_original_reg": 18,
+          "nhl_event_reg": 19,
+          "test_only_label_shadow_reg": 18,
+          "unresolved_reg_delta": -1,
+          "nhl_landing_full": 20,
+          "nhl_pbp_header_full": 20,
+          "nhl_pbp_counted_full": 20
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "OTT": "2.93396",
+        "BUF": "2.73125"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.27177",
+      "exposure_counts": {
+        "exact_shot_miss_conflict": 1,
+        "verified_previous_event_conflict": 1,
+        "unmatched_mp": 1
+      },
+      "unresolved_event_ids": [
+        152,
+        942
+      ],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "ab1f6c1f309869fa103271f23993dc3d6892428a0ac10f63a48528b835d64575",
+        "nhl_pbp_sha256": "e032f277ed2c5cc0a6d7e66e5806fd48835fff676d7a0764eed126b92ce0cd0c"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "85ec576d32c3ccdf3944b47b74d429a56b4d02e0d3aa5471e23b399d6690c7a4"
+    },
+    {
+      "game": 2026020533,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909906",
+        "archived_record_sha": "5ead58591a842e31b9ddffc1e0934bc7ac8091f74a4712687e7eb3ca4d9e71ac",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "MP_UNMATCHED_REG_EVENT",
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW"
+      ],
+      "regulation_shadow_counts": {
+        "MTL": {
+          "mp_original_reg": 20,
+          "nhl_event_reg": 20,
+          "test_only_label_shadow_reg": 20,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 20,
+          "nhl_pbp_header_full": 20,
+          "nhl_pbp_counted_full": 20
+        },
+        "EDM": {
+          "mp_original_reg": 20,
+          "nhl_event_reg": 21,
+          "test_only_label_shadow_reg": 20,
+          "unresolved_reg_delta": -1,
+          "nhl_landing_full": 21,
+          "nhl_pbp_header_full": 21,
+          "nhl_pbp_counted_full": 21
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "MTL": "2.82188",
+        "EDM": "2.34698"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.04836",
+      "exposure_counts": {
+        "unmatched_mp": 1
+      },
+      "unresolved_event_ids": [
+        156,
+        822
+      ],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "8f8f229a3e9188f660f46d1ffd69b7a5c7581749fb2acf95046054170256b012",
+        "nhl_pbp_sha256": "a674257afa63357c86504fa60a82a467ba7f82688bcf1124f1e1623f8b6a8da2"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "f6b32894b57bc69a6c4b05c8f803dbe487cfdc5dba1629fb3d72b97ace903e13"
+    },
+    {
+      "game": 2026020540,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909922",
+        "archived_record_sha": "19413451580f5b73951d3cbf206df7854096a4575175f880ac9e3fdade5c5627",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_STRUCTURAL_LABEL_SHADOW_ONLY",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "regulation_shadow_counts": {
+        "PIT": {
+          "mp_original_reg": 23,
+          "nhl_event_reg": 24,
+          "test_only_label_shadow_reg": 24,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 24,
+          "nhl_pbp_header_full": 24,
+          "nhl_pbp_counted_full": 24
+        },
+        "TBL": {
+          "mp_original_reg": 23,
+          "nhl_event_reg": 23,
+          "test_only_label_shadow_reg": 23,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 23,
+          "nhl_pbp_header_full": 23,
+          "nhl_pbp_counted_full": 23
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "PIT": "3.13365",
+        "TBL": "2.61866"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.32132",
+      "exposure_counts": {
+        "shot_type_gap": 1,
+        "exact_shot_miss_conflict": 1
+      },
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "918d54f1da58890082f047d76a157d06fa35e7dcaad69f545436adf122f99b14",
+        "nhl_pbp_sha256": "25b480fdd03242fa01d2d38a81da2c794e025ad3a68a7c6849c8372153446910"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "9f3132055a4a53d56214735d91652ef42a0067d6361a362db1f17423c1986b94"
+    },
+    {
+      "game": 2026020542,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909926",
+        "archived_record_sha": "b0bfd8191b225ef5d0ba6972307b304f83e9634abba4f1d0f8226b6d4bdd6ab3",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_STRUCTURAL_LABEL_SHADOW_ONLY",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "OT_EVENT_DIFFERENCE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "regulation_shadow_counts": {
+        "STL": {
+          "mp_original_reg": 31,
+          "nhl_event_reg": 31,
+          "test_only_label_shadow_reg": 31,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 35,
+          "nhl_pbp_header_full": 35,
+          "nhl_pbp_counted_full": 35
+        },
+        "WPG": {
+          "mp_original_reg": 30,
+          "nhl_event_reg": 31,
+          "test_only_label_shadow_reg": 31,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 33,
+          "nhl_pbp_header_full": 33,
+          "nhl_pbp_counted_full": 33
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "STL": "2.64563",
+        "WPG": "2.71616"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.58569",
+      "exposure_counts": {
+        "shot_type_gap": 2,
+        "exact_shot_miss_conflict": 1
+      },
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "6ca9e39a4e0afa56746ee17c369cf366e721c9d00248f2d46e162020c3545a6b",
+        "nhl_pbp_sha256": "595f7eb0fe886b12b368b0ae5e568659efcc3483b22de7ce0aa05a5b47b74672"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "a6e2289e78f81292a466cabe44218f241c1aa1823465bb2575a3d24636f55b70"
+    },
+    {
+      "game": 2026020547,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909936",
+        "archived_record_sha": "50a275f4e6bbd608d4cafbcb16a3deb6cd6b67635f4ef9a44e3ec52069c70792",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "regulation_shadow_counts": {
+        "PHI": {
+          "mp_original_reg": 30,
+          "nhl_event_reg": 30,
+          "test_only_label_shadow_reg": 30,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 30,
+          "nhl_pbp_header_full": 30,
+          "nhl_pbp_counted_full": 30
+        },
+        "NYR": {
+          "mp_original_reg": 26,
+          "nhl_event_reg": 27,
+          "test_only_label_shadow_reg": 26,
+          "unresolved_reg_delta": -1,
+          "nhl_landing_full": 27,
+          "nhl_pbp_header_full": 27,
+          "nhl_pbp_counted_full": 27
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "PHI": "4.21427",
+        "NYR": "2.21641"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.15771",
+      "exposure_counts": {
+        "shot_type_gap": 1
+      },
+      "unresolved_event_ids": [
+        1099
+      ],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "91724b3f24c08fd9f64ea94446dbdc3b42c93766cdc74a4bb091c4e31466ae26",
+        "nhl_pbp_sha256": "66ea608e8676bd7f245632e3914425c3b7213075560f8ae7d90b3baaf5f778d4"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "35a2682db35dfc9124c711c2dd7f99d9eb9ad4adee78220fb211730bb8ce193b"
+    },
+    {
+      "game": 2026020554,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909950",
+        "archived_record_sha": "9625f17c43a88bce4438f68d116b639b356257b2c9fe1350e6db0b7e6a87f9e5",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "MP_UNMATCHED_REG_EVENT",
+        "NEAR_IDENTITY_HYPOTHESIS",
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "regulation_shadow_counts": {
+        "PIT": {
+          "mp_original_reg": 11,
+          "nhl_event_reg": 11,
+          "test_only_label_shadow_reg": 11,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 14,
+          "nhl_pbp_header_full": 14,
+          "nhl_pbp_counted_full": 14
+        },
+        "LAK": {
+          "mp_original_reg": 44,
+          "nhl_event_reg": 44,
+          "test_only_label_shadow_reg": 44,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 45,
+          "nhl_pbp_header_full": 45,
+          "nhl_pbp_counted_full": 45
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "PIT": "2.27147",
+        "LAK": "5.06395"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.17566",
+      "exposure_counts": {
+        "unmatched_mp": 1,
+        "exact_shot_miss_conflict": 2,
+        "shot_type_gap": 1,
+        "near_suggestion_not_exact": 1
+      },
+      "unresolved_event_ids": [
+        959,
+        982
+      ],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "d5f32cb6cd815dc572a2bf318463b1f339fac76311facc59dd00ade3e11baac5",
+        "nhl_pbp_sha256": "32eea95f0126247fd64559e9a6f83332536f7649267401e9efd75b0199b551c8"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "99fffdbda975b1e7fcc7a913a7f9eb4d299492783304c01f8ece903e3290a703"
+    },
+    {
+      "game": 2026020565,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909970",
+        "archived_record_sha": "13e68d4be52be54c47139c30bc13d9c54abd30ca444166905eb3e5b9482065dd",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "MP_UNMATCHED_REG_EVENT",
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "regulation_shadow_counts": {
+        "COL": {
+          "mp_original_reg": 33,
+          "nhl_event_reg": 34,
+          "test_only_label_shadow_reg": 33,
+          "unresolved_reg_delta": -1,
+          "nhl_landing_full": 35,
+          "nhl_pbp_header_full": 35,
+          "nhl_pbp_counted_full": 35
+        },
+        "CAR": {
+          "mp_original_reg": 31,
+          "nhl_event_reg": 31,
+          "test_only_label_shadow_reg": 31,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 34,
+          "nhl_pbp_header_full": 34,
+          "nhl_pbp_counted_full": 34
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "COL": "3.38705",
+        "CAR": "3.93599"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.14798",
+      "exposure_counts": {
+        "shot_type_gap": 1,
+        "unmatched_mp": 1
+      },
+      "unresolved_event_ids": [
+        152
+      ],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "1008f9aa34d8d44a4805dee8dd9b962103670345d306a60cab8d47ac81fbc16d",
+        "nhl_pbp_sha256": "e0b718ddb5e4266104f13d27a487d9511c5a1786979e6a0aaae2477a9b208d33"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "b8ff4a22b15962f72c2670296fb1493104eb47157d8c6b0146e5b1e398cfad68"
+    },
+    {
+      "game": 2026020572,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472909980",
+        "archived_record_sha": "c6ad451bd87a594fd2ab8790c216006861b5fb22e03d0833576f1a58c4155f68",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_OFFICIAL_SOURCE_CONFLICT",
+      "reason_codes": [
+        "NHL_OFFICIAL_ENDPOINT_CONFLICT",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "regulation_shadow_counts": {
+        "CBJ": {
+          "mp_original_reg": 30,
+          "nhl_event_reg": 30,
+          "test_only_label_shadow_reg": 30,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 31,
+          "nhl_pbp_header_full": 31,
+          "nhl_pbp_counted_full": 32
+        },
+        "LAK": {
+          "mp_original_reg": 33,
+          "nhl_event_reg": 33,
+          "test_only_label_shadow_reg": 33,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 37,
+          "nhl_pbp_header_full": 37,
+          "nhl_pbp_counted_full": 37
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "CBJ": "2.36859",
+        "LAK": "3.94637"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.01631",
+      "exposure_counts": {
+        "shot_type_gap": 1
+      },
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "24c767c109420c47e5e0d2653cc3fcacea72ff60e2bb7e80ea6ab5f3d03e233f",
+        "nhl_pbp_sha256": "105f69c32a0636d1be1b9501c6b643d327c3e746a8dc9ca4e90128fa1cba2c1c"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "892cfa9e6b7522ffc2e0b6d2698d69729618d15605c36c642cd328439c966c6a"
+    },
+    {
+      "game": 2026020588,
+      "cohort": "original_rejected",
+      "historical_archive": {
+        "archived_status": "rejected",
+        "archived_reason": "Official shots on goal mismatch",
+        "archived_fixture_id": "id1500023472910016",
+        "archived_record_sha": "aedff082a273cc773da5ff49dcfba30b4a97b16ad73f73b181d38ee4edd5fecc",
+        "archived_source_sha256": "94659c9ba197c722cdbb65cc3d5146eab949c36a5b12549eac6f600397a7463c",
+        "archived_fetched_at_utc": "2026-12-29T13:49:58.988457+00:00",
+        "archived_snapshot_sha256": "5eb2aacda6e38c3471db38a8a2bad0db42b9c8d52606b3a309df8270707f39b8"
+      },
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "regulation_shadow_counts": {
+        "VAN": {
+          "mp_original_reg": 20,
+          "nhl_event_reg": 21,
+          "test_only_label_shadow_reg": 20,
+          "unresolved_reg_delta": -1,
+          "nhl_landing_full": 21,
+          "nhl_pbp_header_full": 21,
+          "nhl_pbp_counted_full": 21
+        },
+        "UTA": {
+          "mp_original_reg": 32,
+          "nhl_event_reg": 32,
+          "test_only_label_shadow_reg": 32,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 32,
+          "nhl_pbp_header_full": 32,
+          "nhl_pbp_counted_full": 32
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "VAN": "2.61351",
+        "UTA": "2.92518"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.30284",
+      "exposure_counts": {
+        "shot_type_gap": 4
+      },
+      "unresolved_event_ids": [
+        1151
+      ],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "da4e9af2eefcb78c337a4e8559745fa12c49b9b92d3a50c08c1430aeca763c6a",
+        "nhl_pbp_sha256": "a217e4f1c2ea4a5d17cda4ad3cc7180c5977c02d7cfbb8097b92ca2e1dc7cd20"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "248bce4790e3199b7bc8cdeb4ed66759b64c9ea3f5430347173a971ac57f378d"
+    },
+    {
+      "game": 2026020612,
+      "cohort": "recent_verified_control",
+      "historical_archive": {
+        "archived_status": "verified",
+        "archived_reason": null,
+        "archived_fixture_id": "id1500023472910074",
+        "archived_record_sha": "474cf9b4b05222d3707f3b13f9df8953c395f0861bee55ed2546950bc0971eee",
+        "archived_source_sha256": "2c54b962237d577840df682aeb8a53989c38b35a6239f3720950a0819acc3204",
+        "archived_fetched_at_utc": "2026-12-28T14:42:13.267041+00:00",
+        "archived_snapshot_sha256": "ca100d717813d5f8f327d20d82b1e7b32f1a8ffa681765462fa141dc922a1bd6"
+      },
+      "diagnostic_route": "HOLD_NO_DISCREPANCY_OBSERVED",
+      "reason_codes": [],
+      "regulation_shadow_counts": {
+        "CHI": {
+          "mp_original_reg": 28,
+          "nhl_event_reg": 28,
+          "test_only_label_shadow_reg": 28,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 28,
+          "nhl_pbp_header_full": 28,
+          "nhl_pbp_counted_full": 28
+        },
+        "PHI": {
+          "mp_original_reg": 21,
+          "nhl_event_reg": 21,
+          "test_only_label_shadow_reg": 21,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 21,
+          "nhl_pbp_header_full": 21,
+          "nhl_pbp_counted_full": 21
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "CHI": "3.29047",
+        "PHI": "1.90011"
+      },
+      "diagnostic_exposed_xg_not_delta": "0",
+      "exposure_counts": {},
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "a3423b69a867a47e2d87d800f082ec99eb51a538c3755a54624a5e686cabd733",
+        "nhl_pbp_sha256": "f278b91b58fe0391892484970a360154aa55b3153049d7983cd8c9d3f3e617c8"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "7d67bd35bc219d77fccf9303b8cccd1c27970056ca8d776186a99f16a3cd6255"
+    },
+    {
+      "game": 2026020613,
+      "cohort": "recent_verified_control",
+      "historical_archive": {
+        "archived_status": "verified",
+        "archived_reason": null,
+        "archived_fixture_id": "id1500023472910076",
+        "archived_record_sha": "4b9673614cda5f56a7ba6fcbe36ace75c7788168b733c2ff904cc0b2c52e154a",
+        "archived_source_sha256": "2c54b962237d577840df682aeb8a53989c38b35a6239f3720950a0819acc3204",
+        "archived_fetched_at_utc": "2026-12-28T14:42:13.267041+00:00",
+        "archived_snapshot_sha256": "ca100d717813d5f8f327d20d82b1e7b32f1a8ffa681765462fa141dc922a1bd6"
+      },
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW"
+      ],
+      "regulation_shadow_counts": {
+        "CBJ": {
+          "mp_original_reg": 27,
+          "nhl_event_reg": 28,
+          "test_only_label_shadow_reg": 27,
+          "unresolved_reg_delta": -1,
+          "nhl_landing_full": 29,
+          "nhl_pbp_header_full": 29,
+          "nhl_pbp_counted_full": 29
+        },
+        "EDM": {
+          "mp_original_reg": 25,
+          "nhl_event_reg": 25,
+          "test_only_label_shadow_reg": 25,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 29,
+          "nhl_pbp_header_full": 29,
+          "nhl_pbp_counted_full": 29
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "CBJ": "2.35141",
+        "EDM": "2.38141"
+      },
+      "diagnostic_exposed_xg_not_delta": "0",
+      "exposure_counts": {},
+      "unresolved_event_ids": [
+        1141
+      ],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "8a93151aa0093f50a8c6cbafe661fc625c1ead6ee658a6cabb82b2f94c2d6dbf",
+        "nhl_pbp_sha256": "338719c81fa6037cb788b93117631983668ccc8b3fbb4a5ca65a6b331cef1f75"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "9a1529109280aa1f622139a6f6e0c99c42ea80cfc68f002dc5d8eefcb07242e1"
+    },
+    {
+      "game": 2026020614,
+      "cohort": "recent_verified_control",
+      "historical_archive": {
+        "archived_status": "verified",
+        "archived_reason": null,
+        "archived_fixture_id": "id1500023472910078",
+        "archived_record_sha": "95b6b7e2c87333c3c753abfae5f3506279a9598051ed33f63333dbd78061dc0c",
+        "archived_source_sha256": "2c54b962237d577840df682aeb8a53989c38b35a6239f3720950a0819acc3204",
+        "archived_fetched_at_utc": "2026-12-28T14:42:13.267041+00:00",
+        "archived_snapshot_sha256": "ca100d717813d5f8f327d20d82b1e7b32f1a8ffa681765462fa141dc922a1bd6"
+      },
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "MP_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE"
+      ],
+      "regulation_shadow_counts": {
+        "STL": {
+          "mp_original_reg": 29,
+          "nhl_event_reg": 29,
+          "test_only_label_shadow_reg": 29,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 29,
+          "nhl_pbp_header_full": 29,
+          "nhl_pbp_counted_full": 29
+        },
+        "NYR": {
+          "mp_original_reg": 19,
+          "nhl_event_reg": 19,
+          "test_only_label_shadow_reg": 19,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 19,
+          "nhl_pbp_header_full": 19,
+          "nhl_pbp_counted_full": 19
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "STL": "3.08308",
+        "NYR": "2.67518"
+      },
+      "diagnostic_exposed_xg_not_delta": "0.0782",
+      "exposure_counts": {
+        "unmatched_mp": 1
+      },
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "b678bc2fd0b46776e54e05ad1ee0cd050ff850e22f7fc24737f48ca4410d6749",
+        "nhl_pbp_sha256": "f060f2dfde3f5a62b30f20acebaedc09b5b0f6edcc9178e6bfd0fd236d3b65dd"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "a36965df0df4d5343a0067299ce509de760b133cd4aa49e8361ffb4af324d404"
+    },
+    {
+      "game": 2026020615,
+      "cohort": "recent_verified_control",
+      "historical_archive": {
+        "archived_status": "verified",
+        "archived_reason": null,
+        "archived_fixture_id": "id1500023472910066",
+        "archived_record_sha": "bfbbd30c9fe9146902470961253d097853ae440be153aabf49aa6a42202ecab3",
+        "archived_source_sha256": "2c54b962237d577840df682aeb8a53989c38b35a6239f3720950a0819acc3204",
+        "archived_fetched_at_utc": "2026-12-28T14:42:13.267041+00:00",
+        "archived_snapshot_sha256": "ca100d717813d5f8f327d20d82b1e7b32f1a8ffa681765462fa141dc922a1bd6"
+      },
+      "diagnostic_route": "HOLD_NO_DISCREPANCY_OBSERVED",
+      "reason_codes": [],
+      "regulation_shadow_counts": {
+        "MTL": {
+          "mp_original_reg": 28,
+          "nhl_event_reg": 28,
+          "test_only_label_shadow_reg": 28,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 31,
+          "nhl_pbp_header_full": 31,
+          "nhl_pbp_counted_full": 31
+        },
+        "DAL": {
+          "mp_original_reg": 17,
+          "nhl_event_reg": 17,
+          "test_only_label_shadow_reg": 17,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 18,
+          "nhl_pbp_header_full": 18,
+          "nhl_pbp_counted_full": 18
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "MTL": "2.92982",
+        "DAL": "2.87729"
+      },
+      "diagnostic_exposed_xg_not_delta": "0",
+      "exposure_counts": {},
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "8b9219be357f0f83bf9c210af797a8ddfbe7a9a32b29eef7838b46fabe95ff11",
+        "nhl_pbp_sha256": "520a0879f0166b868a6b15a4ef930cf74753b395670dc760254c9dcf325194ce"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "e725de22f023fec08afa15cc142bf17c4d78d96105e19f288226015b57b368bd"
+    },
+    {
+      "game": 2026020616,
+      "cohort": "recent_verified_control",
+      "historical_archive": {
+        "archived_status": "verified",
+        "archived_reason": null,
+        "archived_fixture_id": "id1500023472910068",
+        "archived_record_sha": "af4f4da4a5276fdcfb5a463c8be8ab8483d1c3039e774caa9ff0ff2e9c53d26d",
+        "archived_source_sha256": "2c54b962237d577840df682aeb8a53989c38b35a6239f3720950a0819acc3204",
+        "archived_fetched_at_utc": "2026-12-28T14:42:13.267041+00:00",
+        "archived_snapshot_sha256": "ca100d717813d5f8f327d20d82b1e7b32f1a8ffa681765462fa141dc922a1bd6"
+      },
+      "diagnostic_route": "HOLD_NO_DISCREPANCY_OBSERVED",
+      "reason_codes": [],
+      "regulation_shadow_counts": {
+        "NJD": {
+          "mp_original_reg": 34,
+          "nhl_event_reg": 34,
+          "test_only_label_shadow_reg": 34,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 34,
+          "nhl_pbp_header_full": 34,
+          "nhl_pbp_counted_full": 34
+        },
+        "BOS": {
+          "mp_original_reg": 16,
+          "nhl_event_reg": 16,
+          "test_only_label_shadow_reg": 16,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 16,
+          "nhl_pbp_header_full": 16,
+          "nhl_pbp_counted_full": 16
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "NJD": "3.394383",
+        "BOS": "1.94361"
+      },
+      "diagnostic_exposed_xg_not_delta": "0",
+      "exposure_counts": {},
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "e4ffb32b374d15f788df70a8c8fe71ea8dc1f45ab51ddf9487618e6a909eaf40",
+        "nhl_pbp_sha256": "c6bcff8ea0bf09babbbbcb8bba42978d11891736dfe94e751ac6d8e0dd2e04e2"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "42d59a50ffbb04a77b5d15fa66bd0063736060eba40f14e9de2eaf4406f2516f"
+    },
+    {
+      "game": 2026020617,
+      "cohort": "recent_verified_control",
+      "historical_archive": {
+        "archived_status": "verified",
+        "archived_reason": null,
+        "archived_fixture_id": "id1500023472910070",
+        "archived_record_sha": "e556f3c7f4e966567c5d5e50e64729d12c83c024eb8dee08548fda97933aa3bb",
+        "archived_source_sha256": "2c54b962237d577840df682aeb8a53989c38b35a6239f3720950a0819acc3204",
+        "archived_fetched_at_utc": "2026-12-28T14:42:13.267041+00:00",
+        "archived_snapshot_sha256": "ca100d717813d5f8f327d20d82b1e7b32f1a8ffa681765462fa141dc922a1bd6"
+      },
+      "diagnostic_route": "HOLD_NO_DISCREPANCY_OBSERVED",
+      "reason_codes": [],
+      "regulation_shadow_counts": {
+        "NYI": {
+          "mp_original_reg": 28,
+          "nhl_event_reg": 28,
+          "test_only_label_shadow_reg": 28,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 28,
+          "nhl_pbp_header_full": 28,
+          "nhl_pbp_counted_full": 28
+        },
+        "OTT": {
+          "mp_original_reg": 31,
+          "nhl_event_reg": 31,
+          "test_only_label_shadow_reg": 31,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 31,
+          "nhl_pbp_header_full": 31,
+          "nhl_pbp_counted_full": 31
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "NYI": "3.16568",
+        "OTT": "2.99766"
+      },
+      "diagnostic_exposed_xg_not_delta": "0",
+      "exposure_counts": {},
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "d8c74c982d9fc0e2e073bfbf83a5129ac0e915b9ed050e4f06dc9e87bcf2b665",
+        "nhl_pbp_sha256": "c6d5f20f2b677b3586c601df434b719ce331085d13c60020e5774e9f438ec625"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "cfde5c2c8a6ea6891b0366f9ffb1a4b32078bd43e89de848dc2f65904dbba0f4"
+    },
+    {
+      "game": 2026020618,
+      "cohort": "recent_verified_control",
+      "historical_archive": {
+        "archived_status": "verified",
+        "archived_reason": null,
+        "archived_fixture_id": "id1500023472910072",
+        "archived_record_sha": "315ca0333c41e82aae04a4aadd3190fc2d52d1b7992383faa77caf9e7c62f01b",
+        "archived_source_sha256": "2c54b962237d577840df682aeb8a53989c38b35a6239f3720950a0819acc3204",
+        "archived_fetched_at_utc": "2026-12-28T14:42:13.267041+00:00",
+        "archived_snapshot_sha256": "ca100d717813d5f8f327d20d82b1e7b32f1a8ffa681765462fa141dc922a1bd6"
+      },
+      "diagnostic_route": "HOLD_NO_DISCREPANCY_OBSERVED",
+      "reason_codes": [],
+      "regulation_shadow_counts": {
+        "ANA": {
+          "mp_original_reg": 25,
+          "nhl_event_reg": 25,
+          "test_only_label_shadow_reg": 25,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 25,
+          "nhl_pbp_header_full": 25,
+          "nhl_pbp_counted_full": 25
+        },
+        "COL": {
+          "mp_original_reg": 38,
+          "nhl_event_reg": 38,
+          "test_only_label_shadow_reg": 38,
+          "unresolved_reg_delta": 0,
+          "nhl_landing_full": 38,
+          "nhl_pbp_header_full": 38,
+          "nhl_pbp_counted_full": 38
+        }
+      },
+      "diagnostic_published_xg_not_recomputed": {
+        "ANA": "2.10812",
+        "COL": "3.72077"
+      },
+      "diagnostic_exposed_xg_not_delta": "0",
+      "exposure_counts": {},
+      "unresolved_event_ids": [],
+      "identity_hypothesis_nhl_ids": [],
+      "raw_evidence": {
+        "mp_sha256": "820d8cadee8f1d5b942761ef70f480d152efde78bd9adab85a9b6e3f4815c814",
+        "nhl_landing_sha256": "43f79270b627a7141a17a7a6b64f1092942d23a5018eb66d570088250ee3cf37",
+        "nhl_pbp_sha256": "e9707afc0317f114903485193dc44b9a4341c8975ddc1e3e1ecea99134b0164f"
+      },
+      "xg_for_production": null,
+      "eligible_for_production": false,
+      "auto_accept": false,
+      "production_gate_unchanged": true,
+      "review_required": true,
+      "diagnostic_sha256": "32fccc6acd79a94f015b551e7b4e65e4d3c41f46b8a124d88154bce4bfb6cb14"
+    }
+  ],
+  "diagnostic_route_counts": {
+    "original_rejected": {
+      "HOLD_EVENT_COVERAGE": 19,
+      "HOLD_STRUCTURAL_LABEL_SHADOW_ONLY": 9,
+      "HOLD_OFFICIAL_SOURCE_CONFLICT": 6
+    },
+    "recent_verified_control": {
+      "HOLD_NO_DISCREPANCY_OBSERVED": 5,
+      "HOLD_EVENT_COVERAGE": 2
+    }
+  },
+  "new_accepted": 0,
+  "odds_papi_credits": 0
+}
