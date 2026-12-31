@@ -1,0 +1,11 @@
+test_actual (__main__.Tests.test_actual) ... ok
+test_class (__main__.Tests.test_class) ... ok
+test_duplicate (__main__.Tests.test_duplicate) ... ok
+test_equal (__main__.Tests.test_equal) ... ok
+test_metadata (__main__.Tests.test_metadata) ... ok
+test_missing (__main__.Tests.test_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.005s
+
+OK
