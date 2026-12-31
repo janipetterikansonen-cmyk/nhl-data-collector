@@ -1,0 +1,12 @@
+test_actual (__main__.Tests.test_actual) ... ok
+test_block_separate (__main__.Tests.test_block_separate) ... ok
+test_competing_residual (__main__.Tests.test_competing_residual) ... ok
+test_no_candidate (__main__.Tests.test_no_candidate) ... ok
+test_occupied_anchor (__main__.Tests.test_occupied_anchor) ... ok
+test_relation (__main__.Tests.test_relation) ... ok
+test_unique_shooter (__main__.Tests.test_unique_shooter) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK
