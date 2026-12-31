@@ -1,0 +1,36 @@
+name: Maaliero22B Approved Cap TEST_ONLY
+on:
+  push:
+    branches: [maaliero22b-approved-cap-test-20261231]
+    paths: ['.github/workflows/maaliero22b-approved-cap-test-only.yml']
+permissions:
+  contents: read
+jobs:
+  offline:
+    if: github.ref == 'refs/heads/maaliero22b-approved-cap-test-20261231'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            /*.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Confirm isolated checkout and exact commit
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test ! -e data
+          echo "TEST_ONLY commit=$GITHUB_SHA"
+      - name: Run 19 offline synthetic regression tests
+        run: python -m unittest -v test_maaliero22b_promotion test_maaliero22b_audit_stop
+      - name: Verify repository remained unchanged
+        run: |
+          test ! -e data
+          test -z "$(git status --porcelain)"
+          echo "PASS: no production archive, repository unmodified"
