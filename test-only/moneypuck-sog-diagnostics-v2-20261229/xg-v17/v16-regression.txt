@@ -1,0 +1,15 @@
+test_activation (__main__.Tests.test_activation) ... ok
+test_closed_hold_and_pending (__main__.Tests.test_closed_hold_and_pending) ... ok
+test_complete_batch_replay_historical_fixture (__main__.Tests.test_complete_batch_replay_historical_fixture) ... ok
+test_ledger_hash (__main__.Tests.test_ledger_hash) ... ok
+test_package_hash (__main__.Tests.test_package_hash) ... ok
+test_real_empty (__main__.Tests.test_real_empty) ... ok
+test_retrospective_diagnostic_41 (__main__.Tests.test_retrospective_diagnostic_41) ... ok
+test_seal (__main__.Tests.test_seal) ... ok
+test_source_window_and_hash (__main__.Tests.test_source_window_and_hash) ... ok
+test_unlisted_bundle (__main__.Tests.test_unlisted_bundle) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 16.718s
+
+OK

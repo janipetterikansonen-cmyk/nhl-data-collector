@@ -1,0 +1,37 @@
+test_activation_changed_with_new_hash (__main__.Tests.test_activation_changed_with_new_hash) ... ok
+test_archive_sha (__main__.Tests.test_archive_sha) ... ok
+test_bad_chain_with_valid_prefix (__main__.Tests.test_bad_chain_with_valid_prefix) ... ok
+test_bad_manifest (__main__.Tests.test_bad_manifest) ... ok
+test_closed_missing_artifact (__main__.Tests.test_closed_missing_artifact) ... ok
+test_duplicate_json (__main__.Tests.test_duplicate_json) ... ok
+test_duplicate_member (__main__.Tests.test_duplicate_member) ... ok
+test_false_success_no_bytes (__main__.Tests.test_false_success_no_bytes) ... ok
+test_historical_complete_transport (__main__.Tests.test_historical_complete_transport) ... ok
+test_mismatching_hold_result (__main__.Tests.test_mismatching_hold_result) ... ok
+test_missing_result (__main__.Tests.test_missing_result) ... ok
+test_missing_source_receipt (__main__.Tests.test_missing_source_receipt) ... ok
+test_nonfinite_json (__main__.Tests.test_nonfinite_json) ... ok
+test_outcome_after_close (__main__.Tests.test_outcome_after_close) ... ok
+test_outcome_before_reservation (__main__.Tests.test_outcome_before_reservation) ... ok
+test_outcome_wrong_cohort (__main__.Tests.test_outcome_wrong_cohort) ... ok
+test_outside_reservation_result (__main__.Tests.test_outside_reservation_result) ... ok
+test_outside_reservation_source (__main__.Tests.test_outside_reservation_source) ... ok
+test_pending (__main__.Tests.test_pending) ... ok
+test_raw_bytes_mismatch (__main__.Tests.test_raw_bytes_mismatch) ... ok
+test_readback_false (__main__.Tests.test_readback_false) ... ok
+test_real_v1_empty (__main__.Tests.test_real_v1_empty) ... ok
+test_receipt_time_order (__main__.Tests.test_receipt_time_order) ... ok
+test_receipt_wrong_url (__main__.Tests.test_receipt_wrong_url) ... ok
+test_serialization_changed (__main__.Tests.test_serialization_changed) ... ok
+test_valid_failed_receipt (__main__.Tests.test_valid_failed_receipt) ... ok
+test_valid_synthetic_close_end_to_end (__main__.Tests.test_valid_synthetic_close_end_to_end) ... ok
+test_wrong_pin (__main__.Tests.test_wrong_pin) ... ok
+test_wrong_readback_id (__main__.Tests.test_wrong_readback_id) ... ok
+test_wrong_reservation_prefix (__main__.Tests.test_wrong_reservation_prefix) ... ok
+test_wrong_reservation_version (__main__.Tests.test_wrong_reservation_version) ... ok
+test_wrong_version (__main__.Tests.test_wrong_version) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 9.903s
+
+OK
