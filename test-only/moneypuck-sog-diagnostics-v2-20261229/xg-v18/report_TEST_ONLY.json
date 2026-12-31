@@ -1,0 +1,3662 @@
+{
+  "schema": "NHL-MP-XG-CONDITIONAL-SENSITIVITY-TEST-ONLY-v1",
+  "scope": "TEST_ONLY",
+  "original_artifact_sha256": "6cf6bc7289cca90a6350b2814f6b841f99a3640b2dd296f08ebc3a76286249f1",
+  "fresh_archive_sha256": "5f68e9ef19789d129946284780619df32fb81e4bf09668c002f8416a9b943299",
+  "v14_sidecar_sha256": "56f50d2c35d033033cd0326f2447c9a59eab869b04010232312e3adfea69dd56",
+  "v14_replay_count": 41,
+  "original_34": {
+    "games": 34,
+    "team_observations": 68,
+    "published_reg_xg": "214.27898",
+    "mp_without_exact_unblocked_match": 18,
+    "nhl_without_exact_unblocked_match": 20,
+    "mp_without_exact_unblocked_match_published_xg": "0.84966",
+    "exact_exposed_rows": 62,
+    "exact_exposed_published_xg": "7.26597",
+    "observed_flagged_rows": 80,
+    "observed_flagged_published_xg": "8.11563",
+    "exposure_or_coverage_union_rows": 80,
+    "exposure_or_coverage_union_published_xg": "8.11563",
+    "games_zero_count_alignment_delta": 12,
+    "games_nonzero_flagged_scenario_width": 32,
+    "exposure_or_coverage_union_share_pct": "3.7874"
+  },
+  "control_7": {
+    "games": 7,
+    "team_observations": 14,
+    "published_reg_xg": "38.818993",
+    "mp_without_exact_unblocked_match": 1,
+    "nhl_without_exact_unblocked_match": 1,
+    "mp_without_exact_unblocked_match_published_xg": "0.0782",
+    "exact_exposed_rows": 0,
+    "exact_exposed_published_xg": "0",
+    "observed_flagged_rows": 1,
+    "observed_flagged_published_xg": "0.0782",
+    "exposure_or_coverage_union_rows": 1,
+    "exposure_or_coverage_union_published_xg": "0.0782",
+    "games_zero_count_alignment_delta": 5,
+    "games_nonzero_flagged_scenario_width": 1,
+    "exposure_or_coverage_union_share_pct": "0.2014"
+  },
+  "original_groups": {
+    "HOLD_EVENT_COVERAGE": {
+      "games": 19,
+      "team_observations": 38,
+      "published_reg_xg": "121.96027",
+      "mp_without_exact_unblocked_match": 17,
+      "nhl_without_exact_unblocked_match": 18,
+      "mp_without_exact_unblocked_match_published_xg": "0.84636",
+      "exact_exposed_rows": 26,
+      "exact_exposed_published_xg": "2.37595",
+      "observed_flagged_rows": 43,
+      "observed_flagged_published_xg": "3.22231",
+      "exposure_or_coverage_union_rows": 43,
+      "exposure_or_coverage_union_published_xg": "3.22231",
+      "games_zero_count_alignment_delta": 0,
+      "games_nonzero_flagged_scenario_width": 17,
+      "exposure_or_coverage_union_share_pct": "2.6421"
+    },
+    "HOLD_OFFICIAL_SOURCE_CONFLICT": {
+      "games": 6,
+      "team_observations": 12,
+      "published_reg_xg": "39.48983",
+      "mp_without_exact_unblocked_match": 1,
+      "nhl_without_exact_unblocked_match": 2,
+      "mp_without_exact_unblocked_match_published_xg": "0.0033",
+      "exact_exposed_rows": 13,
+      "exact_exposed_published_xg": "3.13348",
+      "observed_flagged_rows": 14,
+      "observed_flagged_published_xg": "3.13678",
+      "exposure_or_coverage_union_rows": 14,
+      "exposure_or_coverage_union_published_xg": "3.13678",
+      "games_zero_count_alignment_delta": 3,
+      "games_nonzero_flagged_scenario_width": 6,
+      "exposure_or_coverage_union_share_pct": "7.9433"
+    },
+    "HOLD_STRUCTURAL_LABEL_SHADOW_ONLY": {
+      "games": 9,
+      "team_observations": 18,
+      "published_reg_xg": "52.82888",
+      "mp_without_exact_unblocked_match": 0,
+      "nhl_without_exact_unblocked_match": 0,
+      "mp_without_exact_unblocked_match_published_xg": "0",
+      "exact_exposed_rows": 23,
+      "exact_exposed_published_xg": "1.75654",
+      "observed_flagged_rows": 23,
+      "observed_flagged_published_xg": "1.75654",
+      "exposure_or_coverage_union_rows": 23,
+      "exposure_or_coverage_union_published_xg": "1.75654",
+      "games_zero_count_alignment_delta": 9,
+      "games_nonzero_flagged_scenario_width": 9,
+      "exposure_or_coverage_union_share_pct": "3.325"
+    }
+  },
+  "items": [
+    {
+      "game": 2026020431,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "BLOCK_CLASS_HYPOTHESIS",
+        "MP_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "NYR",
+          "published_reg_xg_observed": "3.00039",
+          "published_mp_attempts": 44,
+          "official_pbp_unblocked_attempts": 43,
+          "exact_unique_unblocked_pairs": 43,
+          "mp_without_exact_unblocked_match_ids": [
+            310
+          ],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0.05429",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [
+            310
+          ],
+          "observed_flagged_published_xg": "0.05429",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            310
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.05429",
+          "count_alignment_only_conditional_delta_interval": [
+            "-0.05429",
+            "-0.05429"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.05429",
+            "-0.05429"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "CAR",
+          "published_reg_xg_observed": "5.08278",
+          "published_mp_attempts": 55,
+          "official_pbp_unblocked_attempts": 55,
+          "exact_unique_unblocked_pairs": 55,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.05429",
+        "-0.05429"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-0.05429",
+        "-0.05429"
+      ],
+      "diagnostic_sha256": "677f7da7b8d55bcbc4ad99e95c3085f92499b250b1df40cf36945619e499ed73",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020432,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "MP_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "PIT",
+          "published_reg_xg_observed": "4.65192",
+          "published_mp_attempts": 45,
+          "official_pbp_unblocked_attempts": 44,
+          "exact_unique_unblocked_pairs": 44,
+          "mp_without_exact_unblocked_match_ids": [
+            126
+          ],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0.00401",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [
+            126
+          ],
+          "observed_flagged_published_xg": "0.00401",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            126
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.00401",
+          "count_alignment_only_conditional_delta_interval": [
+            "-0.00401",
+            "-0.00401"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.00401",
+            "-0.00401"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "CBJ",
+          "published_reg_xg_observed": "2.73497",
+          "published_mp_attempts": 42,
+          "official_pbp_unblocked_attempts": 42,
+          "exact_unique_unblocked_pairs": 42,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            143
+          ],
+          "exact_exposed_published_xg": "0.02491",
+          "observed_flagged_mp_ids": [
+            143
+          ],
+          "observed_flagged_published_xg": "0.02491",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            143
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.02491",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.02491",
+            "0.97509"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.02892",
+        "0.97108"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-0.9791",
+        "0.0209"
+      ],
+      "diagnostic_sha256": "44ff3afaf8b9ebb5513d25b2df3b34ac1340c56ae64ac168d465ddaa4521bebd",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020435,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "BLOCK_CLASS_HYPOTHESIS",
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "MP_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "UTA",
+          "published_reg_xg_observed": "2.0145",
+          "published_mp_attempts": 32,
+          "official_pbp_unblocked_attempts": 32,
+          "exact_unique_unblocked_pairs": 32,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "MTL",
+          "published_reg_xg_observed": "3.20103",
+          "published_mp_attempts": 49,
+          "official_pbp_unblocked_attempts": 48,
+          "exact_unique_unblocked_pairs": 48,
+          "mp_without_exact_unblocked_match_ids": [
+            140
+          ],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0.08036",
+          "exact_exposed_mp_ids": [
+            63
+          ],
+          "exact_exposed_published_xg": "0.3325",
+          "observed_flagged_mp_ids": [
+            63,
+            140
+          ],
+          "observed_flagged_published_xg": "0.41286",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            63,
+            140
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.41286",
+          "count_alignment_only_conditional_delta_interval": [
+            "-0.08036",
+            "-0.08036"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.41286",
+            "0.58714"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.41286",
+        "0.58714"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-0.58714",
+        "0.41286"
+      ],
+      "diagnostic_sha256": "29a0a467bd40c4b273ac146fbc3766ff31ec79b6f44327a8ce4da34c5e917c8e",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020437,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "BLOCK_CLASS_HYPOTHESIS",
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "MP_UNMATCHED_REG_EVENT",
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "NJD",
+          "published_reg_xg_observed": "4.3493",
+          "published_mp_attempts": 47,
+          "official_pbp_unblocked_attempts": 47,
+          "exact_unique_unblocked_pairs": 47,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            95
+          ],
+          "exact_exposed_published_xg": "0.11352",
+          "observed_flagged_mp_ids": [
+            95
+          ],
+          "observed_flagged_published_xg": "0.11352",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            95
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.11352",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.11352",
+            "0.88648"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "SJS",
+          "published_reg_xg_observed": "3.4539",
+          "published_mp_attempts": 37,
+          "official_pbp_unblocked_attempts": 37,
+          "exact_unique_unblocked_pairs": 35,
+          "mp_without_exact_unblocked_match_ids": [
+            27,
+            232
+          ],
+          "nhl_without_exact_unblocked_match_ids": [
+            159,
+            1141
+          ],
+          "mp_without_exact_unblocked_match_published_xg": "0.13516",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [
+            27,
+            232
+          ],
+          "observed_flagged_published_xg": "0.13516",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            27,
+            232
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.13516",
+          "count_alignment_only_conditional_delta_interval": [
+            "-0.13516",
+            "1.86484"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.13516",
+            "1.86484"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.24868",
+        "2.75132"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-1.97836",
+        "1.02164"
+      ],
+      "diagnostic_sha256": "71e9bf0a7a6376edb7b974a23349a956abc2ed7d6004ba721e6194db3fb6bcb2",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020438,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "NHL_UNMATCHED_REG_EVENT",
+        "PREDECESSOR_FEATURE_DIFFERENCE",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "NYI",
+          "published_reg_xg_observed": "2.89446",
+          "published_mp_attempts": 46,
+          "official_pbp_unblocked_attempts": 47,
+          "exact_unique_unblocked_pairs": 46,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [
+            861
+          ],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            198,
+            213
+          ],
+          "exact_exposed_published_xg": "0.03167",
+          "observed_flagged_mp_ids": [
+            198,
+            213
+          ],
+          "observed_flagged_published_xg": "0.03167",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            198,
+            213
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.03167",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "1"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.03167",
+            "2.96833"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "FLA",
+          "published_reg_xg_observed": "3.34568",
+          "published_mp_attempts": 47,
+          "official_pbp_unblocked_attempts": 47,
+          "exact_unique_unblocked_pairs": 47,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            197,
+            212
+          ],
+          "exact_exposed_published_xg": "0.15396",
+          "observed_flagged_mp_ids": [
+            197,
+            212
+          ],
+          "observed_flagged_published_xg": "0.15396",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            197,
+            212
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.15396",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.15396",
+            "1.84604"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.18563",
+        "4.81437"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-1.87771",
+        "3.12229"
+      ],
+      "diagnostic_sha256": "9b8c1baae2262da1777f7300a7b1c20dff178cd5c9ae8a9e959a6e0a2c7dbe93",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020439,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "BLOCK_CLASS_HYPOTHESIS",
+        "MP_UNMATCHED_REG_EVENT",
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "WSH",
+          "published_reg_xg_observed": "3.31587",
+          "published_mp_attempts": 31,
+          "official_pbp_unblocked_attempts": 32,
+          "exact_unique_unblocked_pairs": 31,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [
+            868
+          ],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "1"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "1"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "VAN",
+          "published_reg_xg_observed": "1.97664",
+          "published_mp_attempts": 29,
+          "official_pbp_unblocked_attempts": 28,
+          "exact_unique_unblocked_pairs": 28,
+          "mp_without_exact_unblocked_match_ids": [
+            21
+          ],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0.01295",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [
+            21
+          ],
+          "observed_flagged_published_xg": "0.01295",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            21
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.01295",
+          "count_alignment_only_conditional_delta_interval": [
+            "-0.01295",
+            "-0.01295"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.01295",
+            "-0.01295"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.01295",
+        "0.98705"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "0.01295",
+        "1.01295"
+      ],
+      "diagnostic_sha256": "93f56fdb5254e65892fee0bfdb925b8a3a49d892d790aa5bc2a9a3b4cc40b680",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020440,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "BLOCK_CLASS_HYPOTHESIS",
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "MP_UNMATCHED_REG_EVENT",
+        "PREDECESSOR_FEATURE_DIFFERENCE",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "BOS",
+          "published_reg_xg_observed": "1.86511",
+          "published_mp_attempts": 38,
+          "official_pbp_unblocked_attempts": 38,
+          "exact_unique_unblocked_pairs": 38,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            194,
+            195
+          ],
+          "exact_exposed_published_xg": "0.27239",
+          "observed_flagged_mp_ids": [
+            194,
+            195
+          ],
+          "observed_flagged_published_xg": "0.27239",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            194,
+            195
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.27239",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.27239",
+            "1.72761"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "COL",
+          "published_reg_xg_observed": "6.49847",
+          "published_mp_attempts": 57,
+          "official_pbp_unblocked_attempts": 56,
+          "exact_unique_unblocked_pairs": 56,
+          "mp_without_exact_unblocked_match_ids": [
+            330
+          ],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0.22366",
+          "exact_exposed_mp_ids": [
+            166
+          ],
+          "exact_exposed_published_xg": "0.02134",
+          "observed_flagged_mp_ids": [
+            166,
+            330
+          ],
+          "observed_flagged_published_xg": "0.245",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            166,
+            330
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.245",
+          "count_alignment_only_conditional_delta_interval": [
+            "-0.22366",
+            "-0.22366"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.245",
+            "0.755"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.51739",
+        "2.48261"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-1.02739",
+        "1.97261"
+      ],
+      "diagnostic_sha256": "73059eaedcbe01551530c7030e625a626516cd2b8698e6b84b3871d948986900",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020445,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_STRUCTURAL_LABEL_SHADOW_ONLY",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "PREDECESSOR_FEATURE_DIFFERENCE"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "MTL",
+          "published_reg_xg_observed": "2.13395",
+          "published_mp_attempts": 33,
+          "official_pbp_unblocked_attempts": 33,
+          "exact_unique_unblocked_pairs": 33,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            25,
+            26
+          ],
+          "exact_exposed_published_xg": "0.14621",
+          "observed_flagged_mp_ids": [
+            25,
+            26
+          ],
+          "observed_flagged_published_xg": "0.14621",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            25,
+            26
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.14621",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.14621",
+            "1.85379"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "TBL",
+          "published_reg_xg_observed": "3.10669",
+          "published_mp_attempts": 37,
+          "official_pbp_unblocked_attempts": 37,
+          "exact_unique_unblocked_pairs": 37,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.14621",
+        "1.85379"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-0.14621",
+        "1.85379"
+      ],
+      "diagnostic_sha256": "2efe551491f2a8b3b09457a4d21bb254a7526850a83768467e52a8c0573a0bd5",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020447,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_STRUCTURAL_LABEL_SHADOW_ONLY",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "OT_EVENT_DIFFERENCE",
+        "PREDECESSOR_FEATURE_DIFFERENCE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "UTA",
+          "published_reg_xg_observed": "3.94824",
+          "published_mp_attempts": 52,
+          "official_pbp_unblocked_attempts": 52,
+          "exact_unique_unblocked_pairs": 52,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            23,
+            293,
+            294
+          ],
+          "exact_exposed_published_xg": "0.21854",
+          "observed_flagged_mp_ids": [
+            23,
+            293,
+            294
+          ],
+          "observed_flagged_published_xg": "0.21854",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            23,
+            293,
+            294
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.21854",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.21854",
+            "2.78146"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "WPG",
+          "published_reg_xg_observed": "2.89084",
+          "published_mp_attempts": 36,
+          "official_pbp_unblocked_attempts": 36,
+          "exact_unique_unblocked_pairs": 36,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            213
+          ],
+          "exact_exposed_published_xg": "0.04178",
+          "observed_flagged_mp_ids": [
+            213
+          ],
+          "observed_flagged_published_xg": "0.04178",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            213
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.04178",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.04178",
+            "0.95822"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.26032",
+        "3.73968"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-1.17676",
+        "2.82324"
+      ],
+      "diagnostic_sha256": "55c88844515cc85f5ba1b0300b483be418b28b413d4d4c2d0a2bc576042416af",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020449,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "MP_UNMATCHED_REG_EVENT",
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "OTT",
+          "published_reg_xg_observed": "2.40527",
+          "published_mp_attempts": 38,
+          "official_pbp_unblocked_attempts": 38,
+          "exact_unique_unblocked_pairs": 37,
+          "mp_without_exact_unblocked_match_ids": [
+            89
+          ],
+          "nhl_without_exact_unblocked_match_ids": [
+            341
+          ],
+          "mp_without_exact_unblocked_match_published_xg": "0.00163",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [
+            89
+          ],
+          "observed_flagged_published_xg": "0.00163",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            89
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.00163",
+          "count_alignment_only_conditional_delta_interval": [
+            "-0.00163",
+            "0.99837"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.00163",
+            "0.99837"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "NJD",
+          "published_reg_xg_observed": "3.10177",
+          "published_mp_attempts": 37,
+          "official_pbp_unblocked_attempts": 37,
+          "exact_unique_unblocked_pairs": 37,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            184
+          ],
+          "exact_exposed_published_xg": "0.19549",
+          "observed_flagged_mp_ids": [
+            184
+          ],
+          "observed_flagged_published_xg": "0.19549",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            184
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.19549",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.19549",
+            "0.80451"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.19712",
+        "1.80288"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-0.80614",
+        "1.19386"
+      ],
+      "diagnostic_sha256": "2df5b45db2ea80b952c54aa9f4c284120e8cece4594b00ff898059cc29a50ea0",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020450,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_STRUCTURAL_LABEL_SHADOW_ONLY",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "DET",
+          "published_reg_xg_observed": "1.99737",
+          "published_mp_attempts": 44,
+          "official_pbp_unblocked_attempts": 44,
+          "exact_unique_unblocked_pairs": 44,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            57,
+            117,
+            225
+          ],
+          "exact_exposed_published_xg": "0.08419",
+          "observed_flagged_mp_ids": [
+            57,
+            117,
+            225
+          ],
+          "observed_flagged_published_xg": "0.08419",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            57,
+            117,
+            225
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.08419",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.08419",
+            "2.91581"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "COL",
+          "published_reg_xg_observed": "3.68404",
+          "published_mp_attempts": 41,
+          "official_pbp_unblocked_attempts": 41,
+          "exact_unique_unblocked_pairs": 41,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            250
+          ],
+          "exact_exposed_published_xg": "0.15471",
+          "observed_flagged_mp_ids": [
+            250
+          ],
+          "observed_flagged_published_xg": "0.15471",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            250
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.15471",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.15471",
+            "0.84529"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.2389",
+        "3.7611"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-0.92948",
+        "3.07052"
+      ],
+      "diagnostic_sha256": "e591620e49aef6f4a85d43861394e839bae2de2817b30b78f8a41f42f7d657bc",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020451,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_STRUCTURAL_LABEL_SHADOW_ONLY",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "NYR",
+          "published_reg_xg_observed": "3.33511",
+          "published_mp_attempts": 42,
+          "official_pbp_unblocked_attempts": 42,
+          "exact_unique_unblocked_pairs": 42,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            109,
+            175
+          ],
+          "exact_exposed_published_xg": "0.07465",
+          "observed_flagged_mp_ids": [
+            109,
+            175
+          ],
+          "observed_flagged_published_xg": "0.07465",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            109,
+            175
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.07465",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.07465",
+            "1.92535"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "SJS",
+          "published_reg_xg_observed": "3.39272",
+          "published_mp_attempts": 39,
+          "official_pbp_unblocked_attempts": 39,
+          "exact_unique_unblocked_pairs": 39,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            257
+          ],
+          "exact_exposed_published_xg": "0.0222",
+          "observed_flagged_mp_ids": [
+            257
+          ],
+          "observed_flagged_published_xg": "0.0222",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            257
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.0222",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.0222",
+            "0.9778"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.09685",
+        "2.90315"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-1.05245",
+        "1.94755"
+      ],
+      "diagnostic_sha256": "ddda966dae3f9e81b860b1f439ae4c939a7a88171a3d24469ef624e7339bddde",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020452,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "MP_UNMATCHED_REG_EVENT",
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "PHI",
+          "published_reg_xg_observed": "4.44163",
+          "published_mp_attempts": 50,
+          "official_pbp_unblocked_attempts": 49,
+          "exact_unique_unblocked_pairs": 49,
+          "mp_without_exact_unblocked_match_ids": [
+            63
+          ],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0.04175",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [
+            63
+          ],
+          "observed_flagged_published_xg": "0.04175",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            63
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.04175",
+          "count_alignment_only_conditional_delta_interval": [
+            "-0.04175",
+            "-0.04175"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.04175",
+            "-0.04175"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "NYI",
+          "published_reg_xg_observed": "2.10768",
+          "published_mp_attempts": 30,
+          "official_pbp_unblocked_attempts": 31,
+          "exact_unique_unblocked_pairs": 30,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [
+            1141
+          ],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "1"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "1"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.04175",
+        "0.95825"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-1.04175",
+        "-0.04175"
+      ],
+      "diagnostic_sha256": "1c07fb586040f9cd4217576682f5722a7951cfee47099fbd3ea8a70ffb6e7439",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020458,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_STRUCTURAL_LABEL_SHADOW_ONLY",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "VGK",
+          "published_reg_xg_observed": "3.63308",
+          "published_mp_attempts": 50,
+          "official_pbp_unblocked_attempts": 50,
+          "exact_unique_unblocked_pairs": 50,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            129,
+            275
+          ],
+          "exact_exposed_published_xg": "0.0227",
+          "observed_flagged_mp_ids": [
+            129,
+            275
+          ],
+          "observed_flagged_published_xg": "0.0227",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            129,
+            275
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.0227",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.0227",
+            "1.9773"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "UTA",
+          "published_reg_xg_observed": "2.44603",
+          "published_mp_attempts": 42,
+          "official_pbp_unblocked_attempts": 42,
+          "exact_unique_unblocked_pairs": 42,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.0227",
+        "1.9773"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-0.0227",
+        "1.9773"
+      ],
+      "diagnostic_sha256": "a5bf847c382745ea687d6272633827eb3452cdf2e6bc535b484265f7cf959ee9",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020459,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_STRUCTURAL_LABEL_SHADOW_ONLY",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "LAK",
+          "published_reg_xg_observed": "1.71611",
+          "published_mp_attempts": 36,
+          "official_pbp_unblocked_attempts": 36,
+          "exact_unique_unblocked_pairs": 36,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "MIN",
+          "published_reg_xg_observed": "4.48619",
+          "published_mp_attempts": 46,
+          "official_pbp_unblocked_attempts": 46,
+          "exact_unique_unblocked_pairs": 46,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            211
+          ],
+          "exact_exposed_published_xg": "0.00941",
+          "observed_flagged_mp_ids": [
+            211
+          ],
+          "observed_flagged_published_xg": "0.00941",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            211
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.00941",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.00941",
+            "0.99059"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.00941",
+        "0.99059"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-0.99059",
+        "0.00941"
+      ],
+      "diagnostic_sha256": "143b2cd980267e6e71a25e750d140138d33ab8ce5e78bca8053a6393c9d5b990",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020462,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "MP_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "VAN",
+          "published_reg_xg_observed": "3.30719",
+          "published_mp_attempts": 43,
+          "official_pbp_unblocked_attempts": 43,
+          "exact_unique_unblocked_pairs": 43,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            166
+          ],
+          "exact_exposed_published_xg": "0.01491",
+          "observed_flagged_mp_ids": [
+            166
+          ],
+          "observed_flagged_published_xg": "0.01491",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            166
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.01491",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.01491",
+            "0.98509"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "BUF",
+          "published_reg_xg_observed": "2.34974",
+          "published_mp_attempts": 27,
+          "official_pbp_unblocked_attempts": 26,
+          "exact_unique_unblocked_pairs": 26,
+          "mp_without_exact_unblocked_match_ids": [
+            23
+          ],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0.02227",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [
+            23
+          ],
+          "observed_flagged_published_xg": "0.02227",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            23
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.02227",
+          "count_alignment_only_conditional_delta_interval": [
+            "-0.02227",
+            "-0.02227"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.02227",
+            "-0.02227"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.03718",
+        "0.96282"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "0.00736",
+        "1.00736"
+      ],
+      "diagnostic_sha256": "f154173919d4baea33999f85bc84fe26a595a7e77a63d86e3c2a28941418fb2c",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020490,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_OFFICIAL_SOURCE_CONFLICT",
+      "reason_codes": [
+        "NHL_OFFICIAL_ENDPOINT_CONFLICT",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "official_endpoint_conflict": true,
+      "scenario_evidence_scope": "PBP_ONLY_OFFICIAL_CONFLICT",
+      "teams": [
+        {
+          "team": "CAR",
+          "published_reg_xg_observed": "6.80172",
+          "published_mp_attempts": 70,
+          "official_pbp_unblocked_attempts": 70,
+          "exact_unique_unblocked_pairs": 70,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            40,
+            166
+          ],
+          "exact_exposed_published_xg": "0.27156",
+          "observed_flagged_mp_ids": [
+            40,
+            166
+          ],
+          "observed_flagged_published_xg": "0.27156",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            40,
+            166
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.27156",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.27156",
+            "1.72844"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "NYR",
+          "published_reg_xg_observed": "1.31445",
+          "published_mp_attempts": 21,
+          "official_pbp_unblocked_attempts": 21,
+          "exact_unique_unblocked_pairs": 21,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.27156",
+        "1.72844"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-0.27156",
+        "1.72844"
+      ],
+      "diagnostic_sha256": "1670037d264fd371f8da4fd3e1fef93d2aa05910df7e04c3648465191e3e5499",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020491,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_OFFICIAL_SOURCE_CONFLICT",
+      "reason_codes": [
+        "NHL_OFFICIAL_ENDPOINT_CONFLICT",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "official_endpoint_conflict": true,
+      "scenario_evidence_scope": "PBP_ONLY_OFFICIAL_CONFLICT",
+      "teams": [
+        {
+          "team": "STL",
+          "published_reg_xg_observed": "2.65231",
+          "published_mp_attempts": 25,
+          "official_pbp_unblocked_attempts": 25,
+          "exact_unique_unblocked_pairs": 25,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            321
+          ],
+          "exact_exposed_published_xg": "0.60509",
+          "observed_flagged_mp_ids": [
+            321
+          ],
+          "observed_flagged_published_xg": "0.60509",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            321
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.60509",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.60509",
+            "0.39491"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "COL",
+          "published_reg_xg_observed": "3.90509",
+          "published_mp_attempts": 69,
+          "official_pbp_unblocked_attempts": 69,
+          "exact_unique_unblocked_pairs": 69,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            45,
+            320
+          ],
+          "exact_exposed_published_xg": "0.28192",
+          "observed_flagged_mp_ids": [
+            45,
+            320
+          ],
+          "observed_flagged_published_xg": "0.28192",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            45,
+            320
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.28192",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.28192",
+            "1.71808"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.88701",
+        "2.11299"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-2.32317",
+        "0.67683"
+      ],
+      "diagnostic_sha256": "48ce284568df5b80604da22bf8cece7f33b1ea08bd6f5d6a1f17ca6b498345df",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020502,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_OFFICIAL_SOURCE_CONFLICT",
+      "reason_codes": [
+        "NHL_OFFICIAL_ENDPOINT_CONFLICT",
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "official_endpoint_conflict": true,
+      "scenario_evidence_scope": "PBP_ONLY_OFFICIAL_CONFLICT",
+      "teams": [
+        {
+          "team": "TBL",
+          "published_reg_xg_observed": "4.11795",
+          "published_mp_attempts": 42,
+          "official_pbp_unblocked_attempts": 43,
+          "exact_unique_unblocked_pairs": 42,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [
+            157
+          ],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "1"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "1"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "BOS",
+          "published_reg_xg_observed": "2.69638",
+          "published_mp_attempts": 34,
+          "official_pbp_unblocked_attempts": 34,
+          "exact_unique_unblocked_pairs": 34,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            295
+          ],
+          "exact_exposed_published_xg": "0.70633",
+          "observed_flagged_mp_ids": [
+            295
+          ],
+          "observed_flagged_published_xg": "0.70633",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            295
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.70633",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.70633",
+            "0.29367"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.70633",
+        "1.29367"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-0.29367",
+        "1.70633"
+      ],
+      "diagnostic_sha256": "76488c4d41d56ea36d46cd0c02103ece2b2cddf66832e21b4f6500401d43bec0",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020517,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "MP_UNMATCHED_REG_EVENT",
+        "NHL_UNMATCHED_REG_EVENT",
+        "PREDECESSOR_FEATURE_DIFFERENCE",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "MIN",
+          "published_reg_xg_observed": "4.07119",
+          "published_mp_attempts": 58,
+          "official_pbp_unblocked_attempts": 58,
+          "exact_unique_unblocked_pairs": 58,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            70
+          ],
+          "exact_exposed_published_xg": "0.02325",
+          "observed_flagged_mp_ids": [
+            70
+          ],
+          "observed_flagged_published_xg": "0.02325",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            70
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.02325",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.02325",
+            "0.97675"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "WPG",
+          "published_reg_xg_observed": "2.26034",
+          "published_mp_attempts": 34,
+          "official_pbp_unblocked_attempts": 34,
+          "exact_unique_unblocked_pairs": 33,
+          "mp_without_exact_unblocked_match_ids": [
+            284
+          ],
+          "nhl_without_exact_unblocked_match_ids": [
+            1002
+          ],
+          "mp_without_exact_unblocked_match_published_xg": "0.03991",
+          "exact_exposed_mp_ids": [
+            204,
+            313,
+            314
+          ],
+          "exact_exposed_published_xg": "0.21947",
+          "observed_flagged_mp_ids": [
+            204,
+            284,
+            313,
+            314
+          ],
+          "observed_flagged_published_xg": "0.25938",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            204,
+            284,
+            313,
+            314
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.25938",
+          "count_alignment_only_conditional_delta_interval": [
+            "-0.03991",
+            "0.96009"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.25938",
+            "3.74062"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.28263",
+        "4.71737"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-3.76387",
+        "1.23613"
+      ],
+      "diagnostic_sha256": "cf5922dc1e48a97a887fbc0608b672f316febbf23d3ac00e81519bc07be4bfd8",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020519,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "TOR",
+          "published_reg_xg_observed": "2.89312",
+          "published_mp_attempts": 28,
+          "official_pbp_unblocked_attempts": 28,
+          "exact_unique_unblocked_pairs": 28,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "VGK",
+          "published_reg_xg_observed": "3.53668",
+          "published_mp_attempts": 43,
+          "official_pbp_unblocked_attempts": 44,
+          "exact_unique_unblocked_pairs": 43,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [
+            758
+          ],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "1"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "1"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "0",
+        "1"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-1",
+        "0"
+      ],
+      "diagnostic_sha256": "253231536c945428252733790f2fedb6436738cc324eb1890a46df4c630f52f2",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020527,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "MP_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "CAR",
+          "published_reg_xg_observed": "3.86601",
+          "published_mp_attempts": 53,
+          "official_pbp_unblocked_attempts": 53,
+          "exact_unique_unblocked_pairs": 53,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "BOS",
+          "published_reg_xg_observed": "1.77273",
+          "published_mp_attempts": 30,
+          "official_pbp_unblocked_attempts": 29,
+          "exact_unique_unblocked_pairs": 29,
+          "mp_without_exact_unblocked_match_ids": [
+            28
+          ],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0.09859",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [
+            28
+          ],
+          "observed_flagged_published_xg": "0.09859",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            28
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.09859",
+          "count_alignment_only_conditional_delta_interval": [
+            "-0.09859",
+            "-0.09859"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.09859",
+            "-0.09859"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.09859",
+        "-0.09859"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "0.09859",
+        "0.09859"
+      ],
+      "diagnostic_sha256": "7e71930ee09fc34cec694611da9751f0b86f9f3ebf62db521f43539ea2987085",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020528,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_STRUCTURAL_LABEL_SHADOW_ONLY",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "NYR",
+          "published_reg_xg_observed": "2.45533",
+          "published_mp_attempts": 46,
+          "official_pbp_unblocked_attempts": 46,
+          "exact_unique_unblocked_pairs": 46,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            286
+          ],
+          "exact_exposed_published_xg": "0.03188",
+          "observed_flagged_mp_ids": [
+            286
+          ],
+          "observed_flagged_published_xg": "0.03188",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            286
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.03188",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.03188",
+            "0.96812"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "CBJ",
+          "published_reg_xg_observed": "2.48908",
+          "published_mp_attempts": 37,
+          "official_pbp_unblocked_attempts": 37,
+          "exact_unique_unblocked_pairs": 37,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            221
+          ],
+          "exact_exposed_published_xg": "0.04326",
+          "observed_flagged_mp_ids": [
+            221
+          ],
+          "observed_flagged_published_xg": "0.04326",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            221
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.04326",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.04326",
+            "0.95674"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.07514",
+        "1.92486"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-0.98862",
+        "1.01138"
+      ],
+      "diagnostic_sha256": "d90eb20737f1c8c91fd75b7dbf8fef498a6ee7a90ac65071514f056820883301",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020529,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_OFFICIAL_SOURCE_CONFLICT",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "MP_UNMATCHED_REG_EVENT",
+        "NHL_OFFICIAL_ENDPOINT_CONFLICT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "official_endpoint_conflict": true,
+      "scenario_evidence_scope": "PBP_ONLY_OFFICIAL_CONFLICT",
+      "teams": [
+        {
+          "team": "TOR",
+          "published_reg_xg_observed": "2.69828",
+          "published_mp_attempts": 41,
+          "official_pbp_unblocked_attempts": 41,
+          "exact_unique_unblocked_pairs": 41,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            102,
+            252,
+            265
+          ],
+          "exact_exposed_published_xg": "0.19936",
+          "observed_flagged_mp_ids": [
+            102,
+            252,
+            265
+          ],
+          "observed_flagged_published_xg": "0.19936",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            102,
+            252,
+            265
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.19936",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.19936",
+            "2.80064"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "ANA",
+          "published_reg_xg_observed": "3.32729",
+          "published_mp_attempts": 51,
+          "official_pbp_unblocked_attempts": 50,
+          "exact_unique_unblocked_pairs": 50,
+          "mp_without_exact_unblocked_match_ids": [
+            123
+          ],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0.0033",
+          "exact_exposed_mp_ids": [
+            120
+          ],
+          "exact_exposed_published_xg": "0.10842",
+          "observed_flagged_mp_ids": [
+            120,
+            123
+          ],
+          "observed_flagged_published_xg": "0.11172",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            120,
+            123
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.11172",
+          "count_alignment_only_conditional_delta_interval": [
+            "-0.0033",
+            "-0.0033"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.11172",
+            "0.88828"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.31108",
+        "3.68892"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-1.08764",
+        "2.91236"
+      ],
+      "diagnostic_sha256": "1e7cebbfc4e099ef42066b3ee6213fcb21db1e4116bb4b8fbb26b6dded9aeb68",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020530,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_OFFICIAL_SOURCE_CONFLICT",
+      "reason_codes": [
+        "NHL_OFFICIAL_ENDPOINT_CONFLICT",
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "official_endpoint_conflict": true,
+      "scenario_evidence_scope": "PBP_ONLY_OFFICIAL_CONFLICT",
+      "teams": [
+        {
+          "team": "STL",
+          "published_reg_xg_observed": "2.78374",
+          "published_mp_attempts": 34,
+          "official_pbp_unblocked_attempts": 34,
+          "exact_unique_unblocked_pairs": 34,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            76
+          ],
+          "exact_exposed_published_xg": "0.21007",
+          "observed_flagged_mp_ids": [
+            76
+          ],
+          "observed_flagged_published_xg": "0.21007",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            76
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.21007",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.21007",
+            "0.78993"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "TBL",
+          "published_reg_xg_observed": "2.87766",
+          "published_mp_attempts": 45,
+          "official_pbp_unblocked_attempts": 46,
+          "exact_unique_unblocked_pairs": 45,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [
+            1341
+          ],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            159
+          ],
+          "exact_exposed_published_xg": "0.73442",
+          "observed_flagged_mp_ids": [
+            159
+          ],
+          "observed_flagged_published_xg": "0.73442",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            159
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.73442",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "1"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.73442",
+            "1.26558"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.94449",
+        "2.05551"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-1.47565",
+        "1.52435"
+      ],
+      "diagnostic_sha256": "1452b2e9620e0ecb3425b167794a0edf92d741a95a95495b737b65bb4bb854ec",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020531,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "MP_UNMATCHED_REG_EVENT",
+        "NHL_UNMATCHED_REG_EVENT",
+        "PREDECESSOR_FEATURE_DIFFERENCE",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "OTT",
+          "published_reg_xg_observed": "2.93396",
+          "published_mp_attempts": 34,
+          "official_pbp_unblocked_attempts": 35,
+          "exact_unique_unblocked_pairs": 34,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [
+            152
+          ],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            51,
+            52
+          ],
+          "exact_exposed_published_xg": "0.21218",
+          "observed_flagged_mp_ids": [
+            51,
+            52
+          ],
+          "observed_flagged_published_xg": "0.21218",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            51,
+            52
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.21218",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "1"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.21218",
+            "2.78782"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "BUF",
+          "published_reg_xg_observed": "2.73125",
+          "published_mp_attempts": 37,
+          "official_pbp_unblocked_attempts": 37,
+          "exact_unique_unblocked_pairs": 36,
+          "mp_without_exact_unblocked_match_ids": [
+            90
+          ],
+          "nhl_without_exact_unblocked_match_ids": [
+            942
+          ],
+          "mp_without_exact_unblocked_match_published_xg": "0.05959",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [
+            90
+          ],
+          "observed_flagged_published_xg": "0.05959",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            90
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.05959",
+          "count_alignment_only_conditional_delta_interval": [
+            "-0.05959",
+            "0.94041"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.05959",
+            "0.94041"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.27177",
+        "3.72823"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-1.15259",
+        "2.84741"
+      ],
+      "diagnostic_sha256": "85ec576d32c3ccdf3944b47b74d429a56b4d02e0d3aa5471e23b399d6690c7a4",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020533,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "MP_UNMATCHED_REG_EVENT",
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "MTL",
+          "published_reg_xg_observed": "2.82188",
+          "published_mp_attempts": 34,
+          "official_pbp_unblocked_attempts": 34,
+          "exact_unique_unblocked_pairs": 34,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "EDM",
+          "published_reg_xg_observed": "2.34698",
+          "published_mp_attempts": 37,
+          "official_pbp_unblocked_attempts": 38,
+          "exact_unique_unblocked_pairs": 36,
+          "mp_without_exact_unblocked_match_ids": [
+            252
+          ],
+          "nhl_without_exact_unblocked_match_ids": [
+            156,
+            822
+          ],
+          "mp_without_exact_unblocked_match_published_xg": "0.04836",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [
+            252
+          ],
+          "observed_flagged_published_xg": "0.04836",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            252
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.04836",
+          "count_alignment_only_conditional_delta_interval": [
+            "-0.04836",
+            "1.95164"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.04836",
+            "1.95164"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.04836",
+        "1.95164"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-1.95164",
+        "0.04836"
+      ],
+      "diagnostic_sha256": "f6b32894b57bc69a6c4b05c8f803dbe487cfdc5dba1629fb3d72b97ace903e13",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020540,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_STRUCTURAL_LABEL_SHADOW_ONLY",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "PIT",
+          "published_reg_xg_observed": "3.13365",
+          "published_mp_attempts": 34,
+          "official_pbp_unblocked_attempts": 34,
+          "exact_unique_unblocked_pairs": 34,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            133
+          ],
+          "exact_exposed_published_xg": "0.14118",
+          "observed_flagged_mp_ids": [
+            133
+          ],
+          "observed_flagged_published_xg": "0.14118",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            133
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.14118",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.14118",
+            "0.85882"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "TBL",
+          "published_reg_xg_observed": "2.61866",
+          "published_mp_attempts": 38,
+          "official_pbp_unblocked_attempts": 38,
+          "exact_unique_unblocked_pairs": 38,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            113
+          ],
+          "exact_exposed_published_xg": "0.18014",
+          "observed_flagged_mp_ids": [
+            113
+          ],
+          "observed_flagged_published_xg": "0.18014",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            113
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.18014",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.18014",
+            "0.81986"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.32132",
+        "1.67868"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-0.96104",
+        "1.03896"
+      ],
+      "diagnostic_sha256": "9f3132055a4a53d56214735d91652ef42a0067d6361a362db1f17423c1986b94",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020542,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_STRUCTURAL_LABEL_SHADOW_ONLY",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "OT_EVENT_DIFFERENCE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "STL",
+          "published_reg_xg_observed": "2.64563",
+          "published_mp_attempts": 44,
+          "official_pbp_unblocked_attempts": 44,
+          "exact_unique_unblocked_pairs": 44,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            91
+          ],
+          "exact_exposed_published_xg": "0.00437",
+          "observed_flagged_mp_ids": [
+            91
+          ],
+          "observed_flagged_published_xg": "0.00437",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            91
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.00437",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.00437",
+            "0.99563"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "WPG",
+          "published_reg_xg_observed": "2.71616",
+          "published_mp_attempts": 45,
+          "official_pbp_unblocked_attempts": 45,
+          "exact_unique_unblocked_pairs": 45,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            153,
+            231
+          ],
+          "exact_exposed_published_xg": "0.58132",
+          "observed_flagged_mp_ids": [
+            153,
+            231
+          ],
+          "observed_flagged_published_xg": "0.58132",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            153,
+            231
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.58132",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.58132",
+            "1.41868"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.58569",
+        "2.41431"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-1.42305",
+        "1.57695"
+      ],
+      "diagnostic_sha256": "a6e2289e78f81292a466cabe44218f241c1aa1823465bb2575a3d24636f55b70",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020547,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "PHI",
+          "published_reg_xg_observed": "4.21427",
+          "published_mp_attempts": 39,
+          "official_pbp_unblocked_attempts": 39,
+          "exact_unique_unblocked_pairs": 39,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            190
+          ],
+          "exact_exposed_published_xg": "0.15771",
+          "observed_flagged_mp_ids": [
+            190
+          ],
+          "observed_flagged_published_xg": "0.15771",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            190
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.15771",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.15771",
+            "0.84229"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "NYR",
+          "published_reg_xg_observed": "2.21641",
+          "published_mp_attempts": 44,
+          "official_pbp_unblocked_attempts": 45,
+          "exact_unique_unblocked_pairs": 44,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [
+            1099
+          ],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "1"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "1"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.15771",
+        "1.84229"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-1.15771",
+        "0.84229"
+      ],
+      "diagnostic_sha256": "35a2682db35dfc9124c711c2dd7f99d9eb9ad4adee78220fb211730bb8ce193b",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020554,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "MP_UNMATCHED_REG_EVENT",
+        "NEAR_IDENTITY_HYPOTHESIS",
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "PIT",
+          "published_reg_xg_observed": "2.27147",
+          "published_mp_attempts": 21,
+          "official_pbp_unblocked_attempts": 22,
+          "exact_unique_unblocked_pairs": 21,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [
+            959
+          ],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "1"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "1"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "LAK",
+          "published_reg_xg_observed": "5.06395",
+          "published_mp_attempts": 65,
+          "official_pbp_unblocked_attempts": 65,
+          "exact_unique_unblocked_pairs": 63,
+          "mp_without_exact_unblocked_match_ids": [
+            113,
+            266
+          ],
+          "nhl_without_exact_unblocked_match_ids": [
+            111,
+            982
+          ],
+          "mp_without_exact_unblocked_match_published_xg": "0.02159",
+          "exact_exposed_mp_ids": [
+            265,
+            302
+          ],
+          "exact_exposed_published_xg": "0.15407",
+          "observed_flagged_mp_ids": [
+            113,
+            265,
+            266,
+            302
+          ],
+          "observed_flagged_published_xg": "0.17566",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            113,
+            265,
+            266,
+            302
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.17566",
+          "count_alignment_only_conditional_delta_interval": [
+            "-0.02159",
+            "1.97841"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.17566",
+            "3.82434"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.17566",
+        "4.82434"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-3.82434",
+        "1.17566"
+      ],
+      "diagnostic_sha256": "99fffdbda975b1e7fcc7a913a7f9eb4d299492783304c01f8ece903e3290a703",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020565,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "MP_UNMATCHED_REG_EVENT",
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "COL",
+          "published_reg_xg_observed": "3.38705",
+          "published_mp_attempts": 42,
+          "official_pbp_unblocked_attempts": 42,
+          "exact_unique_unblocked_pairs": 41,
+          "mp_without_exact_unblocked_match_ids": [
+            231
+          ],
+          "nhl_without_exact_unblocked_match_ids": [
+            152
+          ],
+          "mp_without_exact_unblocked_match_published_xg": "0.00224",
+          "exact_exposed_mp_ids": [
+            214
+          ],
+          "exact_exposed_published_xg": "0.14574",
+          "observed_flagged_mp_ids": [
+            214,
+            231
+          ],
+          "observed_flagged_published_xg": "0.14798",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            214,
+            231
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.14798",
+          "count_alignment_only_conditional_delta_interval": [
+            "-0.00224",
+            "0.99776"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.14798",
+            "1.85202"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "CAR",
+          "published_reg_xg_observed": "3.93599",
+          "published_mp_attempts": 49,
+          "official_pbp_unblocked_attempts": 49,
+          "exact_unique_unblocked_pairs": 49,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.14798",
+        "1.85202"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-0.14798",
+        "1.85202"
+      ],
+      "diagnostic_sha256": "b8ff4a22b15962f72c2670296fb1493104eb47157d8c6b0146e5b1e398cfad68",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020572,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_OFFICIAL_SOURCE_CONFLICT",
+      "reason_codes": [
+        "NHL_OFFICIAL_ENDPOINT_CONFLICT",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "official_endpoint_conflict": true,
+      "scenario_evidence_scope": "PBP_ONLY_OFFICIAL_CONFLICT",
+      "teams": [
+        {
+          "team": "CBJ",
+          "published_reg_xg_observed": "2.36859",
+          "published_mp_attempts": 42,
+          "official_pbp_unblocked_attempts": 42,
+          "exact_unique_unblocked_pairs": 42,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            131
+          ],
+          "exact_exposed_published_xg": "0.01631",
+          "observed_flagged_mp_ids": [
+            131
+          ],
+          "observed_flagged_published_xg": "0.01631",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            131
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.01631",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.01631",
+            "0.98369"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "LAK",
+          "published_reg_xg_observed": "3.94637",
+          "published_mp_attempts": 52,
+          "official_pbp_unblocked_attempts": 52,
+          "exact_unique_unblocked_pairs": 52,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.01631",
+        "0.98369"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-0.01631",
+        "0.98369"
+      ],
+      "diagnostic_sha256": "892cfa9e6b7522ffc2e0b6d2698d69729618d15605c36c642cd328439c966c6a",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020588,
+      "cohort": "original_rejected",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "VAN",
+          "published_reg_xg_observed": "2.61351",
+          "published_mp_attempts": 24,
+          "official_pbp_unblocked_attempts": 25,
+          "exact_unique_unblocked_pairs": 24,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [
+            1151
+          ],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            45
+          ],
+          "exact_exposed_published_xg": "0.06014",
+          "observed_flagged_mp_ids": [
+            45
+          ],
+          "observed_flagged_published_xg": "0.06014",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            45
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.06014",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "1"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.06014",
+            "1.93986"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "UTA",
+          "published_reg_xg_observed": "2.92518",
+          "published_mp_attempts": 52,
+          "official_pbp_unblocked_attempts": 52,
+          "exact_unique_unblocked_pairs": 52,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [
+            97,
+            278,
+            279
+          ],
+          "exact_exposed_published_xg": "0.2427",
+          "observed_flagged_mp_ids": [
+            97,
+            278,
+            279
+          ],
+          "observed_flagged_published_xg": "0.2427",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            97,
+            278,
+            279
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.2427",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.2427",
+            "2.7573"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.30284",
+        "4.69716"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-2.81744",
+        "2.18256"
+      ],
+      "diagnostic_sha256": "248bce4790e3199b7bc8cdeb4ed66759b64c9ea3f5430347173a971ac57f378d",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020612,
+      "cohort": "recent_verified_control",
+      "diagnostic_route": "HOLD_NO_DISCREPANCY_OBSERVED",
+      "reason_codes": [],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "CHI",
+          "published_reg_xg_observed": "3.29047",
+          "published_mp_attempts": 43,
+          "official_pbp_unblocked_attempts": 43,
+          "exact_unique_unblocked_pairs": 43,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "PHI",
+          "published_reg_xg_observed": "1.90011",
+          "published_mp_attempts": 36,
+          "official_pbp_unblocked_attempts": 36,
+          "exact_unique_unblocked_pairs": 36,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "0",
+        "0"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "0",
+        "0"
+      ],
+      "diagnostic_sha256": "7d67bd35bc219d77fccf9303b8cccd1c27970056ca8d776186a99f16a3cd6255",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020613,
+      "cohort": "recent_verified_control",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "REG_SOG_RESIDUAL_AFTER_LABEL_SHADOW"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "CBJ",
+          "published_reg_xg_observed": "2.35141",
+          "published_mp_attempts": 40,
+          "official_pbp_unblocked_attempts": 41,
+          "exact_unique_unblocked_pairs": 40,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [
+            1141
+          ],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "1"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "1"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "EDM",
+          "published_reg_xg_observed": "2.38141",
+          "published_mp_attempts": 43,
+          "official_pbp_unblocked_attempts": 43,
+          "exact_unique_unblocked_pairs": 43,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "0",
+        "1"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "0",
+        "1"
+      ],
+      "diagnostic_sha256": "9a1529109280aa1f622139a6f6e0c99c42ea80cfc68f002dc5d8eefcb07242e1",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020614,
+      "cohort": "recent_verified_control",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "MP_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE"
+      ],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "STL",
+          "published_reg_xg_observed": "3.08308",
+          "published_mp_attempts": 47,
+          "official_pbp_unblocked_attempts": 46,
+          "exact_unique_unblocked_pairs": 46,
+          "mp_without_exact_unblocked_match_ids": [
+            304
+          ],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0.0782",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [
+            304
+          ],
+          "observed_flagged_published_xg": "0.0782",
+          "observed_exposure_or_coverage_union_mp_ids": [
+            304
+          ],
+          "observed_exposure_or_coverage_union_xg": "0.0782",
+          "count_alignment_only_conditional_delta_interval": [
+            "-0.0782",
+            "-0.0782"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "-0.0782",
+            "-0.0782"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "NYR",
+          "published_reg_xg_observed": "2.67518",
+          "published_mp_attempts": 34,
+          "official_pbp_unblocked_attempts": 34,
+          "exact_unique_unblocked_pairs": 34,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "-0.0782",
+        "-0.0782"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "-0.0782",
+        "-0.0782"
+      ],
+      "diagnostic_sha256": "a36965df0df4d5343a0067299ce509de760b133cd4aa49e8361ffb4af324d404",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020615,
+      "cohort": "recent_verified_control",
+      "diagnostic_route": "HOLD_NO_DISCREPANCY_OBSERVED",
+      "reason_codes": [],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "MTL",
+          "published_reg_xg_observed": "2.92982",
+          "published_mp_attempts": 44,
+          "official_pbp_unblocked_attempts": 44,
+          "exact_unique_unblocked_pairs": 44,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "DAL",
+          "published_reg_xg_observed": "2.87729",
+          "published_mp_attempts": 30,
+          "official_pbp_unblocked_attempts": 30,
+          "exact_unique_unblocked_pairs": 30,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "0",
+        "0"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "0",
+        "0"
+      ],
+      "diagnostic_sha256": "e725de22f023fec08afa15cc142bf17c4d78d96105e19f288226015b57b368bd",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020616,
+      "cohort": "recent_verified_control",
+      "diagnostic_route": "HOLD_NO_DISCREPANCY_OBSERVED",
+      "reason_codes": [],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "NJD",
+          "published_reg_xg_observed": "3.394383",
+          "published_mp_attempts": 54,
+          "official_pbp_unblocked_attempts": 54,
+          "exact_unique_unblocked_pairs": 54,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "BOS",
+          "published_reg_xg_observed": "1.94361",
+          "published_mp_attempts": 25,
+          "official_pbp_unblocked_attempts": 25,
+          "exact_unique_unblocked_pairs": 25,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "0",
+        "0"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "0",
+        "0"
+      ],
+      "diagnostic_sha256": "42d59a50ffbb04a77b5d15fa66bd0063736060eba40f14e9de2eaf4406f2516f",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020617,
+      "cohort": "recent_verified_control",
+      "diagnostic_route": "HOLD_NO_DISCREPANCY_OBSERVED",
+      "reason_codes": [],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "NYI",
+          "published_reg_xg_observed": "3.16568",
+          "published_mp_attempts": 40,
+          "official_pbp_unblocked_attempts": 40,
+          "exact_unique_unblocked_pairs": 40,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "OTT",
+          "published_reg_xg_observed": "2.99766",
+          "published_mp_attempts": 43,
+          "official_pbp_unblocked_attempts": 43,
+          "exact_unique_unblocked_pairs": 43,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "0",
+        "0"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "0",
+        "0"
+      ],
+      "diagnostic_sha256": "cfde5c2c8a6ea6891b0366f9ffb1a4b32078bd43e89de848dc2f65904dbba0f4",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    },
+    {
+      "game": 2026020618,
+      "cohort": "recent_verified_control",
+      "diagnostic_route": "HOLD_NO_DISCREPANCY_OBSERVED",
+      "reason_codes": [],
+      "official_endpoint_conflict": false,
+      "scenario_evidence_scope": "PBP_EVENT_UNIVERSE_CONDITIONAL",
+      "teams": [
+        {
+          "team": "ANA",
+          "published_reg_xg_observed": "2.10812",
+          "published_mp_attempts": 34,
+          "official_pbp_unblocked_attempts": 34,
+          "exact_unique_unblocked_pairs": 34,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        },
+        {
+          "team": "COL",
+          "published_reg_xg_observed": "3.72077",
+          "published_mp_attempts": 55,
+          "official_pbp_unblocked_attempts": 55,
+          "exact_unique_unblocked_pairs": 55,
+          "mp_without_exact_unblocked_match_ids": [],
+          "nhl_without_exact_unblocked_match_ids": [],
+          "mp_without_exact_unblocked_match_published_xg": "0",
+          "exact_exposed_mp_ids": [],
+          "exact_exposed_published_xg": "0",
+          "observed_flagged_mp_ids": [],
+          "observed_flagged_published_xg": "0",
+          "observed_exposure_or_coverage_union_mp_ids": [],
+          "observed_exposure_or_coverage_union_xg": "0",
+          "count_alignment_only_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "count_alignment_plus_flagged_exact_rescore_conditional_delta_interval": [
+            "0",
+            "0"
+          ],
+          "corrected_xg": null
+        }
+      ],
+      "game_total_delta_interval_conditional": [
+        "0",
+        "0"
+      ],
+      "home_minus_away_delta_interval_conditional": [
+        "0",
+        "0"
+      ],
+      "diagnostic_sha256": "32fccc6acd79a94f015b551e7b4e65e4d3c41f46b8a124d88154bce4bfb6cb14",
+      "corrected_xg": null,
+      "eligible_for_production": false,
+      "auto_accept": false
+    }
+  ],
+  "corrected_xg": null,
+  "new_accepted": 0,
+  "production_approved": false,
+  "source_requests": 0,
+  "odds_papi_credits": 0
+}

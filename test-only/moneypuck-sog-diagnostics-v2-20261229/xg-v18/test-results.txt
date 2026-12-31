@@ -1,0 +1,19 @@
+test_block_excluded_even_exact (__main__.Tests.test_block_excluded_even_exact) ... ok
+test_cohorts_and_seals (__main__.Tests.test_cohorts_and_seals) ... ok
+test_csv_rows (__main__.Tests.test_csv_rows) ... ok
+test_difference_interval (__main__.Tests.test_difference_interval) ... ok
+test_every_team_partition (__main__.Tests.test_every_team_partition) ... ok
+test_exact_decimal_interval (__main__.Tests.test_exact_decimal_interval) ... ok
+test_near_not_promoted_and_no_double_count (__main__.Tests.test_near_not_promoted_and_no_double_count) ... ok
+test_negative_not_valid (__main__.Tests.test_negative_not_valid) ... ok
+test_nine_no_count_change_but_uncertainty (__main__.Tests.test_nine_no_count_change_but_uncertainty) ... ok
+test_no_production_or_imputation (__main__.Tests.test_no_production_or_imputation) ... ok
+test_observed_exposures (__main__.Tests.test_observed_exposures) ... ok
+test_official_conflict_not_ground_truth (__main__.Tests.test_official_conflict_not_ground_truth) ... ok
+test_tampered_sidecar (__main__.Tests.test_tampered_sidecar) ... ok
+test_zero (__main__.Tests.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.018s
+
+OK
