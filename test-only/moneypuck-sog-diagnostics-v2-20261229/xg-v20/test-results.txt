@@ -1,0 +1,19 @@
+test_41_exact_denominator (__main__.Tests.test_41_exact_denominator) ... ok
+test_all_blank_still_valid_published_score (__main__.Tests.test_all_blank_still_valid_published_score) ... ok
+test_coarse_key_ignores_outcome_and_xg (__main__.Tests.test_coarse_key_ignores_outcome_and_xg) ... ok
+test_nine_route_counts (__main__.Tests.test_nine_route_counts) ... ok
+test_nine_specific_special_types (__main__.Tests.test_nine_specific_special_types) ... ok
+test_no_approval (__main__.Tests.test_no_approval) ... ok
+test_no_donor_support (__main__.Tests.test_no_donor_support) ... ok
+test_no_target_outcome_or_xg_used_in_donor_fields (__main__.Tests.test_no_target_outcome_or_xg_used_in_donor_fields) ... ok
+test_observed_vocabulary (__main__.Tests.test_observed_vocabulary) ... ok
+test_population (__main__.Tests.test_population) ... ok
+test_predecessor_candidates (__main__.Tests.test_predecessor_candidates) ... ok
+test_prior_pin (__main__.Tests.test_prior_pin) ... ok
+test_special_types_all_blank_41 (__main__.Tests.test_special_types_all_blank_41) ... ok
+test_type_candidate_not_mapped_or_scored (__main__.Tests.test_type_candidate_not_mapped_or_scored) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.004s
+
+OK

@@ -1,0 +1,1056 @@
+{
+  "schema": "NHL-MP-TYPE-ENCODING-AND-REPAIR-FEASIBILITY-TEST-ONLY-v1",
+  "scope": "TEST_ONLY",
+  "v14_sha256": "56f50d2c35d033033cd0326f2447c9a59eab869b04010232312e3adfea69dd56",
+  "v19_sha256": "60b17563beaa332b5fdefedf85a2d013f08cee4c9b33fb4a033e10d1814879ce",
+  "source_fresh_archive_sha256": "5f68e9ef19789d129946284780619df32fb81e4bf09668c002f8416a9b943299",
+  "source_original_artifact_sha256": "6cf6bc7289cca90a6350b2814f6b841f99a3640b2dd296f08ebc3a76286249f1",
+  "v14_replay_count": 41,
+  "official_documentation": {
+    "method_url": "https://www.moneypuck.com/about.htm",
+    "data_url": "https://moneypuck.com/data.htm",
+    "model_rebuilt_for": "2026-2027",
+    "model_type": "gradient boosting",
+    "shot_type_and_preceding_event_documented": true,
+    "exact_trained_model_and_preprocessing_available_in_reviewed_sources": false,
+    "data_dictionary_accessible_in_review": false
+  },
+  "observed_vocabulary": {
+    "all_season_shot_type_counts": {
+      "WRIST": 21891,
+      "SNAP": 14501,
+      "BACK": 3818,
+      "TIP": 5327,
+      "SLAP": 5972,
+      "": 609,
+      "WRAP": 309,
+      "DEFL": 919
+    },
+    "all_season_reg_shot_type_counts": {
+      "WRIST": 21541,
+      "SNAP": 14291,
+      "BACK": 3744,
+      "TIP": 5286,
+      "SLAP": 5903,
+      "": 605,
+      "WRAP": 308,
+      "DEFL": 910
+    },
+    "all_season_games_with_type": {
+      "WRIST": 634,
+      "SNAP": 637,
+      "BACK": 639,
+      "TIP": 638,
+      "SLAP": 638,
+      "": 356,
+      "WRAP": 248,
+      "DEFL": 472
+    },
+    "all_blank_rows_with_published_valid_xg": 609,
+    "all_blank_published_xg_sum": "69.315476",
+    "donor_reg_rows_excluding_all_41": 49204,
+    "donor_distinct_games": 598,
+    "observed_exact_candidate_fields": [
+      "arenaAdjustedShotDistance",
+      "arenaAdjustedXCord",
+      "arenaAdjustedXCordABS",
+      "arenaAdjustedYCord",
+      "arenaAdjustedYCordAbs",
+      "awayEmptyNet",
+      "awaySkatersOnIce",
+      "defendingTeamAverageTimeOnIce",
+      "defendingTeamAverageTimeOnIceOfDefencemen",
+      "defendingTeamAverageTimeOnIceOfDefencemenSinceFaceoff",
+      "defendingTeamAverageTimeOnIceOfForwards",
+      "defendingTeamAverageTimeOnIceOfForwardsSinceFaceoff",
+      "defendingTeamAverageTimeOnIceSinceFaceoff",
+      "defendingTeamMaxTimeOnIce",
+      "defendingTeamMaxTimeOnIceOfDefencemen",
+      "defendingTeamMaxTimeOnIceOfDefencemenSinceFaceoff",
+      "defendingTeamMaxTimeOnIceOfForwards",
+      "defendingTeamMaxTimeOnIceOfForwardsSinceFaceoff",
+      "defendingTeamMaxTimeOnIceSinceFaceoff",
+      "defendingTeamMinTimeOnIce",
+      "defendingTeamMinTimeOnIceOfDefencemen",
+      "defendingTeamMinTimeOnIceOfDefencemenSinceFaceoff",
+      "defendingTeamMinTimeOnIceOfForwards",
+      "defendingTeamMinTimeOnIceOfForwardsSinceFaceoff",
+      "defendingTeamMinTimeOnIceSinceFaceoff",
+      "distanceFromLastEvent",
+      "homeEmptyNet",
+      "homeSkatersOnIce",
+      "isHomeTeam",
+      "lastEventCategory",
+      "lastEventShotAngle",
+      "lastEventShotDistance",
+      "lastEventTeam",
+      "lastEventxCord",
+      "lastEventxCord_adjusted",
+      "lastEventyCord",
+      "lastEventyCord_adjusted",
+      "offWing",
+      "shooterLeftRight",
+      "shooterTimeOnIce",
+      "shooterTimeOnIceSinceFaceoff",
+      "shootingTeamAverageTimeOnIce",
+      "shootingTeamAverageTimeOnIceOfDefencemen",
+      "shootingTeamAverageTimeOnIceOfDefencemenSinceFaceoff",
+      "shootingTeamAverageTimeOnIceOfForwards",
+      "shootingTeamAverageTimeOnIceOfForwardsSinceFaceoff",
+      "shootingTeamAverageTimeOnIceSinceFaceoff",
+      "shootingTeamMaxTimeOnIce",
+      "shootingTeamMaxTimeOnIceOfDefencemen",
+      "shootingTeamMaxTimeOnIceOfDefencemenSinceFaceoff",
+      "shootingTeamMaxTimeOnIceOfForwards",
+      "shootingTeamMaxTimeOnIceOfForwardsSinceFaceoff",
+      "shootingTeamMaxTimeOnIceSinceFaceoff",
+      "shootingTeamMinTimeOnIce",
+      "shootingTeamMinTimeOnIceOfDefencemen",
+      "shootingTeamMinTimeOnIceOfDefencemenSinceFaceoff",
+      "shootingTeamMinTimeOnIceOfForwards",
+      "shootingTeamMinTimeOnIceOfForwardsSinceFaceoff",
+      "shootingTeamMinTimeOnIceSinceFaceoff",
+      "shotAngle",
+      "shotAngleAdjusted",
+      "shotAnglePlusRebound",
+      "shotAnglePlusReboundSpeed",
+      "shotAngleReboundRoyalRoad",
+      "shotDistance",
+      "shotOnEmptyNet",
+      "shotRebound",
+      "shotRush",
+      "shotType",
+      "speedFromLastEvent",
+      "timeSinceFaceoff",
+      "timeSinceLastEvent",
+      "xCordAdjusted",
+      "yCordAdjusted"
+    ],
+    "support": {
+      "2026020445:26": {
+        "before_exact": {
+          "rows": 0,
+          "distinct_games": 0
+        },
+        "after_exact": {
+          "rows": 0,
+          "distinct_games": 0
+        },
+        "before_coarse": {
+          "rows": 0,
+          "distinct_games": 0
+        },
+        "after_coarse": {
+          "rows": 0,
+          "distinct_games": 0
+        }
+      },
+      "2026020447:294": {
+        "before_exact": {
+          "rows": 0,
+          "distinct_games": 0
+        },
+        "after_exact": {
+          "rows": 0,
+          "distinct_games": 0
+        },
+        "before_coarse": {
+          "rows": 2,
+          "distinct_games": 2
+        },
+        "after_coarse": {
+          "rows": 0,
+          "distinct_games": 0
+        }
+      }
+    }
+  },
+  "exact_shot_type_cross_tab": {
+    "REG_41": {
+      "<missing>": {
+        "<blank>": 6
+      },
+      "backhand": {
+        "BACK": 228
+      },
+      "bat": {
+        "<blank>": 10
+      },
+      "between-legs": {
+        "<blank>": 3
+      },
+      "deflected": {
+        "<blank>": 1,
+        "DEFL": 59,
+        "TIP": 1
+      },
+      "poke": {
+        "<blank>": 8
+      },
+      "slap": {
+        "SLAP": 377
+      },
+      "snap": {
+        "SNAP": 899
+      },
+      "tip-in": {
+        "TIP": 348
+      },
+      "wrap-around": {
+        "WRAP": 18
+      },
+      "wrist": {
+        "WRIST": 1407
+      }
+    },
+    "REG_original_rejected": {
+      "<missing>": {
+        "<blank>": 6
+      },
+      "backhand": {
+        "BACK": 193
+      },
+      "bat": {
+        "<blank>": 10
+      },
+      "between-legs": {
+        "<blank>": 3
+      },
+      "deflected": {
+        "<blank>": 1,
+        "DEFL": 46,
+        "TIP": 1
+      },
+      "poke": {
+        "<blank>": 8
+      },
+      "slap": {
+        "SLAP": 320
+      },
+      "snap": {
+        "SNAP": 721
+      },
+      "tip-in": {
+        "TIP": 290
+      },
+      "wrap-around": {
+        "WRAP": 15
+      },
+      "wrist": {
+        "WRIST": 1184
+      }
+    },
+    "REG_recent_verified_control": {
+      "backhand": {
+        "BACK": 35
+      },
+      "deflected": {
+        "DEFL": 13
+      },
+      "slap": {
+        "SLAP": 57
+      },
+      "snap": {
+        "SNAP": 178
+      },
+      "tip-in": {
+        "TIP": 58
+      },
+      "wrap-around": {
+        "WRAP": 3
+      },
+      "wrist": {
+        "WRIST": 223
+      }
+    },
+    "REG_NINE": {
+      "backhand": {
+        "BACK": 52
+      },
+      "bat": {
+        "<blank>": 3
+      },
+      "between-legs": {
+        "<blank>": 1
+      },
+      "deflected": {
+        "DEFL": 14
+      },
+      "poke": {
+        "<blank>": 4
+      },
+      "slap": {
+        "SLAP": 104
+      },
+      "snap": {
+        "SNAP": 186
+      },
+      "tip-in": {
+        "TIP": 78
+      },
+      "wrap-around": {
+        "WRAP": 4
+      },
+      "wrist": {
+        "WRIST": 296
+      }
+    },
+    "OT_41": {
+      "backhand": {
+        "BACK": 5
+      },
+      "deflected": {
+        "DEFL": 2
+      },
+      "slap": {
+        "SLAP": 5
+      },
+      "snap": {
+        "SNAP": 20
+      },
+      "tip-in": {
+        "TIP": 3
+      },
+      "wrist": {
+        "WRIST": 34
+      }
+    }
+  },
+  "observed_special_type_41_reg": {
+    "bat": {
+      "<blank>": 10
+    },
+    "between-legs": {
+      "<blank>": 3
+    },
+    "poke": {
+      "<blank>": 8
+    }
+  },
+  "blank_or_special_event_examples": [
+    {
+      "game": 2026020440,
+      "mp_id": 166,
+      "nhl_id": 686,
+      "nhl_type": "between-legs",
+      "mp_type": "",
+      "team": "COL",
+      "published_xg": "0.02134",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020447,
+      "mp_id": 23,
+      "nhl_id": 103,
+      "nhl_type": "bat",
+      "mp_type": "",
+      "team": "UTA",
+      "published_xg": "0.18236",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020450,
+      "mp_id": 117,
+      "nhl_id": 155,
+      "nhl_type": "poke",
+      "mp_type": "",
+      "team": "DET",
+      "published_xg": "0.02073",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020450,
+      "mp_id": 225,
+      "nhl_id": 159,
+      "nhl_type": "poke",
+      "mp_type": "",
+      "team": "DET",
+      "published_xg": "0.05848",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020458,
+      "mp_id": 275,
+      "nhl_id": 946,
+      "nhl_type": "poke",
+      "mp_type": "",
+      "team": "VGK",
+      "published_xg": "0.01496",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020490,
+      "mp_id": 40,
+      "nhl_id": 211,
+      "nhl_type": null,
+      "mp_type": "",
+      "team": "CAR",
+      "published_xg": "0.17148",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020490,
+      "mp_id": 166,
+      "nhl_id": 634,
+      "nhl_type": "bat",
+      "mp_type": "",
+      "team": "CAR",
+      "published_xg": "0.10008",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020491,
+      "mp_id": 45,
+      "nhl_id": 201,
+      "nhl_type": "poke",
+      "mp_type": "",
+      "team": "COL",
+      "published_xg": "0.23895",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020491,
+      "mp_id": 320,
+      "nhl_id": 308,
+      "nhl_type": "bat",
+      "mp_type": "",
+      "team": "COL",
+      "published_xg": "0.04297",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020491,
+      "mp_id": 321,
+      "nhl_id": 202,
+      "nhl_type": null,
+      "mp_type": "",
+      "team": "STL",
+      "published_xg": "0.60509",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020502,
+      "mp_id": 295,
+      "nhl_id": 753,
+      "nhl_type": null,
+      "mp_type": "",
+      "team": "BOS",
+      "published_xg": "0.70633",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020517,
+      "mp_id": 70,
+      "nhl_id": 253,
+      "nhl_type": "poke",
+      "mp_type": "",
+      "team": "MIN",
+      "published_xg": "0.02325",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020517,
+      "mp_id": 204,
+      "nhl_id": 764,
+      "nhl_type": "bat",
+      "mp_type": "",
+      "team": "WPG",
+      "published_xg": "0.07378",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020528,
+      "mp_id": 286,
+      "nhl_id": 966,
+      "nhl_type": "between-legs",
+      "mp_type": "",
+      "team": "NYR",
+      "published_xg": "0.03188",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020529,
+      "mp_id": 120,
+      "nhl_id": 395,
+      "nhl_type": null,
+      "mp_type": "",
+      "team": "ANA",
+      "published_xg": "0.10842",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020529,
+      "mp_id": 252,
+      "nhl_id": 258,
+      "nhl_type": "bat",
+      "mp_type": "",
+      "team": "TOR",
+      "published_xg": "0.1349",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020530,
+      "mp_id": 76,
+      "nhl_id": 303,
+      "nhl_type": "poke",
+      "mp_type": "",
+      "team": "STL",
+      "published_xg": "0.21007",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020530,
+      "mp_id": 159,
+      "nhl_id": 656,
+      "nhl_type": null,
+      "mp_type": "",
+      "team": "TBL",
+      "published_xg": "0.73442",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020540,
+      "mp_id": 113,
+      "nhl_id": 498,
+      "nhl_type": "poke",
+      "mp_type": "",
+      "team": "TBL",
+      "published_xg": "0.18014",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020542,
+      "mp_id": 91,
+      "nhl_id": 419,
+      "nhl_type": "bat",
+      "mp_type": "",
+      "team": "STL",
+      "published_xg": "0.00437",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020542,
+      "mp_id": 231,
+      "nhl_id": 154,
+      "nhl_type": "bat",
+      "mp_type": "",
+      "team": "WPG",
+      "published_xg": "0.57495",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020547,
+      "mp_id": 190,
+      "nhl_id": 729,
+      "nhl_type": "between-legs",
+      "mp_type": "",
+      "team": "PHI",
+      "published_xg": "0.15771",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020565,
+      "mp_id": 214,
+      "nhl_id": 756,
+      "nhl_type": "deflected",
+      "mp_type": "",
+      "team": "COL",
+      "published_xg": "0.14574",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020572,
+      "mp_id": 131,
+      "nhl_id": 303,
+      "nhl_type": null,
+      "mp_type": "",
+      "team": "CBJ",
+      "published_xg": "0.01631",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020588,
+      "mp_id": 45,
+      "nhl_id": 252,
+      "nhl_type": "bat",
+      "mp_type": "",
+      "team": "VAN",
+      "published_xg": "0.06014",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020588,
+      "mp_id": 97,
+      "nhl_id": 451,
+      "nhl_type": "poke",
+      "mp_type": "",
+      "team": "UTA",
+      "published_xg": "0.13336",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020588,
+      "mp_id": 278,
+      "nhl_id": 956,
+      "nhl_type": "bat",
+      "mp_type": "",
+      "team": "UTA",
+      "published_xg": "0.0627",
+      "cohort": "original_rejected"
+    },
+    {
+      "game": 2026020588,
+      "mp_id": 279,
+      "nhl_id": 957,
+      "nhl_type": "bat",
+      "mp_type": "",
+      "team": "UTA",
+      "published_xg": "0.04664",
+      "cohort": "original_rejected"
+    }
+  ],
+  "nine_route_counts": {
+    "OUTCOME_LABEL_ONLY_IN_REVIEWED_FIELDS": 13,
+    "PREDECESSOR_CATEGORY_CANDIDATE_ONLY": 2,
+    "UNSUPPORTED_NHL_TYPE_IN_OBSERVED_MP_VOCABULARY": 8,
+    "PREDECESSOR_IDENTITY_UNVERIFIED": 8
+  },
+  "nine": [
+    {
+      "game": 2026020445,
+      "diagnostic_sha256": "2efe551491f2a8b3b09457a4d21bb254a7526850a83768467e52a8c0573a0bd5",
+      "rows": [
+        {
+          "mp_id": 25,
+          "nhl_id": 102,
+          "team": "MTL",
+          "published_xg": "0.07454",
+          "technical_route": "OUTCOME_LABEL_ONLY_IN_REVIEWED_FIELDS",
+          "candidate_field_evidence": null,
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 26,
+          "nhl_id": 106,
+          "team": "MTL",
+          "published_xg": "0.07167",
+          "technical_route": "PREDECESSOR_CATEGORY_CANDIDATE_ONLY",
+          "candidate_field_evidence": {
+            "field": "lastEventCategory",
+            "published": "SHOT",
+            "nhl": "MISS"
+          },
+          "corrected_xg": null,
+          "eligible_for_production": false
+        }
+      ],
+      "corrected_xg": null,
+      "eligible_for_production": false
+    },
+    {
+      "game": 2026020447,
+      "diagnostic_sha256": "55c88844515cc85f5ba1b0300b483be418b28b413d4d4c2d0a2bc576042416af",
+      "rows": [
+        {
+          "mp_id": 23,
+          "nhl_id": 103,
+          "team": "UTA",
+          "published_xg": "0.18236",
+          "technical_route": "UNSUPPORTED_NHL_TYPE_IN_OBSERVED_MP_VOCABULARY",
+          "candidate_field_evidence": {
+            "field": "shotType",
+            "published": "",
+            "nhl": "bat",
+            "mp_encoding": null
+          },
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 213,
+          "nhl_id": 785,
+          "team": "WPG",
+          "published_xg": "0.04178",
+          "technical_route": "OUTCOME_LABEL_ONLY_IN_REVIEWED_FIELDS",
+          "candidate_field_evidence": null,
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 293,
+          "nhl_id": 984,
+          "team": "UTA",
+          "published_xg": "0.00942",
+          "technical_route": "OUTCOME_LABEL_ONLY_IN_REVIEWED_FIELDS",
+          "candidate_field_evidence": null,
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 294,
+          "nhl_id": 254,
+          "team": "UTA",
+          "published_xg": "0.02676",
+          "technical_route": "PREDECESSOR_CATEGORY_CANDIDATE_ONLY",
+          "candidate_field_evidence": {
+            "field": "lastEventCategory",
+            "published": "MISS",
+            "nhl": "SHOT"
+          },
+          "corrected_xg": null,
+          "eligible_for_production": false
+        }
+      ],
+      "corrected_xg": null,
+      "eligible_for_production": false
+    },
+    {
+      "game": 2026020450,
+      "diagnostic_sha256": "e591620e49aef6f4a85d43861394e839bae2de2817b30b78f8a41f42f7d657bc",
+      "rows": [
+        {
+          "mp_id": 57,
+          "nhl_id": 153,
+          "team": "DET",
+          "published_xg": "0.00498",
+          "technical_route": "OUTCOME_LABEL_ONLY_IN_REVIEWED_FIELDS",
+          "candidate_field_evidence": null,
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 117,
+          "nhl_id": 155,
+          "team": "DET",
+          "published_xg": "0.02073",
+          "technical_route": "UNSUPPORTED_NHL_TYPE_IN_OBSERVED_MP_VOCABULARY",
+          "candidate_field_evidence": {
+            "field": "shotType",
+            "published": "",
+            "nhl": "poke",
+            "mp_encoding": null
+          },
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 225,
+          "nhl_id": 159,
+          "team": "DET",
+          "published_xg": "0.05848",
+          "technical_route": "UNSUPPORTED_NHL_TYPE_IN_OBSERVED_MP_VOCABULARY",
+          "candidate_field_evidence": {
+            "field": "shotType",
+            "published": "",
+            "nhl": "poke",
+            "mp_encoding": null
+          },
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 250,
+          "nhl_id": 921,
+          "team": "COL",
+          "published_xg": "0.15471",
+          "technical_route": "OUTCOME_LABEL_ONLY_IN_REVIEWED_FIELDS",
+          "candidate_field_evidence": null,
+          "corrected_xg": null,
+          "eligible_for_production": false
+        }
+      ],
+      "corrected_xg": null,
+      "eligible_for_production": false
+    },
+    {
+      "game": 2026020451,
+      "diagnostic_sha256": "ddda966dae3f9e81b860b1f439ae4c939a7a88171a3d24469ef624e7339bddde",
+      "rows": [
+        {
+          "mp_id": 32,
+          "nhl_id": 251,
+          "team": "NYR",
+          "published_xg": "0.01987",
+          "technical_route": "PREDECESSOR_IDENTITY_UNVERIFIED",
+          "candidate_field_evidence": null,
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 109,
+          "nhl_id": 407,
+          "team": "NYR",
+          "published_xg": "0.04273",
+          "technical_route": "OUTCOME_LABEL_ONLY_IN_REVIEWED_FIELDS",
+          "candidate_field_evidence": null,
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 137,
+          "nhl_id": 519,
+          "team": "NYR",
+          "published_xg": "0.08113",
+          "technical_route": "PREDECESSOR_IDENTITY_UNVERIFIED",
+          "candidate_field_evidence": null,
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 162,
+          "nhl_id": 578,
+          "team": "SJS",
+          "published_xg": "0.09096",
+          "technical_route": "PREDECESSOR_IDENTITY_UNVERIFIED",
+          "candidate_field_evidence": null,
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 175,
+          "nhl_id": 618,
+          "team": "NYR",
+          "published_xg": "0.03192",
+          "technical_route": "OUTCOME_LABEL_ONLY_IN_REVIEWED_FIELDS",
+          "candidate_field_evidence": null,
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 257,
+          "nhl_id": 872,
+          "team": "SJS",
+          "published_xg": "0.0222",
+          "technical_route": "OUTCOME_LABEL_ONLY_IN_REVIEWED_FIELDS",
+          "candidate_field_evidence": null,
+          "corrected_xg": null,
+          "eligible_for_production": false
+        }
+      ],
+      "corrected_xg": null,
+      "eligible_for_production": false
+    },
+    {
+      "game": 2026020458,
+      "diagnostic_sha256": "a5bf847c382745ea687d6272633827eb3452cdf2e6bc535b484265f7cf959ee9",
+      "rows": [
+        {
+          "mp_id": 129,
+          "nhl_id": 539,
+          "team": "VGK",
+          "published_xg": "0.00774",
+          "technical_route": "OUTCOME_LABEL_ONLY_IN_REVIEWED_FIELDS",
+          "candidate_field_evidence": null,
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 181,
+          "nhl_id": 153,
+          "team": "VGK",
+          "published_xg": "0.02598",
+          "technical_route": "PREDECESSOR_IDENTITY_UNVERIFIED",
+          "candidate_field_evidence": null,
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 275,
+          "nhl_id": 946,
+          "team": "VGK",
+          "published_xg": "0.01496",
+          "technical_route": "UNSUPPORTED_NHL_TYPE_IN_OBSERVED_MP_VOCABULARY",
+          "candidate_field_evidence": {
+            "field": "shotType",
+            "published": "",
+            "nhl": "poke",
+            "mp_encoding": null
+          },
+          "corrected_xg": null,
+          "eligible_for_production": false
+        }
+      ],
+      "corrected_xg": null,
+      "eligible_for_production": false
+    },
+    {
+      "game": 2026020459,
+      "diagnostic_sha256": "143b2cd980267e6e71a25e750d140138d33ab8ce5e78bca8053a6393c9d5b990",
+      "rows": [
+        {
+          "mp_id": 211,
+          "nhl_id": 722,
+          "team": "MIN",
+          "published_xg": "0.00941",
+          "technical_route": "OUTCOME_LABEL_ONLY_IN_REVIEWED_FIELDS",
+          "candidate_field_evidence": null,
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 335,
+          "nhl_id": 304,
+          "team": "MIN",
+          "published_xg": "0.0786",
+          "technical_route": "PREDECESSOR_IDENTITY_UNVERIFIED",
+          "candidate_field_evidence": null,
+          "corrected_xg": null,
+          "eligible_for_production": false
+        }
+      ],
+      "corrected_xg": null,
+      "eligible_for_production": false
+    },
+    {
+      "game": 2026020528,
+      "diagnostic_sha256": "d90eb20737f1c8c91fd75b7dbf8fef498a6ee7a90ac65071514f056820883301",
+      "rows": [
+        {
+          "mp_id": 221,
+          "nhl_id": 811,
+          "team": "CBJ",
+          "published_xg": "0.04326",
+          "technical_route": "OUTCOME_LABEL_ONLY_IN_REVIEWED_FIELDS",
+          "candidate_field_evidence": null,
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 286,
+          "nhl_id": 966,
+          "team": "NYR",
+          "published_xg": "0.03188",
+          "technical_route": "UNSUPPORTED_NHL_TYPE_IN_OBSERVED_MP_VOCABULARY",
+          "candidate_field_evidence": {
+            "field": "shotType",
+            "published": "",
+            "nhl": "between-legs",
+            "mp_encoding": null
+          },
+          "corrected_xg": null,
+          "eligible_for_production": false
+        }
+      ],
+      "corrected_xg": null,
+      "eligible_for_production": false
+    },
+    {
+      "game": 2026020540,
+      "diagnostic_sha256": "9f3132055a4a53d56214735d91652ef42a0067d6361a362db1f17423c1986b94",
+      "rows": [
+        {
+          "mp_id": 52,
+          "nhl_id": 190,
+          "team": "PIT",
+          "published_xg": "0.12378",
+          "technical_route": "PREDECESSOR_IDENTITY_UNVERIFIED",
+          "candidate_field_evidence": null,
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 79,
+          "nhl_id": 237,
+          "team": "PIT",
+          "published_xg": "0.03385",
+          "technical_route": "PREDECESSOR_IDENTITY_UNVERIFIED",
+          "candidate_field_evidence": null,
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 113,
+          "nhl_id": 498,
+          "team": "TBL",
+          "published_xg": "0.18014",
+          "technical_route": "UNSUPPORTED_NHL_TYPE_IN_OBSERVED_MP_VOCABULARY",
+          "candidate_field_evidence": {
+            "field": "shotType",
+            "published": "",
+            "nhl": "poke",
+            "mp_encoding": null
+          },
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 133,
+          "nhl_id": 572,
+          "team": "PIT",
+          "published_xg": "0.14118",
+          "technical_route": "OUTCOME_LABEL_ONLY_IN_REVIEWED_FIELDS",
+          "candidate_field_evidence": null,
+          "corrected_xg": null,
+          "eligible_for_production": false
+        }
+      ],
+      "corrected_xg": null,
+      "eligible_for_production": false
+    },
+    {
+      "game": 2026020542,
+      "diagnostic_sha256": "a6e2289e78f81292a466cabe44218f241c1aa1823465bb2575a3d24636f55b70",
+      "rows": [
+        {
+          "mp_id": 91,
+          "nhl_id": 419,
+          "team": "STL",
+          "published_xg": "0.00437",
+          "technical_route": "UNSUPPORTED_NHL_TYPE_IN_OBSERVED_MP_VOCABULARY",
+          "candidate_field_evidence": {
+            "field": "shotType",
+            "published": "",
+            "nhl": "bat",
+            "mp_encoding": null
+          },
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 153,
+          "nhl_id": 681,
+          "team": "WPG",
+          "published_xg": "0.00637",
+          "technical_route": "OUTCOME_LABEL_ONLY_IN_REVIEWED_FIELDS",
+          "candidate_field_evidence": null,
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 218,
+          "nhl_id": 918,
+          "team": "WPG",
+          "published_xg": "0.00106",
+          "technical_route": "PREDECESSOR_IDENTITY_UNVERIFIED",
+          "candidate_field_evidence": null,
+          "corrected_xg": null,
+          "eligible_for_production": false
+        },
+        {
+          "mp_id": 231,
+          "nhl_id": 154,
+          "team": "WPG",
+          "published_xg": "0.57495",
+          "technical_route": "UNSUPPORTED_NHL_TYPE_IN_OBSERVED_MP_VOCABULARY",
+          "candidate_field_evidence": {
+            "field": "shotType",
+            "published": "",
+            "nhl": "bat",
+            "mp_encoding": null
+          },
+          "corrected_xg": null,
+          "eligible_for_production": false
+        }
+      ],
+      "corrected_xg": null,
+      "eligible_for_production": false
+    }
+  ],
+  "corrected_xg": null,
+  "new_accepted": 0,
+  "production_approved": false,
+  "new_primary_shot_data_requests": 0,
+  "public_documentation_lookup": true,
+  "odds_papi_credits": 0
+}
