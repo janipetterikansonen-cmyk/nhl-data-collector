@@ -1,0 +1,15 @@
+test_actual_collector_functions (__main__.Tests.test_actual_collector_functions) ... ok
+test_actual_fresh_status (__main__.Tests.test_actual_fresh_status) ... ok
+test_actual_original_status (__main__.Tests.test_actual_original_status) ... ok
+test_both_merges_byte_identical (__main__.Tests.test_both_merges_byte_identical) ... ok
+test_discrepancy_witness (__main__.Tests.test_discrepancy_witness) ... ok
+test_fixture_counts (__main__.Tests.test_fixture_counts) ... ok
+test_misplaced_sidecar (__main__.Tests.test_misplaced_sidecar) ... ok
+test_no_production_claim (__main__.Tests.test_no_production_claim) ... ok
+test_pinned_workflows (__main__.Tests.test_pinned_workflows) ... ok
+test_tampered_snapshot (__main__.Tests.test_tampered_snapshot) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.009s
+
+OK

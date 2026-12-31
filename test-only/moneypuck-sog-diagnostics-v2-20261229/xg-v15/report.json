@@ -1,0 +1,1011 @@
+{
+  "fresh_gate_verified_with_diagnostic_difference": [
+    {
+      "game": 2026020554,
+      "cohort": "original_rejected",
+      "offline_gate_status": "verified",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "EXACT_SHOT_MISS_CLASS_DIFFERENCE",
+        "MP_UNMATCHED_REG_EVENT",
+        "NEAR_IDENTITY_HYPOTHESIS",
+        "NHL_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE",
+        "SHOT_TYPE_EVIDENCE_GAP"
+      ],
+      "unresolved_event_ids": [
+        959,
+        982
+      ]
+    },
+    {
+      "game": 2026020614,
+      "cohort": "recent_verified_control",
+      "offline_gate_status": "verified",
+      "diagnostic_route": "HOLD_EVENT_COVERAGE",
+      "reason_codes": [
+        "MP_UNMATCHED_REG_EVENT",
+        "REG_EVENT_COVERAGE_INCOMPLETE"
+      ],
+      "unresolved_event_ids": []
+    }
+  ],
+  "scope": "TEST_ONLY",
+  "production_main_commit": "ead05c4a37e531dfd97718cb617125f4bea77718",
+  "collector_workflow_sha256": "5249559100b8e5c9b56842819e83a9ab0f2c4c393d5ae25d6e89d74ac52a5475",
+  "merge_workflow_sha256": "7f1d931a39a02ab3f7eca16b383eee9cd8568736c98cb8c2431598213896ee5a",
+  "collector_python_sha256": "1a24a5485c9340722959fe771b35e3db9c50e4d44e555a5c03c59fc774055e00",
+  "merge_python_sha256": "7e588abd17432a19464979fcbfa7d5e92d5850d5e92906afa69fca5322520787",
+  "sidecar_sha256": "56f50d2c35d033033cd0326f2447c9a59eab869b04010232312e3adfea69dd56",
+  "fixtures": 41,
+  "synthetic_odds": true,
+  "real_archived_xg_and_fresh_nhl": true,
+  "runs": {
+    "historical_archive": {
+      "baseline": {
+        "returncode": 0,
+        "csv_sha256": "bbd4c964002a0c81a4ca9b5437dd04fec93ff43ef1dd725b6f153f4afb865fbe",
+        "quality_sha256": "a1a8f6862faa379adaee2712978daf9623502d89f45ab74cb9aff36d5dd39c0f",
+        "quality": {
+          "baseline": "NHL_report_20261201_050126.json",
+          "complete_postgame_fixtures": 6,
+          "csv_sha256": "bbd4c964002a0c81a4ca9b5437dd04fec93ff43ef1dd725b6f153f4afb865fbe",
+          "duplicates_removed": 0,
+          "legacy_receipt_rows": 0,
+          "odds_rows": 287,
+          "rejected": {},
+          "research_ready_fixtures": 6,
+          "result_status": {
+            "verified": 41
+          },
+          "results_file_sha256": "20cd15cd2245797384a02779587ccdbb70cdfac5a8421d535a4dc360133de0b8",
+          "snapshots": 41,
+          "source_reports": 1,
+          "unique_fixtures": 41,
+          "xg_archives": 1,
+          "xg_status": {
+            "rejected": 35,
+            "verified": 6
+          }
+        },
+        "per_fixture": {
+          "id1500023472909702": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909704": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909710": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909716": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909718": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909720": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909722": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909732": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909736": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909740": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909742": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909744": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909746": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909758": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909760": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909766": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909822": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909824": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909846": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909872": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909894": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909896": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909898": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909900": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909902": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909906": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909912": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909922": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909926": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909936": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909950": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909970": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909980": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472910016": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472910066": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472910068": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472910070": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472910072": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472910074": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472910076": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472910078": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          }
+        },
+        "inputs_unchanged": true
+      },
+      "sidecar": {
+        "returncode": 0,
+        "csv_sha256": "bbd4c964002a0c81a4ca9b5437dd04fec93ff43ef1dd725b6f153f4afb865fbe",
+        "quality_sha256": "a1a8f6862faa379adaee2712978daf9623502d89f45ab74cb9aff36d5dd39c0f",
+        "quality": {
+          "baseline": "NHL_report_20261201_050126.json",
+          "complete_postgame_fixtures": 6,
+          "csv_sha256": "bbd4c964002a0c81a4ca9b5437dd04fec93ff43ef1dd725b6f153f4afb865fbe",
+          "duplicates_removed": 0,
+          "legacy_receipt_rows": 0,
+          "odds_rows": 287,
+          "rejected": {},
+          "research_ready_fixtures": 6,
+          "result_status": {
+            "verified": 41
+          },
+          "results_file_sha256": "20cd15cd2245797384a02779587ccdbb70cdfac5a8421d535a4dc360133de0b8",
+          "snapshots": 41,
+          "source_reports": 1,
+          "unique_fixtures": 41,
+          "xg_archives": 1,
+          "xg_status": {
+            "rejected": 35,
+            "verified": 6
+          }
+        },
+        "per_fixture": {
+          "id1500023472909702": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909704": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909710": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909716": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909718": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909720": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909722": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909732": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909736": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909740": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909742": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909744": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909746": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909758": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909760": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909766": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909822": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909824": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909846": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909872": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909894": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909896": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909898": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909900": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909902": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909906": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909912": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909922": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909926": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909936": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909950": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909970": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909980": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472910016": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472910066": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472910068": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472910070": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472910072": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472910074": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472910076": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472910078": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          }
+        },
+        "inputs_unchanged": true
+      },
+      "byte_identical": true,
+      "collector_archive_counts": {
+        "verified": 161,
+        "missing": 0,
+        "rejected": 34
+      },
+      "collector_would_fail": true
+    },
+    "fresh_collector_offline": {
+      "baseline": {
+        "returncode": 0,
+        "csv_sha256": "bf67cf4917c38c81b9590739a264cc77f87b124ba5114a813d8e69c3bc947174",
+        "quality_sha256": "6382f484b1a8212f1a7f2b03b2c95f36064de4392def8528242dc118ecfb0f7e",
+        "quality": {
+          "baseline": "NHL_report_20261201_050126.json",
+          "complete_postgame_fixtures": 7,
+          "csv_sha256": "bf67cf4917c38c81b9590739a264cc77f87b124ba5114a813d8e69c3bc947174",
+          "duplicates_removed": 0,
+          "legacy_receipt_rows": 0,
+          "odds_rows": 287,
+          "rejected": {},
+          "research_ready_fixtures": 7,
+          "result_status": {
+            "verified": 41
+          },
+          "results_file_sha256": "20cd15cd2245797384a02779587ccdbb70cdfac5a8421d535a4dc360133de0b8",
+          "snapshots": 41,
+          "source_reports": 1,
+          "unique_fixtures": 41,
+          "xg_archives": 1,
+          "xg_status": {
+            "rejected": 34,
+            "verified": 7
+          }
+        },
+        "per_fixture": {
+          "id1500023472909702": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909704": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909710": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909716": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909718": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909720": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909722": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909732": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909736": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909740": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909742": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909744": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909746": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909758": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909760": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909766": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909822": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909824": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909846": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909872": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909894": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909896": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909898": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909900": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909902": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909906": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909912": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909922": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909926": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909936": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909950": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472909970": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909980": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472910016": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472910066": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472910068": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472910070": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472910072": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472910074": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472910076": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472910078": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          }
+        },
+        "inputs_unchanged": true
+      },
+      "sidecar": {
+        "returncode": 0,
+        "csv_sha256": "bf67cf4917c38c81b9590739a264cc77f87b124ba5114a813d8e69c3bc947174",
+        "quality_sha256": "6382f484b1a8212f1a7f2b03b2c95f36064de4392def8528242dc118ecfb0f7e",
+        "quality": {
+          "baseline": "NHL_report_20261201_050126.json",
+          "complete_postgame_fixtures": 7,
+          "csv_sha256": "bf67cf4917c38c81b9590739a264cc77f87b124ba5114a813d8e69c3bc947174",
+          "duplicates_removed": 0,
+          "legacy_receipt_rows": 0,
+          "odds_rows": 287,
+          "rejected": {},
+          "research_ready_fixtures": 7,
+          "result_status": {
+            "verified": 41
+          },
+          "results_file_sha256": "20cd15cd2245797384a02779587ccdbb70cdfac5a8421d535a4dc360133de0b8",
+          "snapshots": 41,
+          "source_reports": 1,
+          "unique_fixtures": 41,
+          "xg_archives": 1,
+          "xg_status": {
+            "rejected": 34,
+            "verified": 7
+          }
+        },
+        "per_fixture": {
+          "id1500023472909702": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909704": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909710": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909716": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909718": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909720": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909722": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909732": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909736": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909740": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909742": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909744": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909746": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909758": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909760": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909766": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909822": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909824": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909846": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909872": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909894": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909896": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909898": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909900": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909902": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909906": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909912": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909922": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909926": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909936": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909950": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472909970": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472909980": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472910016": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472910066": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472910068": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472910070": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472910072": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472910074": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          },
+          "id1500023472910076": {
+            "xg_status": "rejected",
+            "research_ready": "False",
+            "complete_postgame": "False"
+          },
+          "id1500023472910078": {
+            "xg_status": "verified",
+            "research_ready": "True",
+            "complete_postgame": "True"
+          }
+        },
+        "inputs_unchanged": true
+      },
+      "byte_identical": true,
+      "collector_archive_counts": {
+        "rejected": 34,
+        "verified": 7
+      },
+      "collector_would_fail": true
+    }
+  },
+  "misplaced_sidecar": {
+    "returncode": 1,
+    "output_written": false,
+    "missing_records_error": true,
+    "inputs_unchanged": true
+  },
+  "new_accepted": 0,
+  "odds_papi_credits": 0,
+  "production_approved": false
+}
