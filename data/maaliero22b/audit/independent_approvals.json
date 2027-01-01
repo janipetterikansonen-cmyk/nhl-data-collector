@@ -678,5 +678,20 @@
     "lock_sha256": "84b9d68c828f37cb916874ff9e58519df5489f8fdd11c4d735e18f9461f42cdd",
     "raw_inputs_verified": true,
     "result_sha256": "34b708c01bbc65ba188dc10d15cd3527af6aaed2b4e3135a0c94b6c1bdc11f6f"
+  },
+  "2026020647": {
+    "lock_sha256": "0264fac5fb09722f21521b96d240366ff4c5acfd2452bcb2e8bb42c5a8389afd",
+    "raw_inputs_verified": true,
+    "result_sha256": "7ed9c0e8e1a9f7cd33f42d83c14e476d9f1b13051b3b8d1176b100584d426bbb"
+  },
+  "2026020648": {
+    "lock_sha256": "15d13524cd58005207c0804d7b5aaee44a74fa4bd293066434901fa8481ce465",
+    "raw_inputs_verified": true,
+    "result_sha256": "8c70605e8fa39154b257d7ad515481ff3eaeccd0e771f76e6b0c4ad355da857b"
+  },
+  "2026020649": {
+    "lock_sha256": "67d217dd8f8f9481e63cf9d260040a55458fe036c809584c04ec5dc92c8f9bd9",
+    "raw_inputs_verified": true,
+    "result_sha256": "3acc50f3f29737dad83210e7b6ac57c40cf5ea39d303f42205fee1168ec5a239"
   }
 }
