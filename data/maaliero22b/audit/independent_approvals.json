@@ -704,6 +704,11 @@
     "raw_inputs_verified": true,
     "result_sha256": "47c7fa0765bd5399ca32fdde4752bb9e2adc1d3e3610a04bb56ee568c8a62eea"
   },
+  "2026020652": {
+    "lock_sha256": "fc07081d046ba91e27994490c6bd1ab2cbe1bf45093360ad13f012bb70103eb9",
+    "raw_inputs_verified": true,
+    "result_sha256": "1606c3418c3a7d59bc8d25cbfe19a7896866648d9856d05005a26c9c01cdbb31"
+  },
   "2026020653": {
     "lock_sha256": "3d65980d1075ac3d45fc8dd6c83560d579f7024f25c9625a53fe067300d34779",
     "raw_inputs_verified": true,
